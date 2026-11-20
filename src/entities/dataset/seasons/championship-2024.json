@@ -1,0 +1,4468 @@
+{
+  "matchweekDates": [
+    "12/08/2024",
+    "18/08/2024",
+    "25/08/2024",
+    "01/09/2024",
+    "15/09/2024",
+    "22/09/2024",
+    "29/09/2024",
+    "02/10/2024",
+    "06/10/2024",
+    "20/10/2024",
+    "23/10/2024",
+    "27/10/2024",
+    "03/11/2024",
+    "07/11/2024",
+    "10/11/2024",
+    "26/11/2024",
+    "30/11/2024",
+    "07/12/2024",
+    "10/12/2024",
+    "14/12/2024",
+    "21/12/2024",
+    "26/12/2024",
+    "29/12/2024",
+    "01/01/2025",
+    "04/01/2025",
+    "17/01/2025",
+    "21/01/2025",
+    "24/01/2025",
+    "28/01/2025",
+    "03/02/2025",
+    "11/02/2025",
+    "15/02/2025",
+    "21/02/2025",
+    "25/02/2025",
+    "04/03/2025",
+    "09/03/2025",
+    "12/03/2025",
+    "16/03/2025",
+    "02/04/2025",
+    "05/04/2025",
+    "09/04/2025",
+    "14/04/2025",
+    "18/04/2025",
+    "21/04/2025",
+    "28/04/2025",
+    "03/05/2025"
+  ],
+  "matches": [
+    {
+      "Date": "09/08/2024",
+      "HomeTeam": "Blackburn",
+      "AwayTeam": "Derby",
+      "FTHG": 4,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/08/2024",
+      "HomeTeam": "Preston",
+      "AwayTeam": "Sheffield United",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "10/08/2024",
+      "HomeTeam": "Cardiff",
+      "AwayTeam": "Sunderland",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "10/08/2024",
+      "HomeTeam": "Hull",
+      "AwayTeam": "Bristol City",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "10/08/2024",
+      "HomeTeam": "Leeds",
+      "AwayTeam": "Portsmouth",
+      "FTHG": 3,
+      "FTAG": 3,
+      "FTR": "D"
+    },
+    {
+      "Date": "10/08/2024",
+      "HomeTeam": "Middlesbrough",
+      "AwayTeam": "Swansea",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/08/2024",
+      "HomeTeam": "Millwall",
+      "AwayTeam": "Watford",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "10/08/2024",
+      "HomeTeam": "Oxford",
+      "AwayTeam": "Norwich",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/08/2024",
+      "HomeTeam": "QPR",
+      "AwayTeam": "West Brom",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "10/08/2024",
+      "HomeTeam": "Stoke",
+      "AwayTeam": "Coventry",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/08/2024",
+      "HomeTeam": "Sheffield Weds",
+      "AwayTeam": "Plymouth",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/08/2024",
+      "HomeTeam": "Luton",
+      "AwayTeam": "Burnley",
+      "FTHG": 1,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "16/08/2024",
+      "HomeTeam": "Coventry",
+      "AwayTeam": "Oxford",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/08/2024",
+      "HomeTeam": "Derby",
+      "AwayTeam": "Middlesbrough",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/08/2024",
+      "HomeTeam": "Portsmouth",
+      "AwayTeam": "Luton",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "17/08/2024",
+      "HomeTeam": "West Brom",
+      "AwayTeam": "Leeds",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "17/08/2024",
+      "HomeTeam": "Bristol City",
+      "AwayTeam": "Millwall",
+      "FTHG": 4,
+      "FTAG": 3,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/08/2024",
+      "HomeTeam": "Burnley",
+      "AwayTeam": "Cardiff",
+      "FTHG": 5,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/08/2024",
+      "HomeTeam": "Norwich",
+      "AwayTeam": "Blackburn",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "17/08/2024",
+      "HomeTeam": "Plymouth",
+      "AwayTeam": "Hull",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "17/08/2024",
+      "HomeTeam": "Sheffield United",
+      "AwayTeam": "QPR",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "17/08/2024",
+      "HomeTeam": "Swansea",
+      "AwayTeam": "Preston",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/08/2024",
+      "HomeTeam": "Watford",
+      "AwayTeam": "Stoke",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "18/08/2024",
+      "HomeTeam": "Sunderland",
+      "AwayTeam": "Sheffield Weds",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/08/2024",
+      "HomeTeam": "Sheffield Weds",
+      "AwayTeam": "Leeds",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "24/08/2024",
+      "HomeTeam": "Bristol City",
+      "AwayTeam": "Coventry",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "24/08/2024",
+      "HomeTeam": "Hull",
+      "AwayTeam": "Millwall",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "24/08/2024",
+      "HomeTeam": "QPR",
+      "AwayTeam": "Plymouth",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "24/08/2024",
+      "HomeTeam": "Blackburn",
+      "AwayTeam": "Oxford",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/08/2024",
+      "HomeTeam": "Middlesbrough",
+      "AwayTeam": "Portsmouth",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "24/08/2024",
+      "HomeTeam": "Norwich",
+      "AwayTeam": "Sheffield United",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "24/08/2024",
+      "HomeTeam": "Preston",
+      "AwayTeam": "Luton",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/08/2024",
+      "HomeTeam": "Stoke",
+      "AwayTeam": "West Brom",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "24/08/2024",
+      "HomeTeam": "Sunderland",
+      "AwayTeam": "Burnley",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/08/2024",
+      "HomeTeam": "Watford",
+      "AwayTeam": "Derby",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/08/2024",
+      "HomeTeam": "Swansea",
+      "AwayTeam": "Cardiff",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "30/08/2024",
+      "HomeTeam": "Luton",
+      "AwayTeam": "QPR",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "31/08/2024",
+      "HomeTeam": "Burnley",
+      "AwayTeam": "Blackburn",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "31/08/2024",
+      "HomeTeam": "Cardiff",
+      "AwayTeam": "Middlesbrough",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "31/08/2024",
+      "HomeTeam": "Coventry",
+      "AwayTeam": "Norwich",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "31/08/2024",
+      "HomeTeam": "Derby",
+      "AwayTeam": "Bristol City",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "31/08/2024",
+      "HomeTeam": "Leeds",
+      "AwayTeam": "Hull",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "31/08/2024",
+      "HomeTeam": "Millwall",
+      "AwayTeam": "Sheffield Weds",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "31/08/2024",
+      "HomeTeam": "Oxford",
+      "AwayTeam": "Preston",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "31/08/2024",
+      "HomeTeam": "Plymouth",
+      "AwayTeam": "Stoke",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "31/08/2024",
+      "HomeTeam": "Portsmouth",
+      "AwayTeam": "Sunderland",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "31/08/2024",
+      "HomeTeam": "West Brom",
+      "AwayTeam": "Swansea",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/09/2024",
+      "HomeTeam": "Sheffield United",
+      "AwayTeam": "Watford",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/09/2024",
+      "HomeTeam": "Hull",
+      "AwayTeam": "Sheffield United",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "14/09/2024",
+      "HomeTeam": "Leeds",
+      "AwayTeam": "Burnley",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "14/09/2024",
+      "HomeTeam": "Millwall",
+      "AwayTeam": "Luton",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "14/09/2024",
+      "HomeTeam": "Oxford",
+      "AwayTeam": "Stoke",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/09/2024",
+      "HomeTeam": "Blackburn",
+      "AwayTeam": "Bristol City",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/09/2024",
+      "HomeTeam": "Derby",
+      "AwayTeam": "Cardiff",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/09/2024",
+      "HomeTeam": "Middlesbrough",
+      "AwayTeam": "Preston",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "14/09/2024",
+      "HomeTeam": "Plymouth",
+      "AwayTeam": "Sunderland",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/09/2024",
+      "HomeTeam": "Sheffield Weds",
+      "AwayTeam": "QPR",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "14/09/2024",
+      "HomeTeam": "Swansea",
+      "AwayTeam": "Norwich",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/09/2024",
+      "HomeTeam": "Watford",
+      "AwayTeam": "Coventry",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "15/09/2024",
+      "HomeTeam": "Portsmouth",
+      "AwayTeam": "West Brom",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/09/2024",
+      "HomeTeam": "Stoke",
+      "AwayTeam": "Hull",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/09/2024",
+      "HomeTeam": "Norwich",
+      "AwayTeam": "Watford",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/09/2024",
+      "HomeTeam": "QPR",
+      "AwayTeam": "Millwall",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "21/09/2024",
+      "HomeTeam": "Sunderland",
+      "AwayTeam": "Middlesbrough",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/09/2024",
+      "HomeTeam": "Bristol City",
+      "AwayTeam": "Oxford",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/09/2024",
+      "HomeTeam": "Burnley",
+      "AwayTeam": "Portsmouth",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/09/2024",
+      "HomeTeam": "Cardiff",
+      "AwayTeam": "Leeds",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/09/2024",
+      "HomeTeam": "Coventry",
+      "AwayTeam": "Swansea",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/09/2024",
+      "HomeTeam": "Luton",
+      "AwayTeam": "Sheffield Weds",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/09/2024",
+      "HomeTeam": "Sheffield United",
+      "AwayTeam": "Derby",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/09/2024",
+      "HomeTeam": "West Brom",
+      "AwayTeam": "Plymouth",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/09/2024",
+      "HomeTeam": "Preston",
+      "AwayTeam": "Blackburn",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "27/09/2024",
+      "HomeTeam": "Plymouth",
+      "AwayTeam": "Luton",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/09/2024",
+      "HomeTeam": "Blackburn",
+      "AwayTeam": "QPR",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/09/2024",
+      "HomeTeam": "Derby",
+      "AwayTeam": "Norwich",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "28/09/2024",
+      "HomeTeam": "Sheffield Weds",
+      "AwayTeam": "West Brom",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/09/2024",
+      "HomeTeam": "Hull",
+      "AwayTeam": "Cardiff",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/09/2024",
+      "HomeTeam": "Leeds",
+      "AwayTeam": "Coventry",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/09/2024",
+      "HomeTeam": "Middlesbrough",
+      "AwayTeam": "Stoke",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/09/2024",
+      "HomeTeam": "Millwall",
+      "AwayTeam": "Preston",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/09/2024",
+      "HomeTeam": "Oxford",
+      "AwayTeam": "Burnley",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "28/09/2024",
+      "HomeTeam": "Portsmouth",
+      "AwayTeam": "Sheffield United",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "28/09/2024",
+      "HomeTeam": "Watford",
+      "AwayTeam": "Sunderland",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/09/2024",
+      "HomeTeam": "Swansea",
+      "AwayTeam": "Bristol City",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "01/10/2024",
+      "HomeTeam": "Burnley",
+      "AwayTeam": "Plymouth",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/10/2024",
+      "HomeTeam": "Cardiff",
+      "AwayTeam": "Millwall",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/10/2024",
+      "HomeTeam": "Coventry",
+      "AwayTeam": "Blackburn",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/10/2024",
+      "HomeTeam": "Luton",
+      "AwayTeam": "Oxford",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "01/10/2024",
+      "HomeTeam": "Norwich",
+      "AwayTeam": "Leeds",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "01/10/2024",
+      "HomeTeam": "QPR",
+      "AwayTeam": "Hull",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/10/2024",
+      "HomeTeam": "Sunderland",
+      "AwayTeam": "Derby",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/10/2024",
+      "HomeTeam": "West Brom",
+      "AwayTeam": "Middlesbrough",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "02/10/2024",
+      "HomeTeam": "Preston",
+      "AwayTeam": "Watford",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/10/2024",
+      "HomeTeam": "Sheffield United",
+      "AwayTeam": "Swansea",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/10/2024",
+      "HomeTeam": "Stoke",
+      "AwayTeam": "Portsmouth",
+      "FTHG": 6,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/10/2024",
+      "HomeTeam": "Bristol City",
+      "AwayTeam": "Sheffield Weds",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "04/10/2024",
+      "HomeTeam": "Sunderland",
+      "AwayTeam": "Leeds",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/10/2024",
+      "HomeTeam": "Burnley",
+      "AwayTeam": "Preston",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/10/2024",
+      "HomeTeam": "Norwich",
+      "AwayTeam": "Hull",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/10/2024",
+      "HomeTeam": "Portsmouth",
+      "AwayTeam": "Oxford",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/10/2024",
+      "HomeTeam": "Coventry",
+      "AwayTeam": "Sheffield Weds",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "05/10/2024",
+      "HomeTeam": "Derby",
+      "AwayTeam": "QPR",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/10/2024",
+      "HomeTeam": "Plymouth",
+      "AwayTeam": "Blackburn",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/10/2024",
+      "HomeTeam": "Sheffield United",
+      "AwayTeam": "Luton",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/10/2024",
+      "HomeTeam": "Swansea",
+      "AwayTeam": "Stoke",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/10/2024",
+      "HomeTeam": "Watford",
+      "AwayTeam": "Middlesbrough",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/10/2024",
+      "HomeTeam": "West Brom",
+      "AwayTeam": "Millwall",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "06/10/2024",
+      "HomeTeam": "Bristol City",
+      "AwayTeam": "Cardiff",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "18/10/2024",
+      "HomeTeam": "Leeds",
+      "AwayTeam": "Sheffield United",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/10/2024",
+      "HomeTeam": "Cardiff",
+      "AwayTeam": "Plymouth",
+      "FTHG": 5,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/10/2024",
+      "HomeTeam": "Luton",
+      "AwayTeam": "Watford",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/10/2024",
+      "HomeTeam": "Oxford",
+      "AwayTeam": "West Brom",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/10/2024",
+      "HomeTeam": "Preston",
+      "AwayTeam": "Coventry",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/10/2024",
+      "HomeTeam": "Blackburn",
+      "AwayTeam": "Swansea",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/10/2024",
+      "HomeTeam": "Middlesbrough",
+      "AwayTeam": "Bristol City",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/10/2024",
+      "HomeTeam": "Millwall",
+      "AwayTeam": "Derby",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/10/2024",
+      "HomeTeam": "QPR",
+      "AwayTeam": "Portsmouth",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/10/2024",
+      "HomeTeam": "Sheffield Weds",
+      "AwayTeam": "Burnley",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/10/2024",
+      "HomeTeam": "Stoke",
+      "AwayTeam": "Norwich",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "20/10/2024",
+      "HomeTeam": "Hull",
+      "AwayTeam": "Sunderland",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "22/10/2024",
+      "HomeTeam": "Cardiff",
+      "AwayTeam": "Portsmouth",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/10/2024",
+      "HomeTeam": "Leeds",
+      "AwayTeam": "Watford",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/10/2024",
+      "HomeTeam": "Oxford",
+      "AwayTeam": "Derby",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "22/10/2024",
+      "HomeTeam": "Preston",
+      "AwayTeam": "Norwich",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "22/10/2024",
+      "HomeTeam": "Sheffield Weds",
+      "AwayTeam": "Swansea",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "22/10/2024",
+      "HomeTeam": "Stoke",
+      "AwayTeam": "Bristol City",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "22/10/2024",
+      "HomeTeam": "QPR",
+      "AwayTeam": "Coventry",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "23/10/2024",
+      "HomeTeam": "Blackburn",
+      "AwayTeam": "West Brom",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "23/10/2024",
+      "HomeTeam": "Hull",
+      "AwayTeam": "Burnley",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "23/10/2024",
+      "HomeTeam": "Luton",
+      "AwayTeam": "Sunderland",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "23/10/2024",
+      "HomeTeam": "Millwall",
+      "AwayTeam": "Plymouth",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/10/2024",
+      "HomeTeam": "Middlesbrough",
+      "AwayTeam": "Sheffield United",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/10/2024",
+      "HomeTeam": "Portsmouth",
+      "AwayTeam": "Sheffield Weds",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/10/2024",
+      "HomeTeam": "Bristol City",
+      "AwayTeam": "Leeds",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "26/10/2024",
+      "HomeTeam": "Coventry",
+      "AwayTeam": "Luton",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/10/2024",
+      "HomeTeam": "Watford",
+      "AwayTeam": "Blackburn",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/10/2024",
+      "HomeTeam": "Burnley",
+      "AwayTeam": "QPR",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "26/10/2024",
+      "HomeTeam": "Derby",
+      "AwayTeam": "Hull",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "26/10/2024",
+      "HomeTeam": "Plymouth",
+      "AwayTeam": "Preston",
+      "FTHG": 3,
+      "FTAG": 3,
+      "FTR": "D"
+    },
+    {
+      "Date": "26/10/2024",
+      "HomeTeam": "Sheffield United",
+      "AwayTeam": "Stoke",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/10/2024",
+      "HomeTeam": "Sunderland",
+      "AwayTeam": "Oxford",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/10/2024",
+      "HomeTeam": "Swansea",
+      "AwayTeam": "Millwall",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/10/2024",
+      "HomeTeam": "West Brom",
+      "AwayTeam": "Cardiff",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "27/10/2024",
+      "HomeTeam": "Norwich",
+      "AwayTeam": "Middlesbrough",
+      "FTHG": 3,
+      "FTAG": 3,
+      "FTR": "D"
+    },
+    {
+      "Date": "01/11/2024",
+      "HomeTeam": "Luton",
+      "AwayTeam": "West Brom",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "02/11/2024",
+      "HomeTeam": "Blackburn",
+      "AwayTeam": "Sheffield United",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "02/11/2024",
+      "HomeTeam": "Oxford",
+      "AwayTeam": "Swansea",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "02/11/2024",
+      "HomeTeam": "Stoke",
+      "AwayTeam": "Derby",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/11/2024",
+      "HomeTeam": "Cardiff",
+      "AwayTeam": "Norwich",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/11/2024",
+      "HomeTeam": "Hull",
+      "AwayTeam": "Portsmouth",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "02/11/2024",
+      "HomeTeam": "Leeds",
+      "AwayTeam": "Plymouth",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/11/2024",
+      "HomeTeam": "Middlesbrough",
+      "AwayTeam": "Coventry",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "02/11/2024",
+      "HomeTeam": "Preston",
+      "AwayTeam": "Bristol City",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "02/11/2024",
+      "HomeTeam": "QPR",
+      "AwayTeam": "Sunderland",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "02/11/2024",
+      "HomeTeam": "Sheffield Weds",
+      "AwayTeam": "Watford",
+      "FTHG": 2,
+      "FTAG": 6,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/11/2024",
+      "HomeTeam": "Millwall",
+      "AwayTeam": "Burnley",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/11/2024",
+      "HomeTeam": "Bristol City",
+      "AwayTeam": "Sheffield United",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "05/11/2024",
+      "HomeTeam": "Oxford",
+      "AwayTeam": "Hull",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/11/2024",
+      "HomeTeam": "QPR",
+      "AwayTeam": "Middlesbrough",
+      "FTHG": 1,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "05/11/2024",
+      "HomeTeam": "Sheffield Weds",
+      "AwayTeam": "Norwich",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/11/2024",
+      "HomeTeam": "Plymouth",
+      "AwayTeam": "Portsmouth",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/11/2024",
+      "HomeTeam": "Swansea",
+      "AwayTeam": "Watford",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/11/2024",
+      "HomeTeam": "Blackburn",
+      "AwayTeam": "Stoke",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "06/11/2024",
+      "HomeTeam": "Coventry",
+      "AwayTeam": "Derby",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "06/11/2024",
+      "HomeTeam": "Millwall",
+      "AwayTeam": "Leeds",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/11/2024",
+      "HomeTeam": "Luton",
+      "AwayTeam": "Cardiff",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/11/2024",
+      "HomeTeam": "Preston",
+      "AwayTeam": "Sunderland",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "07/11/2024",
+      "HomeTeam": "West Brom",
+      "AwayTeam": "Burnley",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "08/11/2024",
+      "HomeTeam": "Watford",
+      "AwayTeam": "Oxford",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/11/2024",
+      "HomeTeam": "Cardiff",
+      "AwayTeam": "Blackburn",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "09/11/2024",
+      "HomeTeam": "Middlesbrough",
+      "AwayTeam": "Luton",
+      "FTHG": 5,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/11/2024",
+      "HomeTeam": "Stoke",
+      "AwayTeam": "Millwall",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "09/11/2024",
+      "HomeTeam": "Derby",
+      "AwayTeam": "Plymouth",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "09/11/2024",
+      "HomeTeam": "Leeds",
+      "AwayTeam": "QPR",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/11/2024",
+      "HomeTeam": "Norwich",
+      "AwayTeam": "Bristol City",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "09/11/2024",
+      "HomeTeam": "Portsmouth",
+      "AwayTeam": "Preston",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/11/2024",
+      "HomeTeam": "Sunderland",
+      "AwayTeam": "Coventry",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "10/11/2024",
+      "HomeTeam": "Sheffield United",
+      "AwayTeam": "Sheffield Weds",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/11/2024",
+      "HomeTeam": "Hull",
+      "AwayTeam": "West Brom",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "10/11/2024",
+      "HomeTeam": "Burnley",
+      "AwayTeam": "Swansea",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/11/2024",
+      "HomeTeam": "Plymouth",
+      "AwayTeam": "Watford",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "23/11/2024",
+      "HomeTeam": "Bristol City",
+      "AwayTeam": "Burnley",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "23/11/2024",
+      "HomeTeam": "Coventry",
+      "AwayTeam": "Sheffield United",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "23/11/2024",
+      "HomeTeam": "Sheffield Weds",
+      "AwayTeam": "Cardiff",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "23/11/2024",
+      "HomeTeam": "Luton",
+      "AwayTeam": "Hull",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/11/2024",
+      "HomeTeam": "Millwall",
+      "AwayTeam": "Sunderland",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "23/11/2024",
+      "HomeTeam": "Oxford",
+      "AwayTeam": "Middlesbrough",
+      "FTHG": 2,
+      "FTAG": 6,
+      "FTR": "A"
+    },
+    {
+      "Date": "23/11/2024",
+      "HomeTeam": "Preston",
+      "AwayTeam": "Derby",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "23/11/2024",
+      "HomeTeam": "QPR",
+      "AwayTeam": "Stoke",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "23/11/2024",
+      "HomeTeam": "West Brom",
+      "AwayTeam": "Norwich",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "24/11/2024",
+      "HomeTeam": "Swansea",
+      "AwayTeam": "Leeds",
+      "FTHG": 3,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/11/2024",
+      "HomeTeam": "Burnley",
+      "AwayTeam": "Coventry",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/11/2024",
+      "HomeTeam": "Hull",
+      "AwayTeam": "Sheffield Weds",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/11/2024",
+      "HomeTeam": "Norwich",
+      "AwayTeam": "Plymouth",
+      "FTHG": 6,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/11/2024",
+      "HomeTeam": "Sheffield United",
+      "AwayTeam": "Oxford",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/11/2024",
+      "HomeTeam": "Stoke",
+      "AwayTeam": "Preston",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "26/11/2024",
+      "HomeTeam": "Watford",
+      "AwayTeam": "Bristol City",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/11/2024",
+      "HomeTeam": "Sunderland",
+      "AwayTeam": "West Brom",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "27/11/2024",
+      "HomeTeam": "Cardiff",
+      "AwayTeam": "QPR",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "27/11/2024",
+      "HomeTeam": "Leeds",
+      "AwayTeam": "Luton",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/11/2024",
+      "HomeTeam": "Middlesbrough",
+      "AwayTeam": "Blackburn",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "27/11/2024",
+      "HomeTeam": "Derby",
+      "AwayTeam": "Swansea",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "29/11/2024",
+      "HomeTeam": "Sheffield United",
+      "AwayTeam": "Sunderland",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/11/2024",
+      "HomeTeam": "Middlesbrough",
+      "AwayTeam": "Hull",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/11/2024",
+      "HomeTeam": "Oxford",
+      "AwayTeam": "Millwall",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "30/11/2024",
+      "HomeTeam": "Watford",
+      "AwayTeam": "QPR",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "30/11/2024",
+      "HomeTeam": "Blackburn",
+      "AwayTeam": "Leeds",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/11/2024",
+      "HomeTeam": "Bristol City",
+      "AwayTeam": "Plymouth",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/11/2024",
+      "HomeTeam": "Coventry",
+      "AwayTeam": "Cardiff",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "30/11/2024",
+      "HomeTeam": "Norwich",
+      "AwayTeam": "Luton",
+      "FTHG": 4,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/11/2024",
+      "HomeTeam": "Preston",
+      "AwayTeam": "West Brom",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "30/11/2024",
+      "HomeTeam": "Stoke",
+      "AwayTeam": "Burnley",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "30/11/2024",
+      "HomeTeam": "Swansea",
+      "AwayTeam": "Portsmouth",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "01/12/2024",
+      "HomeTeam": "Derby",
+      "AwayTeam": "Sheffield Weds",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "06/12/2024",
+      "HomeTeam": "Burnley",
+      "AwayTeam": "Middlesbrough",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "07/12/2024",
+      "HomeTeam": "Leeds",
+      "AwayTeam": "Derby",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/12/2024",
+      "HomeTeam": "Sheffield Weds",
+      "AwayTeam": "Preston",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "07/12/2024",
+      "HomeTeam": "Sunderland",
+      "AwayTeam": "Stoke",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/12/2024",
+      "HomeTeam": "Hull",
+      "AwayTeam": "Blackburn",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "07/12/2024",
+      "HomeTeam": "Luton",
+      "AwayTeam": "Swansea",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "07/12/2024",
+      "HomeTeam": "Millwall",
+      "AwayTeam": "Coventry",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "07/12/2024",
+      "HomeTeam": "Portsmouth",
+      "AwayTeam": "Bristol City",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/12/2024",
+      "HomeTeam": "QPR",
+      "AwayTeam": "Norwich",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/12/2024",
+      "HomeTeam": "West Brom",
+      "AwayTeam": "Sheffield United",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "10/12/2024",
+      "HomeTeam": "Burnley",
+      "AwayTeam": "Derby",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "10/12/2024",
+      "HomeTeam": "Luton",
+      "AwayTeam": "Stoke",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/12/2024",
+      "HomeTeam": "Plymouth",
+      "AwayTeam": "Swansea",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "10/12/2024",
+      "HomeTeam": "Portsmouth",
+      "AwayTeam": "Norwich",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "10/12/2024",
+      "HomeTeam": "Sheffield Weds",
+      "AwayTeam": "Blackburn",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "10/12/2024",
+      "HomeTeam": "Sunderland",
+      "AwayTeam": "Bristol City",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "10/12/2024",
+      "HomeTeam": "Leeds",
+      "AwayTeam": "Middlesbrough",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/12/2024",
+      "HomeTeam": "Cardiff",
+      "AwayTeam": "Preston",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "11/12/2024",
+      "HomeTeam": "Hull",
+      "AwayTeam": "Watford",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "11/12/2024",
+      "HomeTeam": "Millwall",
+      "AwayTeam": "Sheffield United",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "11/12/2024",
+      "HomeTeam": "QPR",
+      "AwayTeam": "Oxford",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/12/2024",
+      "HomeTeam": "West Brom",
+      "AwayTeam": "Coventry",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/12/2024",
+      "HomeTeam": "Derby",
+      "AwayTeam": "Portsmouth",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/12/2024",
+      "HomeTeam": "Bristol City",
+      "AwayTeam": "QPR",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "14/12/2024",
+      "HomeTeam": "Coventry",
+      "AwayTeam": "Hull",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/12/2024",
+      "HomeTeam": "Preston",
+      "AwayTeam": "Leeds",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "14/12/2024",
+      "HomeTeam": "Blackburn",
+      "AwayTeam": "Luton",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/12/2024",
+      "HomeTeam": "Middlesbrough",
+      "AwayTeam": "Millwall",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/12/2024",
+      "HomeTeam": "Oxford",
+      "AwayTeam": "Sheffield Weds",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "14/12/2024",
+      "HomeTeam": "Sheffield United",
+      "AwayTeam": "Plymouth",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/12/2024",
+      "HomeTeam": "Stoke",
+      "AwayTeam": "Cardiff",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "14/12/2024",
+      "HomeTeam": "Swansea",
+      "AwayTeam": "Sunderland",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "15/12/2024",
+      "HomeTeam": "Watford",
+      "AwayTeam": "West Brom",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/12/2024",
+      "HomeTeam": "Norwich",
+      "AwayTeam": "Burnley",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/12/2024",
+      "HomeTeam": "Luton",
+      "AwayTeam": "Derby",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/12/2024",
+      "HomeTeam": "Hull",
+      "AwayTeam": "Swansea",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/12/2024",
+      "HomeTeam": "Portsmouth",
+      "AwayTeam": "Coventry",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/12/2024",
+      "HomeTeam": "Sheffield Weds",
+      "AwayTeam": "Stoke",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/12/2024",
+      "HomeTeam": "Burnley",
+      "AwayTeam": "Watford",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/12/2024",
+      "HomeTeam": "Cardiff",
+      "AwayTeam": "Sheffield United",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/12/2024",
+      "HomeTeam": "Leeds",
+      "AwayTeam": "Oxford",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/12/2024",
+      "HomeTeam": "Millwall",
+      "AwayTeam": "Blackburn",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/12/2024",
+      "HomeTeam": "Plymouth",
+      "AwayTeam": "Middlesbrough",
+      "FTHG": 3,
+      "FTAG": 3,
+      "FTR": "D"
+    },
+    {
+      "Date": "21/12/2024",
+      "HomeTeam": "QPR",
+      "AwayTeam": "Preston",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/12/2024",
+      "HomeTeam": "Sunderland",
+      "AwayTeam": "Norwich",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/12/2024",
+      "HomeTeam": "West Brom",
+      "AwayTeam": "Bristol City",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/12/2024",
+      "HomeTeam": "Blackburn",
+      "AwayTeam": "Sunderland",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "26/12/2024",
+      "HomeTeam": "Bristol City",
+      "AwayTeam": "Luton",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/12/2024",
+      "HomeTeam": "Coventry",
+      "AwayTeam": "Plymouth",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/12/2024",
+      "HomeTeam": "Middlesbrough",
+      "AwayTeam": "Sheffield Weds",
+      "FTHG": 3,
+      "FTAG": 3,
+      "FTR": "D"
+    },
+    {
+      "Date": "26/12/2024",
+      "HomeTeam": "Norwich",
+      "AwayTeam": "Millwall",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/12/2024",
+      "HomeTeam": "Oxford",
+      "AwayTeam": "Cardiff",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/12/2024",
+      "HomeTeam": "Preston",
+      "AwayTeam": "Hull",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/12/2024",
+      "HomeTeam": "Sheffield United",
+      "AwayTeam": "Burnley",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/12/2024",
+      "HomeTeam": "Swansea",
+      "AwayTeam": "QPR",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/12/2024",
+      "HomeTeam": "Watford",
+      "AwayTeam": "Portsmouth",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/12/2024",
+      "HomeTeam": "Derby",
+      "AwayTeam": "West Brom",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/12/2024",
+      "HomeTeam": "Stoke",
+      "AwayTeam": "Leeds",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "29/12/2024",
+      "HomeTeam": "Norwich",
+      "AwayTeam": "QPR",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "29/12/2024",
+      "HomeTeam": "Preston",
+      "AwayTeam": "Sheffield Weds",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/12/2024",
+      "HomeTeam": "Sheffield United",
+      "AwayTeam": "West Brom",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "29/12/2024",
+      "HomeTeam": "Blackburn",
+      "AwayTeam": "Hull",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "29/12/2024",
+      "HomeTeam": "Bristol City",
+      "AwayTeam": "Portsmouth",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/12/2024",
+      "HomeTeam": "Coventry",
+      "AwayTeam": "Millwall",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "29/12/2024",
+      "HomeTeam": "Oxford",
+      "AwayTeam": "Plymouth",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/12/2024",
+      "HomeTeam": "Stoke",
+      "AwayTeam": "Sunderland",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/12/2024",
+      "HomeTeam": "Swansea",
+      "AwayTeam": "Luton",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/12/2024",
+      "HomeTeam": "Watford",
+      "AwayTeam": "Cardiff",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "29/12/2024",
+      "HomeTeam": "Derby",
+      "AwayTeam": "Leeds",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "29/12/2024",
+      "HomeTeam": "Middlesbrough",
+      "AwayTeam": "Burnley",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "01/01/2025",
+      "HomeTeam": "Plymouth",
+      "AwayTeam": "Bristol City",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "01/01/2025",
+      "HomeTeam": "QPR",
+      "AwayTeam": "Watford",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/01/2025",
+      "HomeTeam": "Millwall",
+      "AwayTeam": "Oxford",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/01/2025",
+      "HomeTeam": "Burnley",
+      "AwayTeam": "Stoke",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "01/01/2025",
+      "HomeTeam": "Cardiff",
+      "AwayTeam": "Coventry",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "01/01/2025",
+      "HomeTeam": "Leeds",
+      "AwayTeam": "Blackburn",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "01/01/2025",
+      "HomeTeam": "Luton",
+      "AwayTeam": "Norwich",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/01/2025",
+      "HomeTeam": "Portsmouth",
+      "AwayTeam": "Swansea",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/01/2025",
+      "HomeTeam": "Sheffield Weds",
+      "AwayTeam": "Derby",
+      "FTHG": 4,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/01/2025",
+      "HomeTeam": "West Brom",
+      "AwayTeam": "Preston",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/01/2025",
+      "HomeTeam": "Hull",
+      "AwayTeam": "Middlesbrough",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/01/2025",
+      "HomeTeam": "Sunderland",
+      "AwayTeam": "Sheffield United",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/01/2025",
+      "HomeTeam": "Blackburn",
+      "AwayTeam": "Burnley",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "04/01/2025",
+      "HomeTeam": "Stoke",
+      "AwayTeam": "Plymouth",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "04/01/2025",
+      "HomeTeam": "Swansea",
+      "AwayTeam": "West Brom",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "04/01/2025",
+      "HomeTeam": "Bristol City",
+      "AwayTeam": "Derby",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/01/2025",
+      "HomeTeam": "Hull",
+      "AwayTeam": "Leeds",
+      "FTHG": 3,
+      "FTAG": 3,
+      "FTR": "D"
+    },
+    {
+      "Date": "04/01/2025",
+      "HomeTeam": "Middlesbrough",
+      "AwayTeam": "Cardiff",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "04/01/2025",
+      "HomeTeam": "Norwich",
+      "AwayTeam": "Coventry",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/01/2025",
+      "HomeTeam": "Preston",
+      "AwayTeam": "Oxford",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "04/01/2025",
+      "HomeTeam": "Sheffield Weds",
+      "AwayTeam": "Millwall",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "04/01/2025",
+      "HomeTeam": "Watford",
+      "AwayTeam": "Sheffield United",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "05/01/2025",
+      "HomeTeam": "Sunderland",
+      "AwayTeam": "Portsmouth",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/01/2025",
+      "HomeTeam": "QPR",
+      "AwayTeam": "Luton",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/01/2025",
+      "HomeTeam": "Cardiff",
+      "AwayTeam": "Watford",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "14/01/2025",
+      "HomeTeam": "Plymouth",
+      "AwayTeam": "Oxford",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "15/01/2025",
+      "HomeTeam": "Blackburn",
+      "AwayTeam": "Portsmouth",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/01/2025",
+      "HomeTeam": "Burnley",
+      "AwayTeam": "Sunderland",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "18/01/2025",
+      "HomeTeam": "Cardiff",
+      "AwayTeam": "Swansea",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "18/01/2025",
+      "HomeTeam": "Millwall",
+      "AwayTeam": "Hull",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "18/01/2025",
+      "HomeTeam": "Plymouth",
+      "AwayTeam": "QPR",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "18/01/2025",
+      "HomeTeam": "Coventry",
+      "AwayTeam": "Bristol City",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "18/01/2025",
+      "HomeTeam": "Derby",
+      "AwayTeam": "Watford",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "18/01/2025",
+      "HomeTeam": "Luton",
+      "AwayTeam": "Preston",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "18/01/2025",
+      "HomeTeam": "Oxford",
+      "AwayTeam": "Blackburn",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "18/01/2025",
+      "HomeTeam": "Portsmouth",
+      "AwayTeam": "Middlesbrough",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "18/01/2025",
+      "HomeTeam": "Sheffield United",
+      "AwayTeam": "Norwich",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "18/01/2025",
+      "HomeTeam": "West Brom",
+      "AwayTeam": "Stoke",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/01/2025",
+      "HomeTeam": "Leeds",
+      "AwayTeam": "Sheffield Weds",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/01/2025",
+      "HomeTeam": "Blackburn",
+      "AwayTeam": "Coventry",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/01/2025",
+      "HomeTeam": "Derby",
+      "AwayTeam": "Sunderland",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/01/2025",
+      "HomeTeam": "Hull",
+      "AwayTeam": "QPR",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/01/2025",
+      "HomeTeam": "Middlesbrough",
+      "AwayTeam": "West Brom",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/01/2025",
+      "HomeTeam": "Oxford",
+      "AwayTeam": "Luton",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/01/2025",
+      "HomeTeam": "Swansea",
+      "AwayTeam": "Sheffield United",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/01/2025",
+      "HomeTeam": "Watford",
+      "AwayTeam": "Preston",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/01/2025",
+      "HomeTeam": "Millwall",
+      "AwayTeam": "Cardiff",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "22/01/2025",
+      "HomeTeam": "Leeds",
+      "AwayTeam": "Norwich",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/01/2025",
+      "HomeTeam": "Portsmouth",
+      "AwayTeam": "Stoke",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/01/2025",
+      "HomeTeam": "Sheffield Weds",
+      "AwayTeam": "Bristol City",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "22/01/2025",
+      "HomeTeam": "Plymouth",
+      "AwayTeam": "Burnley",
+      "FTHG": 0,
+      "FTAG": 5,
+      "FTR": "A"
+    },
+    {
+      "Date": "24/01/2025",
+      "HomeTeam": "Sheffield United",
+      "AwayTeam": "Hull",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "25/01/2025",
+      "HomeTeam": "Luton",
+      "AwayTeam": "Millwall",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "25/01/2025",
+      "HomeTeam": "Norwich",
+      "AwayTeam": "Swansea",
+      "FTHG": 5,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/01/2025",
+      "HomeTeam": "Stoke",
+      "AwayTeam": "Oxford",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "25/01/2025",
+      "HomeTeam": "Bristol City",
+      "AwayTeam": "Blackburn",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/01/2025",
+      "HomeTeam": "Cardiff",
+      "AwayTeam": "Derby",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/01/2025",
+      "HomeTeam": "Coventry",
+      "AwayTeam": "Watford",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/01/2025",
+      "HomeTeam": "Preston",
+      "AwayTeam": "Middlesbrough",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/01/2025",
+      "HomeTeam": "QPR",
+      "AwayTeam": "Sheffield Weds",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "25/01/2025",
+      "HomeTeam": "Sunderland",
+      "AwayTeam": "Plymouth",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "25/01/2025",
+      "HomeTeam": "West Brom",
+      "AwayTeam": "Portsmouth",
+      "FTHG": 5,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/01/2025",
+      "HomeTeam": "Burnley",
+      "AwayTeam": "Leeds",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "28/01/2025",
+      "HomeTeam": "Portsmouth",
+      "AwayTeam": "Millwall",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "31/01/2025",
+      "HomeTeam": "Blackburn",
+      "AwayTeam": "Preston",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/02/2025",
+      "HomeTeam": "Oxford",
+      "AwayTeam": "Bristol City",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "01/02/2025",
+      "HomeTeam": "Plymouth",
+      "AwayTeam": "West Brom",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/02/2025",
+      "HomeTeam": "Watford",
+      "AwayTeam": "Norwich",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/02/2025",
+      "HomeTeam": "Derby",
+      "AwayTeam": "Sheffield United",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/02/2025",
+      "HomeTeam": "Hull",
+      "AwayTeam": "Stoke",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/02/2025",
+      "HomeTeam": "Leeds",
+      "AwayTeam": "Cardiff",
+      "FTHG": 7,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/02/2025",
+      "HomeTeam": "Millwall",
+      "AwayTeam": "QPR",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/02/2025",
+      "HomeTeam": "Portsmouth",
+      "AwayTeam": "Burnley",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "01/02/2025",
+      "HomeTeam": "Sheffield Weds",
+      "AwayTeam": "Luton",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "01/02/2025",
+      "HomeTeam": "Swansea",
+      "AwayTeam": "Coventry",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/02/2025",
+      "HomeTeam": "Middlesbrough",
+      "AwayTeam": "Sunderland",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "04/02/2025",
+      "HomeTeam": "Burnley",
+      "AwayTeam": "Oxford",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/02/2025",
+      "HomeTeam": "QPR",
+      "AwayTeam": "Blackburn",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/02/2025",
+      "HomeTeam": "Coventry",
+      "AwayTeam": "Leeds",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "08/02/2025",
+      "HomeTeam": "Sunderland",
+      "AwayTeam": "Watford",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "08/02/2025",
+      "HomeTeam": "West Brom",
+      "AwayTeam": "Sheffield Weds",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/02/2025",
+      "HomeTeam": "Norwich",
+      "AwayTeam": "Derby",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "08/02/2025",
+      "HomeTeam": "Sheffield United",
+      "AwayTeam": "Portsmouth",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/02/2025",
+      "HomeTeam": "Bristol City",
+      "AwayTeam": "Swansea",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "11/02/2025",
+      "HomeTeam": "Coventry",
+      "AwayTeam": "QPR",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/02/2025",
+      "HomeTeam": "Derby",
+      "AwayTeam": "Oxford",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "11/02/2025",
+      "HomeTeam": "Portsmouth",
+      "AwayTeam": "Cardiff",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/02/2025",
+      "HomeTeam": "Watford",
+      "AwayTeam": "Leeds",
+      "FTHG": 0,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "11/02/2025",
+      "HomeTeam": "Norwich",
+      "AwayTeam": "Preston",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/02/2025",
+      "HomeTeam": "Bristol City",
+      "AwayTeam": "Stoke",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/02/2025",
+      "HomeTeam": "Burnley",
+      "AwayTeam": "Hull",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/02/2025",
+      "HomeTeam": "Plymouth",
+      "AwayTeam": "Millwall",
+      "FTHG": 5,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/02/2025",
+      "HomeTeam": "Sunderland",
+      "AwayTeam": "Luton",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/02/2025",
+      "HomeTeam": "Swansea",
+      "AwayTeam": "Sheffield Weds",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/02/2025",
+      "HomeTeam": "Sheffield United",
+      "AwayTeam": "Middlesbrough",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/02/2025",
+      "HomeTeam": "West Brom",
+      "AwayTeam": "Blackburn",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "14/02/2025",
+      "HomeTeam": "QPR",
+      "AwayTeam": "Derby",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/02/2025",
+      "HomeTeam": "Cardiff",
+      "AwayTeam": "Bristol City",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "15/02/2025",
+      "HomeTeam": "Oxford",
+      "AwayTeam": "Portsmouth",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "15/02/2025",
+      "HomeTeam": "Preston",
+      "AwayTeam": "Burnley",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "15/02/2025",
+      "HomeTeam": "Blackburn",
+      "AwayTeam": "Plymouth",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/02/2025",
+      "HomeTeam": "Hull",
+      "AwayTeam": "Norwich",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "15/02/2025",
+      "HomeTeam": "Luton",
+      "AwayTeam": "Sheffield United",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "15/02/2025",
+      "HomeTeam": "Middlesbrough",
+      "AwayTeam": "Watford",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "15/02/2025",
+      "HomeTeam": "Millwall",
+      "AwayTeam": "West Brom",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "15/02/2025",
+      "HomeTeam": "Sheffield Weds",
+      "AwayTeam": "Coventry",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "15/02/2025",
+      "HomeTeam": "Stoke",
+      "AwayTeam": "Swansea",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/02/2025",
+      "HomeTeam": "Leeds",
+      "AwayTeam": "Sunderland",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "18/02/2025",
+      "HomeTeam": "Preston",
+      "AwayTeam": "Millwall",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/02/2025",
+      "HomeTeam": "Luton",
+      "AwayTeam": "Plymouth",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "21/02/2025",
+      "HomeTeam": "Bristol City",
+      "AwayTeam": "Middlesbrough",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/02/2025",
+      "HomeTeam": "Burnley",
+      "AwayTeam": "Sheffield Weds",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/02/2025",
+      "HomeTeam": "Derby",
+      "AwayTeam": "Millwall",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "22/02/2025",
+      "HomeTeam": "Plymouth",
+      "AwayTeam": "Cardiff",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "22/02/2025",
+      "HomeTeam": "Sunderland",
+      "AwayTeam": "Hull",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "22/02/2025",
+      "HomeTeam": "Coventry",
+      "AwayTeam": "Preston",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/02/2025",
+      "HomeTeam": "Norwich",
+      "AwayTeam": "Stoke",
+      "FTHG": 4,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/02/2025",
+      "HomeTeam": "Portsmouth",
+      "AwayTeam": "QPR",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/02/2025",
+      "HomeTeam": "Swansea",
+      "AwayTeam": "Blackburn",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/02/2025",
+      "HomeTeam": "West Brom",
+      "AwayTeam": "Oxford",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/02/2025",
+      "HomeTeam": "Watford",
+      "AwayTeam": "Luton",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/02/2025",
+      "HomeTeam": "Sheffield United",
+      "AwayTeam": "Leeds",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "25/02/2025",
+      "HomeTeam": "Cardiff",
+      "AwayTeam": "Hull",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/02/2025",
+      "HomeTeam": "Stoke",
+      "AwayTeam": "Middlesbrough",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "28/02/2025",
+      "HomeTeam": "Sheffield Weds",
+      "AwayTeam": "Sunderland",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/03/2025",
+      "HomeTeam": "Blackburn",
+      "AwayTeam": "Norwich",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "01/03/2025",
+      "HomeTeam": "Leeds",
+      "AwayTeam": "West Brom",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "01/03/2025",
+      "HomeTeam": "Oxford",
+      "AwayTeam": "Coventry",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/03/2025",
+      "HomeTeam": "Luton",
+      "AwayTeam": "Portsmouth",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/03/2025",
+      "HomeTeam": "Middlesbrough",
+      "AwayTeam": "Derby",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/03/2025",
+      "HomeTeam": "QPR",
+      "AwayTeam": "Sheffield United",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/03/2025",
+      "HomeTeam": "Stoke",
+      "AwayTeam": "Watford",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "04/03/2025",
+      "HomeTeam": "Cardiff",
+      "AwayTeam": "Burnley",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "04/03/2025",
+      "HomeTeam": "Hull",
+      "AwayTeam": "Plymouth",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/03/2025",
+      "HomeTeam": "Millwall",
+      "AwayTeam": "Bristol City",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "04/03/2025",
+      "HomeTeam": "Preston",
+      "AwayTeam": "Swansea",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "07/03/2025",
+      "HomeTeam": "Norwich",
+      "AwayTeam": "Oxford",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "08/03/2025",
+      "HomeTeam": "Coventry",
+      "AwayTeam": "Stoke",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/03/2025",
+      "HomeTeam": "Watford",
+      "AwayTeam": "Millwall",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "08/03/2025",
+      "HomeTeam": "Bristol City",
+      "AwayTeam": "Hull",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "08/03/2025",
+      "HomeTeam": "Burnley",
+      "AwayTeam": "Luton",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/03/2025",
+      "HomeTeam": "Derby",
+      "AwayTeam": "Blackburn",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/03/2025",
+      "HomeTeam": "Plymouth",
+      "AwayTeam": "Sheffield Weds",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "08/03/2025",
+      "HomeTeam": "Sheffield United",
+      "AwayTeam": "Preston",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/03/2025",
+      "HomeTeam": "Sunderland",
+      "AwayTeam": "Cardiff",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/03/2025",
+      "HomeTeam": "Swansea",
+      "AwayTeam": "Middlesbrough",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/03/2025",
+      "HomeTeam": "West Brom",
+      "AwayTeam": "QPR",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/03/2025",
+      "HomeTeam": "Portsmouth",
+      "AwayTeam": "Leeds",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/03/2025",
+      "HomeTeam": "Burnley",
+      "AwayTeam": "West Brom",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "11/03/2025",
+      "HomeTeam": "Cardiff",
+      "AwayTeam": "Luton",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "11/03/2025",
+      "HomeTeam": "Derby",
+      "AwayTeam": "Coventry",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/03/2025",
+      "HomeTeam": "Middlesbrough",
+      "AwayTeam": "QPR",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/03/2025",
+      "HomeTeam": "Norwich",
+      "AwayTeam": "Sheffield Weds",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "11/03/2025",
+      "HomeTeam": "Sunderland",
+      "AwayTeam": "Preston",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "11/03/2025",
+      "HomeTeam": "Sheffield United",
+      "AwayTeam": "Bristol City",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "12/03/2025",
+      "HomeTeam": "Hull",
+      "AwayTeam": "Oxford",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/03/2025",
+      "HomeTeam": "Leeds",
+      "AwayTeam": "Millwall",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/03/2025",
+      "HomeTeam": "Portsmouth",
+      "AwayTeam": "Plymouth",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/03/2025",
+      "HomeTeam": "Watford",
+      "AwayTeam": "Swansea",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/03/2025",
+      "HomeTeam": "Stoke",
+      "AwayTeam": "Blackburn",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/03/2025",
+      "HomeTeam": "Bristol City",
+      "AwayTeam": "Norwich",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/03/2025",
+      "HomeTeam": "Millwall",
+      "AwayTeam": "Stoke",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/03/2025",
+      "HomeTeam": "QPR",
+      "AwayTeam": "Leeds",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "15/03/2025",
+      "HomeTeam": "Blackburn",
+      "AwayTeam": "Cardiff",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "15/03/2025",
+      "HomeTeam": "Coventry",
+      "AwayTeam": "Sunderland",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/03/2025",
+      "HomeTeam": "Luton",
+      "AwayTeam": "Middlesbrough",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "15/03/2025",
+      "HomeTeam": "Oxford",
+      "AwayTeam": "Watford",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/03/2025",
+      "HomeTeam": "Plymouth",
+      "AwayTeam": "Derby",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "15/03/2025",
+      "HomeTeam": "Preston",
+      "AwayTeam": "Portsmouth",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/03/2025",
+      "HomeTeam": "Swansea",
+      "AwayTeam": "Burnley",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "15/03/2025",
+      "HomeTeam": "West Brom",
+      "AwayTeam": "Hull",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "16/03/2025",
+      "HomeTeam": "Sheffield Weds",
+      "AwayTeam": "Sheffield United",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "28/03/2025",
+      "HomeTeam": "Sheffield United",
+      "AwayTeam": "Coventry",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/03/2025",
+      "HomeTeam": "Hull",
+      "AwayTeam": "Luton",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "29/03/2025",
+      "HomeTeam": "Watford",
+      "AwayTeam": "Plymouth",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "29/03/2025",
+      "HomeTeam": "Burnley",
+      "AwayTeam": "Bristol City",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/03/2025",
+      "HomeTeam": "Cardiff",
+      "AwayTeam": "Sheffield Weds",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "29/03/2025",
+      "HomeTeam": "Leeds",
+      "AwayTeam": "Swansea",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "29/03/2025",
+      "HomeTeam": "Middlesbrough",
+      "AwayTeam": "Oxford",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/03/2025",
+      "HomeTeam": "Norwich",
+      "AwayTeam": "West Brom",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/03/2025",
+      "HomeTeam": "Portsmouth",
+      "AwayTeam": "Blackburn",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/03/2025",
+      "HomeTeam": "Stoke",
+      "AwayTeam": "QPR",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/03/2025",
+      "HomeTeam": "Sunderland",
+      "AwayTeam": "Millwall",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/04/2025",
+      "HomeTeam": "Derby",
+      "AwayTeam": "Preston",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/04/2025",
+      "HomeTeam": "Blackburn",
+      "AwayTeam": "Middlesbrough",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "05/04/2025",
+      "HomeTeam": "Coventry",
+      "AwayTeam": "Burnley",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "05/04/2025",
+      "HomeTeam": "Luton",
+      "AwayTeam": "Leeds",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/04/2025",
+      "HomeTeam": "West Brom",
+      "AwayTeam": "Sunderland",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "05/04/2025",
+      "HomeTeam": "Bristol City",
+      "AwayTeam": "Watford",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/04/2025",
+      "HomeTeam": "Millwall",
+      "AwayTeam": "Portsmouth",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/04/2025",
+      "HomeTeam": "Oxford",
+      "AwayTeam": "Sheffield United",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/04/2025",
+      "HomeTeam": "Plymouth",
+      "AwayTeam": "Norwich",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/04/2025",
+      "HomeTeam": "Preston",
+      "AwayTeam": "Stoke",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/04/2025",
+      "HomeTeam": "QPR",
+      "AwayTeam": "Cardiff",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/04/2025",
+      "HomeTeam": "Sheffield Weds",
+      "AwayTeam": "Hull",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "05/04/2025",
+      "HomeTeam": "Swansea",
+      "AwayTeam": "Derby",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/04/2025",
+      "HomeTeam": "Blackburn",
+      "AwayTeam": "Sheffield Weds",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "08/04/2025",
+      "HomeTeam": "Bristol City",
+      "AwayTeam": "West Brom",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/04/2025",
+      "HomeTeam": "Derby",
+      "AwayTeam": "Burnley",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "08/04/2025",
+      "HomeTeam": "Norwich",
+      "AwayTeam": "Sunderland",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "08/04/2025",
+      "HomeTeam": "Preston",
+      "AwayTeam": "Cardiff",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "08/04/2025",
+      "HomeTeam": "Sheffield United",
+      "AwayTeam": "Millwall",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "08/04/2025",
+      "HomeTeam": "Stoke",
+      "AwayTeam": "Luton",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "08/04/2025",
+      "HomeTeam": "Watford",
+      "AwayTeam": "Hull",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/04/2025",
+      "HomeTeam": "Middlesbrough",
+      "AwayTeam": "Leeds",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "09/04/2025",
+      "HomeTeam": "Oxford",
+      "AwayTeam": "QPR",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "09/04/2025",
+      "HomeTeam": "Swansea",
+      "AwayTeam": "Plymouth",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/04/2025",
+      "HomeTeam": "Coventry",
+      "AwayTeam": "Portsmouth",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/04/2025",
+      "HomeTeam": "Burnley",
+      "AwayTeam": "Norwich",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/04/2025",
+      "HomeTeam": "Leeds",
+      "AwayTeam": "Preston",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/04/2025",
+      "HomeTeam": "Plymouth",
+      "AwayTeam": "Sheffield United",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/04/2025",
+      "HomeTeam": "Cardiff",
+      "AwayTeam": "Stoke",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/04/2025",
+      "HomeTeam": "Luton",
+      "AwayTeam": "Blackburn",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/04/2025",
+      "HomeTeam": "Millwall",
+      "AwayTeam": "Middlesbrough",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/04/2025",
+      "HomeTeam": "Portsmouth",
+      "AwayTeam": "Derby",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "12/04/2025",
+      "HomeTeam": "QPR",
+      "AwayTeam": "Bristol City",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "12/04/2025",
+      "HomeTeam": "Sheffield Weds",
+      "AwayTeam": "Oxford",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/04/2025",
+      "HomeTeam": "Sunderland",
+      "AwayTeam": "Swansea",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/04/2025",
+      "HomeTeam": "West Brom",
+      "AwayTeam": "Watford",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/04/2025",
+      "HomeTeam": "Hull",
+      "AwayTeam": "Coventry",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "18/04/2025",
+      "HomeTeam": "Derby",
+      "AwayTeam": "Luton",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "18/04/2025",
+      "HomeTeam": "Blackburn",
+      "AwayTeam": "Millwall",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "18/04/2025",
+      "HomeTeam": "Bristol City",
+      "AwayTeam": "Sunderland",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "18/04/2025",
+      "HomeTeam": "Coventry",
+      "AwayTeam": "West Brom",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "18/04/2025",
+      "HomeTeam": "Middlesbrough",
+      "AwayTeam": "Plymouth",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "18/04/2025",
+      "HomeTeam": "Norwich",
+      "AwayTeam": "Portsmouth",
+      "FTHG": 3,
+      "FTAG": 5,
+      "FTR": "A"
+    },
+    {
+      "Date": "18/04/2025",
+      "HomeTeam": "Preston",
+      "AwayTeam": "QPR",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "18/04/2025",
+      "HomeTeam": "Stoke",
+      "AwayTeam": "Sheffield Weds",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "18/04/2025",
+      "HomeTeam": "Swansea",
+      "AwayTeam": "Hull",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "18/04/2025",
+      "HomeTeam": "Watford",
+      "AwayTeam": "Burnley",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "18/04/2025",
+      "HomeTeam": "Sheffield United",
+      "AwayTeam": "Cardiff",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "18/04/2025",
+      "HomeTeam": "Oxford",
+      "AwayTeam": "Leeds",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/04/2025",
+      "HomeTeam": "Cardiff",
+      "AwayTeam": "Oxford",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "21/04/2025",
+      "HomeTeam": "Hull",
+      "AwayTeam": "Preston",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/04/2025",
+      "HomeTeam": "Leeds",
+      "AwayTeam": "Stoke",
+      "FTHG": 6,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/04/2025",
+      "HomeTeam": "Luton",
+      "AwayTeam": "Bristol City",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/04/2025",
+      "HomeTeam": "Millwall",
+      "AwayTeam": "Norwich",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/04/2025",
+      "HomeTeam": "Plymouth",
+      "AwayTeam": "Coventry",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/04/2025",
+      "HomeTeam": "Portsmouth",
+      "AwayTeam": "Watford",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/04/2025",
+      "HomeTeam": "QPR",
+      "AwayTeam": "Swansea",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/04/2025",
+      "HomeTeam": "Sheffield Weds",
+      "AwayTeam": "Middlesbrough",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/04/2025",
+      "HomeTeam": "Sunderland",
+      "AwayTeam": "Blackburn",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/04/2025",
+      "HomeTeam": "West Brom",
+      "AwayTeam": "Derby",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/04/2025",
+      "HomeTeam": "Burnley",
+      "AwayTeam": "Sheffield United",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/04/2025",
+      "HomeTeam": "Stoke",
+      "AwayTeam": "Sheffield United",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/04/2025",
+      "HomeTeam": "Luton",
+      "AwayTeam": "Coventry",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/04/2025",
+      "HomeTeam": "QPR",
+      "AwayTeam": "Burnley",
+      "FTHG": 0,
+      "FTAG": 5,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/04/2025",
+      "HomeTeam": "Blackburn",
+      "AwayTeam": "Watford",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/04/2025",
+      "HomeTeam": "Cardiff",
+      "AwayTeam": "West Brom",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "26/04/2025",
+      "HomeTeam": "Hull",
+      "AwayTeam": "Derby",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/04/2025",
+      "HomeTeam": "Middlesbrough",
+      "AwayTeam": "Norwich",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "26/04/2025",
+      "HomeTeam": "Millwall",
+      "AwayTeam": "Swansea",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/04/2025",
+      "HomeTeam": "Oxford",
+      "AwayTeam": "Sunderland",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/04/2025",
+      "HomeTeam": "Preston",
+      "AwayTeam": "Plymouth",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/04/2025",
+      "HomeTeam": "Sheffield Weds",
+      "AwayTeam": "Portsmouth",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "28/04/2025",
+      "HomeTeam": "Leeds",
+      "AwayTeam": "Bristol City",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/05/2025",
+      "HomeTeam": "Bristol City",
+      "AwayTeam": "Preston",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "03/05/2025",
+      "HomeTeam": "Burnley",
+      "AwayTeam": "Millwall",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/05/2025",
+      "HomeTeam": "Coventry",
+      "AwayTeam": "Middlesbrough",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/05/2025",
+      "HomeTeam": "Derby",
+      "AwayTeam": "Stoke",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "03/05/2025",
+      "HomeTeam": "Norwich",
+      "AwayTeam": "Cardiff",
+      "FTHG": 4,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/05/2025",
+      "HomeTeam": "Plymouth",
+      "AwayTeam": "Leeds",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/05/2025",
+      "HomeTeam": "Portsmouth",
+      "AwayTeam": "Hull",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "03/05/2025",
+      "HomeTeam": "Sheffield United",
+      "AwayTeam": "Blackburn",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "03/05/2025",
+      "HomeTeam": "Sunderland",
+      "AwayTeam": "QPR",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/05/2025",
+      "HomeTeam": "Swansea",
+      "AwayTeam": "Oxford",
+      "FTHG": 3,
+      "FTAG": 3,
+      "FTR": "D"
+    },
+    {
+      "Date": "03/05/2025",
+      "HomeTeam": "Watford",
+      "AwayTeam": "Sheffield Weds",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "03/05/2025",
+      "HomeTeam": "West Brom",
+      "AwayTeam": "Luton",
+      "FTHG": 5,
+      "FTAG": 3,
+      "FTR": "H"
+    }
+  ]
+}

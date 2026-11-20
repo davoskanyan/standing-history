@@ -1,0 +1,1482 @@
+{
+  "matchweekDates": [
+    "31/07/2021",
+    "07/08/2021",
+    "14/08/2021",
+    "21/08/2021",
+    "11/09/2021",
+    "14/09/2021",
+    "18/09/2021",
+    "25/09/2021",
+    "03/10/2021",
+    "16/10/2021",
+    "24/10/2021",
+    "30/10/2021",
+    "06/11/2021",
+    "13/11/2021",
+    "20/11/2021",
+    "07/12/2021",
+    "18/12/2021",
+    "26/12/2021",
+    "02/01/2022",
+    "15/01/2022",
+    "22/01/2022",
+    "29/01/2022",
+    "05/02/2022",
+    "12/02/2022",
+    "19/02/2022",
+    "26/02/2022",
+    "01/03/2022",
+    "05/03/2022",
+    "12/03/2022",
+    "19/03/2022",
+    "26/03/2022",
+    "03/04/2022",
+    "09/04/2022",
+    "16/04/2022",
+    "23/04/2022",
+    "30/04/2022"
+  ],
+  "matches": [
+    {
+      "Date": "31/07/2021",
+      "HomeTeam": "Airdrie Utd",
+      "AwayTeam": "Montrose",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "31/07/2021",
+      "HomeTeam": "Clyde",
+      "AwayTeam": "Dumbarton",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "31/07/2021",
+      "HomeTeam": "Cove Rangers",
+      "AwayTeam": "Falkirk",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "31/07/2021",
+      "HomeTeam": "East Fife",
+      "AwayTeam": "Queens Park",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "31/07/2021",
+      "HomeTeam": "Peterhead",
+      "AwayTeam": "Alloa",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/08/2021",
+      "HomeTeam": "Alloa",
+      "AwayTeam": "East Fife",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/08/2021",
+      "HomeTeam": "Dumbarton",
+      "AwayTeam": "Airdrie Utd",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "07/08/2021",
+      "HomeTeam": "Falkirk",
+      "AwayTeam": "Peterhead",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/08/2021",
+      "HomeTeam": "Montrose",
+      "AwayTeam": "Clyde",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "07/08/2021",
+      "HomeTeam": "Queens Park",
+      "AwayTeam": "Cove Rangers",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/08/2021",
+      "HomeTeam": "Airdrie Utd",
+      "AwayTeam": "Falkirk",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "14/08/2021",
+      "HomeTeam": "Clyde",
+      "AwayTeam": "Alloa",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/08/2021",
+      "HomeTeam": "Cove Rangers",
+      "AwayTeam": "East Fife",
+      "FTHG": 5,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/08/2021",
+      "HomeTeam": "Montrose",
+      "AwayTeam": "Peterhead",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/08/2021",
+      "HomeTeam": "Queens Park",
+      "AwayTeam": "Dumbarton",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/08/2021",
+      "HomeTeam": "Alloa",
+      "AwayTeam": "Queens Park",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "21/08/2021",
+      "HomeTeam": "Dumbarton",
+      "AwayTeam": "Cove Rangers",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/08/2021",
+      "HomeTeam": "East Fife",
+      "AwayTeam": "Montrose",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/08/2021",
+      "HomeTeam": "Falkirk",
+      "AwayTeam": "Clyde",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/08/2021",
+      "HomeTeam": "Peterhead",
+      "AwayTeam": "Airdrie Utd",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "28/08/2021",
+      "HomeTeam": "Clyde",
+      "AwayTeam": "Cove Rangers",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/08/2021",
+      "HomeTeam": "East Fife",
+      "AwayTeam": "Peterhead",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/08/2021",
+      "HomeTeam": "Falkirk",
+      "AwayTeam": "Queens Park",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "28/08/2021",
+      "HomeTeam": "Montrose",
+      "AwayTeam": "Dumbarton",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "11/09/2021",
+      "HomeTeam": "Alloa",
+      "AwayTeam": "Falkirk",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/09/2021",
+      "HomeTeam": "Cove Rangers",
+      "AwayTeam": "Montrose",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "11/09/2021",
+      "HomeTeam": "Dumbarton",
+      "AwayTeam": "East Fife",
+      "FTHG": 5,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/09/2021",
+      "HomeTeam": "Peterhead",
+      "AwayTeam": "Clyde",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/09/2021",
+      "HomeTeam": "Queens Park",
+      "AwayTeam": "Airdrie Utd",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "14/09/2021",
+      "HomeTeam": "Airdrie Utd",
+      "AwayTeam": "Alloa",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "18/09/2021",
+      "HomeTeam": "Airdrie Utd",
+      "AwayTeam": "East Fife",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "18/09/2021",
+      "HomeTeam": "Clyde",
+      "AwayTeam": "Queens Park",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "18/09/2021",
+      "HomeTeam": "Falkirk",
+      "AwayTeam": "Dumbarton",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "18/09/2021",
+      "HomeTeam": "Montrose",
+      "AwayTeam": "Alloa",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "18/09/2021",
+      "HomeTeam": "Peterhead",
+      "AwayTeam": "Cove Rangers",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "25/09/2021",
+      "HomeTeam": "Cove Rangers",
+      "AwayTeam": "Airdrie Utd",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/09/2021",
+      "HomeTeam": "Dumbarton",
+      "AwayTeam": "Alloa",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "25/09/2021",
+      "HomeTeam": "East Fife",
+      "AwayTeam": "Clyde",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "25/09/2021",
+      "HomeTeam": "Montrose",
+      "AwayTeam": "Falkirk",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "25/09/2021",
+      "HomeTeam": "Queens Park",
+      "AwayTeam": "Peterhead",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/10/2021",
+      "HomeTeam": "Airdrie Utd",
+      "AwayTeam": "Clyde",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/10/2021",
+      "HomeTeam": "Alloa",
+      "AwayTeam": "Cove Rangers",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "02/10/2021",
+      "HomeTeam": "Falkirk",
+      "AwayTeam": "East Fife",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/10/2021",
+      "HomeTeam": "Peterhead",
+      "AwayTeam": "Dumbarton",
+      "FTHG": 5,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/10/2021",
+      "HomeTeam": "Queens Park",
+      "AwayTeam": "Montrose",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "16/10/2021",
+      "HomeTeam": "Alloa",
+      "AwayTeam": "Peterhead",
+      "FTHG": 2,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "16/10/2021",
+      "HomeTeam": "Clyde",
+      "AwayTeam": "Montrose",
+      "FTHG": 0,
+      "FTAG": 5,
+      "FTR": "A"
+    },
+    {
+      "Date": "16/10/2021",
+      "HomeTeam": "Dumbarton",
+      "AwayTeam": "Queens Park",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "16/10/2021",
+      "HomeTeam": "East Fife",
+      "AwayTeam": "Cove Rangers",
+      "FTHG": 4,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/10/2021",
+      "HomeTeam": "Falkirk",
+      "AwayTeam": "Airdrie Utd",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "23/10/2021",
+      "HomeTeam": "Airdrie Utd",
+      "AwayTeam": "Dumbarton",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/10/2021",
+      "HomeTeam": "Cove Rangers",
+      "AwayTeam": "Clyde",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/10/2021",
+      "HomeTeam": "Montrose",
+      "AwayTeam": "East Fife",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/10/2021",
+      "HomeTeam": "Peterhead",
+      "AwayTeam": "Falkirk",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "24/10/2021",
+      "HomeTeam": "Queens Park",
+      "AwayTeam": "Alloa",
+      "FTHG": 3,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "30/10/2021",
+      "HomeTeam": "Alloa",
+      "AwayTeam": "Airdrie Utd",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/10/2021",
+      "HomeTeam": "Clyde",
+      "AwayTeam": "Falkirk",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "30/10/2021",
+      "HomeTeam": "Cove Rangers",
+      "AwayTeam": "Queens Park",
+      "FTHG": 3,
+      "FTAG": 3,
+      "FTR": "D"
+    },
+    {
+      "Date": "30/10/2021",
+      "HomeTeam": "East Fife",
+      "AwayTeam": "Dumbarton",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/10/2021",
+      "HomeTeam": "Peterhead",
+      "AwayTeam": "Montrose",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "06/11/2021",
+      "HomeTeam": "Airdrie Utd",
+      "AwayTeam": "Peterhead",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/11/2021",
+      "HomeTeam": "Dumbarton",
+      "AwayTeam": "Clyde",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "06/11/2021",
+      "HomeTeam": "Falkirk",
+      "AwayTeam": "Alloa",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "06/11/2021",
+      "HomeTeam": "Montrose",
+      "AwayTeam": "Cove Rangers",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "06/11/2021",
+      "HomeTeam": "Queens Park",
+      "AwayTeam": "East Fife",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "13/11/2021",
+      "HomeTeam": "Alloa",
+      "AwayTeam": "Montrose",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "13/11/2021",
+      "HomeTeam": "Cove Rangers",
+      "AwayTeam": "Peterhead",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/11/2021",
+      "HomeTeam": "Dumbarton",
+      "AwayTeam": "Falkirk",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "13/11/2021",
+      "HomeTeam": "East Fife",
+      "AwayTeam": "Airdrie Utd",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "13/11/2021",
+      "HomeTeam": "Queens Park",
+      "AwayTeam": "Clyde",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "20/11/2021",
+      "HomeTeam": "Airdrie Utd",
+      "AwayTeam": "Cove Rangers",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/11/2021",
+      "HomeTeam": "Alloa",
+      "AwayTeam": "Dumbarton",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/11/2021",
+      "HomeTeam": "Clyde",
+      "AwayTeam": "East Fife",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/11/2021",
+      "HomeTeam": "Falkirk",
+      "AwayTeam": "Montrose",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/11/2021",
+      "HomeTeam": "Peterhead",
+      "AwayTeam": "Queens Park",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/12/2021",
+      "HomeTeam": "Clyde",
+      "AwayTeam": "Peterhead",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "04/12/2021",
+      "HomeTeam": "Cove Rangers",
+      "AwayTeam": "Dumbarton",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/12/2021",
+      "HomeTeam": "East Fife",
+      "AwayTeam": "Alloa",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "04/12/2021",
+      "HomeTeam": "Queens Park",
+      "AwayTeam": "Falkirk",
+      "FTHG": 6,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/12/2021",
+      "HomeTeam": "Montrose",
+      "AwayTeam": "Airdrie Utd",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/12/2021",
+      "HomeTeam": "Alloa",
+      "AwayTeam": "Clyde",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "11/12/2021",
+      "HomeTeam": "Dumbarton",
+      "AwayTeam": "Montrose",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "11/12/2021",
+      "HomeTeam": "Falkirk",
+      "AwayTeam": "Cove Rangers",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "11/12/2021",
+      "HomeTeam": "Peterhead",
+      "AwayTeam": "East Fife",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "18/12/2021",
+      "HomeTeam": "Cove Rangers",
+      "AwayTeam": "Alloa",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "18/12/2021",
+      "HomeTeam": "Dumbarton",
+      "AwayTeam": "Peterhead",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "18/12/2021",
+      "HomeTeam": "Montrose",
+      "AwayTeam": "Queens Park",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "22/12/2021",
+      "HomeTeam": "Montrose",
+      "AwayTeam": "Peterhead",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/12/2021",
+      "HomeTeam": "Airdrie Utd",
+      "AwayTeam": "Alloa",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/12/2021",
+      "HomeTeam": "Cove Rangers",
+      "AwayTeam": "East Fife",
+      "FTHG": 4,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/12/2021",
+      "HomeTeam": "Falkirk",
+      "AwayTeam": "Clyde",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "29/12/2021",
+      "HomeTeam": "Airdrie Utd",
+      "AwayTeam": "Queens Park",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/01/2022",
+      "HomeTeam": "Dumbarton",
+      "AwayTeam": "Airdrie Utd",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "02/01/2022",
+      "HomeTeam": "East Fife",
+      "AwayTeam": "Montrose",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "02/01/2022",
+      "HomeTeam": "Peterhead",
+      "AwayTeam": "Cove Rangers",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "08/01/2022",
+      "HomeTeam": "Airdrie Utd",
+      "AwayTeam": "East Fife",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/01/2022",
+      "HomeTeam": "Clyde",
+      "AwayTeam": "Cove Rangers",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "08/01/2022",
+      "HomeTeam": "Falkirk",
+      "AwayTeam": "Dumbarton",
+      "FTHG": 6,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/01/2022",
+      "HomeTeam": "Montrose",
+      "AwayTeam": "Alloa",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "15/01/2022",
+      "HomeTeam": "Airdrie Utd",
+      "AwayTeam": "Falkirk",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/01/2022",
+      "HomeTeam": "Alloa",
+      "AwayTeam": "Queens Park",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "15/01/2022",
+      "HomeTeam": "Cove Rangers",
+      "AwayTeam": "Montrose",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/01/2022",
+      "HomeTeam": "Dumbarton",
+      "AwayTeam": "East Fife",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/01/2022",
+      "HomeTeam": "Peterhead",
+      "AwayTeam": "Clyde",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "22/01/2022",
+      "HomeTeam": "Clyde",
+      "AwayTeam": "Queens Park",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "22/01/2022",
+      "HomeTeam": "East Fife",
+      "AwayTeam": "Falkirk",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "25/01/2022",
+      "HomeTeam": "Clyde",
+      "AwayTeam": "Airdrie Utd",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "29/01/2022",
+      "HomeTeam": "Clyde",
+      "AwayTeam": "Alloa",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/01/2022",
+      "HomeTeam": "Dumbarton",
+      "AwayTeam": "Cove Rangers",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "29/01/2022",
+      "HomeTeam": "East Fife",
+      "AwayTeam": "Peterhead",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "29/01/2022",
+      "HomeTeam": "Montrose",
+      "AwayTeam": "Falkirk",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/01/2022",
+      "HomeTeam": "Queens Park",
+      "AwayTeam": "Airdrie Utd",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/02/2022",
+      "HomeTeam": "Cove Rangers",
+      "AwayTeam": "Airdrie Utd",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/02/2022",
+      "HomeTeam": "East Fife",
+      "AwayTeam": "Clyde",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/02/2022",
+      "HomeTeam": "Falkirk",
+      "AwayTeam": "Queens Park",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/02/2022",
+      "HomeTeam": "Montrose",
+      "AwayTeam": "Dumbarton",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/02/2022",
+      "HomeTeam": "Peterhead",
+      "AwayTeam": "Alloa",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "08/02/2022",
+      "HomeTeam": "Alloa",
+      "AwayTeam": "Falkirk",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "08/02/2022",
+      "HomeTeam": "Queens Park",
+      "AwayTeam": "Dumbarton",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/02/2022",
+      "HomeTeam": "Airdrie Utd",
+      "AwayTeam": "Montrose",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/02/2022",
+      "HomeTeam": "Alloa",
+      "AwayTeam": "East Fife",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/02/2022",
+      "HomeTeam": "Clyde",
+      "AwayTeam": "Dumbarton",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/02/2022",
+      "HomeTeam": "Cove Rangers",
+      "AwayTeam": "Queens Park",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/02/2022",
+      "HomeTeam": "Cove Rangers",
+      "AwayTeam": "Falkirk",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/02/2022",
+      "HomeTeam": "Dumbarton",
+      "AwayTeam": "Alloa",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/02/2022",
+      "HomeTeam": "East Fife",
+      "AwayTeam": "Queens Park",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/02/2022",
+      "HomeTeam": "Montrose",
+      "AwayTeam": "Clyde",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/02/2022",
+      "HomeTeam": "Peterhead",
+      "AwayTeam": "Airdrie Utd",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "22/02/2022",
+      "HomeTeam": "Falkirk",
+      "AwayTeam": "Peterhead",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "26/02/2022",
+      "HomeTeam": "Airdrie Utd",
+      "AwayTeam": "Clyde",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "26/02/2022",
+      "HomeTeam": "Alloa",
+      "AwayTeam": "Cove Rangers",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "26/02/2022",
+      "HomeTeam": "Falkirk",
+      "AwayTeam": "East Fife",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/02/2022",
+      "HomeTeam": "Peterhead",
+      "AwayTeam": "Dumbarton",
+      "FTHG": 4,
+      "FTAG": 3,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/02/2022",
+      "HomeTeam": "Queens Park",
+      "AwayTeam": "Montrose",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/03/2022",
+      "HomeTeam": "Queens Park",
+      "AwayTeam": "Peterhead",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/03/2022",
+      "HomeTeam": "Alloa",
+      "AwayTeam": "Airdrie Utd",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "05/03/2022",
+      "HomeTeam": "Clyde",
+      "AwayTeam": "Falkirk",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/03/2022",
+      "HomeTeam": "Cove Rangers",
+      "AwayTeam": "Peterhead",
+      "FTHG": 5,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/03/2022",
+      "HomeTeam": "Dumbarton",
+      "AwayTeam": "Queens Park",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "05/03/2022",
+      "HomeTeam": "Montrose",
+      "AwayTeam": "East Fife",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "12/03/2022",
+      "HomeTeam": "Cove Rangers",
+      "AwayTeam": "Clyde",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/03/2022",
+      "HomeTeam": "East Fife",
+      "AwayTeam": "Dumbarton",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/03/2022",
+      "HomeTeam": "Falkirk",
+      "AwayTeam": "Airdrie Utd",
+      "FTHG": 1,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/03/2022",
+      "HomeTeam": "Peterhead",
+      "AwayTeam": "Montrose",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/03/2022",
+      "HomeTeam": "Queens Park",
+      "AwayTeam": "Alloa",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/03/2022",
+      "HomeTeam": "Airdrie Utd",
+      "AwayTeam": "Queens Park",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/03/2022",
+      "HomeTeam": "Alloa",
+      "AwayTeam": "Peterhead",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/03/2022",
+      "HomeTeam": "Clyde",
+      "AwayTeam": "East Fife",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/03/2022",
+      "HomeTeam": "Dumbarton",
+      "AwayTeam": "Falkirk",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/03/2022",
+      "HomeTeam": "Montrose",
+      "AwayTeam": "Cove Rangers",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/03/2022",
+      "HomeTeam": "Airdrie Utd",
+      "AwayTeam": "Cove Rangers",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "26/03/2022",
+      "HomeTeam": "Dumbarton",
+      "AwayTeam": "Montrose",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "26/03/2022",
+      "HomeTeam": "East Fife",
+      "AwayTeam": "Alloa",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/03/2022",
+      "HomeTeam": "Peterhead",
+      "AwayTeam": "Falkirk",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/03/2022",
+      "HomeTeam": "Queens Park",
+      "AwayTeam": "Clyde",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/04/2022",
+      "HomeTeam": "Alloa",
+      "AwayTeam": "Dumbarton",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "02/04/2022",
+      "HomeTeam": "Clyde",
+      "AwayTeam": "Peterhead",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "02/04/2022",
+      "HomeTeam": "East Fife",
+      "AwayTeam": "Airdrie Utd",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "02/04/2022",
+      "HomeTeam": "Falkirk",
+      "AwayTeam": "Montrose",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/04/2022",
+      "HomeTeam": "Queens Park",
+      "AwayTeam": "Cove Rangers",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "09/04/2022",
+      "HomeTeam": "Alloa",
+      "AwayTeam": "Clyde",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/04/2022",
+      "HomeTeam": "Dumbarton",
+      "AwayTeam": "Peterhead",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "09/04/2022",
+      "HomeTeam": "Falkirk",
+      "AwayTeam": "Cove Rangers",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "09/04/2022",
+      "HomeTeam": "Montrose",
+      "AwayTeam": "Airdrie Utd",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "09/04/2022",
+      "HomeTeam": "Queens Park",
+      "AwayTeam": "East Fife",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/04/2022",
+      "HomeTeam": "Airdrie Utd",
+      "AwayTeam": "Dumbarton",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/04/2022",
+      "HomeTeam": "Clyde",
+      "AwayTeam": "Montrose",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/04/2022",
+      "HomeTeam": "Cove Rangers",
+      "AwayTeam": "Alloa",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/04/2022",
+      "HomeTeam": "East Fife",
+      "AwayTeam": "Falkirk",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "16/04/2022",
+      "HomeTeam": "Peterhead",
+      "AwayTeam": "Queens Park",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/04/2022",
+      "HomeTeam": "Clyde",
+      "AwayTeam": "Airdrie Utd",
+      "FTHG": 0,
+      "FTAG": 5,
+      "FTR": "A"
+    },
+    {
+      "Date": "23/04/2022",
+      "HomeTeam": "Cove Rangers",
+      "AwayTeam": "Dumbarton",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/04/2022",
+      "HomeTeam": "Falkirk",
+      "AwayTeam": "Alloa",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "23/04/2022",
+      "HomeTeam": "Montrose",
+      "AwayTeam": "Queens Park",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/04/2022",
+      "HomeTeam": "Peterhead",
+      "AwayTeam": "East Fife",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/04/2022",
+      "HomeTeam": "Airdrie Utd",
+      "AwayTeam": "Peterhead",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "30/04/2022",
+      "HomeTeam": "Alloa",
+      "AwayTeam": "Montrose",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/04/2022",
+      "HomeTeam": "Dumbarton",
+      "AwayTeam": "Clyde",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/04/2022",
+      "HomeTeam": "East Fife",
+      "AwayTeam": "Cove Rangers",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "30/04/2022",
+      "HomeTeam": "Queens Park",
+      "AwayTeam": "Falkirk",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    }
+  ]
+}

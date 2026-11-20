@@ -1,0 +1,3744 @@
+{
+  "matchweekDates": [
+    "16/08/2021",
+    "23/08/2021",
+    "30/08/2021",
+    "06/09/2021",
+    "13/09/2021",
+    "20/09/2021",
+    "27/09/2021",
+    "04/10/2021",
+    "11/10/2021",
+    "17/10/2021",
+    "21/10/2021",
+    "25/10/2021",
+    "01/11/2021",
+    "04/11/2021",
+    "08/11/2021",
+    "15/11/2021",
+    "22/11/2021",
+    "29/11/2021",
+    "06/12/2021",
+    "13/12/2021",
+    "31/12/2021",
+    "07/01/2022",
+    "19/01/2022",
+    "24/01/2022",
+    "31/01/2022",
+    "06/02/2022",
+    "14/02/2022",
+    "21/02/2022",
+    "28/02/2022",
+    "07/03/2022",
+    "13/03/2022",
+    "21/03/2022",
+    "28/03/2022",
+    "04/04/2022",
+    "11/04/2022",
+    "18/04/2022",
+    "25/04/2022",
+    "02/05/2022",
+    "09/05/2022",
+    "16/05/2022",
+    "21/05/2022",
+    "29/05/2022"
+  ],
+  "matches": [
+    {
+      "Date": "13/08/2021",
+      "HomeTeam": "Huesca",
+      "AwayTeam": "Eibar",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/08/2021",
+      "HomeTeam": "Zaragoza",
+      "AwayTeam": "Ibiza",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "14/08/2021",
+      "HomeTeam": "Sociedad B",
+      "AwayTeam": "Leganes",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/08/2021",
+      "HomeTeam": "Girona",
+      "AwayTeam": "Amorebieta",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/08/2021",
+      "HomeTeam": "Ponferradina",
+      "AwayTeam": "Alcorcon",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/08/2021",
+      "HomeTeam": "Sp Gijon",
+      "AwayTeam": "Burgos",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/08/2021",
+      "HomeTeam": "Oviedo",
+      "AwayTeam": "Lugo",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "15/08/2021",
+      "HomeTeam": "Fuenlabrada",
+      "AwayTeam": "Tenerife",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "15/08/2021",
+      "HomeTeam": "Las Palmas",
+      "AwayTeam": "Valladolid",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "16/08/2021",
+      "HomeTeam": "Malaga",
+      "AwayTeam": "Mirandes",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "16/08/2021",
+      "HomeTeam": "Cartagena",
+      "AwayTeam": "Almeria",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/08/2021",
+      "HomeTeam": "Valladolid",
+      "AwayTeam": "Zaragoza",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/08/2021",
+      "HomeTeam": "Almeria",
+      "AwayTeam": "Oviedo",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/08/2021",
+      "HomeTeam": "Lugo",
+      "AwayTeam": "Sociedad B",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "21/08/2021",
+      "HomeTeam": "Tenerife",
+      "AwayTeam": "Sp Gijon",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "21/08/2021",
+      "HomeTeam": "Alcorcon",
+      "AwayTeam": "Fuenlabrada",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "22/08/2021",
+      "HomeTeam": "Ibiza",
+      "AwayTeam": "Malaga",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "22/08/2021",
+      "HomeTeam": "Eibar",
+      "AwayTeam": "Ponferradina",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "22/08/2021",
+      "HomeTeam": "Girona",
+      "AwayTeam": "Las Palmas",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "22/08/2021",
+      "HomeTeam": "Huesca",
+      "AwayTeam": "Cartagena",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/08/2021",
+      "HomeTeam": "Mirandes",
+      "AwayTeam": "Amorebieta",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/08/2021",
+      "HomeTeam": "Leganes",
+      "AwayTeam": "Burgos",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "27/08/2021",
+      "HomeTeam": "Las Palmas",
+      "AwayTeam": "Huesca",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/08/2021",
+      "HomeTeam": "Malaga",
+      "AwayTeam": "Alcorcon",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/08/2021",
+      "HomeTeam": "Sp Gijon",
+      "AwayTeam": "Mirandes",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/08/2021",
+      "HomeTeam": "Leganes",
+      "AwayTeam": "Ibiza",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "28/08/2021",
+      "HomeTeam": "Oviedo",
+      "AwayTeam": "Tenerife",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "28/08/2021",
+      "HomeTeam": "Ponferradina",
+      "AwayTeam": "Girona",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/08/2021",
+      "HomeTeam": "Amorebieta",
+      "AwayTeam": "Almeria",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/08/2021",
+      "HomeTeam": "Lugo",
+      "AwayTeam": "Valladolid",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "29/08/2021",
+      "HomeTeam": "Sociedad B",
+      "AwayTeam": "Fuenlabrada",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "29/08/2021",
+      "HomeTeam": "Burgos",
+      "AwayTeam": "Eibar",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "30/08/2021",
+      "HomeTeam": "Zaragoza",
+      "AwayTeam": "Cartagena",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/09/2021",
+      "HomeTeam": "Girona",
+      "AwayTeam": "Sp Gijon",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "04/09/2021",
+      "HomeTeam": "Eibar",
+      "AwayTeam": "Leganes",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "04/09/2021",
+      "HomeTeam": "Cartagena",
+      "AwayTeam": "Sociedad B",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/09/2021",
+      "HomeTeam": "Tenerife",
+      "AwayTeam": "Ponferradina",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/09/2021",
+      "HomeTeam": "Almeria",
+      "AwayTeam": "Malaga",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/09/2021",
+      "HomeTeam": "Fuenlabrada",
+      "AwayTeam": "Lugo",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/09/2021",
+      "HomeTeam": "Burgos",
+      "AwayTeam": "Valladolid",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/09/2021",
+      "HomeTeam": "Ibiza",
+      "AwayTeam": "Amorebieta",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/09/2021",
+      "HomeTeam": "Alcorcon",
+      "AwayTeam": "Zaragoza",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "05/09/2021",
+      "HomeTeam": "Mirandes",
+      "AwayTeam": "Las Palmas",
+      "FTHG": 4,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/09/2021",
+      "HomeTeam": "Huesca",
+      "AwayTeam": "Oviedo",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "10/09/2021",
+      "HomeTeam": "Sp Gijon",
+      "AwayTeam": "Leganes",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/09/2021",
+      "HomeTeam": "Amorebieta",
+      "AwayTeam": "Burgos",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "11/09/2021",
+      "HomeTeam": "Sociedad B",
+      "AwayTeam": "Eibar",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "11/09/2021",
+      "HomeTeam": "Las Palmas",
+      "AwayTeam": "Ibiza",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "11/09/2021",
+      "HomeTeam": "Mirandes",
+      "AwayTeam": "Alcorcon",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/09/2021",
+      "HomeTeam": "Oviedo",
+      "AwayTeam": "Cartagena",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/09/2021",
+      "HomeTeam": "Valladolid",
+      "AwayTeam": "Tenerife",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/09/2021",
+      "HomeTeam": "Ponferradina",
+      "AwayTeam": "Almeria",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/09/2021",
+      "HomeTeam": "Fuenlabrada",
+      "AwayTeam": "Zaragoza",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "12/09/2021",
+      "HomeTeam": "Malaga",
+      "AwayTeam": "Girona",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/09/2021",
+      "HomeTeam": "Lugo",
+      "AwayTeam": "Huesca",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/09/2021",
+      "HomeTeam": "Alcorcon",
+      "AwayTeam": "Almeria",
+      "FTHG": 0,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "18/09/2021",
+      "HomeTeam": "Ibiza",
+      "AwayTeam": "Oviedo",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "18/09/2021",
+      "HomeTeam": "Leganes",
+      "AwayTeam": "Amorebieta",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "18/09/2021",
+      "HomeTeam": "Zaragoza",
+      "AwayTeam": "Sociedad B",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "18/09/2021",
+      "HomeTeam": "Girona",
+      "AwayTeam": "Valladolid",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "18/09/2021",
+      "HomeTeam": "Cartagena",
+      "AwayTeam": "Lugo",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/09/2021",
+      "HomeTeam": "Huesca",
+      "AwayTeam": "Fuenlabrada",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/09/2021",
+      "HomeTeam": "Ponferradina",
+      "AwayTeam": "Malaga",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/09/2021",
+      "HomeTeam": "Eibar",
+      "AwayTeam": "Sp Gijon",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/09/2021",
+      "HomeTeam": "Tenerife",
+      "AwayTeam": "Mirandes",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/09/2021",
+      "HomeTeam": "Burgos",
+      "AwayTeam": "Las Palmas",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "24/09/2021",
+      "HomeTeam": "Sociedad B",
+      "AwayTeam": "Huesca",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "24/09/2021",
+      "HomeTeam": "Almeria",
+      "AwayTeam": "Tenerife",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/09/2021",
+      "HomeTeam": "Ibiza",
+      "AwayTeam": "Burgos",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/09/2021",
+      "HomeTeam": "Amorebieta",
+      "AwayTeam": "Eibar",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "25/09/2021",
+      "HomeTeam": "Las Palmas",
+      "AwayTeam": "Ponferradina",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/09/2021",
+      "HomeTeam": "Mirandes",
+      "AwayTeam": "Leganes",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/09/2021",
+      "HomeTeam": "Sp Gijon",
+      "AwayTeam": "Malaga",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/09/2021",
+      "HomeTeam": "Oviedo",
+      "AwayTeam": "Girona",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "26/09/2021",
+      "HomeTeam": "Lugo",
+      "AwayTeam": "Zaragoza",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "26/09/2021",
+      "HomeTeam": "Valladolid",
+      "AwayTeam": "Alcorcon",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/09/2021",
+      "HomeTeam": "Fuenlabrada",
+      "AwayTeam": "Cartagena",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/10/2021",
+      "HomeTeam": "Ponferradina",
+      "AwayTeam": "Valladolid",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "02/10/2021",
+      "HomeTeam": "Amorebieta",
+      "AwayTeam": "Sp Gijon",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "02/10/2021",
+      "HomeTeam": "Huesca",
+      "AwayTeam": "Tenerife",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "02/10/2021",
+      "HomeTeam": "Zaragoza",
+      "AwayTeam": "Oviedo",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "02/10/2021",
+      "HomeTeam": "Alcorcon",
+      "AwayTeam": "Sociedad B",
+      "FTHG": 1,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/10/2021",
+      "HomeTeam": "Eibar",
+      "AwayTeam": "Ibiza",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/10/2021",
+      "HomeTeam": "Malaga",
+      "AwayTeam": "Fuenlabrada",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/10/2021",
+      "HomeTeam": "Burgos",
+      "AwayTeam": "Mirandes",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/10/2021",
+      "HomeTeam": "Las Palmas",
+      "AwayTeam": "Cartagena",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/10/2021",
+      "HomeTeam": "Leganes",
+      "AwayTeam": "Lugo",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "04/10/2021",
+      "HomeTeam": "Girona",
+      "AwayTeam": "Almeria",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "08/10/2021",
+      "HomeTeam": "Valladolid",
+      "AwayTeam": "Malaga",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "09/10/2021",
+      "HomeTeam": "Lugo",
+      "AwayTeam": "Girona",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/10/2021",
+      "HomeTeam": "Mirandes",
+      "AwayTeam": "Eibar",
+      "FTHG": 3,
+      "FTAG": 3,
+      "FTR": "D"
+    },
+    {
+      "Date": "09/10/2021",
+      "HomeTeam": "Almeria",
+      "AwayTeam": "Las Palmas",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "09/10/2021",
+      "HomeTeam": "Oviedo",
+      "AwayTeam": "Sp Gijon",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "10/10/2021",
+      "HomeTeam": "Sociedad B",
+      "AwayTeam": "Ponferradina",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "10/10/2021",
+      "HomeTeam": "Cartagena",
+      "AwayTeam": "Ibiza",
+      "FTHG": 5,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/10/2021",
+      "HomeTeam": "Alcorcon",
+      "AwayTeam": "Burgos",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/10/2021",
+      "HomeTeam": "Fuenlabrada",
+      "AwayTeam": "Leganes",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/10/2021",
+      "HomeTeam": "Tenerife",
+      "AwayTeam": "Amorebieta",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/10/2021",
+      "HomeTeam": "Zaragoza",
+      "AwayTeam": "Huesca",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "15/10/2021",
+      "HomeTeam": "Eibar",
+      "AwayTeam": "Almeria",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/10/2021",
+      "HomeTeam": "Amorebieta",
+      "AwayTeam": "Cartagena",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "16/10/2021",
+      "HomeTeam": "Girona",
+      "AwayTeam": "Huesca",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "16/10/2021",
+      "HomeTeam": "Las Palmas",
+      "AwayTeam": "Tenerife",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/10/2021",
+      "HomeTeam": "Malaga",
+      "AwayTeam": "Zaragoza",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "16/10/2021",
+      "HomeTeam": "Sp Gijon",
+      "AwayTeam": "Alcorcon",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/10/2021",
+      "HomeTeam": "Ibiza",
+      "AwayTeam": "Mirandes",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "17/10/2021",
+      "HomeTeam": "Leganes",
+      "AwayTeam": "Valladolid",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "17/10/2021",
+      "HomeTeam": "Burgos",
+      "AwayTeam": "Lugo",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "17/10/2021",
+      "HomeTeam": "Sociedad B",
+      "AwayTeam": "Oviedo",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "17/10/2021",
+      "HomeTeam": "Ponferradina",
+      "AwayTeam": "Fuenlabrada",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/10/2021",
+      "HomeTeam": "Cartagena",
+      "AwayTeam": "Sp Gijon",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/10/2021",
+      "HomeTeam": "Huesca",
+      "AwayTeam": "Malaga",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/10/2021",
+      "HomeTeam": "Tenerife",
+      "AwayTeam": "Eibar",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/10/2021",
+      "HomeTeam": "Fuenlabrada",
+      "AwayTeam": "Amorebieta",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "20/10/2021",
+      "HomeTeam": "Valladolid",
+      "AwayTeam": "Ibiza",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "20/10/2021",
+      "HomeTeam": "Alcorcon",
+      "AwayTeam": "Leganes",
+      "FTHG": 3,
+      "FTAG": 3,
+      "FTR": "D"
+    },
+    {
+      "Date": "20/10/2021",
+      "HomeTeam": "Lugo",
+      "AwayTeam": "Las Palmas",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/10/2021",
+      "HomeTeam": "Almeria",
+      "AwayTeam": "Sociedad B",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/10/2021",
+      "HomeTeam": "Zaragoza",
+      "AwayTeam": "Ponferradina",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "21/10/2021",
+      "HomeTeam": "Mirandes",
+      "AwayTeam": "Girona",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/10/2021",
+      "HomeTeam": "Oviedo",
+      "AwayTeam": "Burgos",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "22/10/2021",
+      "HomeTeam": "Eibar",
+      "AwayTeam": "Cartagena",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/10/2021",
+      "HomeTeam": "Ibiza",
+      "AwayTeam": "Fuenlabrada",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/10/2021",
+      "HomeTeam": "Sp Gijon",
+      "AwayTeam": "Valladolid",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "23/10/2021",
+      "HomeTeam": "Malaga",
+      "AwayTeam": "Lugo",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/10/2021",
+      "HomeTeam": "Leganes",
+      "AwayTeam": "Tenerife",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "24/10/2021",
+      "HomeTeam": "Amorebieta",
+      "AwayTeam": "Sociedad B",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "24/10/2021",
+      "HomeTeam": "Mirandes",
+      "AwayTeam": "Almeria",
+      "FTHG": 1,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "24/10/2021",
+      "HomeTeam": "Burgos",
+      "AwayTeam": "Huesca",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/10/2021",
+      "HomeTeam": "Ponferradina",
+      "AwayTeam": "Oviedo",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "24/10/2021",
+      "HomeTeam": "Las Palmas",
+      "AwayTeam": "Alcorcon",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/10/2021",
+      "HomeTeam": "Girona",
+      "AwayTeam": "Zaragoza",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "29/10/2021",
+      "HomeTeam": "Almeria",
+      "AwayTeam": "Leganes",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/10/2021",
+      "HomeTeam": "Sociedad B",
+      "AwayTeam": "Las Palmas",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "30/10/2021",
+      "HomeTeam": "Huesca",
+      "AwayTeam": "Amorebieta",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "30/10/2021",
+      "HomeTeam": "Lugo",
+      "AwayTeam": "Sp Gijon",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "30/10/2021",
+      "HomeTeam": "Cartagena",
+      "AwayTeam": "Ponferradina",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "31/10/2021",
+      "HomeTeam": "Fuenlabrada",
+      "AwayTeam": "Girona",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "31/10/2021",
+      "HomeTeam": "Oviedo",
+      "AwayTeam": "Malaga",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "31/10/2021",
+      "HomeTeam": "Valladolid",
+      "AwayTeam": "Eibar",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "31/10/2021",
+      "HomeTeam": "Zaragoza",
+      "AwayTeam": "Mirandes",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "01/11/2021",
+      "HomeTeam": "Alcorcon",
+      "AwayTeam": "Ibiza",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/11/2021",
+      "HomeTeam": "Tenerife",
+      "AwayTeam": "Burgos",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/11/2021",
+      "HomeTeam": "Ponferradina",
+      "AwayTeam": "Huesca",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "02/11/2021",
+      "HomeTeam": "Sp Gijon",
+      "AwayTeam": "Almeria",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "02/11/2021",
+      "HomeTeam": "Leganes",
+      "AwayTeam": "Cartagena",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "03/11/2021",
+      "HomeTeam": "Amorebieta",
+      "AwayTeam": "Valladolid",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/11/2021",
+      "HomeTeam": "Mirandes",
+      "AwayTeam": "Lugo",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/11/2021",
+      "HomeTeam": "Eibar",
+      "AwayTeam": "Oviedo",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/11/2021",
+      "HomeTeam": "Las Palmas",
+      "AwayTeam": "Fuenlabrada",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/11/2021",
+      "HomeTeam": "Burgos",
+      "AwayTeam": "Zaragoza",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "04/11/2021",
+      "HomeTeam": "Girona",
+      "AwayTeam": "Alcorcon",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/11/2021",
+      "HomeTeam": "Ibiza",
+      "AwayTeam": "Tenerife",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "04/11/2021",
+      "HomeTeam": "Malaga",
+      "AwayTeam": "Sociedad B",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/11/2021",
+      "HomeTeam": "Huesca",
+      "AwayTeam": "Leganes",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "06/11/2021",
+      "HomeTeam": "Lugo",
+      "AwayTeam": "Ponferradina",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "06/11/2021",
+      "HomeTeam": "Oviedo",
+      "AwayTeam": "Las Palmas",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "06/11/2021",
+      "HomeTeam": "Valladolid",
+      "AwayTeam": "Mirandes",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/11/2021",
+      "HomeTeam": "Fuenlabrada",
+      "AwayTeam": "Eibar",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "07/11/2021",
+      "HomeTeam": "Alcorcon",
+      "AwayTeam": "Amorebieta",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "07/11/2021",
+      "HomeTeam": "Zaragoza",
+      "AwayTeam": "Sp Gijon",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/11/2021",
+      "HomeTeam": "Almeria",
+      "AwayTeam": "Burgos",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/11/2021",
+      "HomeTeam": "Cartagena",
+      "AwayTeam": "Malaga",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/11/2021",
+      "HomeTeam": "Sociedad B",
+      "AwayTeam": "Ibiza",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "08/11/2021",
+      "HomeTeam": "Tenerife",
+      "AwayTeam": "Girona",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/11/2021",
+      "HomeTeam": "Sp Gijon",
+      "AwayTeam": "Sociedad B",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "13/11/2021",
+      "HomeTeam": "Valladolid",
+      "AwayTeam": "Fuenlabrada",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/11/2021",
+      "HomeTeam": "Eibar",
+      "AwayTeam": "Alcorcon",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/11/2021",
+      "HomeTeam": "Mirandes",
+      "AwayTeam": "Huesca",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "13/11/2021",
+      "HomeTeam": "Las Palmas",
+      "AwayTeam": "Zaragoza",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "14/11/2021",
+      "HomeTeam": "Amorebieta",
+      "AwayTeam": "Lugo",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "14/11/2021",
+      "HomeTeam": "Girona",
+      "AwayTeam": "Cartagena",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/11/2021",
+      "HomeTeam": "Ibiza",
+      "AwayTeam": "Almeria",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "14/11/2021",
+      "HomeTeam": "Burgos",
+      "AwayTeam": "Ponferradina",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/11/2021",
+      "HomeTeam": "Leganes",
+      "AwayTeam": "Oviedo",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "15/11/2021",
+      "HomeTeam": "Malaga",
+      "AwayTeam": "Tenerife",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/11/2021",
+      "HomeTeam": "Fuenlabrada",
+      "AwayTeam": "Mirandes",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "20/11/2021",
+      "HomeTeam": "Oviedo",
+      "AwayTeam": "Amorebieta",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/11/2021",
+      "HomeTeam": "Malaga",
+      "AwayTeam": "Las Palmas",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/11/2021",
+      "HomeTeam": "Almeria",
+      "AwayTeam": "Valladolid",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/11/2021",
+      "HomeTeam": "Cartagena",
+      "AwayTeam": "Burgos",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/11/2021",
+      "HomeTeam": "Lugo",
+      "AwayTeam": "Eibar",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "21/11/2021",
+      "HomeTeam": "Huesca",
+      "AwayTeam": "Ibiza",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "21/11/2021",
+      "HomeTeam": "Tenerife",
+      "AwayTeam": "Alcorcon",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/11/2021",
+      "HomeTeam": "Ponferradina",
+      "AwayTeam": "Sp Gijon",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/11/2021",
+      "HomeTeam": "Sociedad B",
+      "AwayTeam": "Girona",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "22/11/2021",
+      "HomeTeam": "Zaragoza",
+      "AwayTeam": "Leganes",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/11/2021",
+      "HomeTeam": "Alcorcon",
+      "AwayTeam": "Lugo",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "26/11/2021",
+      "HomeTeam": "Mirandes",
+      "AwayTeam": "Oviedo",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "27/11/2021",
+      "HomeTeam": "Burgos",
+      "AwayTeam": "Malaga",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/11/2021",
+      "HomeTeam": "Almeria",
+      "AwayTeam": "Huesca",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "27/11/2021",
+      "HomeTeam": "Sp Gijon",
+      "AwayTeam": "Fuenlabrada",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "27/11/2021",
+      "HomeTeam": "Valladolid",
+      "AwayTeam": "Cartagena",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/11/2021",
+      "HomeTeam": "Leganes",
+      "AwayTeam": "Las Palmas",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/11/2021",
+      "HomeTeam": "Amorebieta",
+      "AwayTeam": "Zaragoza",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "28/11/2021",
+      "HomeTeam": "Ibiza",
+      "AwayTeam": "Ponferradina",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "28/11/2021",
+      "HomeTeam": "Tenerife",
+      "AwayTeam": "Sociedad B",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/11/2021",
+      "HomeTeam": "Eibar",
+      "AwayTeam": "Girona",
+      "FTHG": 4,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/12/2021",
+      "HomeTeam": "Huesca",
+      "AwayTeam": "Valladolid",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/12/2021",
+      "HomeTeam": "Fuenlabrada",
+      "AwayTeam": "Almeria",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/12/2021",
+      "HomeTeam": "Ponferradina",
+      "AwayTeam": "Mirandes",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/12/2021",
+      "HomeTeam": "Malaga",
+      "AwayTeam": "Amorebieta",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "05/12/2021",
+      "HomeTeam": "Lugo",
+      "AwayTeam": "Ibiza",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/12/2021",
+      "HomeTeam": "Oviedo",
+      "AwayTeam": "Alcorcon",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/12/2021",
+      "HomeTeam": "Sociedad B",
+      "AwayTeam": "Burgos",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "05/12/2021",
+      "HomeTeam": "Las Palmas",
+      "AwayTeam": "Sp Gijon",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/12/2021",
+      "HomeTeam": "Zaragoza",
+      "AwayTeam": "Eibar",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/12/2021",
+      "HomeTeam": "Cartagena",
+      "AwayTeam": "Tenerife",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "06/12/2021",
+      "HomeTeam": "Girona",
+      "AwayTeam": "Leganes",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/12/2021",
+      "HomeTeam": "Sp Gijon",
+      "AwayTeam": "Huesca",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "11/12/2021",
+      "HomeTeam": "Burgos",
+      "AwayTeam": "Fuenlabrada",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/12/2021",
+      "HomeTeam": "Ibiza",
+      "AwayTeam": "Girona",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "11/12/2021",
+      "HomeTeam": "Almeria",
+      "AwayTeam": "Zaragoza",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/12/2021",
+      "HomeTeam": "Eibar",
+      "AwayTeam": "Malaga",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "11/12/2021",
+      "HomeTeam": "Tenerife",
+      "AwayTeam": "Lugo",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "12/12/2021",
+      "HomeTeam": "Leganes",
+      "AwayTeam": "Ponferradina",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "12/12/2021",
+      "HomeTeam": "Valladolid",
+      "AwayTeam": "Oviedo",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/12/2021",
+      "HomeTeam": "Alcorcon",
+      "AwayTeam": "Cartagena",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "12/12/2021",
+      "HomeTeam": "Amorebieta",
+      "AwayTeam": "Las Palmas",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "13/12/2021",
+      "HomeTeam": "Mirandes",
+      "AwayTeam": "Sociedad B",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/12/2021",
+      "HomeTeam": "Girona",
+      "AwayTeam": "Burgos",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "18/12/2021",
+      "HomeTeam": "Ibiza",
+      "AwayTeam": "Sp Gijon",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "18/12/2021",
+      "HomeTeam": "Malaga",
+      "AwayTeam": "Leganes",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "18/12/2021",
+      "HomeTeam": "Las Palmas",
+      "AwayTeam": "Eibar",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/12/2021",
+      "HomeTeam": "Fuenlabrada",
+      "AwayTeam": "Oviedo",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/12/2021",
+      "HomeTeam": "Ponferradina",
+      "AwayTeam": "Amorebieta",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/12/2021",
+      "HomeTeam": "Zaragoza",
+      "AwayTeam": "Tenerife",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/12/2021",
+      "HomeTeam": "Cartagena",
+      "AwayTeam": "Mirandes",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/12/2021",
+      "HomeTeam": "Huesca",
+      "AwayTeam": "Alcorcon",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/12/2021",
+      "HomeTeam": "Sociedad B",
+      "AwayTeam": "Valladolid",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "31/12/2021",
+      "HomeTeam": "Oviedo",
+      "AwayTeam": "Ponferradina",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "31/12/2021",
+      "HomeTeam": "Burgos",
+      "AwayTeam": "Amorebieta",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "31/12/2021",
+      "HomeTeam": "Eibar",
+      "AwayTeam": "Sociedad B",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/01/2022",
+      "HomeTeam": "Almeria",
+      "AwayTeam": "Cartagena",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "02/01/2022",
+      "HomeTeam": "Valladolid",
+      "AwayTeam": "Leganes",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/01/2022",
+      "HomeTeam": "Sp Gijon",
+      "AwayTeam": "Lugo",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "02/01/2022",
+      "HomeTeam": "Huesca",
+      "AwayTeam": "Girona",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "02/01/2022",
+      "HomeTeam": "Mirandes",
+      "AwayTeam": "Zaragoza",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/01/2022",
+      "HomeTeam": "Fuenlabrada",
+      "AwayTeam": "Ibiza",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "02/01/2022",
+      "HomeTeam": "Tenerife",
+      "AwayTeam": "Las Palmas",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/01/2022",
+      "HomeTeam": "Alcorcon",
+      "AwayTeam": "Malaga",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "07/01/2022",
+      "HomeTeam": "Amorebieta",
+      "AwayTeam": "Tenerife",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "08/01/2022",
+      "HomeTeam": "Cartagena",
+      "AwayTeam": "Huesca",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "08/01/2022",
+      "HomeTeam": "Ibiza",
+      "AwayTeam": "Alcorcon",
+      "FTHG": 6,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/01/2022",
+      "HomeTeam": "Valladolid",
+      "AwayTeam": "Burgos",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/01/2022",
+      "HomeTeam": "Leganes",
+      "AwayTeam": "Sociedad B",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "09/01/2022",
+      "HomeTeam": "Girona",
+      "AwayTeam": "Fuenlabrada",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/01/2022",
+      "HomeTeam": "Lugo",
+      "AwayTeam": "Mirandes",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/01/2022",
+      "HomeTeam": "Malaga",
+      "AwayTeam": "Sp Gijon",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "09/01/2022",
+      "HomeTeam": "Ponferradina",
+      "AwayTeam": "Zaragoza",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "09/01/2022",
+      "HomeTeam": "Las Palmas",
+      "AwayTeam": "Almeria",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "10/01/2022",
+      "HomeTeam": "Oviedo",
+      "AwayTeam": "Eibar",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/01/2022",
+      "HomeTeam": "Lugo",
+      "AwayTeam": "Almeria",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/01/2022",
+      "HomeTeam": "Tenerife",
+      "AwayTeam": "Oviedo",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/01/2022",
+      "HomeTeam": "Zaragoza",
+      "AwayTeam": "Valladolid",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "22/01/2022",
+      "HomeTeam": "Fuenlabrada",
+      "AwayTeam": "Las Palmas",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/01/2022",
+      "HomeTeam": "Malaga",
+      "AwayTeam": "Ibiza",
+      "FTHG": 0,
+      "FTAG": 5,
+      "FTR": "A"
+    },
+    {
+      "Date": "23/01/2022",
+      "HomeTeam": "Burgos",
+      "AwayTeam": "Leganes",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/01/2022",
+      "HomeTeam": "Sp Gijon",
+      "AwayTeam": "Amorebieta",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/01/2022",
+      "HomeTeam": "Girona",
+      "AwayTeam": "Lugo",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "23/01/2022",
+      "HomeTeam": "Huesca",
+      "AwayTeam": "Ponferradina",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "23/01/2022",
+      "HomeTeam": "Alcorcon",
+      "AwayTeam": "Mirandes",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "24/01/2022",
+      "HomeTeam": "Almeria",
+      "AwayTeam": "Eibar",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "24/01/2022",
+      "HomeTeam": "Sociedad B",
+      "AwayTeam": "Cartagena",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "28/01/2022",
+      "HomeTeam": "Valladolid",
+      "AwayTeam": "Sp Gijon",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/01/2022",
+      "HomeTeam": "Amorebieta",
+      "AwayTeam": "Girona",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/01/2022",
+      "HomeTeam": "Eibar",
+      "AwayTeam": "Huesca",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/01/2022",
+      "HomeTeam": "Lugo",
+      "AwayTeam": "Burgos",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/01/2022",
+      "HomeTeam": "Oviedo",
+      "AwayTeam": "Almeria",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/01/2022",
+      "HomeTeam": "Leganes",
+      "AwayTeam": "Alcorcon",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/01/2022",
+      "HomeTeam": "Cartagena",
+      "AwayTeam": "Fuenlabrada",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/01/2022",
+      "HomeTeam": "Las Palmas",
+      "AwayTeam": "Sociedad B",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "30/01/2022",
+      "HomeTeam": "Mirandes",
+      "AwayTeam": "Malaga",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/01/2022",
+      "HomeTeam": "Ponferradina",
+      "AwayTeam": "Tenerife",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "31/01/2022",
+      "HomeTeam": "Ibiza",
+      "AwayTeam": "Zaragoza",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "04/02/2022",
+      "HomeTeam": "Almeria",
+      "AwayTeam": "Ibiza",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/02/2022",
+      "HomeTeam": "Burgos",
+      "AwayTeam": "Alcorcon",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/02/2022",
+      "HomeTeam": "Sociedad B",
+      "AwayTeam": "Lugo",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/02/2022",
+      "HomeTeam": "Zaragoza",
+      "AwayTeam": "Malaga",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/02/2022",
+      "HomeTeam": "Girona",
+      "AwayTeam": "Ponferradina",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/02/2022",
+      "HomeTeam": "Sp Gijon",
+      "AwayTeam": "Eibar",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "06/02/2022",
+      "HomeTeam": "Amorebieta",
+      "AwayTeam": "Oviedo",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "06/02/2022",
+      "HomeTeam": "Fuenlabrada",
+      "AwayTeam": "Valladolid",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "06/02/2022",
+      "HomeTeam": "Cartagena",
+      "AwayTeam": "Las Palmas",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "06/02/2022",
+      "HomeTeam": "Huesca",
+      "AwayTeam": "Mirandes",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/02/2022",
+      "HomeTeam": "Tenerife",
+      "AwayTeam": "Leganes",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "11/02/2022",
+      "HomeTeam": "Leganes",
+      "AwayTeam": "Zaragoza",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/02/2022",
+      "HomeTeam": "Mirandes",
+      "AwayTeam": "Sp Gijon",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/02/2022",
+      "HomeTeam": "Ibiza",
+      "AwayTeam": "Cartagena",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/02/2022",
+      "HomeTeam": "Valladolid",
+      "AwayTeam": "Girona",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "12/02/2022",
+      "HomeTeam": "Malaga",
+      "AwayTeam": "Almeria",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "13/02/2022",
+      "HomeTeam": "Eibar",
+      "AwayTeam": "Fuenlabrada",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "13/02/2022",
+      "HomeTeam": "Oviedo",
+      "AwayTeam": "Huesca",
+      "FTHG": 3,
+      "FTAG": 3,
+      "FTR": "D"
+    },
+    {
+      "Date": "13/02/2022",
+      "HomeTeam": "Alcorcon",
+      "AwayTeam": "Tenerife",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "13/02/2022",
+      "HomeTeam": "Lugo",
+      "AwayTeam": "Amorebieta",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "13/02/2022",
+      "HomeTeam": "Las Palmas",
+      "AwayTeam": "Burgos",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "14/02/2022",
+      "HomeTeam": "Ponferradina",
+      "AwayTeam": "Sociedad B",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "18/02/2022",
+      "HomeTeam": "Cartagena",
+      "AwayTeam": "Valladolid",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/02/2022",
+      "HomeTeam": "Zaragoza",
+      "AwayTeam": "Las Palmas",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/02/2022",
+      "HomeTeam": "Girona",
+      "AwayTeam": "Eibar",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/02/2022",
+      "HomeTeam": "Tenerife",
+      "AwayTeam": "Ibiza",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/02/2022",
+      "HomeTeam": "Sociedad B",
+      "AwayTeam": "Malaga",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/02/2022",
+      "HomeTeam": "Fuenlabrada",
+      "AwayTeam": "Alcorcon",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "20/02/2022",
+      "HomeTeam": "Burgos",
+      "AwayTeam": "Oviedo",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/02/2022",
+      "HomeTeam": "Huesca",
+      "AwayTeam": "Lugo",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/02/2022",
+      "HomeTeam": "Sp Gijon",
+      "AwayTeam": "Ponferradina",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/02/2022",
+      "HomeTeam": "Almeria",
+      "AwayTeam": "Mirandes",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/02/2022",
+      "HomeTeam": "Amorebieta",
+      "AwayTeam": "Leganes",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "25/02/2022",
+      "HomeTeam": "Almeria",
+      "AwayTeam": "Fuenlabrada",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/02/2022",
+      "HomeTeam": "Ibiza",
+      "AwayTeam": "Huesca",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/02/2022",
+      "HomeTeam": "Mirandes",
+      "AwayTeam": "Tenerife",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/02/2022",
+      "HomeTeam": "Oviedo",
+      "AwayTeam": "Sociedad B",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/02/2022",
+      "HomeTeam": "Las Palmas",
+      "AwayTeam": "Lugo",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "27/02/2022",
+      "HomeTeam": "Eibar",
+      "AwayTeam": "Burgos",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/02/2022",
+      "HomeTeam": "Sp Gijon",
+      "AwayTeam": "Zaragoza",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "27/02/2022",
+      "HomeTeam": "Leganes",
+      "AwayTeam": "Girona",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "27/02/2022",
+      "HomeTeam": "Valladolid",
+      "AwayTeam": "Amorebieta",
+      "FTHG": 5,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/02/2022",
+      "HomeTeam": "Alcorcon",
+      "AwayTeam": "Ponferradina",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "28/02/2022",
+      "HomeTeam": "Malaga",
+      "AwayTeam": "Cartagena",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "04/03/2022",
+      "HomeTeam": "Zaragoza",
+      "AwayTeam": "Almeria",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/03/2022",
+      "HomeTeam": "Fuenlabrada",
+      "AwayTeam": "Burgos",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "05/03/2022",
+      "HomeTeam": "Huesca",
+      "AwayTeam": "Las Palmas",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/03/2022",
+      "HomeTeam": "Tenerife",
+      "AwayTeam": "Valladolid",
+      "FTHG": 1,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "06/03/2022",
+      "HomeTeam": "Lugo",
+      "AwayTeam": "Alcorcon",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/03/2022",
+      "HomeTeam": "Ponferradina",
+      "AwayTeam": "Ibiza",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "06/03/2022",
+      "HomeTeam": "Amorebieta",
+      "AwayTeam": "Malaga",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "06/03/2022",
+      "HomeTeam": "Cartagena",
+      "AwayTeam": "Eibar",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/03/2022",
+      "HomeTeam": "Leganes",
+      "AwayTeam": "Mirandes",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/03/2022",
+      "HomeTeam": "Girona",
+      "AwayTeam": "Oviedo",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/03/2022",
+      "HomeTeam": "Sociedad B",
+      "AwayTeam": "Sp Gijon",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/03/2022",
+      "HomeTeam": "Zaragoza",
+      "AwayTeam": "Fuenlabrada",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/03/2022",
+      "HomeTeam": "Ibiza",
+      "AwayTeam": "Leganes",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "12/03/2022",
+      "HomeTeam": "Mirandes",
+      "AwayTeam": "Cartagena",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/03/2022",
+      "HomeTeam": "Almeria",
+      "AwayTeam": "Lugo",
+      "FTHG": 3,
+      "FTAG": 3,
+      "FTR": "D"
+    },
+    {
+      "Date": "12/03/2022",
+      "HomeTeam": "Las Palmas",
+      "AwayTeam": "Girona",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/03/2022",
+      "HomeTeam": "Malaga",
+      "AwayTeam": "Ponferradina",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "13/03/2022",
+      "HomeTeam": "Burgos",
+      "AwayTeam": "Sociedad B",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "13/03/2022",
+      "HomeTeam": "Eibar",
+      "AwayTeam": "Amorebieta",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/03/2022",
+      "HomeTeam": "Sp Gijon",
+      "AwayTeam": "Tenerife",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "13/03/2022",
+      "HomeTeam": "Alcorcon",
+      "AwayTeam": "Huesca",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/03/2022",
+      "HomeTeam": "Oviedo",
+      "AwayTeam": "Valladolid",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "18/03/2022",
+      "HomeTeam": "Huesca",
+      "AwayTeam": "Burgos",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/03/2022",
+      "HomeTeam": "Sociedad B",
+      "AwayTeam": "Mirandes",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/03/2022",
+      "HomeTeam": "Cartagena",
+      "AwayTeam": "Zaragoza",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/03/2022",
+      "HomeTeam": "Fuenlabrada",
+      "AwayTeam": "Malaga",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/03/2022",
+      "HomeTeam": "Lugo",
+      "AwayTeam": "Oviedo",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/03/2022",
+      "HomeTeam": "Valladolid",
+      "AwayTeam": "Las Palmas",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/03/2022",
+      "HomeTeam": "Girona",
+      "AwayTeam": "Ibiza",
+      "FTHG": 5,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/03/2022",
+      "HomeTeam": "Amorebieta",
+      "AwayTeam": "Alcorcon",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "20/03/2022",
+      "HomeTeam": "Ponferradina",
+      "AwayTeam": "Eibar",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "20/03/2022",
+      "HomeTeam": "Leganes",
+      "AwayTeam": "Sp Gijon",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "21/03/2022",
+      "HomeTeam": "Tenerife",
+      "AwayTeam": "Almeria",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "25/03/2022",
+      "HomeTeam": "Zaragoza",
+      "AwayTeam": "Amorebieta",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "26/03/2022",
+      "HomeTeam": "Ibiza",
+      "AwayTeam": "Sociedad B",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "26/03/2022",
+      "HomeTeam": "Eibar",
+      "AwayTeam": "Lugo",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/03/2022",
+      "HomeTeam": "Sp Gijon",
+      "AwayTeam": "Cartagena",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/03/2022",
+      "HomeTeam": "Oviedo",
+      "AwayTeam": "Fuenlabrada",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/03/2022",
+      "HomeTeam": "Mirandes",
+      "AwayTeam": "Ponferradina",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/03/2022",
+      "HomeTeam": "Burgos",
+      "AwayTeam": "Tenerife",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/03/2022",
+      "HomeTeam": "Alcorcon",
+      "AwayTeam": "Valladolid",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "27/03/2022",
+      "HomeTeam": "Malaga",
+      "AwayTeam": "Huesca",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "27/03/2022",
+      "HomeTeam": "Almeria",
+      "AwayTeam": "Girona",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "28/03/2022",
+      "HomeTeam": "Las Palmas",
+      "AwayTeam": "Leganes",
+      "FTHG": 4,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/04/2022",
+      "HomeTeam": "Girona",
+      "AwayTeam": "Malaga",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/04/2022",
+      "HomeTeam": "Sociedad B",
+      "AwayTeam": "Alcorcon",
+      "FTHG": 2,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "02/04/2022",
+      "HomeTeam": "Valladolid",
+      "AwayTeam": "Lugo",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/04/2022",
+      "HomeTeam": "Amorebieta",
+      "AwayTeam": "Ibiza",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/04/2022",
+      "HomeTeam": "Tenerife",
+      "AwayTeam": "Zaragoza",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "03/04/2022",
+      "HomeTeam": "Cartagena",
+      "AwayTeam": "Oviedo",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/04/2022",
+      "HomeTeam": "Burgos",
+      "AwayTeam": "Sp Gijon",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "03/04/2022",
+      "HomeTeam": "Ponferradina",
+      "AwayTeam": "Las Palmas",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/04/2022",
+      "HomeTeam": "Eibar",
+      "AwayTeam": "Mirandes",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "03/04/2022",
+      "HomeTeam": "Huesca",
+      "AwayTeam": "Almeria",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "04/04/2022",
+      "HomeTeam": "Leganes",
+      "AwayTeam": "Fuenlabrada",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/04/2022",
+      "HomeTeam": "Lugo",
+      "AwayTeam": "Cartagena",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/04/2022",
+      "HomeTeam": "Sociedad B",
+      "AwayTeam": "Tenerife",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "09/04/2022",
+      "HomeTeam": "Alcorcon",
+      "AwayTeam": "Sp Gijon",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "09/04/2022",
+      "HomeTeam": "Malaga",
+      "AwayTeam": "Valladolid",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "09/04/2022",
+      "HomeTeam": "Las Palmas",
+      "AwayTeam": "Amorebieta",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/04/2022",
+      "HomeTeam": "Fuenlabrada",
+      "AwayTeam": "Huesca",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "10/04/2022",
+      "HomeTeam": "Zaragoza",
+      "AwayTeam": "Girona",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/04/2022",
+      "HomeTeam": "Ibiza",
+      "AwayTeam": "Eibar",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/04/2022",
+      "HomeTeam": "Mirandes",
+      "AwayTeam": "Burgos",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/04/2022",
+      "HomeTeam": "Oviedo",
+      "AwayTeam": "Leganes",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/04/2022",
+      "HomeTeam": "Almeria",
+      "AwayTeam": "Ponferradina",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/04/2022",
+      "HomeTeam": "Eibar",
+      "AwayTeam": "Las Palmas",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "15/04/2022",
+      "HomeTeam": "Amorebieta",
+      "AwayTeam": "Mirandes",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/04/2022",
+      "HomeTeam": "Leganes",
+      "AwayTeam": "Malaga",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "16/04/2022",
+      "HomeTeam": "Valladolid",
+      "AwayTeam": "Almeria",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "16/04/2022",
+      "HomeTeam": "Sp Gijon",
+      "AwayTeam": "Oviedo",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "16/04/2022",
+      "HomeTeam": "Cartagena",
+      "AwayTeam": "Alcorcon",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/04/2022",
+      "HomeTeam": "Ponferradina",
+      "AwayTeam": "Lugo",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/04/2022",
+      "HomeTeam": "Burgos",
+      "AwayTeam": "Ibiza",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/04/2022",
+      "HomeTeam": "Huesca",
+      "AwayTeam": "Zaragoza",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "17/04/2022",
+      "HomeTeam": "Tenerife",
+      "AwayTeam": "Fuenlabrada",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "18/04/2022",
+      "HomeTeam": "Girona",
+      "AwayTeam": "Sociedad B",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/04/2022",
+      "HomeTeam": "Tenerife",
+      "AwayTeam": "Huesca",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "23/04/2022",
+      "HomeTeam": "Sociedad B",
+      "AwayTeam": "Amorebieta",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/04/2022",
+      "HomeTeam": "Cartagena",
+      "AwayTeam": "Girona",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/04/2022",
+      "HomeTeam": "Fuenlabrada",
+      "AwayTeam": "Ponferradina",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "23/04/2022",
+      "HomeTeam": "Malaga",
+      "AwayTeam": "Eibar",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "24/04/2022",
+      "HomeTeam": "Alcorcon",
+      "AwayTeam": "Oviedo",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "24/04/2022",
+      "HomeTeam": "Ibiza",
+      "AwayTeam": "Las Palmas",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "24/04/2022",
+      "HomeTeam": "Mirandes",
+      "AwayTeam": "Valladolid",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "24/04/2022",
+      "HomeTeam": "Lugo",
+      "AwayTeam": "Leganes",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "24/04/2022",
+      "HomeTeam": "Zaragoza",
+      "AwayTeam": "Burgos",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "25/04/2022",
+      "HomeTeam": "Almeria",
+      "AwayTeam": "Sp Gijon",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/04/2022",
+      "HomeTeam": "Las Palmas",
+      "AwayTeam": "Malaga",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/04/2022",
+      "HomeTeam": "Oviedo",
+      "AwayTeam": "Mirandes",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/04/2022",
+      "HomeTeam": "Eibar",
+      "AwayTeam": "Zaragoza",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/04/2022",
+      "HomeTeam": "Burgos",
+      "AwayTeam": "Almeria",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/05/2022",
+      "HomeTeam": "Amorebieta",
+      "AwayTeam": "Fuenlabrada",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/05/2022",
+      "HomeTeam": "Alcorcon",
+      "AwayTeam": "Girona",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/05/2022",
+      "HomeTeam": "Sp Gijon",
+      "AwayTeam": "Ibiza",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/05/2022",
+      "HomeTeam": "Lugo",
+      "AwayTeam": "Tenerife",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/05/2022",
+      "HomeTeam": "Ponferradina",
+      "AwayTeam": "Cartagena",
+      "FTHG": 4,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/05/2022",
+      "HomeTeam": "Leganes",
+      "AwayTeam": "Huesca",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/05/2022",
+      "HomeTeam": "Valladolid",
+      "AwayTeam": "Sociedad B",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "06/05/2022",
+      "HomeTeam": "Las Palmas",
+      "AwayTeam": "Mirandes",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/05/2022",
+      "HomeTeam": "Fuenlabrada",
+      "AwayTeam": "Sociedad B",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "07/05/2022",
+      "HomeTeam": "Huesca",
+      "AwayTeam": "Sp Gijon",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "07/05/2022",
+      "HomeTeam": "Almeria",
+      "AwayTeam": "Amorebieta",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/05/2022",
+      "HomeTeam": "Malaga",
+      "AwayTeam": "Oviedo",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "07/05/2022",
+      "HomeTeam": "Ponferradina",
+      "AwayTeam": "Burgos",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/05/2022",
+      "HomeTeam": "Cartagena",
+      "AwayTeam": "Leganes",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "08/05/2022",
+      "HomeTeam": "Eibar",
+      "AwayTeam": "Valladolid",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "08/05/2022",
+      "HomeTeam": "Ibiza",
+      "AwayTeam": "Lugo",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "08/05/2022",
+      "HomeTeam": "Zaragoza",
+      "AwayTeam": "Alcorcon",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "09/05/2022",
+      "HomeTeam": "Girona",
+      "AwayTeam": "Tenerife",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "13/05/2022",
+      "HomeTeam": "Sociedad B",
+      "AwayTeam": "Almeria",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "14/05/2022",
+      "HomeTeam": "Amorebieta",
+      "AwayTeam": "Huesca",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/05/2022",
+      "HomeTeam": "Burgos",
+      "AwayTeam": "Cartagena",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "14/05/2022",
+      "HomeTeam": "Lugo",
+      "AwayTeam": "Fuenlabrada",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "14/05/2022",
+      "HomeTeam": "Valladolid",
+      "AwayTeam": "Ponferradina",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/05/2022",
+      "HomeTeam": "Leganes",
+      "AwayTeam": "Eibar",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "15/05/2022",
+      "HomeTeam": "Alcorcon",
+      "AwayTeam": "Las Palmas",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "15/05/2022",
+      "HomeTeam": "Mirandes",
+      "AwayTeam": "Ibiza",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/05/2022",
+      "HomeTeam": "Sp Gijon",
+      "AwayTeam": "Girona",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/05/2022",
+      "HomeTeam": "Tenerife",
+      "AwayTeam": "Malaga",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "16/05/2022",
+      "HomeTeam": "Oviedo",
+      "AwayTeam": "Zaragoza",
+      "FTHG": 3,
+      "FTAG": 3,
+      "FTR": "D"
+    },
+    {
+      "Date": "20/05/2022",
+      "HomeTeam": "Zaragoza",
+      "AwayTeam": "Lugo",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/05/2022",
+      "HomeTeam": "Cartagena",
+      "AwayTeam": "Amorebieta",
+      "FTHG": 5,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/05/2022",
+      "HomeTeam": "Fuenlabrada",
+      "AwayTeam": "Sp Gijon",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "21/05/2022",
+      "HomeTeam": "Huesca",
+      "AwayTeam": "Sociedad B",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/05/2022",
+      "HomeTeam": "Malaga",
+      "AwayTeam": "Burgos",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/05/2022",
+      "HomeTeam": "Almeria",
+      "AwayTeam": "Alcorcon",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "21/05/2022",
+      "HomeTeam": "Eibar",
+      "AwayTeam": "Tenerife",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/05/2022",
+      "HomeTeam": "Girona",
+      "AwayTeam": "Mirandes",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/05/2022",
+      "HomeTeam": "Ibiza",
+      "AwayTeam": "Valladolid",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/05/2022",
+      "HomeTeam": "Las Palmas",
+      "AwayTeam": "Oviedo",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/05/2022",
+      "HomeTeam": "Ponferradina",
+      "AwayTeam": "Leganes",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "27/05/2022",
+      "HomeTeam": "Mirandes",
+      "AwayTeam": "Fuenlabrada",
+      "FTHG": 5,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/05/2022",
+      "HomeTeam": "Sociedad B",
+      "AwayTeam": "Zaragoza",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "28/05/2022",
+      "HomeTeam": "Amorebieta",
+      "AwayTeam": "Ponferradina",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/05/2022",
+      "HomeTeam": "Lugo",
+      "AwayTeam": "Malaga",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/05/2022",
+      "HomeTeam": "Alcorcon",
+      "AwayTeam": "Eibar",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/05/2022",
+      "HomeTeam": "Burgos",
+      "AwayTeam": "Girona",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "29/05/2022",
+      "HomeTeam": "Leganes",
+      "AwayTeam": "Almeria",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "29/05/2022",
+      "HomeTeam": "Oviedo",
+      "AwayTeam": "Ibiza",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/05/2022",
+      "HomeTeam": "Sp Gijon",
+      "AwayTeam": "Las Palmas",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "29/05/2022",
+      "HomeTeam": "Tenerife",
+      "AwayTeam": "Cartagena",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "29/05/2022",
+      "HomeTeam": "Valladolid",
+      "AwayTeam": "Huesca",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    }
+  ]
+}

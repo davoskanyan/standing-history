@@ -1,0 +1,3084 @@
+{
+  "matchweekDates": [
+    "26/08/2023",
+    "29/08/2023",
+    "03/09/2023",
+    "16/09/2023",
+    "23/09/2023",
+    "26/09/2023",
+    "01/10/2023",
+    "07/10/2023",
+    "21/10/2023",
+    "28/10/2023",
+    "04/11/2023",
+    "11/11/2023",
+    "25/11/2023",
+    "28/11/2023",
+    "03/12/2023",
+    "10/12/2023",
+    "17/12/2023",
+    "23/12/2023",
+    "26/12/2023",
+    "14/01/2024",
+    "21/01/2024",
+    "28/01/2024",
+    "04/02/2024",
+    "11/02/2024",
+    "18/02/2024",
+    "25/02/2024",
+    "28/02/2024",
+    "03/03/2024",
+    "11/03/2024",
+    "17/03/2024",
+    "01/04/2024",
+    "07/04/2024",
+    "14/04/2024",
+    "20/04/2024",
+    "27/04/2024",
+    "01/05/2024",
+    "05/05/2024",
+    "10/05/2024"
+  ],
+  "matches": [
+    {
+      "Date": "18/08/2023",
+      "HomeTeam": "Bari",
+      "AwayTeam": "Palermo",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/08/2023",
+      "HomeTeam": "Cosenza",
+      "AwayTeam": "Ascoli",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/08/2023",
+      "HomeTeam": "Cremonese",
+      "AwayTeam": "Catanzaro",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/08/2023",
+      "HomeTeam": "Ternana",
+      "AwayTeam": "Sampdoria",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/08/2023",
+      "HomeTeam": "Sudtirol",
+      "AwayTeam": "Spezia",
+      "FTHG": 3,
+      "FTAG": 3,
+      "FTR": "D"
+    },
+    {
+      "Date": "20/08/2023",
+      "HomeTeam": "Cittadella",
+      "AwayTeam": "Reggiana",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/08/2023",
+      "HomeTeam": "Parma",
+      "AwayTeam": "FeralpiSalo",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/08/2023",
+      "HomeTeam": "Venezia",
+      "AwayTeam": "Como",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/08/2023",
+      "HomeTeam": "Sampdoria",
+      "AwayTeam": "Pisa",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/08/2023",
+      "HomeTeam": "Venezia",
+      "AwayTeam": "Cosenza",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "26/08/2023",
+      "HomeTeam": "Como",
+      "AwayTeam": "Reggiana",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "26/08/2023",
+      "HomeTeam": "Cremonese",
+      "AwayTeam": "Bari",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/08/2023",
+      "HomeTeam": "FeralpiSalo",
+      "AwayTeam": "Sudtirol",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/08/2023",
+      "HomeTeam": "Modena",
+      "AwayTeam": "Ascoli",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/08/2023",
+      "HomeTeam": "Parma",
+      "AwayTeam": "Cittadella",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/08/2023",
+      "HomeTeam": "Catanzaro",
+      "AwayTeam": "Ternana",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/08/2023",
+      "HomeTeam": "Ascoli",
+      "AwayTeam": "FeralpiSalo",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/08/2023",
+      "HomeTeam": "Cosenza",
+      "AwayTeam": "Modena",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "29/08/2023",
+      "HomeTeam": "Pisa",
+      "AwayTeam": "Parma",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "29/08/2023",
+      "HomeTeam": "Reggiana",
+      "AwayTeam": "Palermo",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "30/08/2023",
+      "HomeTeam": "Bari",
+      "AwayTeam": "Cittadella",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "30/08/2023",
+      "HomeTeam": "Catanzaro",
+      "AwayTeam": "Spezia",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/08/2023",
+      "HomeTeam": "Sampdoria",
+      "AwayTeam": "Venezia",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "30/08/2023",
+      "HomeTeam": "Ternana",
+      "AwayTeam": "Cremonese",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "02/09/2023",
+      "HomeTeam": "Modena",
+      "AwayTeam": "Pisa",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/09/2023",
+      "HomeTeam": "Palermo",
+      "AwayTeam": "FeralpiSalo",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/09/2023",
+      "HomeTeam": "Parma",
+      "AwayTeam": "Reggiana",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "02/09/2023",
+      "HomeTeam": "Sudtirol",
+      "AwayTeam": "Ascoli",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/09/2023",
+      "HomeTeam": "Brescia",
+      "AwayTeam": "Cosenza",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/09/2023",
+      "HomeTeam": "Cremonese",
+      "AwayTeam": "Sampdoria",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "03/09/2023",
+      "HomeTeam": "Lecco",
+      "AwayTeam": "Catanzaro",
+      "FTHG": 3,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/09/2023",
+      "HomeTeam": "Spezia",
+      "AwayTeam": "Como",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/09/2023",
+      "HomeTeam": "Ternana",
+      "AwayTeam": "Bari",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "03/09/2023",
+      "HomeTeam": "Cittadella",
+      "AwayTeam": "Venezia",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "15/09/2023",
+      "HomeTeam": "Venezia",
+      "AwayTeam": "Spezia",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/09/2023",
+      "HomeTeam": "Ascoli",
+      "AwayTeam": "Palermo",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "16/09/2023",
+      "HomeTeam": "Cosenza",
+      "AwayTeam": "Sudtirol",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "16/09/2023",
+      "HomeTeam": "FeralpiSalo",
+      "AwayTeam": "Modena",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "16/09/2023",
+      "HomeTeam": "Lecco",
+      "AwayTeam": "Brescia",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "16/09/2023",
+      "HomeTeam": "Pisa",
+      "AwayTeam": "Bari",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "16/09/2023",
+      "HomeTeam": "Reggiana",
+      "AwayTeam": "Cremonese",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "17/09/2023",
+      "HomeTeam": "Catanzaro",
+      "AwayTeam": "Parma",
+      "FTHG": 0,
+      "FTAG": 5,
+      "FTR": "A"
+    },
+    {
+      "Date": "17/09/2023",
+      "HomeTeam": "Como",
+      "AwayTeam": "Ternana",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "18/09/2023",
+      "HomeTeam": "Sampdoria",
+      "AwayTeam": "Cittadella",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "22/09/2023",
+      "HomeTeam": "Palermo",
+      "AwayTeam": "Cosenza",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "23/09/2023",
+      "HomeTeam": "Brescia",
+      "AwayTeam": "Venezia",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "23/09/2023",
+      "HomeTeam": "Cremonese",
+      "AwayTeam": "Ascoli",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "23/09/2023",
+      "HomeTeam": "FeralpiSalo",
+      "AwayTeam": "Pisa",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "23/09/2023",
+      "HomeTeam": "Modena",
+      "AwayTeam": "Lecco",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "23/09/2023",
+      "HomeTeam": "Ternana",
+      "AwayTeam": "Sudtirol",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "23/09/2023",
+      "HomeTeam": "Spezia",
+      "AwayTeam": "Reggiana",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "24/09/2023",
+      "HomeTeam": "Bari",
+      "AwayTeam": "Catanzaro",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "24/09/2023",
+      "HomeTeam": "Cittadella",
+      "AwayTeam": "Como",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "24/09/2023",
+      "HomeTeam": "Parma",
+      "AwayTeam": "Sampdoria",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "26/09/2023",
+      "HomeTeam": "Cosenza",
+      "AwayTeam": "Cremonese",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/09/2023",
+      "HomeTeam": "Lecco",
+      "AwayTeam": "FeralpiSalo",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/09/2023",
+      "HomeTeam": "Ascoli",
+      "AwayTeam": "Ternana",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/09/2023",
+      "HomeTeam": "Reggiana",
+      "AwayTeam": "Pisa",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "26/09/2023",
+      "HomeTeam": "Spezia",
+      "AwayTeam": "Brescia",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "26/09/2023",
+      "HomeTeam": "Sudtirol",
+      "AwayTeam": "Modena",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "26/09/2023",
+      "HomeTeam": "Venezia",
+      "AwayTeam": "Palermo",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "27/09/2023",
+      "HomeTeam": "Catanzaro",
+      "AwayTeam": "Cittadella",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "27/09/2023",
+      "HomeTeam": "Como",
+      "AwayTeam": "Sampdoria",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/09/2023",
+      "HomeTeam": "Parma",
+      "AwayTeam": "Bari",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/09/2023",
+      "HomeTeam": "Brescia",
+      "AwayTeam": "Ascoli",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "30/09/2023",
+      "HomeTeam": "FeralpiSalo",
+      "AwayTeam": "Spezia",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "30/09/2023",
+      "HomeTeam": "Modena",
+      "AwayTeam": "Venezia",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "30/09/2023",
+      "HomeTeam": "Pisa",
+      "AwayTeam": "Cosenza",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "30/09/2023",
+      "HomeTeam": "Ternana",
+      "AwayTeam": "Reggiana",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/10/2023",
+      "HomeTeam": "Bari",
+      "AwayTeam": "Como",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "01/10/2023",
+      "HomeTeam": "Cittadella",
+      "AwayTeam": "Lecco",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/10/2023",
+      "HomeTeam": "Palermo",
+      "AwayTeam": "Sudtirol",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/10/2023",
+      "HomeTeam": "Sampdoria",
+      "AwayTeam": "Catanzaro",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/10/2023",
+      "HomeTeam": "Cremonese",
+      "AwayTeam": "Parma",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "06/10/2023",
+      "HomeTeam": "Brescia",
+      "AwayTeam": "FeralpiSalo",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "07/10/2023",
+      "HomeTeam": "Cosenza",
+      "AwayTeam": "Lecco",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/10/2023",
+      "HomeTeam": "Modena",
+      "AwayTeam": "Palermo",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "07/10/2023",
+      "HomeTeam": "Reggiana",
+      "AwayTeam": "Bari",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "07/10/2023",
+      "HomeTeam": "Sudtirol",
+      "AwayTeam": "Catanzaro",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "07/10/2023",
+      "HomeTeam": "Ascoli",
+      "AwayTeam": "Sampdoria",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "07/10/2023",
+      "HomeTeam": "Cittadella",
+      "AwayTeam": "Ternana",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "07/10/2023",
+      "HomeTeam": "Venezia",
+      "AwayTeam": "Parma",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/10/2023",
+      "HomeTeam": "Como",
+      "AwayTeam": "Cremonese",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "08/10/2023",
+      "HomeTeam": "Spezia",
+      "AwayTeam": "Pisa",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "20/10/2023",
+      "HomeTeam": "Parma",
+      "AwayTeam": "Como",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/10/2023",
+      "HomeTeam": "Bari",
+      "AwayTeam": "Modena",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "21/10/2023",
+      "HomeTeam": "Cremonese",
+      "AwayTeam": "Sudtirol",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/10/2023",
+      "HomeTeam": "Lecco",
+      "AwayTeam": "Ascoli",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/10/2023",
+      "HomeTeam": "Pisa",
+      "AwayTeam": "Cittadella",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/10/2023",
+      "HomeTeam": "Ternana",
+      "AwayTeam": "Brescia",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/10/2023",
+      "HomeTeam": "Catanzaro",
+      "AwayTeam": "FeralpiSalo",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/10/2023",
+      "HomeTeam": "Sampdoria",
+      "AwayTeam": "Cosenza",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/10/2023",
+      "HomeTeam": "Reggiana",
+      "AwayTeam": "Venezia",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/10/2023",
+      "HomeTeam": "Palermo",
+      "AwayTeam": "Spezia",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "24/10/2023",
+      "HomeTeam": "Brescia",
+      "AwayTeam": "Modena",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "24/10/2023",
+      "HomeTeam": "Pisa",
+      "AwayTeam": "Lecco",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "27/10/2023",
+      "HomeTeam": "Cittadella",
+      "AwayTeam": "Cremonese",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "28/10/2023",
+      "HomeTeam": "Como",
+      "AwayTeam": "Catanzaro",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/10/2023",
+      "HomeTeam": "FeralpiSalo",
+      "AwayTeam": "Reggiana",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "28/10/2023",
+      "HomeTeam": "Spezia",
+      "AwayTeam": "Cosenza",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "28/10/2023",
+      "HomeTeam": "Sudtirol",
+      "AwayTeam": "Sampdoria",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/10/2023",
+      "HomeTeam": "Ascoli",
+      "AwayTeam": "Parma",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "29/10/2023",
+      "HomeTeam": "Brescia",
+      "AwayTeam": "Bari",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "29/10/2023",
+      "HomeTeam": "Modena",
+      "AwayTeam": "Ternana",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/10/2023",
+      "HomeTeam": "Palermo",
+      "AwayTeam": "Lecco",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "29/10/2023",
+      "HomeTeam": "Venezia",
+      "AwayTeam": "Pisa",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/11/2023",
+      "HomeTeam": "Bari",
+      "AwayTeam": "Ascoli",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/11/2023",
+      "HomeTeam": "Catanzaro",
+      "AwayTeam": "Modena",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "04/11/2023",
+      "HomeTeam": "Cittadella",
+      "AwayTeam": "Brescia",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/11/2023",
+      "HomeTeam": "Cosenza",
+      "AwayTeam": "FeralpiSalo",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "04/11/2023",
+      "HomeTeam": "Pisa",
+      "AwayTeam": "Como",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "04/11/2023",
+      "HomeTeam": "Ternana",
+      "AwayTeam": "Venezia",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "04/11/2023",
+      "HomeTeam": "Sampdoria",
+      "AwayTeam": "Palermo",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/11/2023",
+      "HomeTeam": "Cremonese",
+      "AwayTeam": "Spezia",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/11/2023",
+      "HomeTeam": "Parma",
+      "AwayTeam": "Sudtirol",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/11/2023",
+      "HomeTeam": "Reggiana",
+      "AwayTeam": "Lecco",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "08/11/2023",
+      "HomeTeam": "Lecco",
+      "AwayTeam": "Spezia",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "08/11/2023",
+      "HomeTeam": "Palermo",
+      "AwayTeam": "Brescia",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/11/2023",
+      "HomeTeam": "Venezia",
+      "AwayTeam": "Catanzaro",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/11/2023",
+      "HomeTeam": "Ascoli",
+      "AwayTeam": "Como",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "11/11/2023",
+      "HomeTeam": "Cosenza",
+      "AwayTeam": "Reggiana",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/11/2023",
+      "HomeTeam": "FeralpiSalo",
+      "AwayTeam": "Bari",
+      "FTHG": 3,
+      "FTAG": 3,
+      "FTR": "D"
+    },
+    {
+      "Date": "11/11/2023",
+      "HomeTeam": "Sudtirol",
+      "AwayTeam": "Pisa",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "11/11/2023",
+      "HomeTeam": "Modena",
+      "AwayTeam": "Sampdoria",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/11/2023",
+      "HomeTeam": "Brescia",
+      "AwayTeam": "Cremonese",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/11/2023",
+      "HomeTeam": "Lecco",
+      "AwayTeam": "Parma",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/11/2023",
+      "HomeTeam": "Palermo",
+      "AwayTeam": "Cittadella",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/11/2023",
+      "HomeTeam": "Spezia",
+      "AwayTeam": "Ternana",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "24/11/2023",
+      "HomeTeam": "Sampdoria",
+      "AwayTeam": "Spezia",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/11/2023",
+      "HomeTeam": "Bari",
+      "AwayTeam": "Venezia",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "25/11/2023",
+      "HomeTeam": "Cittadella",
+      "AwayTeam": "Sudtirol",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/11/2023",
+      "HomeTeam": "Como",
+      "AwayTeam": "FeralpiSalo",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/11/2023",
+      "HomeTeam": "Cremonese",
+      "AwayTeam": "Lecco",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/11/2023",
+      "HomeTeam": "Parma",
+      "AwayTeam": "Modena",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "25/11/2023",
+      "HomeTeam": "Reggiana",
+      "AwayTeam": "Ascoli",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "25/11/2023",
+      "HomeTeam": "Pisa",
+      "AwayTeam": "Brescia",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "26/11/2023",
+      "HomeTeam": "Catanzaro",
+      "AwayTeam": "Cosenza",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/11/2023",
+      "HomeTeam": "Ternana",
+      "AwayTeam": "Palermo",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "28/11/2023",
+      "HomeTeam": "Como",
+      "AwayTeam": "Lecco",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "28/11/2023",
+      "HomeTeam": "Sudtirol",
+      "AwayTeam": "Brescia",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "01/12/2023",
+      "HomeTeam": "Palermo",
+      "AwayTeam": "Catanzaro",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "02/12/2023",
+      "HomeTeam": "Cosenza",
+      "AwayTeam": "Ternana",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "02/12/2023",
+      "HomeTeam": "FeralpiSalo",
+      "AwayTeam": "Cittadella",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "02/12/2023",
+      "HomeTeam": "Modena",
+      "AwayTeam": "Reggiana",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/12/2023",
+      "HomeTeam": "Pisa",
+      "AwayTeam": "Cremonese",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "02/12/2023",
+      "HomeTeam": "Venezia",
+      "AwayTeam": "Ascoli",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/12/2023",
+      "HomeTeam": "Spezia",
+      "AwayTeam": "Parma",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/12/2023",
+      "HomeTeam": "Brescia",
+      "AwayTeam": "Sampdoria",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/12/2023",
+      "HomeTeam": "Lecco",
+      "AwayTeam": "Bari",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/12/2023",
+      "HomeTeam": "Sudtirol",
+      "AwayTeam": "Como",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "09/12/2023",
+      "HomeTeam": "Ascoli",
+      "AwayTeam": "Spezia",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "09/12/2023",
+      "HomeTeam": "Bari",
+      "AwayTeam": "Sudtirol",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/12/2023",
+      "HomeTeam": "Cittadella",
+      "AwayTeam": "Cosenza",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/12/2023",
+      "HomeTeam": "Cremonese",
+      "AwayTeam": "Venezia",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/12/2023",
+      "HomeTeam": "Sampdoria",
+      "AwayTeam": "Lecco",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/12/2023",
+      "HomeTeam": "Ternana",
+      "AwayTeam": "FeralpiSalo",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/12/2023",
+      "HomeTeam": "Catanzaro",
+      "AwayTeam": "Pisa",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/12/2023",
+      "HomeTeam": "Como",
+      "AwayTeam": "Modena",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/12/2023",
+      "HomeTeam": "Parma",
+      "AwayTeam": "Palermo",
+      "FTHG": 3,
+      "FTAG": 3,
+      "FTR": "D"
+    },
+    {
+      "Date": "10/12/2023",
+      "HomeTeam": "Reggiana",
+      "AwayTeam": "Brescia",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "15/12/2023",
+      "HomeTeam": "Spezia",
+      "AwayTeam": "Bari",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/12/2023",
+      "HomeTeam": "Brescia",
+      "AwayTeam": "Como",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/12/2023",
+      "HomeTeam": "FeralpiSalo",
+      "AwayTeam": "Cremonese",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/12/2023",
+      "HomeTeam": "Modena",
+      "AwayTeam": "Cittadella",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "16/12/2023",
+      "HomeTeam": "Reggiana",
+      "AwayTeam": "Sampdoria",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "16/12/2023",
+      "HomeTeam": "Venezia",
+      "AwayTeam": "Sudtirol",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "16/12/2023",
+      "HomeTeam": "Ascoli",
+      "AwayTeam": "Catanzaro",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/12/2023",
+      "HomeTeam": "Cosenza",
+      "AwayTeam": "Parma",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "16/12/2023",
+      "HomeTeam": "Palermo",
+      "AwayTeam": "Pisa",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/12/2023",
+      "HomeTeam": "Lecco",
+      "AwayTeam": "Ternana",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "23/12/2023",
+      "HomeTeam": "Cittadella",
+      "AwayTeam": "Spezia",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/12/2023",
+      "HomeTeam": "Como",
+      "AwayTeam": "Palermo",
+      "FTHG": 3,
+      "FTAG": 3,
+      "FTR": "D"
+    },
+    {
+      "Date": "23/12/2023",
+      "HomeTeam": "Cremonese",
+      "AwayTeam": "Modena",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/12/2023",
+      "HomeTeam": "Parma",
+      "AwayTeam": "Ternana",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/12/2023",
+      "HomeTeam": "Venezia",
+      "AwayTeam": "Lecco",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "23/12/2023",
+      "HomeTeam": "Catanzaro",
+      "AwayTeam": "Brescia",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "23/12/2023",
+      "HomeTeam": "Bari",
+      "AwayTeam": "Cosenza",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "23/12/2023",
+      "HomeTeam": "Pisa",
+      "AwayTeam": "Ascoli",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/12/2023",
+      "HomeTeam": "Sampdoria",
+      "AwayTeam": "FeralpiSalo",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "23/12/2023",
+      "HomeTeam": "Sudtirol",
+      "AwayTeam": "Reggiana",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/12/2023",
+      "HomeTeam": "Reggiana",
+      "AwayTeam": "Catanzaro",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/12/2023",
+      "HomeTeam": "Ascoli",
+      "AwayTeam": "Cittadella",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "26/12/2023",
+      "HomeTeam": "Brescia",
+      "AwayTeam": "Parma",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/12/2023",
+      "HomeTeam": "Cosenza",
+      "AwayTeam": "Como",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/12/2023",
+      "HomeTeam": "FeralpiSalo",
+      "AwayTeam": "Venezia",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "26/12/2023",
+      "HomeTeam": "Lecco",
+      "AwayTeam": "Sudtirol",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/12/2023",
+      "HomeTeam": "Spezia",
+      "AwayTeam": "Modena",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "26/12/2023",
+      "HomeTeam": "Ternana",
+      "AwayTeam": "Pisa",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "26/12/2023",
+      "HomeTeam": "Palermo",
+      "AwayTeam": "Cremonese",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/12/2023",
+      "HomeTeam": "Sampdoria",
+      "AwayTeam": "Bari",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "12/01/2024",
+      "HomeTeam": "Catanzaro",
+      "AwayTeam": "Lecco",
+      "FTHG": 5,
+      "FTAG": 3,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/01/2024",
+      "HomeTeam": "Bari",
+      "AwayTeam": "Ternana",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/01/2024",
+      "HomeTeam": "Cittadella",
+      "AwayTeam": "Palermo",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/01/2024",
+      "HomeTeam": "Como",
+      "AwayTeam": "Spezia",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/01/2024",
+      "HomeTeam": "Modena",
+      "AwayTeam": "Brescia",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "13/01/2024",
+      "HomeTeam": "Sudtirol",
+      "AwayTeam": "FeralpiSalo",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/01/2024",
+      "HomeTeam": "Pisa",
+      "AwayTeam": "Reggiana",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "14/01/2024",
+      "HomeTeam": "Cremonese",
+      "AwayTeam": "Cosenza",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/01/2024",
+      "HomeTeam": "Parma",
+      "AwayTeam": "Ascoli",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "14/01/2024",
+      "HomeTeam": "Venezia",
+      "AwayTeam": "Sampdoria",
+      "FTHG": 5,
+      "FTAG": 3,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/01/2024",
+      "HomeTeam": "Sampdoria",
+      "AwayTeam": "Parma",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/01/2024",
+      "HomeTeam": "Brescia",
+      "AwayTeam": "Sudtirol",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "20/01/2024",
+      "HomeTeam": "FeralpiSalo",
+      "AwayTeam": "Catanzaro",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/01/2024",
+      "HomeTeam": "Reggiana",
+      "AwayTeam": "Como",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "20/01/2024",
+      "HomeTeam": "Spezia",
+      "AwayTeam": "Cremonese",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/01/2024",
+      "HomeTeam": "Ternana",
+      "AwayTeam": "Cittadella",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/01/2024",
+      "HomeTeam": "Cosenza",
+      "AwayTeam": "Venezia",
+      "FTHG": 4,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/01/2024",
+      "HomeTeam": "Lecco",
+      "AwayTeam": "Pisa",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/01/2024",
+      "HomeTeam": "Palermo",
+      "AwayTeam": "Modena",
+      "FTHG": 4,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/01/2024",
+      "HomeTeam": "Ascoli",
+      "AwayTeam": "Bari",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "26/01/2024",
+      "HomeTeam": "Catanzaro",
+      "AwayTeam": "Palermo",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "27/01/2024",
+      "HomeTeam": "Como",
+      "AwayTeam": "Ascoli",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "27/01/2024",
+      "HomeTeam": "Cremonese",
+      "AwayTeam": "Brescia",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/01/2024",
+      "HomeTeam": "Modena",
+      "AwayTeam": "Parma",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/01/2024",
+      "HomeTeam": "Sudtirol",
+      "AwayTeam": "Cosenza",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "27/01/2024",
+      "HomeTeam": "Venezia",
+      "AwayTeam": "Ternana",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/01/2024",
+      "HomeTeam": "Bari",
+      "AwayTeam": "Reggiana",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "27/01/2024",
+      "HomeTeam": "FeralpiSalo",
+      "AwayTeam": "Lecco",
+      "FTHG": 5,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/01/2024",
+      "HomeTeam": "Pisa",
+      "AwayTeam": "Spezia",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "28/01/2024",
+      "HomeTeam": "Cittadella",
+      "AwayTeam": "Sampdoria",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "02/02/2024",
+      "HomeTeam": "Palermo",
+      "AwayTeam": "Bari",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/02/2024",
+      "HomeTeam": "Brescia",
+      "AwayTeam": "Cittadella",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/02/2024",
+      "HomeTeam": "Cosenza",
+      "AwayTeam": "Pisa",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "03/02/2024",
+      "HomeTeam": "Parma",
+      "AwayTeam": "Venezia",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/02/2024",
+      "HomeTeam": "Reggiana",
+      "AwayTeam": "FeralpiSalo",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "03/02/2024",
+      "HomeTeam": "Spezia",
+      "AwayTeam": "Catanzaro",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "03/02/2024",
+      "HomeTeam": "Lecco",
+      "AwayTeam": "Cremonese",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/02/2024",
+      "HomeTeam": "Sampdoria",
+      "AwayTeam": "Modena",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "03/02/2024",
+      "HomeTeam": "Ternana",
+      "AwayTeam": "Como",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "04/02/2024",
+      "HomeTeam": "Ascoli",
+      "AwayTeam": "Sudtirol",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "09/02/2024",
+      "HomeTeam": "Como",
+      "AwayTeam": "Brescia",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/02/2024",
+      "HomeTeam": "Cittadella",
+      "AwayTeam": "Parma",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "10/02/2024",
+      "HomeTeam": "Cremonese",
+      "AwayTeam": "Reggiana",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "10/02/2024",
+      "HomeTeam": "FeralpiSalo",
+      "AwayTeam": "Palermo",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "10/02/2024",
+      "HomeTeam": "Modena",
+      "AwayTeam": "Cosenza",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "10/02/2024",
+      "HomeTeam": "Sudtirol",
+      "AwayTeam": "Venezia",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "10/02/2024",
+      "HomeTeam": "Bari",
+      "AwayTeam": "Lecco",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/02/2024",
+      "HomeTeam": "Catanzaro",
+      "AwayTeam": "Ascoli",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/02/2024",
+      "HomeTeam": "Pisa",
+      "AwayTeam": "Sampdoria",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/02/2024",
+      "HomeTeam": "Ternana",
+      "AwayTeam": "Spezia",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "16/02/2024",
+      "HomeTeam": "Ascoli",
+      "AwayTeam": "Cremonese",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "17/02/2024",
+      "HomeTeam": "Bari",
+      "AwayTeam": "FeralpiSalo",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/02/2024",
+      "HomeTeam": "Lecco",
+      "AwayTeam": "Cosenza",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "17/02/2024",
+      "HomeTeam": "Parma",
+      "AwayTeam": "Pisa",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/02/2024",
+      "HomeTeam": "Reggiana",
+      "AwayTeam": "Ternana",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "17/02/2024",
+      "HomeTeam": "Spezia",
+      "AwayTeam": "Cittadella",
+      "FTHG": 4,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/02/2024",
+      "HomeTeam": "Catanzaro",
+      "AwayTeam": "Sudtirol",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "17/02/2024",
+      "HomeTeam": "Palermo",
+      "AwayTeam": "Como",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/02/2024",
+      "HomeTeam": "Sampdoria",
+      "AwayTeam": "Brescia",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "18/02/2024",
+      "HomeTeam": "Venezia",
+      "AwayTeam": "Modena",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "23/02/2024",
+      "HomeTeam": "Cosenza",
+      "AwayTeam": "Sampdoria",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "24/02/2024",
+      "HomeTeam": "Brescia",
+      "AwayTeam": "Reggiana",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "24/02/2024",
+      "HomeTeam": "Cittadella",
+      "AwayTeam": "Catanzaro",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "24/02/2024",
+      "HomeTeam": "Cremonese",
+      "AwayTeam": "Palermo",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "24/02/2024",
+      "HomeTeam": "FeralpiSalo",
+      "AwayTeam": "Ascoli",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "24/02/2024",
+      "HomeTeam": "Sudtirol",
+      "AwayTeam": "Bari",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/02/2024",
+      "HomeTeam": "Como",
+      "AwayTeam": "Parma",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "24/02/2024",
+      "HomeTeam": "Pisa",
+      "AwayTeam": "Venezia",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "24/02/2024",
+      "HomeTeam": "Ternana",
+      "AwayTeam": "Lecco",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "25/02/2024",
+      "HomeTeam": "Modena",
+      "AwayTeam": "Spezia",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "27/02/2024",
+      "HomeTeam": "Ascoli",
+      "AwayTeam": "Brescia",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "27/02/2024",
+      "HomeTeam": "Reggiana",
+      "AwayTeam": "Sudtirol",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "27/02/2024",
+      "HomeTeam": "Catanzaro",
+      "AwayTeam": "Bari",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/02/2024",
+      "HomeTeam": "Lecco",
+      "AwayTeam": "Como",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "27/02/2024",
+      "HomeTeam": "Palermo",
+      "AwayTeam": "Ternana",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "27/02/2024",
+      "HomeTeam": "Parma",
+      "AwayTeam": "Cosenza",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "27/02/2024",
+      "HomeTeam": "Sampdoria",
+      "AwayTeam": "Cremonese",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "28/02/2024",
+      "HomeTeam": "Pisa",
+      "AwayTeam": "Modena",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "28/02/2024",
+      "HomeTeam": "Spezia",
+      "AwayTeam": "FeralpiSalo",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "28/02/2024",
+      "HomeTeam": "Venezia",
+      "AwayTeam": "Cittadella",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/03/2024",
+      "HomeTeam": "Brescia",
+      "AwayTeam": "Palermo",
+      "FTHG": 4,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/03/2024",
+      "HomeTeam": "Sudtirol",
+      "AwayTeam": "Lecco",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/03/2024",
+      "HomeTeam": "Ternana",
+      "AwayTeam": "Parma",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/03/2024",
+      "HomeTeam": "Ascoli",
+      "AwayTeam": "Reggiana",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "03/03/2024",
+      "HomeTeam": "Bari",
+      "AwayTeam": "Spezia",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "03/03/2024",
+      "HomeTeam": "Cittadella",
+      "AwayTeam": "Pisa",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/03/2024",
+      "HomeTeam": "Como",
+      "AwayTeam": "Venezia",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/03/2024",
+      "HomeTeam": "Cosenza",
+      "AwayTeam": "Catanzaro",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/03/2024",
+      "HomeTeam": "FeralpiSalo",
+      "AwayTeam": "Sampdoria",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/03/2024",
+      "HomeTeam": "Modena",
+      "AwayTeam": "Cremonese",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "08/03/2024",
+      "HomeTeam": "Parma",
+      "AwayTeam": "Brescia",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/03/2024",
+      "HomeTeam": "Cosenza",
+      "AwayTeam": "Cittadella",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "09/03/2024",
+      "HomeTeam": "Modena",
+      "AwayTeam": "FeralpiSalo",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "09/03/2024",
+      "HomeTeam": "Spezia",
+      "AwayTeam": "Sudtirol",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/03/2024",
+      "HomeTeam": "Catanzaro",
+      "AwayTeam": "Reggiana",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "09/03/2024",
+      "HomeTeam": "Cremonese",
+      "AwayTeam": "Como",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/03/2024",
+      "HomeTeam": "Pisa",
+      "AwayTeam": "Ternana",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/03/2024",
+      "HomeTeam": "Lecco",
+      "AwayTeam": "Palermo",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "10/03/2024",
+      "HomeTeam": "Venezia",
+      "AwayTeam": "Bari",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/03/2024",
+      "HomeTeam": "Sampdoria",
+      "AwayTeam": "Ascoli",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/03/2024",
+      "HomeTeam": "Palermo",
+      "AwayTeam": "Venezia",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "16/03/2024",
+      "HomeTeam": "Brescia",
+      "AwayTeam": "Catanzaro",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "16/03/2024",
+      "HomeTeam": "Como",
+      "AwayTeam": "Pisa",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/03/2024",
+      "HomeTeam": "FeralpiSalo",
+      "AwayTeam": "Parma",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "16/03/2024",
+      "HomeTeam": "Sudtirol",
+      "AwayTeam": "Cremonese",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/03/2024",
+      "HomeTeam": "Ternana",
+      "AwayTeam": "Cosenza",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/03/2024",
+      "HomeTeam": "Bari",
+      "AwayTeam": "Sampdoria",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "16/03/2024",
+      "HomeTeam": "Cittadella",
+      "AwayTeam": "Modena",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "16/03/2024",
+      "HomeTeam": "Reggiana",
+      "AwayTeam": "Spezia",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "17/03/2024",
+      "HomeTeam": "Ascoli",
+      "AwayTeam": "Lecco",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/04/2024",
+      "HomeTeam": "Modena",
+      "AwayTeam": "Bari",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "01/04/2024",
+      "HomeTeam": "Como",
+      "AwayTeam": "Sudtirol",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/04/2024",
+      "HomeTeam": "Cosenza",
+      "AwayTeam": "Brescia",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/04/2024",
+      "HomeTeam": "Lecco",
+      "AwayTeam": "Cittadella",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "01/04/2024",
+      "HomeTeam": "Parma",
+      "AwayTeam": "Catanzaro",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/04/2024",
+      "HomeTeam": "Pisa",
+      "AwayTeam": "Palermo",
+      "FTHG": 4,
+      "FTAG": 3,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/04/2024",
+      "HomeTeam": "Spezia",
+      "AwayTeam": "Ascoli",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/04/2024",
+      "HomeTeam": "Venezia",
+      "AwayTeam": "Reggiana",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/04/2024",
+      "HomeTeam": "Cremonese",
+      "AwayTeam": "FeralpiSalo",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/04/2024",
+      "HomeTeam": "Sampdoria",
+      "AwayTeam": "Ternana",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/04/2024",
+      "HomeTeam": "Bari",
+      "AwayTeam": "Cremonese",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "06/04/2024",
+      "HomeTeam": "Brescia",
+      "AwayTeam": "Pisa",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/04/2024",
+      "HomeTeam": "FeralpiSalo",
+      "AwayTeam": "Cosenza",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "06/04/2024",
+      "HomeTeam": "Spezia",
+      "AwayTeam": "Lecco",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "06/04/2024",
+      "HomeTeam": "Sudtirol",
+      "AwayTeam": "Parma",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "06/04/2024",
+      "HomeTeam": "Ternana",
+      "AwayTeam": "Modena",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "06/04/2024",
+      "HomeTeam": "Catanzaro",
+      "AwayTeam": "Como",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "06/04/2024",
+      "HomeTeam": "Palermo",
+      "AwayTeam": "Sampdoria",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "06/04/2024",
+      "HomeTeam": "Reggiana",
+      "AwayTeam": "Cittadella",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "07/04/2024",
+      "HomeTeam": "Ascoli",
+      "AwayTeam": "Venezia",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "12/04/2024",
+      "HomeTeam": "Modena",
+      "AwayTeam": "Catanzaro",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "13/04/2024",
+      "HomeTeam": "Cittadella",
+      "AwayTeam": "Ascoli",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "13/04/2024",
+      "HomeTeam": "Como",
+      "AwayTeam": "Bari",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/04/2024",
+      "HomeTeam": "Cremonese",
+      "AwayTeam": "Ternana",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "13/04/2024",
+      "HomeTeam": "Pisa",
+      "AwayTeam": "FeralpiSalo",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/04/2024",
+      "HomeTeam": "Sampdoria",
+      "AwayTeam": "Sudtirol",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "13/04/2024",
+      "HomeTeam": "Cosenza",
+      "AwayTeam": "Palermo",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "13/04/2024",
+      "HomeTeam": "Lecco",
+      "AwayTeam": "Reggiana",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/04/2024",
+      "HomeTeam": "Parma",
+      "AwayTeam": "Spezia",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/04/2024",
+      "HomeTeam": "Venezia",
+      "AwayTeam": "Brescia",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/04/2024",
+      "HomeTeam": "Palermo",
+      "AwayTeam": "Parma",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/04/2024",
+      "HomeTeam": "Reggiana",
+      "AwayTeam": "Cosenza",
+      "FTHG": 0,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/04/2024",
+      "HomeTeam": "Ascoli",
+      "AwayTeam": "Modena",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "20/04/2024",
+      "HomeTeam": "Bari",
+      "AwayTeam": "Pisa",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "20/04/2024",
+      "HomeTeam": "Brescia",
+      "AwayTeam": "Ternana",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "20/04/2024",
+      "HomeTeam": "FeralpiSalo",
+      "AwayTeam": "Como",
+      "FTHG": 2,
+      "FTAG": 5,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/04/2024",
+      "HomeTeam": "Catanzaro",
+      "AwayTeam": "Cremonese",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "20/04/2024",
+      "HomeTeam": "Lecco",
+      "AwayTeam": "Venezia",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/04/2024",
+      "HomeTeam": "Spezia",
+      "AwayTeam": "Sampdoria",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "20/04/2024",
+      "HomeTeam": "Sudtirol",
+      "AwayTeam": "Cittadella",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "26/04/2024",
+      "HomeTeam": "Pisa",
+      "AwayTeam": "Catanzaro",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "26/04/2024",
+      "HomeTeam": "Venezia",
+      "AwayTeam": "Cremonese",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/04/2024",
+      "HomeTeam": "Brescia",
+      "AwayTeam": "Spezia",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "27/04/2024",
+      "HomeTeam": "Modena",
+      "AwayTeam": "Sudtirol",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/04/2024",
+      "HomeTeam": "Parma",
+      "AwayTeam": "Lecco",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/04/2024",
+      "HomeTeam": "Ternana",
+      "AwayTeam": "Ascoli",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "27/04/2024",
+      "HomeTeam": "Cittadella",
+      "AwayTeam": "FeralpiSalo",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "27/04/2024",
+      "HomeTeam": "Cosenza",
+      "AwayTeam": "Bari",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/04/2024",
+      "HomeTeam": "Palermo",
+      "AwayTeam": "Reggiana",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "27/04/2024",
+      "HomeTeam": "Sampdoria",
+      "AwayTeam": "Como",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "01/05/2024",
+      "HomeTeam": "Cremonese",
+      "AwayTeam": "Pisa",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/05/2024",
+      "HomeTeam": "Ascoli",
+      "AwayTeam": "Cosenza",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/05/2024",
+      "HomeTeam": "Catanzaro",
+      "AwayTeam": "Venezia",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/05/2024",
+      "HomeTeam": "Como",
+      "AwayTeam": "Cittadella",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/05/2024",
+      "HomeTeam": "Spezia",
+      "AwayTeam": "Palermo",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/05/2024",
+      "HomeTeam": "Sudtirol",
+      "AwayTeam": "Ternana",
+      "FTHG": 4,
+      "FTAG": 3,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/05/2024",
+      "HomeTeam": "Bari",
+      "AwayTeam": "Parma",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "01/05/2024",
+      "HomeTeam": "FeralpiSalo",
+      "AwayTeam": "Brescia",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "01/05/2024",
+      "HomeTeam": "Lecco",
+      "AwayTeam": "Sampdoria",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/05/2024",
+      "HomeTeam": "Reggiana",
+      "AwayTeam": "Modena",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/05/2024",
+      "HomeTeam": "Brescia",
+      "AwayTeam": "Lecco",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/05/2024",
+      "HomeTeam": "Cittadella",
+      "AwayTeam": "Bari",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/05/2024",
+      "HomeTeam": "Cosenza",
+      "AwayTeam": "Spezia",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/05/2024",
+      "HomeTeam": "Modena",
+      "AwayTeam": "Como",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/05/2024",
+      "HomeTeam": "Palermo",
+      "AwayTeam": "Ascoli",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/05/2024",
+      "HomeTeam": "Parma",
+      "AwayTeam": "Cremonese",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/05/2024",
+      "HomeTeam": "Pisa",
+      "AwayTeam": "Sudtirol",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/05/2024",
+      "HomeTeam": "Sampdoria",
+      "AwayTeam": "Reggiana",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/05/2024",
+      "HomeTeam": "Ternana",
+      "AwayTeam": "Catanzaro",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/05/2024",
+      "HomeTeam": "Venezia",
+      "AwayTeam": "FeralpiSalo",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/05/2024",
+      "HomeTeam": "Ascoli",
+      "AwayTeam": "Pisa",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/05/2024",
+      "HomeTeam": "Bari",
+      "AwayTeam": "Brescia",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/05/2024",
+      "HomeTeam": "Catanzaro",
+      "AwayTeam": "Sampdoria",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "10/05/2024",
+      "HomeTeam": "Como",
+      "AwayTeam": "Cosenza",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "10/05/2024",
+      "HomeTeam": "Cremonese",
+      "AwayTeam": "Cittadella",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/05/2024",
+      "HomeTeam": "FeralpiSalo",
+      "AwayTeam": "Ternana",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "10/05/2024",
+      "HomeTeam": "Lecco",
+      "AwayTeam": "Modena",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "10/05/2024",
+      "HomeTeam": "Reggiana",
+      "AwayTeam": "Parma",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "10/05/2024",
+      "HomeTeam": "Spezia",
+      "AwayTeam": "Venezia",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/05/2024",
+      "HomeTeam": "Sudtirol",
+      "AwayTeam": "Palermo",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    }
+  ]
+}

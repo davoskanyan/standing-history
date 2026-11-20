@@ -1,0 +1,2488 @@
+{
+  "matchweekDates": [
+    "24/07/2022",
+    "31/07/2022",
+    "07/08/2022",
+    "14/08/2022",
+    "27/08/2022",
+    "01/09/2022",
+    "04/09/2022",
+    "11/09/2022",
+    "18/09/2022",
+    "02/10/2022",
+    "09/10/2022",
+    "16/10/2022",
+    "20/10/2022",
+    "23/10/2022",
+    "30/10/2022",
+    "06/11/2022",
+    "13/11/2022",
+    "27/12/2022",
+    "08/01/2023",
+    "15/01/2023",
+    "19/01/2023",
+    "27/01/2023",
+    "01/02/2023",
+    "05/02/2023",
+    "12/02/2023",
+    "19/02/2023",
+    "26/02/2023",
+    "05/03/2023",
+    "12/03/2023",
+    "19/03/2023",
+    "02/04/2023",
+    "09/04/2023",
+    "16/04/2023",
+    "23/04/2023"
+  ],
+  "matches": [
+    {
+      "Date": "22/07/2022",
+      "HomeTeam": "Standard",
+      "AwayTeam": "Gent",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "23/07/2022",
+      "HomeTeam": "Charleroi",
+      "AwayTeam": "Eupen",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/07/2022",
+      "HomeTeam": "Kortrijk",
+      "AwayTeam": "Oud-Heverlee Leuven",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "23/07/2022",
+      "HomeTeam": "Waregem",
+      "AwayTeam": "Seraing",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/07/2022",
+      "HomeTeam": "St Truiden",
+      "AwayTeam": "St. Gilloise",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "24/07/2022",
+      "HomeTeam": "Club Brugge",
+      "AwayTeam": "Genk",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/07/2022",
+      "HomeTeam": "Mechelen",
+      "AwayTeam": "Antwerp",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "24/07/2022",
+      "HomeTeam": "Anderlecht",
+      "AwayTeam": "Oostende",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/07/2022",
+      "HomeTeam": "Westerlo",
+      "AwayTeam": "Cercle Brugge",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/07/2022",
+      "HomeTeam": "St. Gilloise",
+      "AwayTeam": "Charleroi",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/07/2022",
+      "HomeTeam": "Cercle Brugge",
+      "AwayTeam": "Anderlecht",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/07/2022",
+      "HomeTeam": "Oostende",
+      "AwayTeam": "Mechelen",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/07/2022",
+      "HomeTeam": "Oud-Heverlee Leuven",
+      "AwayTeam": "Westerlo",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/07/2022",
+      "HomeTeam": "Gent",
+      "AwayTeam": "St Truiden",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "31/07/2022",
+      "HomeTeam": "Genk",
+      "AwayTeam": "Standard",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "31/07/2022",
+      "HomeTeam": "Eupen",
+      "AwayTeam": "Club Brugge",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "31/07/2022",
+      "HomeTeam": "Seraing",
+      "AwayTeam": "Kortrijk",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "31/07/2022",
+      "HomeTeam": "Antwerp",
+      "AwayTeam": "Waregem",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/08/2022",
+      "HomeTeam": "Club Brugge",
+      "AwayTeam": "Waregem",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "06/08/2022",
+      "HomeTeam": "Genk",
+      "AwayTeam": "Eupen",
+      "FTHG": 4,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/08/2022",
+      "HomeTeam": "Charleroi",
+      "AwayTeam": "Oostende",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "06/08/2022",
+      "HomeTeam": "Kortrijk",
+      "AwayTeam": "St Truiden",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "06/08/2022",
+      "HomeTeam": "Mechelen",
+      "AwayTeam": "St. Gilloise",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/08/2022",
+      "HomeTeam": "Standard",
+      "AwayTeam": "Cercle Brugge",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/08/2022",
+      "HomeTeam": "Gent",
+      "AwayTeam": "Westerlo",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/08/2022",
+      "HomeTeam": "Anderlecht",
+      "AwayTeam": "Seraing",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/08/2022",
+      "HomeTeam": "Antwerp",
+      "AwayTeam": "Oud-Heverlee Leuven",
+      "FTHG": 4,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/08/2022",
+      "HomeTeam": "Oostende",
+      "AwayTeam": "Gent",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "13/08/2022",
+      "HomeTeam": "Westerlo",
+      "AwayTeam": "Standard",
+      "FTHG": 4,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/08/2022",
+      "HomeTeam": "Cercle Brugge",
+      "AwayTeam": "Mechelen",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "13/08/2022",
+      "HomeTeam": "Seraing",
+      "AwayTeam": "Charleroi",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "13/08/2022",
+      "HomeTeam": "St. Gilloise",
+      "AwayTeam": "Kortrijk",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/08/2022",
+      "HomeTeam": "St Truiden",
+      "AwayTeam": "Anderlecht",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "14/08/2022",
+      "HomeTeam": "Eupen",
+      "AwayTeam": "Antwerp",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "14/08/2022",
+      "HomeTeam": "Oud-Heverlee Leuven",
+      "AwayTeam": "Club Brugge",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "14/08/2022",
+      "HomeTeam": "Waregem",
+      "AwayTeam": "Genk",
+      "FTHG": 1,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/08/2022",
+      "HomeTeam": "Eupen",
+      "AwayTeam": "Seraing",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/08/2022",
+      "HomeTeam": "Oostende",
+      "AwayTeam": "St Truiden",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/08/2022",
+      "HomeTeam": "Genk",
+      "AwayTeam": "Cercle Brugge",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/08/2022",
+      "HomeTeam": "Club Brugge",
+      "AwayTeam": "Kortrijk",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/08/2022",
+      "HomeTeam": "Waregem",
+      "AwayTeam": "Charleroi",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/08/2022",
+      "HomeTeam": "Standard",
+      "AwayTeam": "Oud-Heverlee Leuven",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/08/2022",
+      "HomeTeam": "Mechelen",
+      "AwayTeam": "Westerlo",
+      "FTHG": 5,
+      "FTAG": 4,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/08/2022",
+      "HomeTeam": "Charleroi",
+      "AwayTeam": "Club Brugge",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "27/08/2022",
+      "HomeTeam": "Seraing",
+      "AwayTeam": "Genk",
+      "FTHG": 0,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "27/08/2022",
+      "HomeTeam": "Cercle Brugge",
+      "AwayTeam": "Waregem",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "27/08/2022",
+      "HomeTeam": "Oud-Heverlee Leuven",
+      "AwayTeam": "Oostende",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/08/2022",
+      "HomeTeam": "St Truiden",
+      "AwayTeam": "Mechelen",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/08/2022",
+      "HomeTeam": "Gent",
+      "AwayTeam": "Antwerp",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "28/08/2022",
+      "HomeTeam": "Kortrijk",
+      "AwayTeam": "Standard",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "28/08/2022",
+      "HomeTeam": "St. Gilloise",
+      "AwayTeam": "Anderlecht",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/08/2022",
+      "HomeTeam": "Westerlo",
+      "AwayTeam": "Eupen",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "31/08/2022",
+      "HomeTeam": "Antwerp",
+      "AwayTeam": "St. Gilloise",
+      "FTHG": 4,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/09/2022",
+      "HomeTeam": "Anderlecht",
+      "AwayTeam": "Gent",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "02/09/2022",
+      "HomeTeam": "Club Brugge",
+      "AwayTeam": "Cercle Brugge",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/09/2022",
+      "HomeTeam": "Genk",
+      "AwayTeam": "St Truiden",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "03/09/2022",
+      "HomeTeam": "Eupen",
+      "AwayTeam": "Kortrijk",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/09/2022",
+      "HomeTeam": "Mechelen",
+      "AwayTeam": "Seraing",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/09/2022",
+      "HomeTeam": "Standard",
+      "AwayTeam": "Oostende",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/09/2022",
+      "HomeTeam": "Anderlecht",
+      "AwayTeam": "Oud-Heverlee Leuven",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "04/09/2022",
+      "HomeTeam": "Antwerp",
+      "AwayTeam": "Westerlo",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/09/2022",
+      "HomeTeam": "Charleroi",
+      "AwayTeam": "Gent",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/09/2022",
+      "HomeTeam": "Waregem",
+      "AwayTeam": "St. Gilloise",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "09/09/2022",
+      "HomeTeam": "St Truiden",
+      "AwayTeam": "Standard",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "10/09/2022",
+      "HomeTeam": "Kortrijk",
+      "AwayTeam": "Mechelen",
+      "FTHG": 1,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "10/09/2022",
+      "HomeTeam": "Oostende",
+      "AwayTeam": "Eupen",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/09/2022",
+      "HomeTeam": "Seraing",
+      "AwayTeam": "Club Brugge",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "10/09/2022",
+      "HomeTeam": "Oud-Heverlee Leuven",
+      "AwayTeam": "Charleroi",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/09/2022",
+      "HomeTeam": "Westerlo",
+      "AwayTeam": "Anderlecht",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/09/2022",
+      "HomeTeam": "Cercle Brugge",
+      "AwayTeam": "Antwerp",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "11/09/2022",
+      "HomeTeam": "St. Gilloise",
+      "AwayTeam": "Genk",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "11/09/2022",
+      "HomeTeam": "Gent",
+      "AwayTeam": "Waregem",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/09/2022",
+      "HomeTeam": "Antwerp",
+      "AwayTeam": "Seraing",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/09/2022",
+      "HomeTeam": "Mechelen",
+      "AwayTeam": "Oud-Heverlee Leuven",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "17/09/2022",
+      "HomeTeam": "Cercle Brugge",
+      "AwayTeam": "Oostende",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "17/09/2022",
+      "HomeTeam": "Waregem",
+      "AwayTeam": "St Truiden",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "17/09/2022",
+      "HomeTeam": "Charleroi",
+      "AwayTeam": "Westerlo",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "18/09/2022",
+      "HomeTeam": "Genk",
+      "AwayTeam": "Gent",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "18/09/2022",
+      "HomeTeam": "Eupen",
+      "AwayTeam": "St. Gilloise",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "18/09/2022",
+      "HomeTeam": "Standard",
+      "AwayTeam": "Club Brugge",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "18/09/2022",
+      "HomeTeam": "Anderlecht",
+      "AwayTeam": "Kortrijk",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/09/2022",
+      "HomeTeam": "Standard",
+      "AwayTeam": "Seraing",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/10/2022",
+      "HomeTeam": "Oud-Heverlee Leuven",
+      "AwayTeam": "St. Gilloise",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/10/2022",
+      "HomeTeam": "Oostende",
+      "AwayTeam": "Genk",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/10/2022",
+      "HomeTeam": "Westerlo",
+      "AwayTeam": "Waregem",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/10/2022",
+      "HomeTeam": "Club Brugge",
+      "AwayTeam": "Mechelen",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/10/2022",
+      "HomeTeam": "Anderlecht",
+      "AwayTeam": "Charleroi",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "02/10/2022",
+      "HomeTeam": "Gent",
+      "AwayTeam": "Cercle Brugge",
+      "FTHG": 3,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "02/10/2022",
+      "HomeTeam": "Kortrijk",
+      "AwayTeam": "Antwerp",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/10/2022",
+      "HomeTeam": "St Truiden",
+      "AwayTeam": "Eupen",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "07/10/2022",
+      "HomeTeam": "Antwerp",
+      "AwayTeam": "St Truiden",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/10/2022",
+      "HomeTeam": "Genk",
+      "AwayTeam": "Kortrijk",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/10/2022",
+      "HomeTeam": "Seraing",
+      "AwayTeam": "Oostende",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "08/10/2022",
+      "HomeTeam": "Waregem",
+      "AwayTeam": "Oud-Heverlee Leuven",
+      "FTHG": 2,
+      "FTAG": 5,
+      "FTR": "A"
+    },
+    {
+      "Date": "08/10/2022",
+      "HomeTeam": "Club Brugge",
+      "AwayTeam": "Westerlo",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "09/10/2022",
+      "HomeTeam": "Mechelen",
+      "AwayTeam": "Anderlecht",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "09/10/2022",
+      "HomeTeam": "Eupen",
+      "AwayTeam": "Gent",
+      "FTHG": 0,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "09/10/2022",
+      "HomeTeam": "Charleroi",
+      "AwayTeam": "Standard",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "09/10/2022",
+      "HomeTeam": "St. Gilloise",
+      "AwayTeam": "Cercle Brugge",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/10/2022",
+      "HomeTeam": "Westerlo",
+      "AwayTeam": "Seraing",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "15/10/2022",
+      "HomeTeam": "Kortrijk",
+      "AwayTeam": "Waregem",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "15/10/2022",
+      "HomeTeam": "Cercle Brugge",
+      "AwayTeam": "Eupen",
+      "FTHG": 5,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/10/2022",
+      "HomeTeam": "St Truiden",
+      "AwayTeam": "Charleroi",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/10/2022",
+      "HomeTeam": "Oud-Heverlee Leuven",
+      "AwayTeam": "Genk",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "16/10/2022",
+      "HomeTeam": "Standard",
+      "AwayTeam": "Antwerp",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/10/2022",
+      "HomeTeam": "Gent",
+      "AwayTeam": "Mechelen",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/10/2022",
+      "HomeTeam": "Anderlecht",
+      "AwayTeam": "Club Brugge",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "16/10/2022",
+      "HomeTeam": "Oostende",
+      "AwayTeam": "St. Gilloise",
+      "FTHG": 1,
+      "FTAG": 6,
+      "FTR": "A"
+    },
+    {
+      "Date": "18/10/2022",
+      "HomeTeam": "Charleroi",
+      "AwayTeam": "Kortrijk",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "18/10/2022",
+      "HomeTeam": "Eupen",
+      "AwayTeam": "Oud-Heverlee Leuven",
+      "FTHG": 4,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "18/10/2022",
+      "HomeTeam": "Genk",
+      "AwayTeam": "Westerlo",
+      "FTHG": 6,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "18/10/2022",
+      "HomeTeam": "Seraing",
+      "AwayTeam": "Cercle Brugge",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/10/2022",
+      "HomeTeam": "St. Gilloise",
+      "AwayTeam": "Gent",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/10/2022",
+      "HomeTeam": "Club Brugge",
+      "AwayTeam": "St Truiden",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/10/2022",
+      "HomeTeam": "Mechelen",
+      "AwayTeam": "Standard",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/10/2022",
+      "HomeTeam": "Antwerp",
+      "AwayTeam": "Oostende",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/10/2022",
+      "HomeTeam": "Waregem",
+      "AwayTeam": "Anderlecht",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/10/2022",
+      "HomeTeam": "Cercle Brugge",
+      "AwayTeam": "Charleroi",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/10/2022",
+      "HomeTeam": "Kortrijk",
+      "AwayTeam": "Westerlo",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "22/10/2022",
+      "HomeTeam": "Mechelen",
+      "AwayTeam": "Eupen",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/10/2022",
+      "HomeTeam": "St Truiden",
+      "AwayTeam": "Oud-Heverlee Leuven",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "22/10/2022",
+      "HomeTeam": "St. Gilloise",
+      "AwayTeam": "Club Brugge",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "23/10/2022",
+      "HomeTeam": "Antwerp",
+      "AwayTeam": "Genk",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "23/10/2022",
+      "HomeTeam": "Gent",
+      "AwayTeam": "Seraing",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/10/2022",
+      "HomeTeam": "Standard",
+      "AwayTeam": "Anderlecht",
+      "FTHG": 5,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/10/2022",
+      "HomeTeam": "Oostende",
+      "AwayTeam": "Waregem",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/10/2022",
+      "HomeTeam": "Genk",
+      "AwayTeam": "Mechelen",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/10/2022",
+      "HomeTeam": "Waregem",
+      "AwayTeam": "Standard",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "29/10/2022",
+      "HomeTeam": "Kortrijk",
+      "AwayTeam": "Cercle Brugge",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "29/10/2022",
+      "HomeTeam": "Westerlo",
+      "AwayTeam": "St Truiden",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "29/10/2022",
+      "HomeTeam": "Club Brugge",
+      "AwayTeam": "Oostende",
+      "FTHG": 4,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/10/2022",
+      "HomeTeam": "Anderlecht",
+      "AwayTeam": "Eupen",
+      "FTHG": 4,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/10/2022",
+      "HomeTeam": "Seraing",
+      "AwayTeam": "St. Gilloise",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "30/10/2022",
+      "HomeTeam": "Oud-Heverlee Leuven",
+      "AwayTeam": "Gent",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "30/10/2022",
+      "HomeTeam": "Charleroi",
+      "AwayTeam": "Antwerp",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/11/2022",
+      "HomeTeam": "Genk",
+      "AwayTeam": "Charleroi",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/11/2022",
+      "HomeTeam": "Mechelen",
+      "AwayTeam": "Waregem",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/11/2022",
+      "HomeTeam": "Cercle Brugge",
+      "AwayTeam": "Oud-Heverlee Leuven",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/11/2022",
+      "HomeTeam": "Seraing",
+      "AwayTeam": "St Truiden",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "05/11/2022",
+      "HomeTeam": "Eupen",
+      "AwayTeam": "Standard",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/11/2022",
+      "HomeTeam": "Gent",
+      "AwayTeam": "Club Brugge",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/11/2022",
+      "HomeTeam": "St. Gilloise",
+      "AwayTeam": "Westerlo",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "06/11/2022",
+      "HomeTeam": "Antwerp",
+      "AwayTeam": "Anderlecht",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "06/11/2022",
+      "HomeTeam": "Oostende",
+      "AwayTeam": "Kortrijk",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/11/2022",
+      "HomeTeam": "Oud-Heverlee Leuven",
+      "AwayTeam": "Seraing",
+      "FTHG": 5,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/11/2022",
+      "HomeTeam": "Westerlo",
+      "AwayTeam": "Oostende",
+      "FTHG": 6,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/11/2022",
+      "HomeTeam": "St Truiden",
+      "AwayTeam": "Cercle Brugge",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/11/2022",
+      "HomeTeam": "Waregem",
+      "AwayTeam": "Eupen",
+      "FTHG": 5,
+      "FTAG": 5,
+      "FTR": "D"
+    },
+    {
+      "Date": "12/11/2022",
+      "HomeTeam": "Charleroi",
+      "AwayTeam": "Mechelen",
+      "FTHG": 0,
+      "FTAG": 5,
+      "FTR": "A"
+    },
+    {
+      "Date": "13/11/2022",
+      "HomeTeam": "Club Brugge",
+      "AwayTeam": "Antwerp",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "13/11/2022",
+      "HomeTeam": "Standard",
+      "AwayTeam": "St. Gilloise",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "13/11/2022",
+      "HomeTeam": "Anderlecht",
+      "AwayTeam": "Genk",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "13/11/2022",
+      "HomeTeam": "Kortrijk",
+      "AwayTeam": "Gent",
+      "FTHG": 0,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "23/12/2022",
+      "HomeTeam": "Seraing",
+      "AwayTeam": "Eupen",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "23/12/2022",
+      "HomeTeam": "Gent",
+      "AwayTeam": "Standard",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "23/12/2022",
+      "HomeTeam": "Mechelen",
+      "AwayTeam": "Cercle Brugge",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "26/12/2022",
+      "HomeTeam": "Club Brugge",
+      "AwayTeam": "Oud-Heverlee Leuven",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "26/12/2022",
+      "HomeTeam": "St. Gilloise",
+      "AwayTeam": "Oostende",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/12/2022",
+      "HomeTeam": "Kortrijk",
+      "AwayTeam": "Genk",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/12/2022",
+      "HomeTeam": "Charleroi",
+      "AwayTeam": "Anderlecht",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "27/12/2022",
+      "HomeTeam": "St Truiden",
+      "AwayTeam": "Waregem",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/12/2022",
+      "HomeTeam": "Westerlo",
+      "AwayTeam": "Antwerp",
+      "FTHG": 3,
+      "FTAG": 3,
+      "FTR": "D"
+    },
+    {
+      "Date": "06/01/2023",
+      "HomeTeam": "Standard",
+      "AwayTeam": "St Truiden",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "07/01/2023",
+      "HomeTeam": "Eupen",
+      "AwayTeam": "Charleroi",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "07/01/2023",
+      "HomeTeam": "Cercle Brugge",
+      "AwayTeam": "Westerlo",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "07/01/2023",
+      "HomeTeam": "Oostende",
+      "AwayTeam": "Seraing",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "07/01/2023",
+      "HomeTeam": "Antwerp",
+      "AwayTeam": "Gent",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/01/2023",
+      "HomeTeam": "Genk",
+      "AwayTeam": "Club Brugge",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/01/2023",
+      "HomeTeam": "Waregem",
+      "AwayTeam": "Mechelen",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/01/2023",
+      "HomeTeam": "Anderlecht",
+      "AwayTeam": "St. Gilloise",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "08/01/2023",
+      "HomeTeam": "Oud-Heverlee Leuven",
+      "AwayTeam": "Kortrijk",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "13/01/2023",
+      "HomeTeam": "Westerlo",
+      "AwayTeam": "Oud-Heverlee Leuven",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "14/01/2023",
+      "HomeTeam": "Seraing",
+      "AwayTeam": "Standard",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "14/01/2023",
+      "HomeTeam": "Eupen",
+      "AwayTeam": "St Truiden",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "14/01/2023",
+      "HomeTeam": "Mechelen",
+      "AwayTeam": "Oostende",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/01/2023",
+      "HomeTeam": "Genk",
+      "AwayTeam": "Waregem",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/01/2023",
+      "HomeTeam": "Club Brugge",
+      "AwayTeam": "Anderlecht",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "15/01/2023",
+      "HomeTeam": "Gent",
+      "AwayTeam": "Kortrijk",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/01/2023",
+      "HomeTeam": "St. Gilloise",
+      "AwayTeam": "Antwerp",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/01/2023",
+      "HomeTeam": "Charleroi",
+      "AwayTeam": "Cercle Brugge",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/01/2023",
+      "HomeTeam": "Oud-Heverlee Leuven",
+      "AwayTeam": "Eupen",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "17/01/2023",
+      "HomeTeam": "Standard",
+      "AwayTeam": "Mechelen",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/01/2023",
+      "HomeTeam": "Westerlo",
+      "AwayTeam": "Genk",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "18/01/2023",
+      "HomeTeam": "Cercle Brugge",
+      "AwayTeam": "St. Gilloise",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "18/01/2023",
+      "HomeTeam": "Oostende",
+      "AwayTeam": "Antwerp",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "18/01/2023",
+      "HomeTeam": "Anderlecht",
+      "AwayTeam": "Waregem",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "18/01/2023",
+      "HomeTeam": "Kortrijk",
+      "AwayTeam": "Seraing",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/01/2023",
+      "HomeTeam": "Gent",
+      "AwayTeam": "Charleroi",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/01/2023",
+      "HomeTeam": "St Truiden",
+      "AwayTeam": "Club Brugge",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "21/01/2023",
+      "HomeTeam": "Waregem",
+      "AwayTeam": "Westerlo",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "21/01/2023",
+      "HomeTeam": "Mechelen",
+      "AwayTeam": "Kortrijk",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/01/2023",
+      "HomeTeam": "Oostende",
+      "AwayTeam": "Cercle Brugge",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/01/2023",
+      "HomeTeam": "St. Gilloise",
+      "AwayTeam": "Oud-Heverlee Leuven",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/01/2023",
+      "HomeTeam": "Antwerp",
+      "AwayTeam": "Standard",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/01/2023",
+      "HomeTeam": "Seraing",
+      "AwayTeam": "Anderlecht",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "22/01/2023",
+      "HomeTeam": "Club Brugge",
+      "AwayTeam": "Charleroi",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "22/01/2023",
+      "HomeTeam": "St Truiden",
+      "AwayTeam": "Gent",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "27/01/2023",
+      "HomeTeam": "Standard",
+      "AwayTeam": "Eupen",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/01/2023",
+      "HomeTeam": "Westerlo",
+      "AwayTeam": "Mechelen",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/01/2023",
+      "HomeTeam": "Kortrijk",
+      "AwayTeam": "Oostende",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "28/01/2023",
+      "HomeTeam": "Oud-Heverlee Leuven",
+      "AwayTeam": "St Truiden",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "28/01/2023",
+      "HomeTeam": "Charleroi",
+      "AwayTeam": "St. Gilloise",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "29/01/2023",
+      "HomeTeam": "Anderlecht",
+      "AwayTeam": "Antwerp",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "29/01/2023",
+      "HomeTeam": "Cercle Brugge",
+      "AwayTeam": "Gent",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/01/2023",
+      "HomeTeam": "Waregem",
+      "AwayTeam": "Club Brugge",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "29/01/2023",
+      "HomeTeam": "Genk",
+      "AwayTeam": "Seraing",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/02/2023",
+      "HomeTeam": "Eupen",
+      "AwayTeam": "Genk",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "03/02/2023",
+      "HomeTeam": "Oostende",
+      "AwayTeam": "Anderlecht",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "04/02/2023",
+      "HomeTeam": "Cercle Brugge",
+      "AwayTeam": "Standard",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "04/02/2023",
+      "HomeTeam": "Eupen",
+      "AwayTeam": "Westerlo",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "04/02/2023",
+      "HomeTeam": "Seraing",
+      "AwayTeam": "Oud-Heverlee Leuven",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/02/2023",
+      "HomeTeam": "St Truiden",
+      "AwayTeam": "Kortrijk",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/02/2023",
+      "HomeTeam": "Antwerp",
+      "AwayTeam": "Club Brugge",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/02/2023",
+      "HomeTeam": "Mechelen",
+      "AwayTeam": "Charleroi",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/02/2023",
+      "HomeTeam": "Gent",
+      "AwayTeam": "Genk",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "05/02/2023",
+      "HomeTeam": "St. Gilloise",
+      "AwayTeam": "Waregem",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/02/2023",
+      "HomeTeam": "Oud-Heverlee Leuven",
+      "AwayTeam": "Cercle Brugge",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "10/02/2023",
+      "HomeTeam": "Club Brugge",
+      "AwayTeam": "St. Gilloise",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "10/02/2023",
+      "HomeTeam": "Eupen",
+      "AwayTeam": "Mechelen",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/02/2023",
+      "HomeTeam": "Westerlo",
+      "AwayTeam": "Gent",
+      "FTHG": 3,
+      "FTAG": 3,
+      "FTR": "D"
+    },
+    {
+      "Date": "11/02/2023",
+      "HomeTeam": "Charleroi",
+      "AwayTeam": "Seraing",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/02/2023",
+      "HomeTeam": "Genk",
+      "AwayTeam": "Antwerp",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/02/2023",
+      "HomeTeam": "Anderlecht",
+      "AwayTeam": "St Truiden",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/02/2023",
+      "HomeTeam": "Standard",
+      "AwayTeam": "Kortrijk",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/02/2023",
+      "HomeTeam": "Waregem",
+      "AwayTeam": "Oostende",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "17/02/2023",
+      "HomeTeam": "Mechelen",
+      "AwayTeam": "Genk",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "18/02/2023",
+      "HomeTeam": "Antwerp",
+      "AwayTeam": "Eupen",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "18/02/2023",
+      "HomeTeam": "Oostende",
+      "AwayTeam": "Charleroi",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "18/02/2023",
+      "HomeTeam": "Seraing",
+      "AwayTeam": "Waregem",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "18/02/2023",
+      "HomeTeam": "St. Gilloise",
+      "AwayTeam": "Standard",
+      "FTHG": 2,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/02/2023",
+      "HomeTeam": "Cercle Brugge",
+      "AwayTeam": "Club Brugge",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/02/2023",
+      "HomeTeam": "Gent",
+      "AwayTeam": "Oud-Heverlee Leuven",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/02/2023",
+      "HomeTeam": "Kortrijk",
+      "AwayTeam": "Anderlecht",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/02/2023",
+      "HomeTeam": "St Truiden",
+      "AwayTeam": "Westerlo",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "24/02/2023",
+      "HomeTeam": "Waregem",
+      "AwayTeam": "Kortrijk",
+      "FTHG": 3,
+      "FTAG": 3,
+      "FTR": "D"
+    },
+    {
+      "Date": "25/02/2023",
+      "HomeTeam": "Seraing",
+      "AwayTeam": "Mechelen",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "25/02/2023",
+      "HomeTeam": "Eupen",
+      "AwayTeam": "Cercle Brugge",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "25/02/2023",
+      "HomeTeam": "Genk",
+      "AwayTeam": "Oostende",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/02/2023",
+      "HomeTeam": "Westerlo",
+      "AwayTeam": "St. Gilloise",
+      "FTHG": 4,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/02/2023",
+      "HomeTeam": "Club Brugge",
+      "AwayTeam": "Gent",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/02/2023",
+      "HomeTeam": "Oud-Heverlee Leuven",
+      "AwayTeam": "Antwerp",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "26/02/2023",
+      "HomeTeam": "Anderlecht",
+      "AwayTeam": "Standard",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "26/02/2023",
+      "HomeTeam": "Charleroi",
+      "AwayTeam": "St Truiden",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/03/2023",
+      "HomeTeam": "Oostende",
+      "AwayTeam": "Club Brugge",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/03/2023",
+      "HomeTeam": "Kortrijk",
+      "AwayTeam": "Charleroi",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "04/03/2023",
+      "HomeTeam": "Cercle Brugge",
+      "AwayTeam": "Seraing",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/03/2023",
+      "HomeTeam": "Oud-Heverlee Leuven",
+      "AwayTeam": "Waregem",
+      "FTHG": 4,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/03/2023",
+      "HomeTeam": "Standard",
+      "AwayTeam": "Westerlo",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/03/2023",
+      "HomeTeam": "St Truiden",
+      "AwayTeam": "Genk",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/03/2023",
+      "HomeTeam": "Antwerp",
+      "AwayTeam": "Mechelen",
+      "FTHG": 5,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/03/2023",
+      "HomeTeam": "Gent",
+      "AwayTeam": "Anderlecht",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/03/2023",
+      "HomeTeam": "St. Gilloise",
+      "AwayTeam": "Eupen",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/03/2023",
+      "HomeTeam": "Charleroi",
+      "AwayTeam": "Oud-Heverlee Leuven",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "11/03/2023",
+      "HomeTeam": "Mechelen",
+      "AwayTeam": "St Truiden",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/03/2023",
+      "HomeTeam": "Eupen",
+      "AwayTeam": "Oostende",
+      "FTHG": 4,
+      "FTAG": 4,
+      "FTR": "D"
+    },
+    {
+      "Date": "11/03/2023",
+      "HomeTeam": "Westerlo",
+      "AwayTeam": "Kortrijk",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/03/2023",
+      "HomeTeam": "Seraing",
+      "AwayTeam": "Antwerp",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/03/2023",
+      "HomeTeam": "Club Brugge",
+      "AwayTeam": "Standard",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/03/2023",
+      "HomeTeam": "Waregem",
+      "AwayTeam": "Gent",
+      "FTHG": 2,
+      "FTAG": 6,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/03/2023",
+      "HomeTeam": "Genk",
+      "AwayTeam": "St. Gilloise",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/03/2023",
+      "HomeTeam": "Anderlecht",
+      "AwayTeam": "Cercle Brugge",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/03/2023",
+      "HomeTeam": "Cercle Brugge",
+      "AwayTeam": "Genk",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "18/03/2023",
+      "HomeTeam": "Kortrijk",
+      "AwayTeam": "Club Brugge",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "18/03/2023",
+      "HomeTeam": "Oostende",
+      "AwayTeam": "Westerlo",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "18/03/2023",
+      "HomeTeam": "St Truiden",
+      "AwayTeam": "Seraing",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "18/03/2023",
+      "HomeTeam": "Standard",
+      "AwayTeam": "Waregem",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/03/2023",
+      "HomeTeam": "Antwerp",
+      "AwayTeam": "Charleroi",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/03/2023",
+      "HomeTeam": "Oud-Heverlee Leuven",
+      "AwayTeam": "Anderlecht",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/03/2023",
+      "HomeTeam": "St. Gilloise",
+      "AwayTeam": "Mechelen",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/03/2023",
+      "HomeTeam": "Gent",
+      "AwayTeam": "Eupen",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "31/03/2023",
+      "HomeTeam": "Waregem",
+      "AwayTeam": "Antwerp",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/04/2023",
+      "HomeTeam": "Cercle Brugge",
+      "AwayTeam": "Kortrijk",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/04/2023",
+      "HomeTeam": "Seraing",
+      "AwayTeam": "Gent",
+      "FTHG": 0,
+      "FTAG": 5,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/04/2023",
+      "HomeTeam": "Westerlo",
+      "AwayTeam": "Charleroi",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/04/2023",
+      "HomeTeam": "Oostende",
+      "AwayTeam": "Standard",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "02/04/2023",
+      "HomeTeam": "Genk",
+      "AwayTeam": "Oud-Heverlee Leuven",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/04/2023",
+      "HomeTeam": "Eupen",
+      "AwayTeam": "Anderlecht",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "02/04/2023",
+      "HomeTeam": "Mechelen",
+      "AwayTeam": "Club Brugge",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "02/04/2023",
+      "HomeTeam": "St. Gilloise",
+      "AwayTeam": "St Truiden",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/04/2023",
+      "HomeTeam": "Club Brugge",
+      "AwayTeam": "Seraing",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/04/2023",
+      "HomeTeam": "Kortrijk",
+      "AwayTeam": "Eupen",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "08/04/2023",
+      "HomeTeam": "Oud-Heverlee Leuven",
+      "AwayTeam": "Mechelen",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/04/2023",
+      "HomeTeam": "Charleroi",
+      "AwayTeam": "Waregem",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/04/2023",
+      "HomeTeam": "Gent",
+      "AwayTeam": "St. Gilloise",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "09/04/2023",
+      "HomeTeam": "Anderlecht",
+      "AwayTeam": "Westerlo",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "09/04/2023",
+      "HomeTeam": "Antwerp",
+      "AwayTeam": "Cercle Brugge",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/04/2023",
+      "HomeTeam": "Standard",
+      "AwayTeam": "Genk",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/04/2023",
+      "HomeTeam": "St Truiden",
+      "AwayTeam": "Oostende",
+      "FTHG": 5,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/04/2023",
+      "HomeTeam": "Standard",
+      "AwayTeam": "Charleroi",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/04/2023",
+      "HomeTeam": "Eupen",
+      "AwayTeam": "Waregem",
+      "FTHG": 1,
+      "FTAG": 5,
+      "FTR": "A"
+    },
+    {
+      "Date": "15/04/2023",
+      "HomeTeam": "Cercle Brugge",
+      "AwayTeam": "St Truiden",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/04/2023",
+      "HomeTeam": "Oostende",
+      "AwayTeam": "Oud-Heverlee Leuven",
+      "FTHG": 0,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "15/04/2023",
+      "HomeTeam": "Westerlo",
+      "AwayTeam": "Club Brugge",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "16/04/2023",
+      "HomeTeam": "Genk",
+      "AwayTeam": "Anderlecht",
+      "FTHG": 5,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/04/2023",
+      "HomeTeam": "Mechelen",
+      "AwayTeam": "Gent",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "16/04/2023",
+      "HomeTeam": "Antwerp",
+      "AwayTeam": "Kortrijk",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/04/2023",
+      "HomeTeam": "St. Gilloise",
+      "AwayTeam": "Seraing",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/04/2023",
+      "HomeTeam": "Seraing",
+      "AwayTeam": "Westerlo",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "23/04/2023",
+      "HomeTeam": "St Truiden",
+      "AwayTeam": "Antwerp",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "23/04/2023",
+      "HomeTeam": "Anderlecht",
+      "AwayTeam": "Mechelen",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "23/04/2023",
+      "HomeTeam": "Charleroi",
+      "AwayTeam": "Genk",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "23/04/2023",
+      "HomeTeam": "Club Brugge",
+      "AwayTeam": "Eupen",
+      "FTHG": 7,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/04/2023",
+      "HomeTeam": "Gent",
+      "AwayTeam": "Oostende",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "23/04/2023",
+      "HomeTeam": "Kortrijk",
+      "AwayTeam": "St. Gilloise",
+      "FTHG": 2,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "23/04/2023",
+      "HomeTeam": "Oud-Heverlee Leuven",
+      "AwayTeam": "Standard",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/04/2023",
+      "HomeTeam": "Waregem",
+      "AwayTeam": "Cercle Brugge",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    }
+  ]
+}

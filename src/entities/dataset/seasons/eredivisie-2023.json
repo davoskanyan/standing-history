@@ -1,0 +1,2488 @@
+{
+  "matchweekDates": [
+    "13/08/2023",
+    "20/08/2023",
+    "02/09/2023",
+    "16/09/2023",
+    "23/09/2023",
+    "30/09/2023",
+    "07/10/2023",
+    "21/10/2023",
+    "28/10/2023",
+    "04/11/2023",
+    "11/11/2023",
+    "25/11/2023",
+    "02/12/2023",
+    "06/12/2023",
+    "10/12/2023",
+    "17/12/2023",
+    "14/01/2024",
+    "24/01/2024",
+    "28/01/2024",
+    "04/02/2024",
+    "11/02/2024",
+    "18/02/2024",
+    "25/02/2024",
+    "03/03/2024",
+    "10/03/2024",
+    "17/03/2024",
+    "31/03/2024",
+    "04/04/2024",
+    "07/04/2024",
+    "14/04/2024",
+    "28/04/2024",
+    "06/05/2024",
+    "12/05/2024",
+    "19/05/2024"
+  ],
+  "matches": [
+    {
+      "Date": "11/08/2023",
+      "HomeTeam": "Volendam",
+      "AwayTeam": "Vitesse",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/08/2023",
+      "HomeTeam": "PSV Eindhoven",
+      "AwayTeam": "Utrecht",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/08/2023",
+      "HomeTeam": "Heerenveen",
+      "AwayTeam": "Waalwijk",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/08/2023",
+      "HomeTeam": "Ajax",
+      "AwayTeam": "Heracles",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/08/2023",
+      "HomeTeam": "Zwolle",
+      "AwayTeam": "Sparta Rotterdam",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "13/08/2023",
+      "HomeTeam": "Nijmegen",
+      "AwayTeam": "Excelsior",
+      "FTHG": 3,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "13/08/2023",
+      "HomeTeam": "AZ Alkmaar",
+      "AwayTeam": "Go Ahead Eagles",
+      "FTHG": 5,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/08/2023",
+      "HomeTeam": "Feyenoord",
+      "AwayTeam": "For Sittard",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "13/08/2023",
+      "HomeTeam": "Almere City",
+      "AwayTeam": "Twente",
+      "FTHG": 1,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "18/08/2023",
+      "HomeTeam": "Heracles",
+      "AwayTeam": "Nijmegen",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/08/2023",
+      "HomeTeam": "Excelsior",
+      "AwayTeam": "Ajax",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/08/2023",
+      "HomeTeam": "Vitesse",
+      "AwayTeam": "PSV Eindhoven",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/08/2023",
+      "HomeTeam": "For Sittard",
+      "AwayTeam": "Almere City",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/08/2023",
+      "HomeTeam": "Go Ahead Eagles",
+      "AwayTeam": "Volendam",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/08/2023",
+      "HomeTeam": "Utrecht",
+      "AwayTeam": "Heerenveen",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/08/2023",
+      "HomeTeam": "Sparta Rotterdam",
+      "AwayTeam": "Feyenoord",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "20/08/2023",
+      "HomeTeam": "Twente",
+      "AwayTeam": "Zwolle",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/08/2023",
+      "HomeTeam": "Waalwijk",
+      "AwayTeam": "AZ Alkmaar",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/08/2023",
+      "HomeTeam": "Nijmegen",
+      "AwayTeam": "Waalwijk",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/08/2023",
+      "HomeTeam": "Excelsior",
+      "AwayTeam": "For Sittard",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "27/08/2023",
+      "HomeTeam": "Zwolle",
+      "AwayTeam": "Utrecht",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/08/2023",
+      "HomeTeam": "Feyenoord",
+      "AwayTeam": "Almere City",
+      "FTHG": 6,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/08/2023",
+      "HomeTeam": "Heerenveen",
+      "AwayTeam": "Sparta Rotterdam",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/09/2023",
+      "HomeTeam": "Sparta Rotterdam",
+      "AwayTeam": "Nijmegen",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "02/09/2023",
+      "HomeTeam": "Almere City",
+      "AwayTeam": "Zwolle",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "02/09/2023",
+      "HomeTeam": "Go Ahead Eagles",
+      "AwayTeam": "Heerenveen",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/09/2023",
+      "HomeTeam": "Waalwijk",
+      "AwayTeam": "PSV Eindhoven",
+      "FTHG": 0,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "02/09/2023",
+      "HomeTeam": "Heracles",
+      "AwayTeam": "Excelsior",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/09/2023",
+      "HomeTeam": "Utrecht",
+      "AwayTeam": "Feyenoord",
+      "FTHG": 1,
+      "FTAG": 5,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/09/2023",
+      "HomeTeam": "For Sittard",
+      "AwayTeam": "Ajax",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "03/09/2023",
+      "HomeTeam": "Volendam",
+      "AwayTeam": "Twente",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/09/2023",
+      "HomeTeam": "Vitesse",
+      "AwayTeam": "AZ Alkmaar",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "16/09/2023",
+      "HomeTeam": "Feyenoord",
+      "AwayTeam": "Heerenveen",
+      "FTHG": 6,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/09/2023",
+      "HomeTeam": "Vitesse",
+      "AwayTeam": "Waalwijk",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "16/09/2023",
+      "HomeTeam": "For Sittard",
+      "AwayTeam": "Volendam",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/09/2023",
+      "HomeTeam": "PSV Eindhoven",
+      "AwayTeam": "Nijmegen",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/09/2023",
+      "HomeTeam": "Heracles",
+      "AwayTeam": "Utrecht",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "17/09/2023",
+      "HomeTeam": "Zwolle",
+      "AwayTeam": "Go Ahead Eagles",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "17/09/2023",
+      "HomeTeam": "Excelsior",
+      "AwayTeam": "Almere City",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "17/09/2023",
+      "HomeTeam": "Twente",
+      "AwayTeam": "Ajax",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/09/2023",
+      "HomeTeam": "AZ Alkmaar",
+      "AwayTeam": "Sparta Rotterdam",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/09/2023",
+      "HomeTeam": "Go Ahead Eagles",
+      "AwayTeam": "For Sittard",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/09/2023",
+      "HomeTeam": "Volendam",
+      "AwayTeam": "Heracles",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "23/09/2023",
+      "HomeTeam": "Nijmegen",
+      "AwayTeam": "Utrecht",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/09/2023",
+      "HomeTeam": "Almere City",
+      "AwayTeam": "PSV Eindhoven",
+      "FTHG": 0,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "23/09/2023",
+      "HomeTeam": "Heerenveen",
+      "AwayTeam": "Excelsior",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "24/09/2023",
+      "HomeTeam": "Sparta Rotterdam",
+      "AwayTeam": "Vitesse",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/09/2023",
+      "HomeTeam": "Waalwijk",
+      "AwayTeam": "Twente",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/09/2023",
+      "HomeTeam": "Zwolle",
+      "AwayTeam": "AZ Alkmaar",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "27/09/2023",
+      "HomeTeam": "Ajax",
+      "AwayTeam": "Feyenoord",
+      "FTHG": 0,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "27/09/2023",
+      "HomeTeam": "PSV Eindhoven",
+      "AwayTeam": "Go Ahead Eagles",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/09/2023",
+      "HomeTeam": "Twente",
+      "AwayTeam": "Vitesse",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/09/2023",
+      "HomeTeam": "AZ Alkmaar",
+      "AwayTeam": "Heracles",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "30/09/2023",
+      "HomeTeam": "Feyenoord",
+      "AwayTeam": "Go Ahead Eagles",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/09/2023",
+      "HomeTeam": "PSV Eindhoven",
+      "AwayTeam": "Volendam",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/09/2023",
+      "HomeTeam": "Utrecht",
+      "AwayTeam": "Almere City",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "30/09/2023",
+      "HomeTeam": "Twente",
+      "AwayTeam": "Heerenveen",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/10/2023",
+      "HomeTeam": "Nijmegen",
+      "AwayTeam": "Vitesse",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/10/2023",
+      "HomeTeam": "Excelsior",
+      "AwayTeam": "Sparta Rotterdam",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/10/2023",
+      "HomeTeam": "Heracles",
+      "AwayTeam": "Zwolle",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/10/2023",
+      "HomeTeam": "AZ Alkmaar",
+      "AwayTeam": "For Sittard",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/10/2023",
+      "HomeTeam": "Volendam",
+      "AwayTeam": "Utrecht",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/10/2023",
+      "HomeTeam": "Heerenveen",
+      "AwayTeam": "Nijmegen",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "07/10/2023",
+      "HomeTeam": "Almere City",
+      "AwayTeam": "Waalwijk",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/10/2023",
+      "HomeTeam": "Go Ahead Eagles",
+      "AwayTeam": "Heracles",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/10/2023",
+      "HomeTeam": "Vitesse",
+      "AwayTeam": "Excelsior",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "08/10/2023",
+      "HomeTeam": "Zwolle",
+      "AwayTeam": "Feyenoord",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "08/10/2023",
+      "HomeTeam": "Ajax",
+      "AwayTeam": "AZ Alkmaar",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "08/10/2023",
+      "HomeTeam": "For Sittard",
+      "AwayTeam": "Twente",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "08/10/2023",
+      "HomeTeam": "Sparta Rotterdam",
+      "AwayTeam": "PSV Eindhoven",
+      "FTHG": 0,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/10/2023",
+      "HomeTeam": "PSV Eindhoven",
+      "AwayTeam": "For Sittard",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/10/2023",
+      "HomeTeam": "Waalwijk",
+      "AwayTeam": "Volendam",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/10/2023",
+      "HomeTeam": "Nijmegen",
+      "AwayTeam": "Almere City",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "21/10/2023",
+      "HomeTeam": "AZ Alkmaar",
+      "AwayTeam": "Heerenveen",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/10/2023",
+      "HomeTeam": "Feyenoord",
+      "AwayTeam": "Vitesse",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/10/2023",
+      "HomeTeam": "Utrecht",
+      "AwayTeam": "Ajax",
+      "FTHG": 4,
+      "FTAG": 3,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/10/2023",
+      "HomeTeam": "Excelsior",
+      "AwayTeam": "Zwolle",
+      "FTHG": 2,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "22/10/2023",
+      "HomeTeam": "Heracles",
+      "AwayTeam": "Twente",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "22/10/2023",
+      "HomeTeam": "Go Ahead Eagles",
+      "AwayTeam": "Sparta Rotterdam",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "27/10/2023",
+      "HomeTeam": "Vitesse",
+      "AwayTeam": "Zwolle",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "28/10/2023",
+      "HomeTeam": "Heerenveen",
+      "AwayTeam": "Heracles",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/10/2023",
+      "HomeTeam": "Almere City",
+      "AwayTeam": "Go Ahead Eagles",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "28/10/2023",
+      "HomeTeam": "Sparta Rotterdam",
+      "AwayTeam": "Waalwijk",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/10/2023",
+      "HomeTeam": "For Sittard",
+      "AwayTeam": "Utrecht",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "29/10/2023",
+      "HomeTeam": "Twente",
+      "AwayTeam": "Feyenoord",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/10/2023",
+      "HomeTeam": "PSV Eindhoven",
+      "AwayTeam": "Ajax",
+      "FTHG": 5,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/10/2023",
+      "HomeTeam": "Volendam",
+      "AwayTeam": "Excelsior",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/11/2023",
+      "HomeTeam": "Ajax",
+      "AwayTeam": "Volendam",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/11/2023",
+      "HomeTeam": "Heracles",
+      "AwayTeam": "PSV Eindhoven",
+      "FTHG": 0,
+      "FTAG": 6,
+      "FTR": "A"
+    },
+    {
+      "Date": "04/11/2023",
+      "HomeTeam": "Excelsior",
+      "AwayTeam": "AZ Alkmaar",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "04/11/2023",
+      "HomeTeam": "Waalwijk",
+      "AwayTeam": "Feyenoord",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "04/11/2023",
+      "HomeTeam": "Go Ahead Eagles",
+      "AwayTeam": "Vitesse",
+      "FTHG": 5,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/11/2023",
+      "HomeTeam": "Utrecht",
+      "AwayTeam": "Twente",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/11/2023",
+      "HomeTeam": "Nijmegen",
+      "AwayTeam": "Volendam",
+      "FTHG": 3,
+      "FTAG": 3,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/11/2023",
+      "HomeTeam": "Zwolle",
+      "AwayTeam": "For Sittard",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/11/2023",
+      "HomeTeam": "Ajax",
+      "AwayTeam": "Heerenveen",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/11/2023",
+      "HomeTeam": "Sparta Rotterdam",
+      "AwayTeam": "Almere City",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "10/11/2023",
+      "HomeTeam": "For Sittard",
+      "AwayTeam": "Heracles",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/11/2023",
+      "HomeTeam": "Waalwijk",
+      "AwayTeam": "Go Ahead Eagles",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "11/11/2023",
+      "HomeTeam": "Twente",
+      "AwayTeam": "Nijmegen",
+      "FTHG": 3,
+      "FTAG": 3,
+      "FTR": "D"
+    },
+    {
+      "Date": "11/11/2023",
+      "HomeTeam": "Vitesse",
+      "AwayTeam": "Heerenveen",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/11/2023",
+      "HomeTeam": "PSV Eindhoven",
+      "AwayTeam": "Zwolle",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/11/2023",
+      "HomeTeam": "Almere City",
+      "AwayTeam": "Ajax",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "12/11/2023",
+      "HomeTeam": "Volendam",
+      "AwayTeam": "Sparta Rotterdam",
+      "FTHG": 1,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/11/2023",
+      "HomeTeam": "Feyenoord",
+      "AwayTeam": "AZ Alkmaar",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/11/2023",
+      "HomeTeam": "Utrecht",
+      "AwayTeam": "Excelsior",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "25/11/2023",
+      "HomeTeam": "Excelsior",
+      "AwayTeam": "Feyenoord",
+      "FTHG": 2,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "25/11/2023",
+      "HomeTeam": "Heerenveen",
+      "AwayTeam": "For Sittard",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/11/2023",
+      "HomeTeam": "Twente",
+      "AwayTeam": "PSV Eindhoven",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "25/11/2023",
+      "HomeTeam": "Ajax",
+      "AwayTeam": "Vitesse",
+      "FTHG": 5,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/11/2023",
+      "HomeTeam": "Zwolle",
+      "AwayTeam": "Waalwijk",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/11/2023",
+      "HomeTeam": "Almere City",
+      "AwayTeam": "Heracles",
+      "FTHG": 0,
+      "FTAG": 5,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/11/2023",
+      "HomeTeam": "AZ Alkmaar",
+      "AwayTeam": "Volendam",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/11/2023",
+      "HomeTeam": "Nijmegen",
+      "AwayTeam": "Go Ahead Eagles",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "26/11/2023",
+      "HomeTeam": "Sparta Rotterdam",
+      "AwayTeam": "Utrecht",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/12/2023",
+      "HomeTeam": "Heerenveen",
+      "AwayTeam": "Almere City",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/12/2023",
+      "HomeTeam": "Volendam",
+      "AwayTeam": "Zwolle",
+      "FTHG": 0,
+      "FTAG": 5,
+      "FTR": "A"
+    },
+    {
+      "Date": "02/12/2023",
+      "HomeTeam": "For Sittard",
+      "AwayTeam": "Vitesse",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/12/2023",
+      "HomeTeam": "Waalwijk",
+      "AwayTeam": "Excelsior",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "02/12/2023",
+      "HomeTeam": "Heracles",
+      "AwayTeam": "Sparta Rotterdam",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/12/2023",
+      "HomeTeam": "Feyenoord",
+      "AwayTeam": "PSV Eindhoven",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/12/2023",
+      "HomeTeam": "Go Ahead Eagles",
+      "AwayTeam": "Twente",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/12/2023",
+      "HomeTeam": "Nijmegen",
+      "AwayTeam": "Ajax",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/12/2023",
+      "HomeTeam": "Utrecht",
+      "AwayTeam": "AZ Alkmaar",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "06/12/2023",
+      "HomeTeam": "AZ Alkmaar",
+      "AwayTeam": "Nijmegen",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "06/12/2023",
+      "HomeTeam": "Waalwijk",
+      "AwayTeam": "Ajax",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "07/12/2023",
+      "HomeTeam": "PSV Eindhoven",
+      "AwayTeam": "Heerenveen",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/12/2023",
+      "HomeTeam": "Feyenoord",
+      "AwayTeam": "Volendam",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/12/2023",
+      "HomeTeam": "Twente",
+      "AwayTeam": "Excelsior",
+      "FTHG": 4,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/12/2023",
+      "HomeTeam": "Ajax",
+      "AwayTeam": "Sparta Rotterdam",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/12/2023",
+      "HomeTeam": "Zwolle",
+      "AwayTeam": "Nijmegen",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "09/12/2023",
+      "HomeTeam": "AZ Alkmaar",
+      "AwayTeam": "Almere City",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/12/2023",
+      "HomeTeam": "Go Ahead Eagles",
+      "AwayTeam": "Utrecht",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "10/12/2023",
+      "HomeTeam": "For Sittard",
+      "AwayTeam": "Waalwijk",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/12/2023",
+      "HomeTeam": "Vitesse",
+      "AwayTeam": "Heracles",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/12/2023",
+      "HomeTeam": "Nijmegen",
+      "AwayTeam": "For Sittard",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/12/2023",
+      "HomeTeam": "Utrecht",
+      "AwayTeam": "Waalwijk",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "16/12/2023",
+      "HomeTeam": "Excelsior",
+      "AwayTeam": "Go Ahead Eagles",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "16/12/2023",
+      "HomeTeam": "Heerenveen",
+      "AwayTeam": "Volendam",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "17/12/2023",
+      "HomeTeam": "Almere City",
+      "AwayTeam": "Vitesse",
+      "FTHG": 5,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/12/2023",
+      "HomeTeam": "Heracles",
+      "AwayTeam": "Feyenoord",
+      "FTHG": 0,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "17/12/2023",
+      "HomeTeam": "Sparta Rotterdam",
+      "AwayTeam": "Twente",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "17/12/2023",
+      "HomeTeam": "Ajax",
+      "AwayTeam": "Zwolle",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "17/12/2023",
+      "HomeTeam": "AZ Alkmaar",
+      "AwayTeam": "PSV Eindhoven",
+      "FTHG": 0,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/01/2024",
+      "HomeTeam": "Waalwijk",
+      "AwayTeam": "Heracles",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "13/01/2024",
+      "HomeTeam": "For Sittard",
+      "AwayTeam": "Sparta Rotterdam",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "13/01/2024",
+      "HomeTeam": "Twente",
+      "AwayTeam": "AZ Alkmaar",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/01/2024",
+      "HomeTeam": "Zwolle",
+      "AwayTeam": "Heerenveen",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "13/01/2024",
+      "HomeTeam": "PSV Eindhoven",
+      "AwayTeam": "Excelsior",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/01/2024",
+      "HomeTeam": "Volendam",
+      "AwayTeam": "Almere City",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "14/01/2024",
+      "HomeTeam": "Go Ahead Eagles",
+      "AwayTeam": "Ajax",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "14/01/2024",
+      "HomeTeam": "Vitesse",
+      "AwayTeam": "Utrecht",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "14/01/2024",
+      "HomeTeam": "Feyenoord",
+      "AwayTeam": "Nijmegen",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/01/2024",
+      "HomeTeam": "Excelsior",
+      "AwayTeam": "Heerenveen",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/01/2024",
+      "HomeTeam": "Nijmegen",
+      "AwayTeam": "Twente",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/01/2024",
+      "HomeTeam": "Heracles",
+      "AwayTeam": "Volendam",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "20/01/2024",
+      "HomeTeam": "AZ Alkmaar",
+      "AwayTeam": "Zwolle",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "21/01/2024",
+      "HomeTeam": "Utrecht",
+      "AwayTeam": "PSV Eindhoven",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "21/01/2024",
+      "HomeTeam": "Sparta Rotterdam",
+      "AwayTeam": "Go Ahead Eagles",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/01/2024",
+      "HomeTeam": "Vitesse",
+      "AwayTeam": "Feyenoord",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/01/2024",
+      "HomeTeam": "Ajax",
+      "AwayTeam": "Waalwijk",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/01/2024",
+      "HomeTeam": "Almere City",
+      "AwayTeam": "For Sittard",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "26/01/2024",
+      "HomeTeam": "Zwolle",
+      "AwayTeam": "Vitesse",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/01/2024",
+      "HomeTeam": "PSV Eindhoven",
+      "AwayTeam": "Almere City",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/01/2024",
+      "HomeTeam": "Waalwijk",
+      "AwayTeam": "Sparta Rotterdam",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "27/01/2024",
+      "HomeTeam": "Excelsior",
+      "AwayTeam": "Utrecht",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "27/01/2024",
+      "HomeTeam": "Heracles",
+      "AwayTeam": "Ajax",
+      "FTHG": 2,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "28/01/2024",
+      "HomeTeam": "Heerenveen",
+      "AwayTeam": "AZ Alkmaar",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "28/01/2024",
+      "HomeTeam": "Feyenoord",
+      "AwayTeam": "Twente",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "28/01/2024",
+      "HomeTeam": "Go Ahead Eagles",
+      "AwayTeam": "Nijmegen",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "28/01/2024",
+      "HomeTeam": "Volendam",
+      "AwayTeam": "For Sittard",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "02/02/2024",
+      "HomeTeam": "Almere City",
+      "AwayTeam": "Excelsior",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/02/2024",
+      "HomeTeam": "Twente",
+      "AwayTeam": "Waalwijk",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/02/2024",
+      "HomeTeam": "For Sittard",
+      "AwayTeam": "Heerenveen",
+      "FTHG": 3,
+      "FTAG": 3,
+      "FTR": "D"
+    },
+    {
+      "Date": "03/02/2024",
+      "HomeTeam": "Ajax",
+      "AwayTeam": "PSV Eindhoven",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "03/02/2024",
+      "HomeTeam": "Nijmegen",
+      "AwayTeam": "Heracles",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/02/2024",
+      "HomeTeam": "Vitesse",
+      "AwayTeam": "Go Ahead Eagles",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "04/02/2024",
+      "HomeTeam": "AZ Alkmaar",
+      "AwayTeam": "Feyenoord",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "04/02/2024",
+      "HomeTeam": "Utrecht",
+      "AwayTeam": "Volendam",
+      "FTHG": 4,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/02/2024",
+      "HomeTeam": "Sparta Rotterdam",
+      "AwayTeam": "Zwolle",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "09/02/2024",
+      "HomeTeam": "Waalwijk",
+      "AwayTeam": "Nijmegen",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/02/2024",
+      "HomeTeam": "Excelsior",
+      "AwayTeam": "Twente",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "10/02/2024",
+      "HomeTeam": "Almere City",
+      "AwayTeam": "AZ Alkmaar",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "10/02/2024",
+      "HomeTeam": "Heracles",
+      "AwayTeam": "Vitesse",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/02/2024",
+      "HomeTeam": "Go Ahead Eagles",
+      "AwayTeam": "Zwolle",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "11/02/2024",
+      "HomeTeam": "Heerenveen",
+      "AwayTeam": "Ajax",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/02/2024",
+      "HomeTeam": "Utrecht",
+      "AwayTeam": "For Sittard",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/02/2024",
+      "HomeTeam": "Volendam",
+      "AwayTeam": "PSV Eindhoven",
+      "FTHG": 1,
+      "FTAG": 5,
+      "FTR": "A"
+    },
+    {
+      "Date": "11/02/2024",
+      "HomeTeam": "Feyenoord",
+      "AwayTeam": "Sparta Rotterdam",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/02/2024",
+      "HomeTeam": "PSV Eindhoven",
+      "AwayTeam": "Heracles",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/02/2024",
+      "HomeTeam": "For Sittard",
+      "AwayTeam": "AZ Alkmaar",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "17/02/2024",
+      "HomeTeam": "Sparta Rotterdam",
+      "AwayTeam": "Excelsior",
+      "FTHG": 4,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/02/2024",
+      "HomeTeam": "Heerenveen",
+      "AwayTeam": "Go Ahead Eagles",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "17/02/2024",
+      "HomeTeam": "Zwolle",
+      "AwayTeam": "Almere City",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "18/02/2024",
+      "HomeTeam": "Twente",
+      "AwayTeam": "Utrecht",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "18/02/2024",
+      "HomeTeam": "Ajax",
+      "AwayTeam": "Nijmegen",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "18/02/2024",
+      "HomeTeam": "Vitesse",
+      "AwayTeam": "Volendam",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "18/02/2024",
+      "HomeTeam": "Feyenoord",
+      "AwayTeam": "Waalwijk",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/02/2024",
+      "HomeTeam": "Utrecht",
+      "AwayTeam": "Heracles",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/02/2024",
+      "HomeTeam": "Waalwijk",
+      "AwayTeam": "For Sittard",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "24/02/2024",
+      "HomeTeam": "Zwolle",
+      "AwayTeam": "PSV Eindhoven",
+      "FTHG": 1,
+      "FTAG": 7,
+      "FTR": "A"
+    },
+    {
+      "Date": "24/02/2024",
+      "HomeTeam": "Nijmegen",
+      "AwayTeam": "Sparta Rotterdam",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/02/2024",
+      "HomeTeam": "Excelsior",
+      "AwayTeam": "Vitesse",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "25/02/2024",
+      "HomeTeam": "Almere City",
+      "AwayTeam": "Feyenoord",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "25/02/2024",
+      "HomeTeam": "Twente",
+      "AwayTeam": "Go Ahead Eagles",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/02/2024",
+      "HomeTeam": "AZ Alkmaar",
+      "AwayTeam": "Ajax",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/02/2024",
+      "HomeTeam": "Volendam",
+      "AwayTeam": "Heerenveen",
+      "FTHG": 0,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/03/2024",
+      "HomeTeam": "Volendam",
+      "AwayTeam": "Nijmegen",
+      "FTHG": 2,
+      "FTAG": 5,
+      "FTR": "A"
+    },
+    {
+      "Date": "02/03/2024",
+      "HomeTeam": "Go Ahead Eagles",
+      "AwayTeam": "Waalwijk",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/03/2024",
+      "HomeTeam": "Vitesse",
+      "AwayTeam": "Twente",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "02/03/2024",
+      "HomeTeam": "Sparta Rotterdam",
+      "AwayTeam": "AZ Alkmaar",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "03/03/2024",
+      "HomeTeam": "Ajax",
+      "AwayTeam": "Utrecht",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/03/2024",
+      "HomeTeam": "Heerenveen",
+      "AwayTeam": "Zwolle",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/03/2024",
+      "HomeTeam": "PSV Eindhoven",
+      "AwayTeam": "Feyenoord",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "03/03/2024",
+      "HomeTeam": "For Sittard",
+      "AwayTeam": "Excelsior",
+      "FTHG": 5,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/03/2024",
+      "HomeTeam": "Heracles",
+      "AwayTeam": "Almere City",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "08/03/2024",
+      "HomeTeam": "Go Ahead Eagles",
+      "AwayTeam": "PSV Eindhoven",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "09/03/2024",
+      "HomeTeam": "Twente",
+      "AwayTeam": "Sparta Rotterdam",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/03/2024",
+      "HomeTeam": "Almere City",
+      "AwayTeam": "Utrecht",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "09/03/2024",
+      "HomeTeam": "Waalwijk",
+      "AwayTeam": "Vitesse",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/03/2024",
+      "HomeTeam": "AZ Alkmaar",
+      "AwayTeam": "Excelsior",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/03/2024",
+      "HomeTeam": "Ajax",
+      "AwayTeam": "For Sittard",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "10/03/2024",
+      "HomeTeam": "Zwolle",
+      "AwayTeam": "Volendam",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "10/03/2024",
+      "HomeTeam": "Nijmegen",
+      "AwayTeam": "Heerenveen",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/03/2024",
+      "HomeTeam": "Feyenoord",
+      "AwayTeam": "Heracles",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/03/2024",
+      "HomeTeam": "Heracles",
+      "AwayTeam": "Go Ahead Eagles",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/03/2024",
+      "HomeTeam": "For Sittard",
+      "AwayTeam": "Zwolle",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/03/2024",
+      "HomeTeam": "Excelsior",
+      "AwayTeam": "Waalwijk",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "16/03/2024",
+      "HomeTeam": "Vitesse",
+      "AwayTeam": "Almere City",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "17/03/2024",
+      "HomeTeam": "Volendam",
+      "AwayTeam": "AZ Alkmaar",
+      "FTHG": 0,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "17/03/2024",
+      "HomeTeam": "Heerenveen",
+      "AwayTeam": "Feyenoord",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "17/03/2024",
+      "HomeTeam": "Utrecht",
+      "AwayTeam": "Nijmegen",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/03/2024",
+      "HomeTeam": "Sparta Rotterdam",
+      "AwayTeam": "Ajax",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "17/03/2024",
+      "HomeTeam": "PSV Eindhoven",
+      "AwayTeam": "Twente",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/03/2024",
+      "HomeTeam": "Nijmegen",
+      "AwayTeam": "PSV Eindhoven",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/03/2024",
+      "HomeTeam": "Sparta Rotterdam",
+      "AwayTeam": "For Sittard",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/03/2024",
+      "HomeTeam": "Go Ahead Eagles",
+      "AwayTeam": "Excelsior",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/03/2024",
+      "HomeTeam": "Waalwijk",
+      "AwayTeam": "Heerenveen",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "30/03/2024",
+      "HomeTeam": "AZ Alkmaar",
+      "AwayTeam": "Vitesse",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "31/03/2024",
+      "HomeTeam": "Zwolle",
+      "AwayTeam": "Ajax",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "31/03/2024",
+      "HomeTeam": "Feyenoord",
+      "AwayTeam": "Utrecht",
+      "FTHG": 4,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "31/03/2024",
+      "HomeTeam": "Twente",
+      "AwayTeam": "Heracles",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "31/03/2024",
+      "HomeTeam": "Almere City",
+      "AwayTeam": "Volendam",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "02/04/2024",
+      "HomeTeam": "Vitesse",
+      "AwayTeam": "Sparta Rotterdam",
+      "FTHG": 1,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "02/04/2024",
+      "HomeTeam": "Excelsior",
+      "AwayTeam": "PSV Eindhoven",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "02/04/2024",
+      "HomeTeam": "For Sittard",
+      "AwayTeam": "Nijmegen",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "03/04/2024",
+      "HomeTeam": "Heracles",
+      "AwayTeam": "AZ Alkmaar",
+      "FTHG": 5,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/04/2024",
+      "HomeTeam": "Utrecht",
+      "AwayTeam": "Zwolle",
+      "FTHG": 5,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/04/2024",
+      "HomeTeam": "Heerenveen",
+      "AwayTeam": "Twente",
+      "FTHG": 3,
+      "FTAG": 3,
+      "FTR": "D"
+    },
+    {
+      "Date": "04/04/2024",
+      "HomeTeam": "Volendam",
+      "AwayTeam": "Feyenoord",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "04/04/2024",
+      "HomeTeam": "Waalwijk",
+      "AwayTeam": "Almere City",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "04/04/2024",
+      "HomeTeam": "Ajax",
+      "AwayTeam": "Go Ahead Eagles",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "06/04/2024",
+      "HomeTeam": "Sparta Rotterdam",
+      "AwayTeam": "Heracles",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "06/04/2024",
+      "HomeTeam": "PSV Eindhoven",
+      "AwayTeam": "AZ Alkmaar",
+      "FTHG": 5,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/04/2024",
+      "HomeTeam": "Zwolle",
+      "AwayTeam": "Excelsior",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/04/2024",
+      "HomeTeam": "Twente",
+      "AwayTeam": "For Sittard",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/04/2024",
+      "HomeTeam": "Vitesse",
+      "AwayTeam": "Nijmegen",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "07/04/2024",
+      "HomeTeam": "Feyenoord",
+      "AwayTeam": "Ajax",
+      "FTHG": 6,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/04/2024",
+      "HomeTeam": "Go Ahead Eagles",
+      "AwayTeam": "Almere City",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "07/04/2024",
+      "HomeTeam": "Volendam",
+      "AwayTeam": "Waalwijk",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/04/2024",
+      "HomeTeam": "Heerenveen",
+      "AwayTeam": "Utrecht",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/04/2024",
+      "HomeTeam": "Excelsior",
+      "AwayTeam": "Volendam",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/04/2024",
+      "HomeTeam": "PSV Eindhoven",
+      "AwayTeam": "Vitesse",
+      "FTHG": 6,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/04/2024",
+      "HomeTeam": "AZ Alkmaar",
+      "AwayTeam": "Waalwijk",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/04/2024",
+      "HomeTeam": "Almere City",
+      "AwayTeam": "Sparta Rotterdam",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "14/04/2024",
+      "HomeTeam": "Heracles",
+      "AwayTeam": "Heerenveen",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "14/04/2024",
+      "HomeTeam": "For Sittard",
+      "AwayTeam": "Feyenoord",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "14/04/2024",
+      "HomeTeam": "Utrecht",
+      "AwayTeam": "Go Ahead Eagles",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/04/2024",
+      "HomeTeam": "Ajax",
+      "AwayTeam": "Twente",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/04/2024",
+      "HomeTeam": "Nijmegen",
+      "AwayTeam": "Zwolle",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "24/04/2024",
+      "HomeTeam": "Twente",
+      "AwayTeam": "Almere City",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/04/2024",
+      "HomeTeam": "Ajax",
+      "AwayTeam": "Excelsior",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "25/04/2024",
+      "HomeTeam": "Heerenveen",
+      "AwayTeam": "PSV Eindhoven",
+      "FTHG": 0,
+      "FTAG": 8,
+      "FTR": "A"
+    },
+    {
+      "Date": "25/04/2024",
+      "HomeTeam": "Go Ahead Eagles",
+      "AwayTeam": "Feyenoord",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "28/04/2024",
+      "HomeTeam": "Nijmegen",
+      "AwayTeam": "AZ Alkmaar",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "28/04/2024",
+      "HomeTeam": "Zwolle",
+      "AwayTeam": "Heracles",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/04/2024",
+      "HomeTeam": "Sparta Rotterdam",
+      "AwayTeam": "Volendam",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/04/2024",
+      "HomeTeam": "Waalwijk",
+      "AwayTeam": "Utrecht",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "28/04/2024",
+      "HomeTeam": "Vitesse",
+      "AwayTeam": "For Sittard",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/05/2024",
+      "HomeTeam": "Almere City",
+      "AwayTeam": "Heerenveen",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "03/05/2024",
+      "HomeTeam": "For Sittard",
+      "AwayTeam": "Go Ahead Eagles",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/05/2024",
+      "HomeTeam": "Heracles",
+      "AwayTeam": "Waalwijk",
+      "FTHG": 0,
+      "FTAG": 5,
+      "FTR": "A"
+    },
+    {
+      "Date": "05/05/2024",
+      "HomeTeam": "PSV Eindhoven",
+      "AwayTeam": "Sparta Rotterdam",
+      "FTHG": 4,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/05/2024",
+      "HomeTeam": "Utrecht",
+      "AwayTeam": "Vitesse",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/05/2024",
+      "HomeTeam": "Volendam",
+      "AwayTeam": "Ajax",
+      "FTHG": 1,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "05/05/2024",
+      "HomeTeam": "AZ Alkmaar",
+      "AwayTeam": "Twente",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/05/2024",
+      "HomeTeam": "Feyenoord",
+      "AwayTeam": "Zwolle",
+      "FTHG": 5,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/05/2024",
+      "HomeTeam": "Excelsior",
+      "AwayTeam": "Nijmegen",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/05/2024",
+      "HomeTeam": "Ajax",
+      "AwayTeam": "Almere City",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/05/2024",
+      "HomeTeam": "Excelsior",
+      "AwayTeam": "Heracles",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/05/2024",
+      "HomeTeam": "For Sittard",
+      "AwayTeam": "PSV Eindhoven",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "12/05/2024",
+      "HomeTeam": "Go Ahead Eagles",
+      "AwayTeam": "AZ Alkmaar",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/05/2024",
+      "HomeTeam": "Heerenveen",
+      "AwayTeam": "Vitesse",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/05/2024",
+      "HomeTeam": "Nijmegen",
+      "AwayTeam": "Feyenoord",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/05/2024",
+      "HomeTeam": "Twente",
+      "AwayTeam": "Volendam",
+      "FTHG": 7,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/05/2024",
+      "HomeTeam": "Utrecht",
+      "AwayTeam": "Sparta Rotterdam",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/05/2024",
+      "HomeTeam": "Waalwijk",
+      "AwayTeam": "Zwolle",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/05/2024",
+      "HomeTeam": "Almere City",
+      "AwayTeam": "Nijmegen",
+      "FTHG": 1,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/05/2024",
+      "HomeTeam": "AZ Alkmaar",
+      "AwayTeam": "Utrecht",
+      "FTHG": 3,
+      "FTAG": 3,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/05/2024",
+      "HomeTeam": "Feyenoord",
+      "AwayTeam": "Excelsior",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/05/2024",
+      "HomeTeam": "Heracles",
+      "AwayTeam": "For Sittard",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/05/2024",
+      "HomeTeam": "PSV Eindhoven",
+      "AwayTeam": "Waalwijk",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/05/2024",
+      "HomeTeam": "Sparta Rotterdam",
+      "AwayTeam": "Heerenveen",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/05/2024",
+      "HomeTeam": "Vitesse",
+      "AwayTeam": "Ajax",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/05/2024",
+      "HomeTeam": "Volendam",
+      "AwayTeam": "Go Ahead Eagles",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/05/2024",
+      "HomeTeam": "Zwolle",
+      "AwayTeam": "Twente",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    }
+  ]
+}

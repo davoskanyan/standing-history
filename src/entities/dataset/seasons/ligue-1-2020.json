@@ -1,0 +1,3084 @@
+{
+  "matchweekDates": [
+    "29/08/2020",
+    "12/09/2020",
+    "17/09/2020",
+    "20/09/2020",
+    "27/09/2020",
+    "04/10/2020",
+    "18/10/2020",
+    "31/10/2020",
+    "07/11/2020",
+    "20/11/2020",
+    "28/11/2020",
+    "05/12/2020",
+    "12/12/2020",
+    "16/12/2020",
+    "19/12/2020",
+    "23/12/2020",
+    "06/01/2021",
+    "09/01/2021",
+    "16/01/2021",
+    "23/01/2021",
+    "30/01/2021",
+    "03/02/2021",
+    "06/02/2021",
+    "13/02/2021",
+    "20/02/2021",
+    "26/02/2021",
+    "03/03/2021",
+    "10/03/2021",
+    "14/03/2021",
+    "21/03/2021",
+    "04/04/2021",
+    "11/04/2021",
+    "18/04/2021",
+    "25/04/2021",
+    "02/05/2021",
+    "09/05/2021",
+    "16/05/2021",
+    "23/05/2021"
+  ],
+  "matches": [
+    {
+      "Date": "21/08/2020",
+      "HomeTeam": "Bordeaux",
+      "AwayTeam": "Nantes",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "22/08/2020",
+      "HomeTeam": "Dijon",
+      "AwayTeam": "Angers",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "22/08/2020",
+      "HomeTeam": "Lille",
+      "AwayTeam": "Rennes",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "23/08/2020",
+      "HomeTeam": "Monaco",
+      "AwayTeam": "Reims",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "23/08/2020",
+      "HomeTeam": "Lorient",
+      "AwayTeam": "Strasbourg",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/08/2020",
+      "HomeTeam": "Nimes",
+      "AwayTeam": "Brest",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/08/2020",
+      "HomeTeam": "Nice",
+      "AwayTeam": "Lens",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/08/2020",
+      "HomeTeam": "Lyon",
+      "AwayTeam": "Dijon",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/08/2020",
+      "HomeTeam": "Rennes",
+      "AwayTeam": "Montpellier",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/08/2020",
+      "HomeTeam": "Strasbourg",
+      "AwayTeam": "Nice",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "30/08/2020",
+      "HomeTeam": "Reims",
+      "AwayTeam": "Lille",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "30/08/2020",
+      "HomeTeam": "Angers",
+      "AwayTeam": "Bordeaux",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "30/08/2020",
+      "HomeTeam": "Metz",
+      "AwayTeam": "Monaco",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "30/08/2020",
+      "HomeTeam": "Nantes",
+      "AwayTeam": "Nimes",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/08/2020",
+      "HomeTeam": "St Etienne",
+      "AwayTeam": "Lorient",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/08/2020",
+      "HomeTeam": "Brest",
+      "AwayTeam": "Marseille",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "10/09/2020",
+      "HomeTeam": "Lens",
+      "AwayTeam": "Paris SG",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/09/2020",
+      "HomeTeam": "Bordeaux",
+      "AwayTeam": "Lyon",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "12/09/2020",
+      "HomeTeam": "Montpellier",
+      "AwayTeam": "Nice",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/09/2020",
+      "HomeTeam": "St Etienne",
+      "AwayTeam": "Strasbourg",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/09/2020",
+      "HomeTeam": "Lille",
+      "AwayTeam": "Metz",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/09/2020",
+      "HomeTeam": "Angers",
+      "AwayTeam": "Reims",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/09/2020",
+      "HomeTeam": "Dijon",
+      "AwayTeam": "Brest",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "13/09/2020",
+      "HomeTeam": "Lorient",
+      "AwayTeam": "Lens",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "13/09/2020",
+      "HomeTeam": "Nimes",
+      "AwayTeam": "Rennes",
+      "FTHG": 2,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "13/09/2020",
+      "HomeTeam": "Monaco",
+      "AwayTeam": "Nantes",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/09/2020",
+      "HomeTeam": "Paris SG",
+      "AwayTeam": "Marseille",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "15/09/2020",
+      "HomeTeam": "Montpellier",
+      "AwayTeam": "Lyon",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/09/2020",
+      "HomeTeam": "Paris SG",
+      "AwayTeam": "Metz",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/09/2020",
+      "HomeTeam": "Marseille",
+      "AwayTeam": "St Etienne",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "18/09/2020",
+      "HomeTeam": "Lyon",
+      "AwayTeam": "Nimes",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/09/2020",
+      "HomeTeam": "Lens",
+      "AwayTeam": "Bordeaux",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/09/2020",
+      "HomeTeam": "Rennes",
+      "AwayTeam": "Monaco",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/09/2020",
+      "HomeTeam": "Nice",
+      "AwayTeam": "Paris SG",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/09/2020",
+      "HomeTeam": "Brest",
+      "AwayTeam": "Lorient",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/09/2020",
+      "HomeTeam": "Metz",
+      "AwayTeam": "Reims",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/09/2020",
+      "HomeTeam": "Montpellier",
+      "AwayTeam": "Angers",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/09/2020",
+      "HomeTeam": "Strasbourg",
+      "AwayTeam": "Dijon",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/09/2020",
+      "HomeTeam": "Nantes",
+      "AwayTeam": "St Etienne",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "20/09/2020",
+      "HomeTeam": "Marseille",
+      "AwayTeam": "Lille",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "25/09/2020",
+      "HomeTeam": "Lille",
+      "AwayTeam": "Nantes",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/09/2020",
+      "HomeTeam": "St Etienne",
+      "AwayTeam": "Rennes",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/09/2020",
+      "HomeTeam": "Marseille",
+      "AwayTeam": "Metz",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "27/09/2020",
+      "HomeTeam": "Bordeaux",
+      "AwayTeam": "Nice",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "27/09/2020",
+      "HomeTeam": "Angers",
+      "AwayTeam": "Brest",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/09/2020",
+      "HomeTeam": "Dijon",
+      "AwayTeam": "Montpellier",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "27/09/2020",
+      "HomeTeam": "Monaco",
+      "AwayTeam": "Strasbourg",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/09/2020",
+      "HomeTeam": "Nimes",
+      "AwayTeam": "Lens",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "27/09/2020",
+      "HomeTeam": "Lorient",
+      "AwayTeam": "Lyon",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "27/09/2020",
+      "HomeTeam": "Reims",
+      "AwayTeam": "Paris SG",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "02/10/2020",
+      "HomeTeam": "Paris SG",
+      "AwayTeam": "Angers",
+      "FTHG": 6,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/10/2020",
+      "HomeTeam": "Lens",
+      "AwayTeam": "St Etienne",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/10/2020",
+      "HomeTeam": "Nice",
+      "AwayTeam": "Nantes",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/10/2020",
+      "HomeTeam": "Montpellier",
+      "AwayTeam": "Nimes",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "04/10/2020",
+      "HomeTeam": "Bordeaux",
+      "AwayTeam": "Dijon",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/10/2020",
+      "HomeTeam": "Brest",
+      "AwayTeam": "Monaco",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/10/2020",
+      "HomeTeam": "Metz",
+      "AwayTeam": "Lorient",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/10/2020",
+      "HomeTeam": "Strasbourg",
+      "AwayTeam": "Lille",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "04/10/2020",
+      "HomeTeam": "Rennes",
+      "AwayTeam": "Reims",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "04/10/2020",
+      "HomeTeam": "Lyon",
+      "AwayTeam": "Marseille",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "16/10/2020",
+      "HomeTeam": "Dijon",
+      "AwayTeam": "Rennes",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "16/10/2020",
+      "HomeTeam": "Nimes",
+      "AwayTeam": "Paris SG",
+      "FTHG": 0,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "17/10/2020",
+      "HomeTeam": "Reims",
+      "AwayTeam": "Lorient",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "17/10/2020",
+      "HomeTeam": "Marseille",
+      "AwayTeam": "Bordeaux",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "18/10/2020",
+      "HomeTeam": "Strasbourg",
+      "AwayTeam": "Lyon",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "18/10/2020",
+      "HomeTeam": "Angers",
+      "AwayTeam": "Metz",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "18/10/2020",
+      "HomeTeam": "Monaco",
+      "AwayTeam": "Montpellier",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "18/10/2020",
+      "HomeTeam": "Nantes",
+      "AwayTeam": "Brest",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "18/10/2020",
+      "HomeTeam": "St Etienne",
+      "AwayTeam": "Nice",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "18/10/2020",
+      "HomeTeam": "Lille",
+      "AwayTeam": "Lens",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/10/2020",
+      "HomeTeam": "Rennes",
+      "AwayTeam": "Angers",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "24/10/2020",
+      "HomeTeam": "Lorient",
+      "AwayTeam": "Marseille",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "24/10/2020",
+      "HomeTeam": "Paris SG",
+      "AwayTeam": "Dijon",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/10/2020",
+      "HomeTeam": "Bordeaux",
+      "AwayTeam": "Nimes",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/10/2020",
+      "HomeTeam": "Brest",
+      "AwayTeam": "Strasbourg",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "25/10/2020",
+      "HomeTeam": "Metz",
+      "AwayTeam": "St Etienne",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/10/2020",
+      "HomeTeam": "Montpellier",
+      "AwayTeam": "Reims",
+      "FTHG": 0,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "25/10/2020",
+      "HomeTeam": "Nice",
+      "AwayTeam": "Lille",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "25/10/2020",
+      "HomeTeam": "Lyon",
+      "AwayTeam": "Monaco",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "31/10/2020",
+      "HomeTeam": "Rennes",
+      "AwayTeam": "Brest",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "31/10/2020",
+      "HomeTeam": "Nantes",
+      "AwayTeam": "Paris SG",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/11/2020",
+      "HomeTeam": "St Etienne",
+      "AwayTeam": "Montpellier",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/11/2020",
+      "HomeTeam": "Angers",
+      "AwayTeam": "Nice",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/11/2020",
+      "HomeTeam": "Dijon",
+      "AwayTeam": "Lorient",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "01/11/2020",
+      "HomeTeam": "Nimes",
+      "AwayTeam": "Metz",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/11/2020",
+      "HomeTeam": "Reims",
+      "AwayTeam": "Strasbourg",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/11/2020",
+      "HomeTeam": "Monaco",
+      "AwayTeam": "Bordeaux",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/11/2020",
+      "HomeTeam": "Lille",
+      "AwayTeam": "Lyon",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "06/11/2020",
+      "HomeTeam": "Strasbourg",
+      "AwayTeam": "Marseille",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "07/11/2020",
+      "HomeTeam": "Bordeaux",
+      "AwayTeam": "Montpellier",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "07/11/2020",
+      "HomeTeam": "Paris SG",
+      "AwayTeam": "Rennes",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/11/2020",
+      "HomeTeam": "Brest",
+      "AwayTeam": "Lille",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/11/2020",
+      "HomeTeam": "Lens",
+      "AwayTeam": "Reims",
+      "FTHG": 4,
+      "FTAG": 4,
+      "FTR": "D"
+    },
+    {
+      "Date": "08/11/2020",
+      "HomeTeam": "Lorient",
+      "AwayTeam": "Nantes",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "08/11/2020",
+      "HomeTeam": "Metz",
+      "AwayTeam": "Dijon",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "08/11/2020",
+      "HomeTeam": "Nimes",
+      "AwayTeam": "Angers",
+      "FTHG": 1,
+      "FTAG": 5,
+      "FTR": "A"
+    },
+    {
+      "Date": "08/11/2020",
+      "HomeTeam": "Nice",
+      "AwayTeam": "Monaco",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "08/11/2020",
+      "HomeTeam": "Lyon",
+      "AwayTeam": "St Etienne",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/11/2020",
+      "HomeTeam": "Rennes",
+      "AwayTeam": "Bordeaux",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/11/2020",
+      "HomeTeam": "Monaco",
+      "AwayTeam": "Paris SG",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/11/2020",
+      "HomeTeam": "Brest",
+      "AwayTeam": "St Etienne",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/11/2020",
+      "HomeTeam": "Nantes",
+      "AwayTeam": "Metz",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "22/11/2020",
+      "HomeTeam": "Dijon",
+      "AwayTeam": "Lens",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "22/11/2020",
+      "HomeTeam": "Montpellier",
+      "AwayTeam": "Strasbourg",
+      "FTHG": 4,
+      "FTAG": 3,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/11/2020",
+      "HomeTeam": "Reims",
+      "AwayTeam": "Nimes",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "22/11/2020",
+      "HomeTeam": "Angers",
+      "AwayTeam": "Lyon",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "22/11/2020",
+      "HomeTeam": "Lille",
+      "AwayTeam": "Lorient",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/11/2020",
+      "HomeTeam": "Lens",
+      "AwayTeam": "Nantes",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "27/11/2020",
+      "HomeTeam": "Strasbourg",
+      "AwayTeam": "Rennes",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "28/11/2020",
+      "HomeTeam": "Marseille",
+      "AwayTeam": "Nantes",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/11/2020",
+      "HomeTeam": "Paris SG",
+      "AwayTeam": "Bordeaux",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "29/11/2020",
+      "HomeTeam": "Lyon",
+      "AwayTeam": "Reims",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/11/2020",
+      "HomeTeam": "Lens",
+      "AwayTeam": "Angers",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "29/11/2020",
+      "HomeTeam": "Lorient",
+      "AwayTeam": "Montpellier",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "29/11/2020",
+      "HomeTeam": "Metz",
+      "AwayTeam": "Brest",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "29/11/2020",
+      "HomeTeam": "Monaco",
+      "AwayTeam": "Nimes",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/11/2020",
+      "HomeTeam": "Nice",
+      "AwayTeam": "Dijon",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "29/11/2020",
+      "HomeTeam": "St Etienne",
+      "AwayTeam": "Lille",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "04/12/2020",
+      "HomeTeam": "Nimes",
+      "AwayTeam": "Marseille",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "05/12/2020",
+      "HomeTeam": "Rennes",
+      "AwayTeam": "Lens",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "05/12/2020",
+      "HomeTeam": "Montpellier",
+      "AwayTeam": "Paris SG",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "06/12/2020",
+      "HomeTeam": "Lille",
+      "AwayTeam": "Monaco",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/12/2020",
+      "HomeTeam": "Angers",
+      "AwayTeam": "Lorient",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/12/2020",
+      "HomeTeam": "Bordeaux",
+      "AwayTeam": "Brest",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/12/2020",
+      "HomeTeam": "Dijon",
+      "AwayTeam": "St Etienne",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "06/12/2020",
+      "HomeTeam": "Nantes",
+      "AwayTeam": "Strasbourg",
+      "FTHG": 0,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "06/12/2020",
+      "HomeTeam": "Reims",
+      "AwayTeam": "Nice",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "06/12/2020",
+      "HomeTeam": "Metz",
+      "AwayTeam": "Lyon",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "11/12/2020",
+      "HomeTeam": "St Etienne",
+      "AwayTeam": "Angers",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "12/12/2020",
+      "HomeTeam": "Marseille",
+      "AwayTeam": "Monaco",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/12/2020",
+      "HomeTeam": "Lens",
+      "AwayTeam": "Montpellier",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "13/12/2020",
+      "HomeTeam": "Nice",
+      "AwayTeam": "Rennes",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "13/12/2020",
+      "HomeTeam": "Brest",
+      "AwayTeam": "Reims",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/12/2020",
+      "HomeTeam": "Lorient",
+      "AwayTeam": "Nimes",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/12/2020",
+      "HomeTeam": "Nantes",
+      "AwayTeam": "Dijon",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "13/12/2020",
+      "HomeTeam": "Strasbourg",
+      "AwayTeam": "Metz",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "13/12/2020",
+      "HomeTeam": "Lille",
+      "AwayTeam": "Bordeaux",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/12/2020",
+      "HomeTeam": "Paris SG",
+      "AwayTeam": "Lyon",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "16/12/2020",
+      "HomeTeam": "Angers",
+      "AwayTeam": "Strasbourg",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "16/12/2020",
+      "HomeTeam": "Dijon",
+      "AwayTeam": "Lille",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "16/12/2020",
+      "HomeTeam": "Montpellier",
+      "AwayTeam": "Metz",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "16/12/2020",
+      "HomeTeam": "Nimes",
+      "AwayTeam": "Nice",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "16/12/2020",
+      "HomeTeam": "Reims",
+      "AwayTeam": "Nantes",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/12/2020",
+      "HomeTeam": "Bordeaux",
+      "AwayTeam": "St Etienne",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "16/12/2020",
+      "HomeTeam": "Lyon",
+      "AwayTeam": "Brest",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "16/12/2020",
+      "HomeTeam": "Monaco",
+      "AwayTeam": "Lens",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "16/12/2020",
+      "HomeTeam": "Paris SG",
+      "AwayTeam": "Lorient",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/12/2020",
+      "HomeTeam": "Rennes",
+      "AwayTeam": "Marseille",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/12/2020",
+      "HomeTeam": "Metz",
+      "AwayTeam": "Lens",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/12/2020",
+      "HomeTeam": "Marseille",
+      "AwayTeam": "Reims",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/12/2020",
+      "HomeTeam": "Nice",
+      "AwayTeam": "Lyon",
+      "FTHG": 1,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/12/2020",
+      "HomeTeam": "Brest",
+      "AwayTeam": "Montpellier",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "20/12/2020",
+      "HomeTeam": "Dijon",
+      "AwayTeam": "Monaco",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/12/2020",
+      "HomeTeam": "Nantes",
+      "AwayTeam": "Angers",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "20/12/2020",
+      "HomeTeam": "St Etienne",
+      "AwayTeam": "Nimes",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "20/12/2020",
+      "HomeTeam": "Strasbourg",
+      "AwayTeam": "Bordeaux",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/12/2020",
+      "HomeTeam": "Lorient",
+      "AwayTeam": "Rennes",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/12/2020",
+      "HomeTeam": "Lille",
+      "AwayTeam": "Paris SG",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "23/12/2020",
+      "HomeTeam": "Bordeaux",
+      "AwayTeam": "Reims",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "23/12/2020",
+      "HomeTeam": "Lens",
+      "AwayTeam": "Brest",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/12/2020",
+      "HomeTeam": "Nice",
+      "AwayTeam": "Lorient",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "23/12/2020",
+      "HomeTeam": "Nimes",
+      "AwayTeam": "Dijon",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "23/12/2020",
+      "HomeTeam": "Rennes",
+      "AwayTeam": "Metz",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/12/2020",
+      "HomeTeam": "Angers",
+      "AwayTeam": "Marseille",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/12/2020",
+      "HomeTeam": "Lyon",
+      "AwayTeam": "Nantes",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/12/2020",
+      "HomeTeam": "Monaco",
+      "AwayTeam": "St Etienne",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "23/12/2020",
+      "HomeTeam": "Montpellier",
+      "AwayTeam": "Lille",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "23/12/2020",
+      "HomeTeam": "Paris SG",
+      "AwayTeam": "Strasbourg",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/01/2021",
+      "HomeTeam": "Brest",
+      "AwayTeam": "Nice",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/01/2021",
+      "HomeTeam": "Lorient",
+      "AwayTeam": "Monaco",
+      "FTHG": 2,
+      "FTAG": 5,
+      "FTR": "A"
+    },
+    {
+      "Date": "06/01/2021",
+      "HomeTeam": "Metz",
+      "AwayTeam": "Bordeaux",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "06/01/2021",
+      "HomeTeam": "Nantes",
+      "AwayTeam": "Rennes",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "06/01/2021",
+      "HomeTeam": "Strasbourg",
+      "AwayTeam": "Nimes",
+      "FTHG": 5,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/01/2021",
+      "HomeTeam": "Lille",
+      "AwayTeam": "Angers",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "06/01/2021",
+      "HomeTeam": "Lyon",
+      "AwayTeam": "Lens",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/01/2021",
+      "HomeTeam": "Marseille",
+      "AwayTeam": "Montpellier",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/01/2021",
+      "HomeTeam": "Reims",
+      "AwayTeam": "Dijon",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "06/01/2021",
+      "HomeTeam": "St Etienne",
+      "AwayTeam": "Paris SG",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "09/01/2021",
+      "HomeTeam": "Bordeaux",
+      "AwayTeam": "Lorient",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/01/2021",
+      "HomeTeam": "Dijon",
+      "AwayTeam": "Marseille",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "09/01/2021",
+      "HomeTeam": "Lens",
+      "AwayTeam": "Strasbourg",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "09/01/2021",
+      "HomeTeam": "Metz",
+      "AwayTeam": "Nice",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "09/01/2021",
+      "HomeTeam": "Monaco",
+      "AwayTeam": "Angers",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/01/2021",
+      "HomeTeam": "Montpellier",
+      "AwayTeam": "Nantes",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "09/01/2021",
+      "HomeTeam": "Nimes",
+      "AwayTeam": "Lille",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "09/01/2021",
+      "HomeTeam": "Paris SG",
+      "AwayTeam": "Brest",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/01/2021",
+      "HomeTeam": "Reims",
+      "AwayTeam": "St Etienne",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/01/2021",
+      "HomeTeam": "Rennes",
+      "AwayTeam": "Lyon",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "15/01/2021",
+      "HomeTeam": "Montpellier",
+      "AwayTeam": "Monaco",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "16/01/2021",
+      "HomeTeam": "Marseille",
+      "AwayTeam": "Nimes",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "16/01/2021",
+      "HomeTeam": "Angers",
+      "AwayTeam": "Paris SG",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "17/01/2021",
+      "HomeTeam": "Brest",
+      "AwayTeam": "Rennes",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "17/01/2021",
+      "HomeTeam": "Nantes",
+      "AwayTeam": "Lens",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "17/01/2021",
+      "HomeTeam": "Nice",
+      "AwayTeam": "Bordeaux",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "17/01/2021",
+      "HomeTeam": "Strasbourg",
+      "AwayTeam": "St Etienne",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/01/2021",
+      "HomeTeam": "Lille",
+      "AwayTeam": "Reims",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/01/2021",
+      "HomeTeam": "Lyon",
+      "AwayTeam": "Metz",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/01/2021",
+      "HomeTeam": "Marseille",
+      "AwayTeam": "Lens",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "22/01/2021",
+      "HomeTeam": "Paris SG",
+      "AwayTeam": "Montpellier",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/01/2021",
+      "HomeTeam": "Lens",
+      "AwayTeam": "Nice",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "23/01/2021",
+      "HomeTeam": "Monaco",
+      "AwayTeam": "Marseille",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/01/2021",
+      "HomeTeam": "Bordeaux",
+      "AwayTeam": "Angers",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/01/2021",
+      "HomeTeam": "Dijon",
+      "AwayTeam": "Strasbourg",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "24/01/2021",
+      "HomeTeam": "Metz",
+      "AwayTeam": "Nantes",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/01/2021",
+      "HomeTeam": "Reims",
+      "AwayTeam": "Brest",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/01/2021",
+      "HomeTeam": "Rennes",
+      "AwayTeam": "Lille",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "24/01/2021",
+      "HomeTeam": "St Etienne",
+      "AwayTeam": "Lyon",
+      "FTHG": 0,
+      "FTAG": 5,
+      "FTR": "A"
+    },
+    {
+      "Date": "27/01/2021",
+      "HomeTeam": "Lorient",
+      "AwayTeam": "Dijon",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/01/2021",
+      "HomeTeam": "Lyon",
+      "AwayTeam": "Bordeaux",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/01/2021",
+      "HomeTeam": "Montpellier",
+      "AwayTeam": "Lens",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "31/01/2021",
+      "HomeTeam": "Nice",
+      "AwayTeam": "St Etienne",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "31/01/2021",
+      "HomeTeam": "Angers",
+      "AwayTeam": "Nimes",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "31/01/2021",
+      "HomeTeam": "Brest",
+      "AwayTeam": "Metz",
+      "FTHG": 2,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "31/01/2021",
+      "HomeTeam": "Lorient",
+      "AwayTeam": "Paris SG",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "31/01/2021",
+      "HomeTeam": "Strasbourg",
+      "AwayTeam": "Reims",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "31/01/2021",
+      "HomeTeam": "Lille",
+      "AwayTeam": "Dijon",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "31/01/2021",
+      "HomeTeam": "Nantes",
+      "AwayTeam": "Monaco",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/02/2021",
+      "HomeTeam": "Bordeaux",
+      "AwayTeam": "Lille",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/02/2021",
+      "HomeTeam": "Metz",
+      "AwayTeam": "Montpellier",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "03/02/2021",
+      "HomeTeam": "Reims",
+      "AwayTeam": "Angers",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "03/02/2021",
+      "HomeTeam": "Rennes",
+      "AwayTeam": "Lorient",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "03/02/2021",
+      "HomeTeam": "Strasbourg",
+      "AwayTeam": "Brest",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "03/02/2021",
+      "HomeTeam": "Dijon",
+      "AwayTeam": "Lyon",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/02/2021",
+      "HomeTeam": "Lens",
+      "AwayTeam": "Marseille",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "03/02/2021",
+      "HomeTeam": "Monaco",
+      "AwayTeam": "Nice",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/02/2021",
+      "HomeTeam": "Paris SG",
+      "AwayTeam": "Nimes",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/02/2021",
+      "HomeTeam": "St Etienne",
+      "AwayTeam": "Nantes",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "06/02/2021",
+      "HomeTeam": "Lorient",
+      "AwayTeam": "Reims",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/02/2021",
+      "HomeTeam": "Lyon",
+      "AwayTeam": "Strasbourg",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/02/2021",
+      "HomeTeam": "Lens",
+      "AwayTeam": "Rennes",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "07/02/2021",
+      "HomeTeam": "Brest",
+      "AwayTeam": "Bordeaux",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/02/2021",
+      "HomeTeam": "Montpellier",
+      "AwayTeam": "Dijon",
+      "FTHG": 4,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/02/2021",
+      "HomeTeam": "Nice",
+      "AwayTeam": "Angers",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/02/2021",
+      "HomeTeam": "Nimes",
+      "AwayTeam": "Monaco",
+      "FTHG": 3,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "07/02/2021",
+      "HomeTeam": "St Etienne",
+      "AwayTeam": "Metz",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/02/2021",
+      "HomeTeam": "Nantes",
+      "AwayTeam": "Lille",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "07/02/2021",
+      "HomeTeam": "Marseille",
+      "AwayTeam": "Paris SG",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "13/02/2021",
+      "HomeTeam": "Paris SG",
+      "AwayTeam": "Nice",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/02/2021",
+      "HomeTeam": "Reims",
+      "AwayTeam": "Lens",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "13/02/2021",
+      "HomeTeam": "Lyon",
+      "AwayTeam": "Montpellier",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "14/02/2021",
+      "HomeTeam": "Monaco",
+      "AwayTeam": "Lorient",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "14/02/2021",
+      "HomeTeam": "Angers",
+      "AwayTeam": "Nantes",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "14/02/2021",
+      "HomeTeam": "Dijon",
+      "AwayTeam": "Nimes",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "14/02/2021",
+      "HomeTeam": "Metz",
+      "AwayTeam": "Strasbourg",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "14/02/2021",
+      "HomeTeam": "Rennes",
+      "AwayTeam": "St Etienne",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "14/02/2021",
+      "HomeTeam": "Lille",
+      "AwayTeam": "Brest",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "14/02/2021",
+      "HomeTeam": "Bordeaux",
+      "AwayTeam": "Marseille",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "17/02/2021",
+      "HomeTeam": "Marseille",
+      "AwayTeam": "Nice",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/02/2021",
+      "HomeTeam": "Brest",
+      "AwayTeam": "Lyon",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/02/2021",
+      "HomeTeam": "St Etienne",
+      "AwayTeam": "Reims",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "20/02/2021",
+      "HomeTeam": "Nantes",
+      "AwayTeam": "Marseille",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "21/02/2021",
+      "HomeTeam": "Montpellier",
+      "AwayTeam": "Rennes",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/02/2021",
+      "HomeTeam": "Lens",
+      "AwayTeam": "Dijon",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/02/2021",
+      "HomeTeam": "Nice",
+      "AwayTeam": "Metz",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/02/2021",
+      "HomeTeam": "Nimes",
+      "AwayTeam": "Bordeaux",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/02/2021",
+      "HomeTeam": "Strasbourg",
+      "AwayTeam": "Angers",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "21/02/2021",
+      "HomeTeam": "Lorient",
+      "AwayTeam": "Lille",
+      "FTHG": 1,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/02/2021",
+      "HomeTeam": "Paris SG",
+      "AwayTeam": "Monaco",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "24/02/2021",
+      "HomeTeam": "Nimes",
+      "AwayTeam": "Lorient",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/02/2021",
+      "HomeTeam": "Rennes",
+      "AwayTeam": "Nice",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "27/02/2021",
+      "HomeTeam": "Bordeaux",
+      "AwayTeam": "Metz",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "27/02/2021",
+      "HomeTeam": "Dijon",
+      "AwayTeam": "Paris SG",
+      "FTHG": 0,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "28/02/2021",
+      "HomeTeam": "Monaco",
+      "AwayTeam": "Brest",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/02/2021",
+      "HomeTeam": "Angers",
+      "AwayTeam": "Lens",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "28/02/2021",
+      "HomeTeam": "Lorient",
+      "AwayTeam": "St Etienne",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/02/2021",
+      "HomeTeam": "Nimes",
+      "AwayTeam": "Nantes",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "28/02/2021",
+      "HomeTeam": "Reims",
+      "AwayTeam": "Montpellier",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "28/02/2021",
+      "HomeTeam": "Lille",
+      "AwayTeam": "Strasbourg",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "28/02/2021",
+      "HomeTeam": "Marseille",
+      "AwayTeam": "Lyon",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "03/03/2021",
+      "HomeTeam": "Brest",
+      "AwayTeam": "Dijon",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/03/2021",
+      "HomeTeam": "Lyon",
+      "AwayTeam": "Rennes",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/03/2021",
+      "HomeTeam": "Metz",
+      "AwayTeam": "Angers",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/03/2021",
+      "HomeTeam": "Nice",
+      "AwayTeam": "Nimes",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/03/2021",
+      "HomeTeam": "St Etienne",
+      "AwayTeam": "Lens",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/03/2021",
+      "HomeTeam": "Bordeaux",
+      "AwayTeam": "Paris SG",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/03/2021",
+      "HomeTeam": "Lille",
+      "AwayTeam": "Marseille",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/03/2021",
+      "HomeTeam": "Montpellier",
+      "AwayTeam": "Lorient",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "03/03/2021",
+      "HomeTeam": "Nantes",
+      "AwayTeam": "Reims",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/03/2021",
+      "HomeTeam": "Strasbourg",
+      "AwayTeam": "Monaco",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/03/2021",
+      "HomeTeam": "Marseille",
+      "AwayTeam": "Rennes",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/03/2021",
+      "HomeTeam": "Reims",
+      "AwayTeam": "Lyon",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "13/03/2021",
+      "HomeTeam": "Angers",
+      "AwayTeam": "St Etienne",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "13/03/2021",
+      "HomeTeam": "Marseille",
+      "AwayTeam": "Brest",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/03/2021",
+      "HomeTeam": "Nimes",
+      "AwayTeam": "Montpellier",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "14/03/2021",
+      "HomeTeam": "Dijon",
+      "AwayTeam": "Bordeaux",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "14/03/2021",
+      "HomeTeam": "Lens",
+      "AwayTeam": "Metz",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "14/03/2021",
+      "HomeTeam": "Lorient",
+      "AwayTeam": "Nice",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "14/03/2021",
+      "HomeTeam": "Rennes",
+      "AwayTeam": "Strasbourg",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/03/2021",
+      "HomeTeam": "Monaco",
+      "AwayTeam": "Lille",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "14/03/2021",
+      "HomeTeam": "Paris SG",
+      "AwayTeam": "Nantes",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/03/2021",
+      "HomeTeam": "St Etienne",
+      "AwayTeam": "Monaco",
+      "FTHG": 0,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/03/2021",
+      "HomeTeam": "Metz",
+      "AwayTeam": "Rennes",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/03/2021",
+      "HomeTeam": "Nice",
+      "AwayTeam": "Marseille",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/03/2021",
+      "HomeTeam": "Strasbourg",
+      "AwayTeam": "Lens",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/03/2021",
+      "HomeTeam": "Brest",
+      "AwayTeam": "Angers",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "21/03/2021",
+      "HomeTeam": "Dijon",
+      "AwayTeam": "Reims",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/03/2021",
+      "HomeTeam": "Montpellier",
+      "AwayTeam": "Bordeaux",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/03/2021",
+      "HomeTeam": "Nantes",
+      "AwayTeam": "Lorient",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "21/03/2021",
+      "HomeTeam": "Lille",
+      "AwayTeam": "Nimes",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/03/2021",
+      "HomeTeam": "Lyon",
+      "AwayTeam": "Paris SG",
+      "FTHG": 2,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/04/2021",
+      "HomeTeam": "Monaco",
+      "AwayTeam": "Metz",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/04/2021",
+      "HomeTeam": "Paris SG",
+      "AwayTeam": "Lille",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/04/2021",
+      "HomeTeam": "Lens",
+      "AwayTeam": "Lyon",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "04/04/2021",
+      "HomeTeam": "Angers",
+      "AwayTeam": "Montpellier",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "04/04/2021",
+      "HomeTeam": "Bordeaux",
+      "AwayTeam": "Strasbourg",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "04/04/2021",
+      "HomeTeam": "Lorient",
+      "AwayTeam": "Brest",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/04/2021",
+      "HomeTeam": "Nantes",
+      "AwayTeam": "Nice",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "04/04/2021",
+      "HomeTeam": "Reims",
+      "AwayTeam": "Rennes",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "04/04/2021",
+      "HomeTeam": "Nimes",
+      "AwayTeam": "St Etienne",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "04/04/2021",
+      "HomeTeam": "Marseille",
+      "AwayTeam": "Dijon",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/04/2021",
+      "HomeTeam": "Metz",
+      "AwayTeam": "Lille",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "10/04/2021",
+      "HomeTeam": "Strasbourg",
+      "AwayTeam": "Paris SG",
+      "FTHG": 1,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "10/04/2021",
+      "HomeTeam": "Montpellier",
+      "AwayTeam": "Marseille",
+      "FTHG": 3,
+      "FTAG": 3,
+      "FTR": "D"
+    },
+    {
+      "Date": "11/04/2021",
+      "HomeTeam": "Rennes",
+      "AwayTeam": "Nantes",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/04/2021",
+      "HomeTeam": "Brest",
+      "AwayTeam": "Nimes",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "11/04/2021",
+      "HomeTeam": "Lens",
+      "AwayTeam": "Lorient",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/04/2021",
+      "HomeTeam": "Nice",
+      "AwayTeam": "Reims",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "11/04/2021",
+      "HomeTeam": "St Etienne",
+      "AwayTeam": "Bordeaux",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/04/2021",
+      "HomeTeam": "Monaco",
+      "AwayTeam": "Dijon",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/04/2021",
+      "HomeTeam": "Lyon",
+      "AwayTeam": "Angers",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/04/2021",
+      "HomeTeam": "Lille",
+      "AwayTeam": "Montpellier",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "17/04/2021",
+      "HomeTeam": "Angers",
+      "AwayTeam": "Rennes",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "17/04/2021",
+      "HomeTeam": "Marseille",
+      "AwayTeam": "Lorient",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "18/04/2021",
+      "HomeTeam": "Paris SG",
+      "AwayTeam": "St Etienne",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "18/04/2021",
+      "HomeTeam": "Brest",
+      "AwayTeam": "Lens",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "18/04/2021",
+      "HomeTeam": "Dijon",
+      "AwayTeam": "Nice",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "18/04/2021",
+      "HomeTeam": "Nimes",
+      "AwayTeam": "Strasbourg",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "18/04/2021",
+      "HomeTeam": "Reims",
+      "AwayTeam": "Metz",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "18/04/2021",
+      "HomeTeam": "Bordeaux",
+      "AwayTeam": "Monaco",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "18/04/2021",
+      "HomeTeam": "Nantes",
+      "AwayTeam": "Lyon",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "23/04/2021",
+      "HomeTeam": "Reims",
+      "AwayTeam": "Marseille",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "24/04/2021",
+      "HomeTeam": "St Etienne",
+      "AwayTeam": "Brest",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "24/04/2021",
+      "HomeTeam": "Metz",
+      "AwayTeam": "Paris SG",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "25/04/2021",
+      "HomeTeam": "Nice",
+      "AwayTeam": "Montpellier",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/04/2021",
+      "HomeTeam": "Lens",
+      "AwayTeam": "Nimes",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/04/2021",
+      "HomeTeam": "Lorient",
+      "AwayTeam": "Bordeaux",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/04/2021",
+      "HomeTeam": "Rennes",
+      "AwayTeam": "Dijon",
+      "FTHG": 5,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/04/2021",
+      "HomeTeam": "Strasbourg",
+      "AwayTeam": "Nantes",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "25/04/2021",
+      "HomeTeam": "Angers",
+      "AwayTeam": "Monaco",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "25/04/2021",
+      "HomeTeam": "Lyon",
+      "AwayTeam": "Lille",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "30/04/2021",
+      "HomeTeam": "Marseille",
+      "AwayTeam": "Strasbourg",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "01/05/2021",
+      "HomeTeam": "Paris SG",
+      "AwayTeam": "Lens",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/05/2021",
+      "HomeTeam": "Lille",
+      "AwayTeam": "Nice",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/05/2021",
+      "HomeTeam": "Bordeaux",
+      "AwayTeam": "Rennes",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/05/2021",
+      "HomeTeam": "Brest",
+      "AwayTeam": "Nantes",
+      "FTHG": 1,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "02/05/2021",
+      "HomeTeam": "Dijon",
+      "AwayTeam": "Metz",
+      "FTHG": 1,
+      "FTAG": 5,
+      "FTR": "A"
+    },
+    {
+      "Date": "02/05/2021",
+      "HomeTeam": "Lorient",
+      "AwayTeam": "Angers",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/05/2021",
+      "HomeTeam": "Nimes",
+      "AwayTeam": "Reims",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "02/05/2021",
+      "HomeTeam": "Montpellier",
+      "AwayTeam": "St Etienne",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "02/05/2021",
+      "HomeTeam": "Monaco",
+      "AwayTeam": "Lyon",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "07/05/2021",
+      "HomeTeam": "Lens",
+      "AwayTeam": "Lille",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "08/05/2021",
+      "HomeTeam": "Nantes",
+      "AwayTeam": "Bordeaux",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/05/2021",
+      "HomeTeam": "Lyon",
+      "AwayTeam": "Lorient",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/05/2021",
+      "HomeTeam": "St Etienne",
+      "AwayTeam": "Marseille",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/05/2021",
+      "HomeTeam": "Angers",
+      "AwayTeam": "Dijon",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/05/2021",
+      "HomeTeam": "Metz",
+      "AwayTeam": "Nimes",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "09/05/2021",
+      "HomeTeam": "Nice",
+      "AwayTeam": "Brest",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/05/2021",
+      "HomeTeam": "Strasbourg",
+      "AwayTeam": "Montpellier",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "09/05/2021",
+      "HomeTeam": "Reims",
+      "AwayTeam": "Monaco",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "09/05/2021",
+      "HomeTeam": "Rennes",
+      "AwayTeam": "Paris SG",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "16/05/2021",
+      "HomeTeam": "Bordeaux",
+      "AwayTeam": "Lens",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/05/2021",
+      "HomeTeam": "Dijon",
+      "AwayTeam": "Nantes",
+      "FTHG": 0,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "16/05/2021",
+      "HomeTeam": "Lille",
+      "AwayTeam": "St Etienne",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "16/05/2021",
+      "HomeTeam": "Lorient",
+      "AwayTeam": "Metz",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/05/2021",
+      "HomeTeam": "Marseille",
+      "AwayTeam": "Angers",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/05/2021",
+      "HomeTeam": "Monaco",
+      "AwayTeam": "Rennes",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/05/2021",
+      "HomeTeam": "Montpellier",
+      "AwayTeam": "Brest",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "16/05/2021",
+      "HomeTeam": "Nice",
+      "AwayTeam": "Strasbourg",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "16/05/2021",
+      "HomeTeam": "Nimes",
+      "AwayTeam": "Lyon",
+      "FTHG": 2,
+      "FTAG": 5,
+      "FTR": "A"
+    },
+    {
+      "Date": "16/05/2021",
+      "HomeTeam": "Paris SG",
+      "AwayTeam": "Reims",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/05/2021",
+      "HomeTeam": "Angers",
+      "AwayTeam": "Lille",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "23/05/2021",
+      "HomeTeam": "Brest",
+      "AwayTeam": "Paris SG",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "23/05/2021",
+      "HomeTeam": "Lens",
+      "AwayTeam": "Monaco",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "23/05/2021",
+      "HomeTeam": "Lyon",
+      "AwayTeam": "Nice",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "23/05/2021",
+      "HomeTeam": "Metz",
+      "AwayTeam": "Marseille",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "23/05/2021",
+      "HomeTeam": "Nantes",
+      "AwayTeam": "Montpellier",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "23/05/2021",
+      "HomeTeam": "Reims",
+      "AwayTeam": "Bordeaux",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "23/05/2021",
+      "HomeTeam": "Rennes",
+      "AwayTeam": "Nimes",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/05/2021",
+      "HomeTeam": "St Etienne",
+      "AwayTeam": "Dijon",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "23/05/2021",
+      "HomeTeam": "Strasbourg",
+      "AwayTeam": "Lorient",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    }
+  ]
+}

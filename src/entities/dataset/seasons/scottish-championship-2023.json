@@ -1,0 +1,1482 @@
+{
+  "matchweekDates": [
+    "05/08/2023",
+    "12/08/2023",
+    "26/08/2023",
+    "02/09/2023",
+    "16/09/2023",
+    "23/09/2023",
+    "30/09/2023",
+    "07/10/2023",
+    "27/10/2023",
+    "31/10/2023",
+    "04/11/2023",
+    "11/11/2023",
+    "02/12/2023",
+    "09/12/2023",
+    "16/12/2023",
+    "23/12/2023",
+    "30/12/2023",
+    "02/01/2024",
+    "06/01/2024",
+    "13/01/2024",
+    "27/01/2024",
+    "03/02/2024",
+    "17/02/2024",
+    "24/02/2024",
+    "27/02/2024",
+    "02/03/2024",
+    "09/03/2024",
+    "16/03/2024",
+    "23/03/2024",
+    "30/03/2024",
+    "06/04/2024",
+    "09/04/2024",
+    "13/04/2024",
+    "20/04/2024",
+    "27/04/2024",
+    "03/05/2024"
+  ],
+  "matches": [
+    {
+      "Date": "04/08/2023",
+      "HomeTeam": "Arbroath",
+      "AwayTeam": "Dundee United",
+      "FTHG": 0,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "05/08/2023",
+      "HomeTeam": "Dunfermline",
+      "AwayTeam": "Airdrie Utd",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/08/2023",
+      "HomeTeam": "Inverness C",
+      "AwayTeam": "Queens Park",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "05/08/2023",
+      "HomeTeam": "Morton",
+      "AwayTeam": "Ayr",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/08/2023",
+      "HomeTeam": "Partick",
+      "AwayTeam": "Raith Rvs",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "12/08/2023",
+      "HomeTeam": "Airdrie Utd",
+      "AwayTeam": "Partick",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/08/2023",
+      "HomeTeam": "Ayr",
+      "AwayTeam": "Inverness C",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/08/2023",
+      "HomeTeam": "Dundee United",
+      "AwayTeam": "Dunfermline",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "12/08/2023",
+      "HomeTeam": "Queens Park",
+      "AwayTeam": "Arbroath",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/08/2023",
+      "HomeTeam": "Raith Rvs",
+      "AwayTeam": "Morton",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/08/2023",
+      "HomeTeam": "Arbroath",
+      "AwayTeam": "Queens Park",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/08/2023",
+      "HomeTeam": "Airdrie Utd",
+      "AwayTeam": "Inverness C",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/08/2023",
+      "HomeTeam": "Ayr",
+      "AwayTeam": "Dundee United",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/08/2023",
+      "HomeTeam": "Dunfermline",
+      "AwayTeam": "Raith Rvs",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/08/2023",
+      "HomeTeam": "Morton",
+      "AwayTeam": "Arbroath",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/08/2023",
+      "HomeTeam": "Partick",
+      "AwayTeam": "Queens Park",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/09/2023",
+      "HomeTeam": "Arbroath",
+      "AwayTeam": "Ayr",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/09/2023",
+      "HomeTeam": "Dundee United",
+      "AwayTeam": "Airdrie Utd",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/09/2023",
+      "HomeTeam": "Inverness C",
+      "AwayTeam": "Dunfermline",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "02/09/2023",
+      "HomeTeam": "Morton",
+      "AwayTeam": "Partick",
+      "FTHG": 1,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "02/09/2023",
+      "HomeTeam": "Raith Rvs",
+      "AwayTeam": "Queens Park",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/09/2023",
+      "HomeTeam": "Ayr",
+      "AwayTeam": "Partick",
+      "FTHG": 0,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "16/09/2023",
+      "HomeTeam": "Arbroath",
+      "AwayTeam": "Airdrie Utd",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/09/2023",
+      "HomeTeam": "Dundee United",
+      "AwayTeam": "Morton",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "16/09/2023",
+      "HomeTeam": "Queens Park",
+      "AwayTeam": "Dunfermline",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "16/09/2023",
+      "HomeTeam": "Raith Rvs",
+      "AwayTeam": "Inverness C",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/09/2023",
+      "HomeTeam": "Queens Park",
+      "AwayTeam": "Ayr",
+      "FTHG": 2,
+      "FTAG": 5,
+      "FTR": "A"
+    },
+    {
+      "Date": "23/09/2023",
+      "HomeTeam": "Airdrie Utd",
+      "AwayTeam": "Raith Rvs",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/09/2023",
+      "HomeTeam": "Dunfermline",
+      "AwayTeam": "Morton",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/09/2023",
+      "HomeTeam": "Inverness C",
+      "AwayTeam": "Dundee United",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "23/09/2023",
+      "HomeTeam": "Partick",
+      "AwayTeam": "Arbroath",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "30/09/2023",
+      "HomeTeam": "Arbroath",
+      "AwayTeam": "Inverness C",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "30/09/2023",
+      "HomeTeam": "Ayr",
+      "AwayTeam": "Raith Rvs",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "30/09/2023",
+      "HomeTeam": "Dundee United",
+      "AwayTeam": "Queens Park",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/09/2023",
+      "HomeTeam": "Morton",
+      "AwayTeam": "Airdrie Utd",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "30/09/2023",
+      "HomeTeam": "Partick",
+      "AwayTeam": "Dunfermline",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/10/2023",
+      "HomeTeam": "Airdrie Utd",
+      "AwayTeam": "Ayr",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "07/10/2023",
+      "HomeTeam": "Inverness C",
+      "AwayTeam": "Partick",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "07/10/2023",
+      "HomeTeam": "Queens Park",
+      "AwayTeam": "Morton",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "07/10/2023",
+      "HomeTeam": "Raith Rvs",
+      "AwayTeam": "Dundee United",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "20/10/2023",
+      "HomeTeam": "Airdrie Utd",
+      "AwayTeam": "Queens Park",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "21/10/2023",
+      "HomeTeam": "Dunfermline",
+      "AwayTeam": "Ayr",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/10/2023",
+      "HomeTeam": "Partick",
+      "AwayTeam": "Dundee United",
+      "FTHG": 0,
+      "FTAG": 5,
+      "FTR": "A"
+    },
+    {
+      "Date": "27/10/2023",
+      "HomeTeam": "Dundee United",
+      "AwayTeam": "Arbroath",
+      "FTHG": 6,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/10/2023",
+      "HomeTeam": "Queens Park",
+      "AwayTeam": "Partick",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "28/10/2023",
+      "HomeTeam": "Ayr",
+      "AwayTeam": "Morton",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "28/10/2023",
+      "HomeTeam": "Inverness C",
+      "AwayTeam": "Airdrie Utd",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/10/2023",
+      "HomeTeam": "Raith Rvs",
+      "AwayTeam": "Dunfermline",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "31/10/2023",
+      "HomeTeam": "Airdrie Utd",
+      "AwayTeam": "Dundee United",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "31/10/2023",
+      "HomeTeam": "Morton",
+      "AwayTeam": "Raith Rvs",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "31/10/2023",
+      "HomeTeam": "Partick",
+      "AwayTeam": "Ayr",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "03/11/2023",
+      "HomeTeam": "Morton",
+      "AwayTeam": "Dunfermline",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "04/11/2023",
+      "HomeTeam": "Arbroath",
+      "AwayTeam": "Partick",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "04/11/2023",
+      "HomeTeam": "Ayr",
+      "AwayTeam": "Queens Park",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "04/11/2023",
+      "HomeTeam": "Dundee United",
+      "AwayTeam": "Inverness C",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "04/11/2023",
+      "HomeTeam": "Raith Rvs",
+      "AwayTeam": "Airdrie Utd",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "10/11/2023",
+      "HomeTeam": "Dunfermline",
+      "AwayTeam": "Dundee United",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "11/11/2023",
+      "HomeTeam": "Airdrie Utd",
+      "AwayTeam": "Arbroath",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/11/2023",
+      "HomeTeam": "Inverness C",
+      "AwayTeam": "Ayr",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/11/2023",
+      "HomeTeam": "Partick",
+      "AwayTeam": "Morton",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/11/2023",
+      "HomeTeam": "Queens Park",
+      "AwayTeam": "Raith Rvs",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "18/11/2023",
+      "HomeTeam": "Dunfermline",
+      "AwayTeam": "Inverness C",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "28/11/2023",
+      "HomeTeam": "Dunfermline",
+      "AwayTeam": "Arbroath",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/12/2023",
+      "HomeTeam": "Inverness C",
+      "AwayTeam": "Raith Rvs",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "02/12/2023",
+      "HomeTeam": "Partick",
+      "AwayTeam": "Airdrie Utd",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/12/2023",
+      "HomeTeam": "Raith Rvs",
+      "AwayTeam": "Partick",
+      "FTHG": 4,
+      "FTAG": 3,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/12/2023",
+      "HomeTeam": "Airdrie Utd",
+      "AwayTeam": "Dunfermline",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "09/12/2023",
+      "HomeTeam": "Arbroath",
+      "AwayTeam": "Morton",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "09/12/2023",
+      "HomeTeam": "Dundee United",
+      "AwayTeam": "Ayr",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/12/2023",
+      "HomeTeam": "Queens Park",
+      "AwayTeam": "Inverness C",
+      "FTHG": 1,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/12/2023",
+      "HomeTeam": "Morton",
+      "AwayTeam": "Inverness C",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/12/2023",
+      "HomeTeam": "Arbroath",
+      "AwayTeam": "Raith Rvs",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "16/12/2023",
+      "HomeTeam": "Ayr",
+      "AwayTeam": "Airdrie Utd",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/12/2023",
+      "HomeTeam": "Dundee United",
+      "AwayTeam": "Raith Rvs",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "16/12/2023",
+      "HomeTeam": "Dunfermline",
+      "AwayTeam": "Partick",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "16/12/2023",
+      "HomeTeam": "Inverness C",
+      "AwayTeam": "Arbroath",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "16/12/2023",
+      "HomeTeam": "Morton",
+      "AwayTeam": "Queens Park",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/12/2023",
+      "HomeTeam": "Queens Park",
+      "AwayTeam": "Dundee United",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "22/12/2023",
+      "HomeTeam": "Raith Rvs",
+      "AwayTeam": "Ayr",
+      "FTHG": 4,
+      "FTAG": 4,
+      "FTR": "D"
+    },
+    {
+      "Date": "23/12/2023",
+      "HomeTeam": "Airdrie Utd",
+      "AwayTeam": "Morton",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "23/12/2023",
+      "HomeTeam": "Arbroath",
+      "AwayTeam": "Dunfermline",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "23/12/2023",
+      "HomeTeam": "Partick",
+      "AwayTeam": "Inverness C",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "29/12/2023",
+      "HomeTeam": "Dundee United",
+      "AwayTeam": "Partick",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/12/2023",
+      "HomeTeam": "Ayr",
+      "AwayTeam": "Dunfermline",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "30/12/2023",
+      "HomeTeam": "Inverness C",
+      "AwayTeam": "Morton",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "30/12/2023",
+      "HomeTeam": "Queens Park",
+      "AwayTeam": "Airdrie Utd",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "30/12/2023",
+      "HomeTeam": "Raith Rvs",
+      "AwayTeam": "Arbroath",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "02/01/2024",
+      "HomeTeam": "Airdrie Utd",
+      "AwayTeam": "Inverness C",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/01/2024",
+      "HomeTeam": "Arbroath",
+      "AwayTeam": "Dundee United",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "02/01/2024",
+      "HomeTeam": "Dunfermline",
+      "AwayTeam": "Raith Rvs",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "02/01/2024",
+      "HomeTeam": "Morton",
+      "AwayTeam": "Ayr",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/01/2024",
+      "HomeTeam": "Partick",
+      "AwayTeam": "Queens Park",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/01/2024",
+      "HomeTeam": "Queens Park",
+      "AwayTeam": "Dunfermline",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/01/2024",
+      "HomeTeam": "Airdrie Utd",
+      "AwayTeam": "Raith Rvs",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/01/2024",
+      "HomeTeam": "Ayr",
+      "AwayTeam": "Inverness C",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "06/01/2024",
+      "HomeTeam": "Dundee United",
+      "AwayTeam": "Morton",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "06/01/2024",
+      "HomeTeam": "Partick",
+      "AwayTeam": "Arbroath",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/01/2024",
+      "HomeTeam": "Inverness C",
+      "AwayTeam": "Dundee United",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "13/01/2024",
+      "HomeTeam": "Arbroath",
+      "AwayTeam": "Ayr",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "13/01/2024",
+      "HomeTeam": "Morton",
+      "AwayTeam": "Partick",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "13/01/2024",
+      "HomeTeam": "Raith Rvs",
+      "AwayTeam": "Queens Park",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "23/01/2024",
+      "HomeTeam": "Ayr",
+      "AwayTeam": "Arbroath",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/01/2024",
+      "HomeTeam": "Airdrie Utd",
+      "AwayTeam": "Partick",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "27/01/2024",
+      "HomeTeam": "Dundee United",
+      "AwayTeam": "Dunfermline",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "27/01/2024",
+      "HomeTeam": "Morton",
+      "AwayTeam": "Arbroath",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/01/2024",
+      "HomeTeam": "Queens Park",
+      "AwayTeam": "Ayr",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "27/01/2024",
+      "HomeTeam": "Raith Rvs",
+      "AwayTeam": "Inverness C",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/02/2024",
+      "HomeTeam": "Ayr",
+      "AwayTeam": "Dundee United",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/02/2024",
+      "HomeTeam": "Dunfermline",
+      "AwayTeam": "Morton",
+      "FTHG": 0,
+      "FTAG": 5,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/02/2024",
+      "HomeTeam": "Inverness C",
+      "AwayTeam": "Queens Park",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "10/02/2024",
+      "HomeTeam": "Dunfermline",
+      "AwayTeam": "Queens Park",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "16/02/2024",
+      "HomeTeam": "Raith Rvs",
+      "AwayTeam": "Dundee United",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/02/2024",
+      "HomeTeam": "Airdrie Utd",
+      "AwayTeam": "Ayr",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "17/02/2024",
+      "HomeTeam": "Dunfermline",
+      "AwayTeam": "Arbroath",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "17/02/2024",
+      "HomeTeam": "Inverness C",
+      "AwayTeam": "Partick",
+      "FTHG": 3,
+      "FTAG": 3,
+      "FTR": "D"
+    },
+    {
+      "Date": "17/02/2024",
+      "HomeTeam": "Queens Park",
+      "AwayTeam": "Morton",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "23/02/2024",
+      "HomeTeam": "Partick",
+      "AwayTeam": "Dunfermline",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "24/02/2024",
+      "HomeTeam": "Arbroath",
+      "AwayTeam": "Inverness C",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "24/02/2024",
+      "HomeTeam": "Ayr",
+      "AwayTeam": "Raith Rvs",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "24/02/2024",
+      "HomeTeam": "Dundee United",
+      "AwayTeam": "Queens Park",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/02/2024",
+      "HomeTeam": "Morton",
+      "AwayTeam": "Airdrie Utd",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/02/2024",
+      "HomeTeam": "Ayr",
+      "AwayTeam": "Partick",
+      "FTHG": 4,
+      "FTAG": 3,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/02/2024",
+      "HomeTeam": "Dundee United",
+      "AwayTeam": "Airdrie Utd",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "27/02/2024",
+      "HomeTeam": "Inverness C",
+      "AwayTeam": "Dunfermline",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "27/02/2024",
+      "HomeTeam": "Queens Park",
+      "AwayTeam": "Arbroath",
+      "FTHG": 6,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/02/2024",
+      "HomeTeam": "Raith Rvs",
+      "AwayTeam": "Morton",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "01/03/2024",
+      "HomeTeam": "Arbroath",
+      "AwayTeam": "Raith Rvs",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/03/2024",
+      "HomeTeam": "Airdrie Utd",
+      "AwayTeam": "Queens Park",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "02/03/2024",
+      "HomeTeam": "Dunfermline",
+      "AwayTeam": "Ayr",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/03/2024",
+      "HomeTeam": "Morton",
+      "AwayTeam": "Inverness C",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "02/03/2024",
+      "HomeTeam": "Partick",
+      "AwayTeam": "Dundee United",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/03/2024",
+      "HomeTeam": "Dunfermline",
+      "AwayTeam": "Airdrie Utd",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "05/03/2024",
+      "HomeTeam": "Morton",
+      "AwayTeam": "Dundee United",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "09/03/2024",
+      "HomeTeam": "Dundee United",
+      "AwayTeam": "Arbroath",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/03/2024",
+      "HomeTeam": "Inverness C",
+      "AwayTeam": "Airdrie Utd",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "09/03/2024",
+      "HomeTeam": "Queens Park",
+      "AwayTeam": "Partick",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "09/03/2024",
+      "HomeTeam": "Raith Rvs",
+      "AwayTeam": "Dunfermline",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/03/2024",
+      "HomeTeam": "Partick",
+      "AwayTeam": "Raith Rvs",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "15/03/2024",
+      "HomeTeam": "Dunfermline",
+      "AwayTeam": "Dundee United",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/03/2024",
+      "HomeTeam": "Airdrie Utd",
+      "AwayTeam": "Arbroath",
+      "FTHG": 5,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/03/2024",
+      "HomeTeam": "Inverness C",
+      "AwayTeam": "Ayr",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "16/03/2024",
+      "HomeTeam": "Partick",
+      "AwayTeam": "Morton",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/03/2024",
+      "HomeTeam": "Queens Park",
+      "AwayTeam": "Raith Rvs",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "23/03/2024",
+      "HomeTeam": "Arbroath",
+      "AwayTeam": "Partick",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "23/03/2024",
+      "HomeTeam": "Ayr",
+      "AwayTeam": "Queens Park",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "23/03/2024",
+      "HomeTeam": "Dundee United",
+      "AwayTeam": "Inverness C",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "23/03/2024",
+      "HomeTeam": "Morton",
+      "AwayTeam": "Dunfermline",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "29/03/2024",
+      "HomeTeam": "Ayr",
+      "AwayTeam": "Airdrie Utd",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/03/2024",
+      "HomeTeam": "Arbroath",
+      "AwayTeam": "Dunfermline",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "30/03/2024",
+      "HomeTeam": "Dundee United",
+      "AwayTeam": "Raith Rvs",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/03/2024",
+      "HomeTeam": "Morton",
+      "AwayTeam": "Queens Park",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/03/2024",
+      "HomeTeam": "Partick",
+      "AwayTeam": "Inverness C",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/04/2024",
+      "HomeTeam": "Arbroath",
+      "AwayTeam": "Airdrie Utd",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "06/04/2024",
+      "HomeTeam": "Airdrie Utd",
+      "AwayTeam": "Morton",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/04/2024",
+      "HomeTeam": "Dunfermline",
+      "AwayTeam": "Partick",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "06/04/2024",
+      "HomeTeam": "Inverness C",
+      "AwayTeam": "Arbroath",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/04/2024",
+      "HomeTeam": "Queens Park",
+      "AwayTeam": "Dundee United",
+      "FTHG": 0,
+      "FTAG": 5,
+      "FTR": "A"
+    },
+    {
+      "Date": "06/04/2024",
+      "HomeTeam": "Raith Rvs",
+      "AwayTeam": "Ayr",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/04/2024",
+      "HomeTeam": "Ayr",
+      "AwayTeam": "Morton",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "09/04/2024",
+      "HomeTeam": "Raith Rvs",
+      "AwayTeam": "Airdrie Utd",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/04/2024",
+      "HomeTeam": "Morton",
+      "AwayTeam": "Dundee United",
+      "FTHG": 1,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "13/04/2024",
+      "HomeTeam": "Airdrie Utd",
+      "AwayTeam": "Dunfermline",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/04/2024",
+      "HomeTeam": "Ayr",
+      "AwayTeam": "Arbroath",
+      "FTHG": 5,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/04/2024",
+      "HomeTeam": "Queens Park",
+      "AwayTeam": "Inverness C",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "13/04/2024",
+      "HomeTeam": "Raith Rvs",
+      "AwayTeam": "Partick",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/04/2024",
+      "HomeTeam": "Inverness C",
+      "AwayTeam": "Raith Rvs",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/04/2024",
+      "HomeTeam": "Arbroath",
+      "AwayTeam": "Morton",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/04/2024",
+      "HomeTeam": "Dundee United",
+      "AwayTeam": "Ayr",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/04/2024",
+      "HomeTeam": "Dunfermline",
+      "AwayTeam": "Queens Park",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "20/04/2024",
+      "HomeTeam": "Partick",
+      "AwayTeam": "Airdrie Utd",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/04/2024",
+      "HomeTeam": "Airdrie Utd",
+      "AwayTeam": "Dundee United",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "27/04/2024",
+      "HomeTeam": "Arbroath",
+      "AwayTeam": "Queens Park",
+      "FTHG": 0,
+      "FTAG": 5,
+      "FTR": "A"
+    },
+    {
+      "Date": "27/04/2024",
+      "HomeTeam": "Dunfermline",
+      "AwayTeam": "Inverness C",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "27/04/2024",
+      "HomeTeam": "Morton",
+      "AwayTeam": "Raith Rvs",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "27/04/2024",
+      "HomeTeam": "Partick",
+      "AwayTeam": "Ayr",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "03/05/2024",
+      "HomeTeam": "Ayr",
+      "AwayTeam": "Dunfermline",
+      "FTHG": 3,
+      "FTAG": 3,
+      "FTR": "D"
+    },
+    {
+      "Date": "03/05/2024",
+      "HomeTeam": "Dundee United",
+      "AwayTeam": "Partick",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/05/2024",
+      "HomeTeam": "Inverness C",
+      "AwayTeam": "Morton",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/05/2024",
+      "HomeTeam": "Queens Park",
+      "AwayTeam": "Airdrie Utd",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/05/2024",
+      "HomeTeam": "Raith Rvs",
+      "AwayTeam": "Arbroath",
+      "FTHG": 5,
+      "FTAG": 0,
+      "FTR": "H"
+    }
+  ]
+}

@@ -1,0 +1,1317 @@
+{
+  "matchweekDates": [
+    "30/08/2025",
+    "13/09/2025",
+    "20/09/2025",
+    "27/09/2025",
+    "04/10/2025",
+    "18/10/2025",
+    "25/10/2025",
+    "01/11/2025",
+    "08/11/2025",
+    "22/11/2025",
+    "29/11/2025",
+    "06/12/2025",
+    "13/12/2025",
+    "20/12/2025",
+    "10/01/2026",
+    "17/01/2026",
+    "24/01/2026",
+    "31/01/2026",
+    "07/02/2026",
+    "14/02/2026",
+    "21/02/2026",
+    "28/02/2026",
+    "04/03/2026"
+  ],
+  "matches": [
+    {
+      "Date": "23/08/2025",
+      "HomeTeam": "Aris",
+      "AwayTeam": "Volos NFC",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/08/2025",
+      "HomeTeam": "Olympiakos",
+      "AwayTeam": "Asteras Tripolis",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/08/2025",
+      "HomeTeam": "Panetolikos",
+      "AwayTeam": "Atromitos",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "24/08/2025",
+      "HomeTeam": "AEK",
+      "AwayTeam": "Panserraikos",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/08/2025",
+      "HomeTeam": "PAOK",
+      "AwayTeam": "Larisa",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/08/2025",
+      "HomeTeam": "Levadeiakos",
+      "AwayTeam": "Kifisia",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/08/2025",
+      "HomeTeam": "Volos NFC",
+      "AwayTeam": "Olympiakos",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "30/08/2025",
+      "HomeTeam": "Panserraikos",
+      "AwayTeam": "OFI Crete",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "30/08/2025",
+      "HomeTeam": "Aris",
+      "AwayTeam": "Panetolikos",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "30/08/2025",
+      "HomeTeam": "Larisa",
+      "AwayTeam": "Kifisia",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "31/08/2025",
+      "HomeTeam": "AEK",
+      "AwayTeam": "Asteras Tripolis",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "31/08/2025",
+      "HomeTeam": "PAOK",
+      "AwayTeam": "Atromitos",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "31/08/2025",
+      "HomeTeam": "Panathinaikos",
+      "AwayTeam": "Levadeiakos",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "13/09/2025",
+      "HomeTeam": "Olympiakos",
+      "AwayTeam": "Panserraikos",
+      "FTHG": 5,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/09/2025",
+      "HomeTeam": "Atromitos",
+      "AwayTeam": "Aris",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "13/09/2025",
+      "HomeTeam": "Panetolikos",
+      "AwayTeam": "Volos NFC",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "14/09/2025",
+      "HomeTeam": "Asteras Tripolis",
+      "AwayTeam": "Larisa",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "14/09/2025",
+      "HomeTeam": "Kifisia",
+      "AwayTeam": "Panathinaikos",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/09/2025",
+      "HomeTeam": "Levadeiakos",
+      "AwayTeam": "AEK",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "14/09/2025",
+      "HomeTeam": "OFI Crete",
+      "AwayTeam": "PAOK",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/09/2025",
+      "HomeTeam": "Kifisia",
+      "AwayTeam": "Aris",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/09/2025",
+      "HomeTeam": "Panserraikos",
+      "AwayTeam": "Atromitos",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "20/09/2025",
+      "HomeTeam": "Volos NFC",
+      "AwayTeam": "Asteras Tripolis",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/09/2025",
+      "HomeTeam": "PAOK",
+      "AwayTeam": "Panetolikos",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "21/09/2025",
+      "HomeTeam": "Larisa",
+      "AwayTeam": "AEK",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "21/09/2025",
+      "HomeTeam": "Levadeiakos",
+      "AwayTeam": "OFI Crete",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/09/2025",
+      "HomeTeam": "Panathinaikos",
+      "AwayTeam": "Olympiakos",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "27/09/2025",
+      "HomeTeam": "Olympiakos",
+      "AwayTeam": "Levadeiakos",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/09/2025",
+      "HomeTeam": "Aris",
+      "AwayTeam": "Panserraikos",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "28/09/2025",
+      "HomeTeam": "AEK",
+      "AwayTeam": "Volos NFC",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/09/2025",
+      "HomeTeam": "OFI Crete",
+      "AwayTeam": "Kifisia",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "28/09/2025",
+      "HomeTeam": "Asteras Tripolis",
+      "AwayTeam": "PAOK",
+      "FTHG": 3,
+      "FTAG": 3,
+      "FTR": "D"
+    },
+    {
+      "Date": "28/09/2025",
+      "HomeTeam": "Panetolikos",
+      "AwayTeam": "Panathinaikos",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "29/09/2025",
+      "HomeTeam": "Atromitos",
+      "AwayTeam": "Larisa",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "04/10/2025",
+      "HomeTeam": "OFI Crete",
+      "AwayTeam": "Aris",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/10/2025",
+      "HomeTeam": "Panserraikos",
+      "AwayTeam": "Asteras Tripolis",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/10/2025",
+      "HomeTeam": "Larisa",
+      "AwayTeam": "Volos NFC",
+      "FTHG": 2,
+      "FTAG": 5,
+      "FTR": "A"
+    },
+    {
+      "Date": "05/10/2025",
+      "HomeTeam": "Kifisia",
+      "AwayTeam": "AEK",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "05/10/2025",
+      "HomeTeam": "Levadeiakos",
+      "AwayTeam": "Panetolikos",
+      "FTHG": 6,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/10/2025",
+      "HomeTeam": "PAOK",
+      "AwayTeam": "Olympiakos",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/10/2025",
+      "HomeTeam": "Panathinaikos",
+      "AwayTeam": "Atromitos",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "18/10/2025",
+      "HomeTeam": "Larisa",
+      "AwayTeam": "Olympiakos",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "18/10/2025",
+      "HomeTeam": "Atromitos",
+      "AwayTeam": "Levadeiakos",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "18/10/2025",
+      "HomeTeam": "Panetolikos",
+      "AwayTeam": "OFI Crete",
+      "FTHG": 4,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/10/2025",
+      "HomeTeam": "Asteras Tripolis",
+      "AwayTeam": "Kifisia",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/10/2025",
+      "HomeTeam": "Volos NFC",
+      "AwayTeam": "Panserraikos",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/10/2025",
+      "HomeTeam": "Aris",
+      "AwayTeam": "Panathinaikos",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/10/2025",
+      "HomeTeam": "AEK",
+      "AwayTeam": "PAOK",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "25/10/2025",
+      "HomeTeam": "Kifisia",
+      "AwayTeam": "Panetolikos",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "25/10/2025",
+      "HomeTeam": "Panserraikos",
+      "AwayTeam": "Larisa",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "25/10/2025",
+      "HomeTeam": "OFI Crete",
+      "AwayTeam": "Atromitos",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/10/2025",
+      "HomeTeam": "Levadeiakos",
+      "AwayTeam": "Aris",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "26/10/2025",
+      "HomeTeam": "Panathinaikos",
+      "AwayTeam": "Asteras Tripolis",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/10/2025",
+      "HomeTeam": "PAOK",
+      "AwayTeam": "Volos NFC",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/10/2025",
+      "HomeTeam": "Olympiakos",
+      "AwayTeam": "AEK",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/11/2025",
+      "HomeTeam": "Volos NFC",
+      "AwayTeam": "Panathinaikos",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/11/2025",
+      "HomeTeam": "Atromitos",
+      "AwayTeam": "Kifisia",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/11/2025",
+      "HomeTeam": "Olympiakos",
+      "AwayTeam": "Aris",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/11/2025",
+      "HomeTeam": "Larisa",
+      "AwayTeam": "Levadeiakos",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "02/11/2025",
+      "HomeTeam": "Panserraikos",
+      "AwayTeam": "PAOK",
+      "FTHG": 0,
+      "FTAG": 5,
+      "FTR": "A"
+    },
+    {
+      "Date": "02/11/2025",
+      "HomeTeam": "AEK",
+      "AwayTeam": "Panetolikos",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/11/2025",
+      "HomeTeam": "Asteras Tripolis",
+      "AwayTeam": "OFI Crete",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/11/2025",
+      "HomeTeam": "Panetolikos",
+      "AwayTeam": "Larisa",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/11/2025",
+      "HomeTeam": "Aris",
+      "AwayTeam": "Asteras Tripolis",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "09/11/2025",
+      "HomeTeam": "Kifisia",
+      "AwayTeam": "Olympiakos",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "09/11/2025",
+      "HomeTeam": "Levadeiakos",
+      "AwayTeam": "Panserraikos",
+      "FTHG": 5,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/11/2025",
+      "HomeTeam": "OFI Crete",
+      "AwayTeam": "AEK",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "09/11/2025",
+      "HomeTeam": "Atromitos",
+      "AwayTeam": "Volos NFC",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "09/11/2025",
+      "HomeTeam": "Panathinaikos",
+      "AwayTeam": "PAOK",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/11/2025",
+      "HomeTeam": "Asteras Tripolis",
+      "AwayTeam": "Panetolikos",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "22/11/2025",
+      "HomeTeam": "Olympiakos",
+      "AwayTeam": "Atromitos",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/11/2025",
+      "HomeTeam": "Panserraikos",
+      "AwayTeam": "Panathinaikos",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "23/11/2025",
+      "HomeTeam": "PAOK",
+      "AwayTeam": "Kifisia",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/11/2025",
+      "HomeTeam": "AEK",
+      "AwayTeam": "Aris",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/11/2025",
+      "HomeTeam": "Volos NFC",
+      "AwayTeam": "Levadeiakos",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "24/11/2025",
+      "HomeTeam": "Larisa",
+      "AwayTeam": "OFI Crete",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "29/11/2025",
+      "HomeTeam": "OFI Crete",
+      "AwayTeam": "Volos NFC",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "29/11/2025",
+      "HomeTeam": "Aris",
+      "AwayTeam": "Larisa",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/11/2025",
+      "HomeTeam": "Kifisia",
+      "AwayTeam": "Panserraikos",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/11/2025",
+      "HomeTeam": "Atromitos",
+      "AwayTeam": "Asteras Tripolis",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "30/11/2025",
+      "HomeTeam": "Panetolikos",
+      "AwayTeam": "Olympiakos",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "30/11/2025",
+      "HomeTeam": "Levadeiakos",
+      "AwayTeam": "PAOK",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "30/11/2025",
+      "HomeTeam": "Panathinaikos",
+      "AwayTeam": "AEK",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "06/12/2025",
+      "HomeTeam": "Olympiakos",
+      "AwayTeam": "OFI Crete",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/12/2025",
+      "HomeTeam": "Volos NFC",
+      "AwayTeam": "Kifisia",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "07/12/2025",
+      "HomeTeam": "Asteras Tripolis",
+      "AwayTeam": "Levadeiakos",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "07/12/2025",
+      "HomeTeam": "Larisa",
+      "AwayTeam": "Panathinaikos",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "07/12/2025",
+      "HomeTeam": "PAOK",
+      "AwayTeam": "Aris",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/12/2025",
+      "HomeTeam": "AEK",
+      "AwayTeam": "Atromitos",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/12/2025",
+      "HomeTeam": "Panserraikos",
+      "AwayTeam": "Panetolikos",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "13/12/2025",
+      "HomeTeam": "Levadeiakos",
+      "AwayTeam": "Larisa",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/12/2025",
+      "HomeTeam": "OFI Crete",
+      "AwayTeam": "Panserraikos",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/12/2025",
+      "HomeTeam": "Kifisia",
+      "AwayTeam": "Asteras Tripolis",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "14/12/2025",
+      "HomeTeam": "Panetolikos",
+      "AwayTeam": "AEK",
+      "FTHG": 0,
+      "FTAG": 5,
+      "FTR": "A"
+    },
+    {
+      "Date": "14/12/2025",
+      "HomeTeam": "Atromitos",
+      "AwayTeam": "PAOK",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/12/2025",
+      "HomeTeam": "Aris",
+      "AwayTeam": "Olympiakos",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "14/12/2025",
+      "HomeTeam": "Panathinaikos",
+      "AwayTeam": "Volos NFC",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/12/2025",
+      "HomeTeam": "Asteras Tripolis",
+      "AwayTeam": "Aris",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/12/2025",
+      "HomeTeam": "Volos NFC",
+      "AwayTeam": "Panetolikos",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/12/2025",
+      "HomeTeam": "Olympiakos",
+      "AwayTeam": "Kifisia",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "21/12/2025",
+      "HomeTeam": "Larisa",
+      "AwayTeam": "Atromitos",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "21/12/2025",
+      "HomeTeam": "PAOK",
+      "AwayTeam": "Panathinaikos",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/12/2025",
+      "HomeTeam": "AEK",
+      "AwayTeam": "OFI Crete",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/12/2025",
+      "HomeTeam": "Panserraikos",
+      "AwayTeam": "Levadeiakos",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "10/01/2026",
+      "HomeTeam": "Kifisia",
+      "AwayTeam": "Larisa",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "10/01/2026",
+      "HomeTeam": "Atromitos",
+      "AwayTeam": "Olympiakos",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "10/01/2026",
+      "HomeTeam": "Panetolikos",
+      "AwayTeam": "PAOK",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "11/01/2026",
+      "HomeTeam": "Levadeiakos",
+      "AwayTeam": "Volos NFC",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/01/2026",
+      "HomeTeam": "OFI Crete",
+      "AwayTeam": "Asteras Tripolis",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/01/2026",
+      "HomeTeam": "Aris",
+      "AwayTeam": "AEK",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "11/01/2026",
+      "HomeTeam": "Panathinaikos",
+      "AwayTeam": "Panserraikos",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/01/2026",
+      "HomeTeam": "Panserraikos",
+      "AwayTeam": "Kifisia",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "18/01/2026",
+      "HomeTeam": "Larisa",
+      "AwayTeam": "Aris",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "18/01/2026",
+      "HomeTeam": "PAOK",
+      "AwayTeam": "OFI Crete",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "18/01/2026",
+      "HomeTeam": "AEK",
+      "AwayTeam": "Panathinaikos",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/01/2026",
+      "HomeTeam": "Panetolikos",
+      "AwayTeam": "Levadeiakos",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/01/2026",
+      "HomeTeam": "Volos NFC",
+      "AwayTeam": "Atromitos",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "24/01/2026",
+      "HomeTeam": "Olympiakos",
+      "AwayTeam": "Volos NFC",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/01/2026",
+      "HomeTeam": "Asteras Tripolis",
+      "AwayTeam": "AEK",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "24/01/2026",
+      "HomeTeam": "Larisa",
+      "AwayTeam": "Panserraikos",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/01/2026",
+      "HomeTeam": "Aris",
+      "AwayTeam": "Levadeiakos",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "25/01/2026",
+      "HomeTeam": "OFI Crete",
+      "AwayTeam": "Panetolikos",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/01/2026",
+      "HomeTeam": "Atromitos",
+      "AwayTeam": "Panathinaikos",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "31/01/2026",
+      "HomeTeam": "Panetolikos",
+      "AwayTeam": "Aris",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "31/01/2026",
+      "HomeTeam": "Atromitos",
+      "AwayTeam": "OFI Crete",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "31/01/2026",
+      "HomeTeam": "Volos NFC",
+      "AwayTeam": "Larisa",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/02/2026",
+      "HomeTeam": "Levadeiakos",
+      "AwayTeam": "Asteras Tripolis",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/02/2026",
+      "HomeTeam": "Panathinaikos",
+      "AwayTeam": "Kifisia",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/02/2026",
+      "HomeTeam": "PAOK",
+      "AwayTeam": "Panserraikos",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/02/2026",
+      "HomeTeam": "AEK",
+      "AwayTeam": "Olympiakos",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "04/02/2026",
+      "HomeTeam": "Asteras Tripolis",
+      "AwayTeam": "Olympiakos",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "07/02/2026",
+      "HomeTeam": "Larisa",
+      "AwayTeam": "Panetolikos",
+      "FTHG": 1,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "07/02/2026",
+      "HomeTeam": "Asteras Tripolis",
+      "AwayTeam": "Volos NFC",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/02/2026",
+      "HomeTeam": "Kifisia",
+      "AwayTeam": "Atromitos",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "08/02/2026",
+      "HomeTeam": "Panserraikos",
+      "AwayTeam": "AEK",
+      "FTHG": 0,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "08/02/2026",
+      "HomeTeam": "OFI Crete",
+      "AwayTeam": "Levadeiakos",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/02/2026",
+      "HomeTeam": "Aris",
+      "AwayTeam": "PAOK",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "08/02/2026",
+      "HomeTeam": "Olympiakos",
+      "AwayTeam": "Panathinaikos",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "14/02/2026",
+      "HomeTeam": "Panetolikos",
+      "AwayTeam": "Asteras Tripolis",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/02/2026",
+      "HomeTeam": "Levadeiakos",
+      "AwayTeam": "Olympiakos",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "14/02/2026",
+      "HomeTeam": "Volos NFC",
+      "AwayTeam": "Aris",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "15/02/2026",
+      "HomeTeam": "Kifisia",
+      "AwayTeam": "OFI Crete",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "15/02/2026",
+      "HomeTeam": "PAOK",
+      "AwayTeam": "AEK",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "15/02/2026",
+      "HomeTeam": "Panathinaikos",
+      "AwayTeam": "Larisa",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "16/02/2026",
+      "HomeTeam": "Atromitos",
+      "AwayTeam": "Panserraikos",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "21/02/2026",
+      "HomeTeam": "Asteras Tripolis",
+      "AwayTeam": "Atromitos",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/02/2026",
+      "HomeTeam": "Olympiakos",
+      "AwayTeam": "Panetolikos",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/02/2026",
+      "HomeTeam": "OFI Crete",
+      "AwayTeam": "Panathinaikos",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "22/02/2026",
+      "HomeTeam": "Panserraikos",
+      "AwayTeam": "Volos NFC",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/02/2026",
+      "HomeTeam": "Larisa",
+      "AwayTeam": "PAOK",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "22/02/2026",
+      "HomeTeam": "Aris",
+      "AwayTeam": "Kifisia",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "22/02/2026",
+      "HomeTeam": "AEK",
+      "AwayTeam": "Levadeiakos",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/02/2026",
+      "HomeTeam": "OFI Crete",
+      "AwayTeam": "Larisa",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/02/2026",
+      "HomeTeam": "Atromitos",
+      "AwayTeam": "Panetolikos",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/02/2026",
+      "HomeTeam": "Kifisia",
+      "AwayTeam": "Levadeiakos",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/03/2026",
+      "HomeTeam": "Panserraikos",
+      "AwayTeam": "Olympiakos",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/03/2026",
+      "HomeTeam": "Volos NFC",
+      "AwayTeam": "AEK",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "01/03/2026",
+      "HomeTeam": "PAOK",
+      "AwayTeam": "Asteras Tripolis",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/03/2026",
+      "HomeTeam": "Panathinaikos",
+      "AwayTeam": "Aris",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/03/2026",
+      "HomeTeam": "Panathinaikos",
+      "AwayTeam": "OFI Crete",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/03/2026",
+      "HomeTeam": "Kifisia",
+      "AwayTeam": "PAOK",
+      "FTHG": 1,
+      "FTAG": 4,
+      "FTR": "A"
+    }
+  ]
+}

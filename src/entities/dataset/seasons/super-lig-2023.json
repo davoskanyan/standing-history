@@ -1,0 +1,3084 @@
+{
+  "matchweekDates": [
+    "14/08/2023",
+    "21/08/2023",
+    "02/09/2023",
+    "16/09/2023",
+    "23/09/2023",
+    "29/09/2023",
+    "06/10/2023",
+    "21/10/2023",
+    "27/10/2023",
+    "03/11/2023",
+    "08/11/2023",
+    "12/11/2023",
+    "27/11/2023",
+    "04/12/2023",
+    "11/12/2023",
+    "21/12/2023",
+    "25/12/2023",
+    "07/01/2024",
+    "11/01/2024",
+    "15/01/2024",
+    "22/01/2024",
+    "25/01/2024",
+    "29/01/2024",
+    "04/02/2024",
+    "12/02/2024",
+    "19/02/2024",
+    "26/02/2024",
+    "04/03/2024",
+    "11/03/2024",
+    "17/03/2024",
+    "04/04/2024",
+    "15/04/2024",
+    "22/04/2024",
+    "29/04/2024",
+    "06/05/2024",
+    "12/05/2024",
+    "19/05/2024",
+    "26/05/2024"
+  ],
+  "matches": [
+    {
+      "Date": "11/08/2023",
+      "HomeTeam": "Trabzonspor",
+      "AwayTeam": "Antalyaspor",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/08/2023",
+      "HomeTeam": "Kasimpasa",
+      "AwayTeam": "Ankaragucu",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/08/2023",
+      "HomeTeam": "Konyaspor",
+      "AwayTeam": "Istanbulspor",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "12/08/2023",
+      "HomeTeam": "Kayserispor",
+      "AwayTeam": "Galatasaray",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "12/08/2023",
+      "HomeTeam": "Pendikspor",
+      "AwayTeam": "Hatayspor",
+      "FTHG": 1,
+      "FTAG": 5,
+      "FTR": "A"
+    },
+    {
+      "Date": "13/08/2023",
+      "HomeTeam": "Sivasspor",
+      "AwayTeam": "Samsunspor",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "13/08/2023",
+      "HomeTeam": "Ad. Demirspor",
+      "AwayTeam": "Rizespor",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/08/2023",
+      "HomeTeam": "Fenerbahce",
+      "AwayTeam": "Gaziantep",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/08/2023",
+      "HomeTeam": "Alanyaspor",
+      "AwayTeam": "Buyuksehyr",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/08/2023",
+      "HomeTeam": "Karagumruk",
+      "AwayTeam": "Besiktas",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "18/08/2023",
+      "HomeTeam": "Antalyaspor",
+      "AwayTeam": "Konyaspor",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "18/08/2023",
+      "HomeTeam": "Istanbulspor",
+      "AwayTeam": "Kayserispor",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/08/2023",
+      "HomeTeam": "Rizespor",
+      "AwayTeam": "Alanyaspor",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/08/2023",
+      "HomeTeam": "Galatasaray",
+      "AwayTeam": "Trabzonspor",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/08/2023",
+      "HomeTeam": "Hatayspor",
+      "AwayTeam": "Kasimpasa",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "20/08/2023",
+      "HomeTeam": "Buyuksehyr",
+      "AwayTeam": "Karagumruk",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/08/2023",
+      "HomeTeam": "Besiktas",
+      "AwayTeam": "Pendikspor",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "20/08/2023",
+      "HomeTeam": "Gaziantep",
+      "AwayTeam": "Sivasspor",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/08/2023",
+      "HomeTeam": "Ankaragucu",
+      "AwayTeam": "Ad. Demirspor",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "21/08/2023",
+      "HomeTeam": "Samsunspor",
+      "AwayTeam": "Fenerbahce",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "25/08/2023",
+      "HomeTeam": "Konyaspor",
+      "AwayTeam": "Gaziantep",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/08/2023",
+      "HomeTeam": "Kasimpasa",
+      "AwayTeam": "Pendikspor",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "26/08/2023",
+      "HomeTeam": "Trabzonspor",
+      "AwayTeam": "Rizespor",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/08/2023",
+      "HomeTeam": "Sivasspor",
+      "AwayTeam": "Antalyaspor",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "27/08/2023",
+      "HomeTeam": "Karagumruk",
+      "AwayTeam": "Ankaragucu",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "27/08/2023",
+      "HomeTeam": "Kayserispor",
+      "AwayTeam": "Samsunspor",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/08/2023",
+      "HomeTeam": "Alanyaspor",
+      "AwayTeam": "Hatayspor",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "01/09/2023",
+      "HomeTeam": "Kasimpasa",
+      "AwayTeam": "Trabzonspor",
+      "FTHG": 1,
+      "FTAG": 5,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/09/2023",
+      "HomeTeam": "Rizespor",
+      "AwayTeam": "Karagumruk",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/09/2023",
+      "HomeTeam": "Buyuksehyr",
+      "AwayTeam": "Konyaspor",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "02/09/2023",
+      "HomeTeam": "Pendikspor",
+      "AwayTeam": "Alanyaspor",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "02/09/2023",
+      "HomeTeam": "Antalyaspor",
+      "AwayTeam": "Kayserispor",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "02/09/2023",
+      "HomeTeam": "Gaziantep",
+      "AwayTeam": "Galatasaray",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/09/2023",
+      "HomeTeam": "Besiktas",
+      "AwayTeam": "Sivasspor",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/09/2023",
+      "HomeTeam": "Ankaragucu",
+      "AwayTeam": "Fenerbahce",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/09/2023",
+      "HomeTeam": "Hatayspor",
+      "AwayTeam": "Ad. Demirspor",
+      "FTHG": 3,
+      "FTAG": 3,
+      "FTR": "D"
+    },
+    {
+      "Date": "16/09/2023",
+      "HomeTeam": "Kayserispor",
+      "AwayTeam": "Gaziantep",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/09/2023",
+      "HomeTeam": "Konyaspor",
+      "AwayTeam": "Rizespor",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "16/09/2023",
+      "HomeTeam": "Ad. Demirspor",
+      "AwayTeam": "Pendikspor",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/09/2023",
+      "HomeTeam": "Galatasaray",
+      "AwayTeam": "Samsunspor",
+      "FTHG": 4,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/09/2023",
+      "HomeTeam": "Fenerbahce",
+      "AwayTeam": "Antalyaspor",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/09/2023",
+      "HomeTeam": "Istanbulspor",
+      "AwayTeam": "Buyuksehyr",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "17/09/2023",
+      "HomeTeam": "Alanyaspor",
+      "AwayTeam": "Kasimpasa",
+      "FTHG": 3,
+      "FTAG": 3,
+      "FTR": "D"
+    },
+    {
+      "Date": "17/09/2023",
+      "HomeTeam": "Trabzonspor",
+      "AwayTeam": "Besiktas",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "18/09/2023",
+      "HomeTeam": "Karagumruk",
+      "AwayTeam": "Hatayspor",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "18/09/2023",
+      "HomeTeam": "Sivasspor",
+      "AwayTeam": "Ankaragucu",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "22/09/2023",
+      "HomeTeam": "Gaziantep",
+      "AwayTeam": "Istanbulspor",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/09/2023",
+      "HomeTeam": "Pendikspor",
+      "AwayTeam": "Karagumruk",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "23/09/2023",
+      "HomeTeam": "Rizespor",
+      "AwayTeam": "Sivasspor",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "23/09/2023",
+      "HomeTeam": "Antalyaspor",
+      "AwayTeam": "Samsunspor",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/09/2023",
+      "HomeTeam": "Buyuksehyr",
+      "AwayTeam": "Galatasaray",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "24/09/2023",
+      "HomeTeam": "Ankaragucu",
+      "AwayTeam": "Konyaspor",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "24/09/2023",
+      "HomeTeam": "Besiktas",
+      "AwayTeam": "Kayserispor",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/09/2023",
+      "HomeTeam": "Alanyaspor",
+      "AwayTeam": "Fenerbahce",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "24/09/2023",
+      "HomeTeam": "Kasimpasa",
+      "AwayTeam": "Ad. Demirspor",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/09/2023",
+      "HomeTeam": "Hatayspor",
+      "AwayTeam": "Trabzonspor",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/09/2023",
+      "HomeTeam": "Istanbulspor",
+      "AwayTeam": "Galatasaray",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "27/09/2023",
+      "HomeTeam": "Ad. Demirspor",
+      "AwayTeam": "Besiktas",
+      "FTHG": 4,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/09/2023",
+      "HomeTeam": "Fenerbahce",
+      "AwayTeam": "Buyuksehyr",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/09/2023",
+      "HomeTeam": "Samsunspor",
+      "AwayTeam": "Gaziantep",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "30/09/2023",
+      "HomeTeam": "Sivasspor",
+      "AwayTeam": "Hatayspor",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "30/09/2023",
+      "HomeTeam": "Istanbulspor",
+      "AwayTeam": "Antalyaspor",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "30/09/2023",
+      "HomeTeam": "Trabzonspor",
+      "AwayTeam": "Pendikspor",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/09/2023",
+      "HomeTeam": "Galatasaray",
+      "AwayTeam": "Ankaragucu",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/10/2023",
+      "HomeTeam": "Karagumruk",
+      "AwayTeam": "Kasimpasa",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/10/2023",
+      "HomeTeam": "Fenerbahce",
+      "AwayTeam": "Rizespor",
+      "FTHG": 5,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/10/2023",
+      "HomeTeam": "Ad. Demirspor",
+      "AwayTeam": "Alanyaspor",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/10/2023",
+      "HomeTeam": "Konyaspor",
+      "AwayTeam": "Besiktas",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "02/10/2023",
+      "HomeTeam": "Kayserispor",
+      "AwayTeam": "Buyuksehyr",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "06/10/2023",
+      "HomeTeam": "Ad. Demirspor",
+      "AwayTeam": "Trabzonspor",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/10/2023",
+      "HomeTeam": "Alanyaspor",
+      "AwayTeam": "Karagumruk",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/10/2023",
+      "HomeTeam": "Pendikspor",
+      "AwayTeam": "Sivasspor",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "07/10/2023",
+      "HomeTeam": "Ankaragucu",
+      "AwayTeam": "Kayserispor",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/10/2023",
+      "HomeTeam": "Antalyaspor",
+      "AwayTeam": "Galatasaray",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "07/10/2023",
+      "HomeTeam": "Buyuksehyr",
+      "AwayTeam": "Gaziantep",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/10/2023",
+      "HomeTeam": "Rizespor",
+      "AwayTeam": "Samsunspor",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/10/2023",
+      "HomeTeam": "Besiktas",
+      "AwayTeam": "Istanbulspor",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/10/2023",
+      "HomeTeam": "Hatayspor",
+      "AwayTeam": "Konyaspor",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/10/2023",
+      "HomeTeam": "Kasimpasa",
+      "AwayTeam": "Fenerbahce",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/10/2023",
+      "HomeTeam": "Kayserispor",
+      "AwayTeam": "Rizespor",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/10/2023",
+      "HomeTeam": "Gaziantep",
+      "AwayTeam": "Antalyaspor",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/10/2023",
+      "HomeTeam": "Konyaspor",
+      "AwayTeam": "Pendikspor",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/10/2023",
+      "HomeTeam": "Galatasaray",
+      "AwayTeam": "Besiktas",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/10/2023",
+      "HomeTeam": "Sivasspor",
+      "AwayTeam": "Kasimpasa",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "22/10/2023",
+      "HomeTeam": "Istanbulspor",
+      "AwayTeam": "Ankaragucu",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/10/2023",
+      "HomeTeam": "Fenerbahce",
+      "AwayTeam": "Hatayspor",
+      "FTHG": 4,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/10/2023",
+      "HomeTeam": "Samsunspor",
+      "AwayTeam": "Buyuksehyr",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "23/10/2023",
+      "HomeTeam": "Karagumruk",
+      "AwayTeam": "Ad. Demirspor",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/10/2023",
+      "HomeTeam": "Trabzonspor",
+      "AwayTeam": "Alanyaspor",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/10/2023",
+      "HomeTeam": "Hatayspor",
+      "AwayTeam": "Kayserispor",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "27/10/2023",
+      "HomeTeam": "Kasimpasa",
+      "AwayTeam": "Istanbulspor",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/10/2023",
+      "HomeTeam": "Alanyaspor",
+      "AwayTeam": "Sivasspor",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "28/10/2023",
+      "HomeTeam": "Ad. Demirspor",
+      "AwayTeam": "Konyaspor",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/10/2023",
+      "HomeTeam": "Rizespor",
+      "AwayTeam": "Galatasaray",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "29/10/2023",
+      "HomeTeam": "Karagumruk",
+      "AwayTeam": "Trabzonspor",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "29/10/2023",
+      "HomeTeam": "Ankaragucu",
+      "AwayTeam": "Samsunspor",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/10/2023",
+      "HomeTeam": "Antalyaspor",
+      "AwayTeam": "Buyuksehyr",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/10/2023",
+      "HomeTeam": "Pendikspor",
+      "AwayTeam": "Fenerbahce",
+      "FTHG": 0,
+      "FTAG": 5,
+      "FTR": "A"
+    },
+    {
+      "Date": "30/10/2023",
+      "HomeTeam": "Besiktas",
+      "AwayTeam": "Gaziantep",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/11/2023",
+      "HomeTeam": "Galatasaray",
+      "AwayTeam": "Kasimpasa",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/11/2023",
+      "HomeTeam": "Istanbulspor",
+      "AwayTeam": "Pendikspor",
+      "FTHG": 2,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "04/11/2023",
+      "HomeTeam": "Samsunspor",
+      "AwayTeam": "Hatayspor",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/11/2023",
+      "HomeTeam": "Fenerbahce",
+      "AwayTeam": "Trabzonspor",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "05/11/2023",
+      "HomeTeam": "Sivasspor",
+      "AwayTeam": "Ad. Demirspor",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/11/2023",
+      "HomeTeam": "Buyuksehyr",
+      "AwayTeam": "Ankaragucu",
+      "FTHG": 3,
+      "FTAG": 3,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/11/2023",
+      "HomeTeam": "Konyaspor",
+      "AwayTeam": "Karagumruk",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/11/2023",
+      "HomeTeam": "Antalyaspor",
+      "AwayTeam": "Besiktas",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/11/2023",
+      "HomeTeam": "Gaziantep",
+      "AwayTeam": "Rizespor",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/11/2023",
+      "HomeTeam": "Kayserispor",
+      "AwayTeam": "Alanyaspor",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/11/2023",
+      "HomeTeam": "Samsunspor",
+      "AwayTeam": "Istanbulspor",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/11/2023",
+      "HomeTeam": "Ankaragucu",
+      "AwayTeam": "Antalyaspor",
+      "FTHG": 0,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "10/11/2023",
+      "HomeTeam": "Trabzonspor",
+      "AwayTeam": "Konyaspor",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/11/2023",
+      "HomeTeam": "Kasimpasa",
+      "AwayTeam": "Kayserispor",
+      "FTHG": 3,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "11/11/2023",
+      "HomeTeam": "Alanyaspor",
+      "AwayTeam": "Gaziantep",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "11/11/2023",
+      "HomeTeam": "Karagumruk",
+      "AwayTeam": "Sivasspor",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/11/2023",
+      "HomeTeam": "Hatayspor",
+      "AwayTeam": "Galatasaray",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/11/2023",
+      "HomeTeam": "Pendikspor",
+      "AwayTeam": "Samsunspor",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/11/2023",
+      "HomeTeam": "Besiktas",
+      "AwayTeam": "Buyuksehyr",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/11/2023",
+      "HomeTeam": "Rizespor",
+      "AwayTeam": "Istanbulspor",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/11/2023",
+      "HomeTeam": "Ad. Demirspor",
+      "AwayTeam": "Fenerbahce",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "25/11/2023",
+      "HomeTeam": "Istanbulspor",
+      "AwayTeam": "Hatayspor",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/11/2023",
+      "HomeTeam": "Gaziantep",
+      "AwayTeam": "Ankaragucu",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "25/11/2023",
+      "HomeTeam": "Konyaspor",
+      "AwayTeam": "Kasimpasa",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/11/2023",
+      "HomeTeam": "Galatasaray",
+      "AwayTeam": "Alanyaspor",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/11/2023",
+      "HomeTeam": "Kayserispor",
+      "AwayTeam": "Ad. Demirspor",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "26/11/2023",
+      "HomeTeam": "Antalyaspor",
+      "AwayTeam": "Rizespor",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "26/11/2023",
+      "HomeTeam": "Samsunspor",
+      "AwayTeam": "Besiktas",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/11/2023",
+      "HomeTeam": "Fenerbahce",
+      "AwayTeam": "Karagumruk",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/11/2023",
+      "HomeTeam": "Buyuksehyr",
+      "AwayTeam": "Pendikspor",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/11/2023",
+      "HomeTeam": "Sivasspor",
+      "AwayTeam": "Trabzonspor",
+      "FTHG": 3,
+      "FTAG": 3,
+      "FTR": "D"
+    },
+    {
+      "Date": "01/12/2023",
+      "HomeTeam": "Hatayspor",
+      "AwayTeam": "Antalyaspor",
+      "FTHG": 3,
+      "FTAG": 3,
+      "FTR": "D"
+    },
+    {
+      "Date": "01/12/2023",
+      "HomeTeam": "Karagumruk",
+      "AwayTeam": "Istanbulspor",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/12/2023",
+      "HomeTeam": "Alanyaspor",
+      "AwayTeam": "Konyaspor",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "02/12/2023",
+      "HomeTeam": "Rizespor",
+      "AwayTeam": "Buyuksehyr",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/12/2023",
+      "HomeTeam": "Ad. Demirspor",
+      "AwayTeam": "Samsunspor",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "02/12/2023",
+      "HomeTeam": "Pendikspor",
+      "AwayTeam": "Galatasaray",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/12/2023",
+      "HomeTeam": "Kasimpasa",
+      "AwayTeam": "Gaziantep",
+      "FTHG": 4,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/12/2023",
+      "HomeTeam": "Trabzonspor",
+      "AwayTeam": "Kayserispor",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/12/2023",
+      "HomeTeam": "Ankaragucu",
+      "AwayTeam": "Besiktas",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "04/12/2023",
+      "HomeTeam": "Fenerbahce",
+      "AwayTeam": "Sivasspor",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/12/2023",
+      "HomeTeam": "Galatasaray",
+      "AwayTeam": "Ad. Demirspor",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/12/2023",
+      "HomeTeam": "Antalyaspor",
+      "AwayTeam": "Karagumruk",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/12/2023",
+      "HomeTeam": "Samsunspor",
+      "AwayTeam": "Kasimpasa",
+      "FTHG": 4,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/12/2023",
+      "HomeTeam": "Besiktas",
+      "AwayTeam": "Fenerbahce",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "10/12/2023",
+      "HomeTeam": "Istanbulspor",
+      "AwayTeam": "Alanyaspor",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "10/12/2023",
+      "HomeTeam": "Buyuksehyr",
+      "AwayTeam": "Hatayspor",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/12/2023",
+      "HomeTeam": "Kayserispor",
+      "AwayTeam": "Pendikspor",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/12/2023",
+      "HomeTeam": "Gaziantep",
+      "AwayTeam": "Trabzonspor",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "11/12/2023",
+      "HomeTeam": "Ankaragucu",
+      "AwayTeam": "Rizespor",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "11/12/2023",
+      "HomeTeam": "Konyaspor",
+      "AwayTeam": "Sivasspor",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/12/2023",
+      "HomeTeam": "Buyuksehyr",
+      "AwayTeam": "Sivasspor",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/12/2023",
+      "HomeTeam": "Gaziantep",
+      "AwayTeam": "Ad. Demirspor",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/12/2023",
+      "HomeTeam": "Istanbulspor",
+      "AwayTeam": "Trabzonspor",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/12/2023",
+      "HomeTeam": "Kayserispor",
+      "AwayTeam": "Fenerbahce",
+      "FTHG": 3,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/12/2023",
+      "HomeTeam": "Antalyaspor",
+      "AwayTeam": "Kasimpasa",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "20/12/2023",
+      "HomeTeam": "Galatasaray",
+      "AwayTeam": "Karagumruk",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/12/2023",
+      "HomeTeam": "Rizespor",
+      "AwayTeam": "Pendikspor",
+      "FTHG": 5,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/12/2023",
+      "HomeTeam": "Samsunspor",
+      "AwayTeam": "Konyaspor",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "21/12/2023",
+      "HomeTeam": "Ankaragucu",
+      "AwayTeam": "Hatayspor",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "21/12/2023",
+      "HomeTeam": "Besiktas",
+      "AwayTeam": "Alanyaspor",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "23/12/2023",
+      "HomeTeam": "Sivasspor",
+      "AwayTeam": "Istanbulspor",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/12/2023",
+      "HomeTeam": "Karagumruk",
+      "AwayTeam": "Gaziantep",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "23/12/2023",
+      "HomeTeam": "Trabzonspor",
+      "AwayTeam": "Buyuksehyr",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "24/12/2023",
+      "HomeTeam": "Konyaspor",
+      "AwayTeam": "Kayserispor",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/12/2023",
+      "HomeTeam": "Ad. Demirspor",
+      "AwayTeam": "Antalyaspor",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/12/2023",
+      "HomeTeam": "Fenerbahce",
+      "AwayTeam": "Galatasaray",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "25/12/2023",
+      "HomeTeam": "Alanyaspor",
+      "AwayTeam": "Samsunspor",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/12/2023",
+      "HomeTeam": "Kasimpasa",
+      "AwayTeam": "Rizespor",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "25/12/2023",
+      "HomeTeam": "Hatayspor",
+      "AwayTeam": "Besiktas",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "25/12/2023",
+      "HomeTeam": "Pendikspor",
+      "AwayTeam": "Ankaragucu",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/01/2024",
+      "HomeTeam": "Gaziantep",
+      "AwayTeam": "Pendikspor",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/01/2024",
+      "HomeTeam": "Antalyaspor",
+      "AwayTeam": "Alanyaspor",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/01/2024",
+      "HomeTeam": "Besiktas",
+      "AwayTeam": "Kasimpasa",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "06/01/2024",
+      "HomeTeam": "Rizespor",
+      "AwayTeam": "Hatayspor",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/01/2024",
+      "HomeTeam": "Buyuksehyr",
+      "AwayTeam": "Ad. Demirspor",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "06/01/2024",
+      "HomeTeam": "Ankaragucu",
+      "AwayTeam": "Trabzonspor",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "06/01/2024",
+      "HomeTeam": "Samsunspor",
+      "AwayTeam": "Karagumruk",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/01/2024",
+      "HomeTeam": "Kayserispor",
+      "AwayTeam": "Sivasspor",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "07/01/2024",
+      "HomeTeam": "Istanbulspor",
+      "AwayTeam": "Fenerbahce",
+      "FTHG": 1,
+      "FTAG": 5,
+      "FTR": "A"
+    },
+    {
+      "Date": "07/01/2024",
+      "HomeTeam": "Galatasaray",
+      "AwayTeam": "Konyaspor",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/01/2024",
+      "HomeTeam": "Alanyaspor",
+      "AwayTeam": "Ankaragucu",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "09/01/2024",
+      "HomeTeam": "Pendikspor",
+      "AwayTeam": "Antalyaspor",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "09/01/2024",
+      "HomeTeam": "Kasimpasa",
+      "AwayTeam": "Buyuksehyr",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "09/01/2024",
+      "HomeTeam": "Rizespor",
+      "AwayTeam": "Besiktas",
+      "FTHG": 0,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "10/01/2024",
+      "HomeTeam": "Hatayspor",
+      "AwayTeam": "Gaziantep",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "10/01/2024",
+      "HomeTeam": "Karagumruk",
+      "AwayTeam": "Kayserispor",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/01/2024",
+      "HomeTeam": "Ad. Demirspor",
+      "AwayTeam": "Istanbulspor",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "10/01/2024",
+      "HomeTeam": "Fenerbahce",
+      "AwayTeam": "Konyaspor",
+      "FTHG": 7,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/01/2024",
+      "HomeTeam": "Sivasspor",
+      "AwayTeam": "Galatasaray",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "11/01/2024",
+      "HomeTeam": "Trabzonspor",
+      "AwayTeam": "Samsunspor",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/01/2024",
+      "HomeTeam": "Ankaragucu",
+      "AwayTeam": "Kasimpasa",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/01/2024",
+      "HomeTeam": "Hatayspor",
+      "AwayTeam": "Pendikspor",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "13/01/2024",
+      "HomeTeam": "Buyuksehyr",
+      "AwayTeam": "Alanyaspor",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/01/2024",
+      "HomeTeam": "Besiktas",
+      "AwayTeam": "Karagumruk",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/01/2024",
+      "HomeTeam": "Rizespor",
+      "AwayTeam": "Ad. Demirspor",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/01/2024",
+      "HomeTeam": "Istanbulspor",
+      "AwayTeam": "Konyaspor",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "14/01/2024",
+      "HomeTeam": "Antalyaspor",
+      "AwayTeam": "Trabzonspor",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "14/01/2024",
+      "HomeTeam": "Samsunspor",
+      "AwayTeam": "Sivasspor",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/01/2024",
+      "HomeTeam": "Gaziantep",
+      "AwayTeam": "Fenerbahce",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "15/01/2024",
+      "HomeTeam": "Galatasaray",
+      "AwayTeam": "Kayserispor",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/01/2024",
+      "HomeTeam": "Kasimpasa",
+      "AwayTeam": "Hatayspor",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/01/2024",
+      "HomeTeam": "Alanyaspor",
+      "AwayTeam": "Rizespor",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/01/2024",
+      "HomeTeam": "Karagumruk",
+      "AwayTeam": "Buyuksehyr",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "20/01/2024",
+      "HomeTeam": "Ad. Demirspor",
+      "AwayTeam": "Ankaragucu",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "20/01/2024",
+      "HomeTeam": "Pendikspor",
+      "AwayTeam": "Besiktas",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/01/2024",
+      "HomeTeam": "Sivasspor",
+      "AwayTeam": "Gaziantep",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "21/01/2024",
+      "HomeTeam": "Fenerbahce",
+      "AwayTeam": "Samsunspor",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "21/01/2024",
+      "HomeTeam": "Konyaspor",
+      "AwayTeam": "Antalyaspor",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "21/01/2024",
+      "HomeTeam": "Trabzonspor",
+      "AwayTeam": "Galatasaray",
+      "FTHG": 1,
+      "FTAG": 5,
+      "FTR": "A"
+    },
+    {
+      "Date": "22/01/2024",
+      "HomeTeam": "Kayserispor",
+      "AwayTeam": "Istanbulspor",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "23/01/2024",
+      "HomeTeam": "Hatayspor",
+      "AwayTeam": "Alanyaspor",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "23/01/2024",
+      "HomeTeam": "Besiktas",
+      "AwayTeam": "Ad. Demirspor",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "23/01/2024",
+      "HomeTeam": "Pendikspor",
+      "AwayTeam": "Kasimpasa",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/01/2024",
+      "HomeTeam": "Ankaragucu",
+      "AwayTeam": "Karagumruk",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/01/2024",
+      "HomeTeam": "Gaziantep",
+      "AwayTeam": "Konyaspor",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "24/01/2024",
+      "HomeTeam": "Antalyaspor",
+      "AwayTeam": "Sivasspor",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/01/2024",
+      "HomeTeam": "Buyuksehyr",
+      "AwayTeam": "Fenerbahce",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "25/01/2024",
+      "HomeTeam": "Samsunspor",
+      "AwayTeam": "Kayserispor",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/01/2024",
+      "HomeTeam": "Galatasaray",
+      "AwayTeam": "Istanbulspor",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/01/2024",
+      "HomeTeam": "Rizespor",
+      "AwayTeam": "Trabzonspor",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/01/2024",
+      "HomeTeam": "Alanyaspor",
+      "AwayTeam": "Pendikspor",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "27/01/2024",
+      "HomeTeam": "Ad. Demirspor",
+      "AwayTeam": "Hatayspor",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "28/01/2024",
+      "HomeTeam": "Konyaspor",
+      "AwayTeam": "Buyuksehyr",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "28/01/2024",
+      "HomeTeam": "Karagumruk",
+      "AwayTeam": "Rizespor",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/01/2024",
+      "HomeTeam": "Sivasspor",
+      "AwayTeam": "Besiktas",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/01/2024",
+      "HomeTeam": "Fenerbahce",
+      "AwayTeam": "Ankaragucu",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/01/2024",
+      "HomeTeam": "Istanbulspor",
+      "AwayTeam": "Samsunspor",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "29/01/2024",
+      "HomeTeam": "Kayserispor",
+      "AwayTeam": "Antalyaspor",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "29/01/2024",
+      "HomeTeam": "Galatasaray",
+      "AwayTeam": "Gaziantep",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/01/2024",
+      "HomeTeam": "Trabzonspor",
+      "AwayTeam": "Kasimpasa",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "02/02/2024",
+      "HomeTeam": "Ankaragucu",
+      "AwayTeam": "Sivasspor",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "02/02/2024",
+      "HomeTeam": "Hatayspor",
+      "AwayTeam": "Karagumruk",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/02/2024",
+      "HomeTeam": "Samsunspor",
+      "AwayTeam": "Galatasaray",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/02/2024",
+      "HomeTeam": "Rizespor",
+      "AwayTeam": "Konyaspor",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "03/02/2024",
+      "HomeTeam": "Buyuksehyr",
+      "AwayTeam": "Istanbulspor",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/02/2024",
+      "HomeTeam": "Antalyaspor",
+      "AwayTeam": "Fenerbahce",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/02/2024",
+      "HomeTeam": "Gaziantep",
+      "AwayTeam": "Kayserispor",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "04/02/2024",
+      "HomeTeam": "Pendikspor",
+      "AwayTeam": "Ad. Demirspor",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/02/2024",
+      "HomeTeam": "Kasimpasa",
+      "AwayTeam": "Alanyaspor",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/02/2024",
+      "HomeTeam": "Besiktas",
+      "AwayTeam": "Trabzonspor",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/02/2024",
+      "HomeTeam": "Ad. Demirspor",
+      "AwayTeam": "Kasimpasa",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "10/02/2024",
+      "HomeTeam": "Karagumruk",
+      "AwayTeam": "Pendikspor",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/02/2024",
+      "HomeTeam": "Galatasaray",
+      "AwayTeam": "Buyuksehyr",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/02/2024",
+      "HomeTeam": "Sivasspor",
+      "AwayTeam": "Rizespor",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/02/2024",
+      "HomeTeam": "Istanbulspor",
+      "AwayTeam": "Gaziantep",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "11/02/2024",
+      "HomeTeam": "Konyaspor",
+      "AwayTeam": "Ankaragucu",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/02/2024",
+      "HomeTeam": "Fenerbahce",
+      "AwayTeam": "Alanyaspor",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "12/02/2024",
+      "HomeTeam": "Trabzonspor",
+      "AwayTeam": "Hatayspor",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/02/2024",
+      "HomeTeam": "Kayserispor",
+      "AwayTeam": "Besiktas",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "12/02/2024",
+      "HomeTeam": "Samsunspor",
+      "AwayTeam": "Antalyaspor",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/02/2024",
+      "HomeTeam": "Kasimpasa",
+      "AwayTeam": "Karagumruk",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "17/02/2024",
+      "HomeTeam": "Antalyaspor",
+      "AwayTeam": "Istanbulspor",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "17/02/2024",
+      "HomeTeam": "Hatayspor",
+      "AwayTeam": "Sivasspor",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "17/02/2024",
+      "HomeTeam": "Rizespor",
+      "AwayTeam": "Fenerbahce",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "18/02/2024",
+      "HomeTeam": "Alanyaspor",
+      "AwayTeam": "Ad. Demirspor",
+      "FTHG": 3,
+      "FTAG": 3,
+      "FTR": "D"
+    },
+    {
+      "Date": "18/02/2024",
+      "HomeTeam": "Gaziantep",
+      "AwayTeam": "Samsunspor",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "18/02/2024",
+      "HomeTeam": "Pendikspor",
+      "AwayTeam": "Trabzonspor",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "18/02/2024",
+      "HomeTeam": "Ankaragucu",
+      "AwayTeam": "Galatasaray",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/02/2024",
+      "HomeTeam": "Besiktas",
+      "AwayTeam": "Konyaspor",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/02/2024",
+      "HomeTeam": "Buyuksehyr",
+      "AwayTeam": "Kayserispor",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "23/02/2024",
+      "HomeTeam": "Samsunspor",
+      "AwayTeam": "Rizespor",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/02/2024",
+      "HomeTeam": "Kayserispor",
+      "AwayTeam": "Ankaragucu",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/02/2024",
+      "HomeTeam": "Gaziantep",
+      "AwayTeam": "Buyuksehyr",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "24/02/2024",
+      "HomeTeam": "Fenerbahce",
+      "AwayTeam": "Kasimpasa",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/02/2024",
+      "HomeTeam": "Konyaspor",
+      "AwayTeam": "Hatayspor",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/02/2024",
+      "HomeTeam": "Sivasspor",
+      "AwayTeam": "Pendikspor",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/02/2024",
+      "HomeTeam": "Karagumruk",
+      "AwayTeam": "Alanyaspor",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "25/02/2024",
+      "HomeTeam": "Trabzonspor",
+      "AwayTeam": "Ad. Demirspor",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/02/2024",
+      "HomeTeam": "Istanbulspor",
+      "AwayTeam": "Besiktas",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/02/2024",
+      "HomeTeam": "Galatasaray",
+      "AwayTeam": "Antalyaspor",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/03/2024",
+      "HomeTeam": "Kasimpasa",
+      "AwayTeam": "Sivasspor",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "02/03/2024",
+      "HomeTeam": "Ankaragucu",
+      "AwayTeam": "Istanbulspor",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "02/03/2024",
+      "HomeTeam": "Rizespor",
+      "AwayTeam": "Kayserispor",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/03/2024",
+      "HomeTeam": "Hatayspor",
+      "AwayTeam": "Fenerbahce",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/03/2024",
+      "HomeTeam": "Buyuksehyr",
+      "AwayTeam": "Samsunspor",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/03/2024",
+      "HomeTeam": "Pendikspor",
+      "AwayTeam": "Konyaspor",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/03/2024",
+      "HomeTeam": "Besiktas",
+      "AwayTeam": "Galatasaray",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "04/03/2024",
+      "HomeTeam": "Ad. Demirspor",
+      "AwayTeam": "Karagumruk",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/03/2024",
+      "HomeTeam": "Alanyaspor",
+      "AwayTeam": "Trabzonspor",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/03/2024",
+      "HomeTeam": "Antalyaspor",
+      "AwayTeam": "Gaziantep",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/03/2024",
+      "HomeTeam": "Galatasaray",
+      "AwayTeam": "Rizespor",
+      "FTHG": 6,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/03/2024",
+      "HomeTeam": "Sivasspor",
+      "AwayTeam": "Alanyaspor",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "09/03/2024",
+      "HomeTeam": "Konyaspor",
+      "AwayTeam": "Ad. Demirspor",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "09/03/2024",
+      "HomeTeam": "Buyuksehyr",
+      "AwayTeam": "Antalyaspor",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/03/2024",
+      "HomeTeam": "Trabzonspor",
+      "AwayTeam": "Karagumruk",
+      "FTHG": 5,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/03/2024",
+      "HomeTeam": "Kayserispor",
+      "AwayTeam": "Hatayspor",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "10/03/2024",
+      "HomeTeam": "Istanbulspor",
+      "AwayTeam": "Kasimpasa",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "10/03/2024",
+      "HomeTeam": "Samsunspor",
+      "AwayTeam": "Ankaragucu",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/03/2024",
+      "HomeTeam": "Fenerbahce",
+      "AwayTeam": "Pendikspor",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/03/2024",
+      "HomeTeam": "Gaziantep",
+      "AwayTeam": "Besiktas",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/03/2024",
+      "HomeTeam": "Karagumruk",
+      "AwayTeam": "Konyaspor",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "15/03/2024",
+      "HomeTeam": "Pendikspor",
+      "AwayTeam": "Istanbulspor",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/03/2024",
+      "HomeTeam": "Alanyaspor",
+      "AwayTeam": "Kayserispor",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/03/2024",
+      "HomeTeam": "Ankaragucu",
+      "AwayTeam": "Buyuksehyr",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/03/2024",
+      "HomeTeam": "Ad. Demirspor",
+      "AwayTeam": "Sivasspor",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/03/2024",
+      "HomeTeam": "Besiktas",
+      "AwayTeam": "Antalyaspor",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "17/03/2024",
+      "HomeTeam": "Rizespor",
+      "AwayTeam": "Gaziantep",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/03/2024",
+      "HomeTeam": "Hatayspor",
+      "AwayTeam": "Samsunspor",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/03/2024",
+      "HomeTeam": "Kasimpasa",
+      "AwayTeam": "Galatasaray",
+      "FTHG": 3,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "17/03/2024",
+      "HomeTeam": "Trabzonspor",
+      "AwayTeam": "Fenerbahce",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "02/04/2024",
+      "HomeTeam": "Istanbulspor",
+      "AwayTeam": "Rizespor",
+      "FTHG": 0,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "02/04/2024",
+      "HomeTeam": "Antalyaspor",
+      "AwayTeam": "Ankaragucu",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "02/04/2024",
+      "HomeTeam": "Galatasaray",
+      "AwayTeam": "Hatayspor",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/04/2024",
+      "HomeTeam": "Gaziantep",
+      "AwayTeam": "Alanyaspor",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/04/2024",
+      "HomeTeam": "Sivasspor",
+      "AwayTeam": "Karagumruk",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/04/2024",
+      "HomeTeam": "Fenerbahce",
+      "AwayTeam": "Ad. Demirspor",
+      "FTHG": 4,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/04/2024",
+      "HomeTeam": "Kayserispor",
+      "AwayTeam": "Kasimpasa",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/04/2024",
+      "HomeTeam": "Konyaspor",
+      "AwayTeam": "Trabzonspor",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "04/04/2024",
+      "HomeTeam": "Buyuksehyr",
+      "AwayTeam": "Besiktas",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "04/04/2024",
+      "HomeTeam": "Samsunspor",
+      "AwayTeam": "Pendikspor",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "12/04/2024",
+      "HomeTeam": "Trabzonspor",
+      "AwayTeam": "Sivasspor",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "13/04/2024",
+      "HomeTeam": "Kasimpasa",
+      "AwayTeam": "Konyaspor",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "13/04/2024",
+      "HomeTeam": "Ankaragucu",
+      "AwayTeam": "Gaziantep",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/04/2024",
+      "HomeTeam": "Ad. Demirspor",
+      "AwayTeam": "Kayserispor",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "13/04/2024",
+      "HomeTeam": "Besiktas",
+      "AwayTeam": "Samsunspor",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "14/04/2024",
+      "HomeTeam": "Pendikspor",
+      "AwayTeam": "Buyuksehyr",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "14/04/2024",
+      "HomeTeam": "Hatayspor",
+      "AwayTeam": "Istanbulspor",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "14/04/2024",
+      "HomeTeam": "Rizespor",
+      "AwayTeam": "Antalyaspor",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/04/2024",
+      "HomeTeam": "Karagumruk",
+      "AwayTeam": "Fenerbahce",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "15/04/2024",
+      "HomeTeam": "Alanyaspor",
+      "AwayTeam": "Galatasaray",
+      "FTHG": 0,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/04/2024",
+      "HomeTeam": "Besiktas",
+      "AwayTeam": "Ankaragucu",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/04/2024",
+      "HomeTeam": "Istanbulspor",
+      "AwayTeam": "Karagumruk",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/04/2024",
+      "HomeTeam": "Konyaspor",
+      "AwayTeam": "Alanyaspor",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/04/2024",
+      "HomeTeam": "Kayserispor",
+      "AwayTeam": "Trabzonspor",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/04/2024",
+      "HomeTeam": "Samsunspor",
+      "AwayTeam": "Ad. Demirspor",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "21/04/2024",
+      "HomeTeam": "Buyuksehyr",
+      "AwayTeam": "Rizespor",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/04/2024",
+      "HomeTeam": "Antalyaspor",
+      "AwayTeam": "Hatayspor",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/04/2024",
+      "HomeTeam": "Galatasaray",
+      "AwayTeam": "Pendikspor",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/04/2024",
+      "HomeTeam": "Gaziantep",
+      "AwayTeam": "Kasimpasa",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/04/2024",
+      "HomeTeam": "Sivasspor",
+      "AwayTeam": "Fenerbahce",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "26/04/2024",
+      "HomeTeam": "Ad. Demirspor",
+      "AwayTeam": "Galatasaray",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "27/04/2024",
+      "HomeTeam": "Kasimpasa",
+      "AwayTeam": "Samsunspor",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/04/2024",
+      "HomeTeam": "Sivasspor",
+      "AwayTeam": "Konyaspor",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/04/2024",
+      "HomeTeam": "Fenerbahce",
+      "AwayTeam": "Besiktas",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/04/2024",
+      "HomeTeam": "Hatayspor",
+      "AwayTeam": "Buyuksehyr",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "28/04/2024",
+      "HomeTeam": "Alanyaspor",
+      "AwayTeam": "Istanbulspor",
+      "FTHG": 6,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/04/2024",
+      "HomeTeam": "Pendikspor",
+      "AwayTeam": "Kayserispor",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "28/04/2024",
+      "HomeTeam": "Rizespor",
+      "AwayTeam": "Ankaragucu",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "28/04/2024",
+      "HomeTeam": "Trabzonspor",
+      "AwayTeam": "Gaziantep",
+      "FTHG": 4,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/04/2024",
+      "HomeTeam": "Karagumruk",
+      "AwayTeam": "Antalyaspor",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/05/2024",
+      "HomeTeam": "Ankaragucu",
+      "AwayTeam": "Alanyaspor",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "03/05/2024",
+      "HomeTeam": "Besiktas",
+      "AwayTeam": "Rizespor",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/05/2024",
+      "HomeTeam": "Istanbulspor",
+      "AwayTeam": "Ad. Demirspor",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "04/05/2024",
+      "HomeTeam": "Kayserispor",
+      "AwayTeam": "Karagumruk",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "04/05/2024",
+      "HomeTeam": "Samsunspor",
+      "AwayTeam": "Trabzonspor",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/05/2024",
+      "HomeTeam": "Buyuksehyr",
+      "AwayTeam": "Kasimpasa",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/05/2024",
+      "HomeTeam": "Galatasaray",
+      "AwayTeam": "Sivasspor",
+      "FTHG": 6,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/05/2024",
+      "HomeTeam": "Gaziantep",
+      "AwayTeam": "Hatayspor",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "06/05/2024",
+      "HomeTeam": "Antalyaspor",
+      "AwayTeam": "Pendikspor",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "06/05/2024",
+      "HomeTeam": "Konyaspor",
+      "AwayTeam": "Fenerbahce",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "12/05/2024",
+      "HomeTeam": "Ad. Demirspor",
+      "AwayTeam": "Gaziantep",
+      "FTHG": 1,
+      "FTAG": 6,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/05/2024",
+      "HomeTeam": "Alanyaspor",
+      "AwayTeam": "Besiktas",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "12/05/2024",
+      "HomeTeam": "Fenerbahce",
+      "AwayTeam": "Kayserispor",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/05/2024",
+      "HomeTeam": "Hatayspor",
+      "AwayTeam": "Ankaragucu",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/05/2024",
+      "HomeTeam": "Karagumruk",
+      "AwayTeam": "Galatasaray",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/05/2024",
+      "HomeTeam": "Kasimpasa",
+      "AwayTeam": "Antalyaspor",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/05/2024",
+      "HomeTeam": "Konyaspor",
+      "AwayTeam": "Samsunspor",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/05/2024",
+      "HomeTeam": "Pendikspor",
+      "AwayTeam": "Rizespor",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/05/2024",
+      "HomeTeam": "Sivasspor",
+      "AwayTeam": "Buyuksehyr",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/05/2024",
+      "HomeTeam": "Trabzonspor",
+      "AwayTeam": "Istanbulspor",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/05/2024",
+      "HomeTeam": "Istanbulspor",
+      "AwayTeam": "Sivasspor",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "17/05/2024",
+      "HomeTeam": "Antalyaspor",
+      "AwayTeam": "Ad. Demirspor",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "18/05/2024",
+      "HomeTeam": "Ankaragucu",
+      "AwayTeam": "Pendikspor",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "18/05/2024",
+      "HomeTeam": "Besiktas",
+      "AwayTeam": "Hatayspor",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "18/05/2024",
+      "HomeTeam": "Buyuksehyr",
+      "AwayTeam": "Trabzonspor",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "18/05/2024",
+      "HomeTeam": "Gaziantep",
+      "AwayTeam": "Karagumruk",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "18/05/2024",
+      "HomeTeam": "Kayserispor",
+      "AwayTeam": "Konyaspor",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "18/05/2024",
+      "HomeTeam": "Rizespor",
+      "AwayTeam": "Kasimpasa",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "18/05/2024",
+      "HomeTeam": "Samsunspor",
+      "AwayTeam": "Alanyaspor",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/05/2024",
+      "HomeTeam": "Galatasaray",
+      "AwayTeam": "Fenerbahce",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "24/05/2024",
+      "HomeTeam": "Alanyaspor",
+      "AwayTeam": "Antalyaspor",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "25/05/2024",
+      "HomeTeam": "Karagumruk",
+      "AwayTeam": "Samsunspor",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/05/2024",
+      "HomeTeam": "Sivasspor",
+      "AwayTeam": "Kayserispor",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/05/2024",
+      "HomeTeam": "Ad. Demirspor",
+      "AwayTeam": "Buyuksehyr",
+      "FTHG": 2,
+      "FTAG": 6,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/05/2024",
+      "HomeTeam": "Fenerbahce",
+      "AwayTeam": "Istanbulspor",
+      "FTHG": 6,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/05/2024",
+      "HomeTeam": "Hatayspor",
+      "AwayTeam": "Rizespor",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/05/2024",
+      "HomeTeam": "Kasimpasa",
+      "AwayTeam": "Besiktas",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/05/2024",
+      "HomeTeam": "Konyaspor",
+      "AwayTeam": "Galatasaray",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/05/2024",
+      "HomeTeam": "Pendikspor",
+      "AwayTeam": "Gaziantep",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/05/2024",
+      "HomeTeam": "Trabzonspor",
+      "AwayTeam": "Ankaragucu",
+      "FTHG": 4,
+      "FTAG": 2,
+      "FTR": "H"
+    }
+  ]
+}

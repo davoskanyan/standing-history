@@ -1,0 +1,3084 @@
+{
+  "matchweekDates": [
+    "22/08/2021",
+    "29/08/2021",
+    "12/09/2021",
+    "19/09/2021",
+    "22/09/2021",
+    "26/09/2021",
+    "03/10/2021",
+    "17/10/2021",
+    "24/10/2021",
+    "28/10/2021",
+    "01/11/2021",
+    "07/11/2021",
+    "21/11/2021",
+    "28/11/2021",
+    "01/12/2021",
+    "05/12/2021",
+    "12/12/2021",
+    "14/01/2022",
+    "22/01/2022",
+    "30/01/2022",
+    "06/02/2022",
+    "13/02/2022",
+    "16/02/2022",
+    "20/02/2022",
+    "23/02/2022",
+    "27/02/2022",
+    "02/03/2022",
+    "11/03/2022",
+    "15/03/2022",
+    "19/03/2022",
+    "02/04/2022",
+    "05/04/2022",
+    "09/04/2022",
+    "14/04/2022",
+    "18/04/2022",
+    "25/04/2022",
+    "30/04/2022",
+    "06/05/2022"
+  ],
+  "matches": [
+    {
+      "Date": "20/08/2021",
+      "HomeTeam": "Frosinone",
+      "AwayTeam": "Parma",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "21/08/2021",
+      "HomeTeam": "Pordenone",
+      "AwayTeam": "Perugia",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/08/2021",
+      "HomeTeam": "Cittadella",
+      "AwayTeam": "Vicenza",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/08/2021",
+      "HomeTeam": "Reggina",
+      "AwayTeam": "Monza",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "22/08/2021",
+      "HomeTeam": "Ternana",
+      "AwayTeam": "Brescia",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "22/08/2021",
+      "HomeTeam": "Ascoli",
+      "AwayTeam": "Cosenza",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/08/2021",
+      "HomeTeam": "Benevento",
+      "AwayTeam": "Alessandria",
+      "FTHG": 4,
+      "FTAG": 3,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/08/2021",
+      "HomeTeam": "Cremonese",
+      "AwayTeam": "Lecce",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/08/2021",
+      "HomeTeam": "Crotone",
+      "AwayTeam": "Como",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "22/08/2021",
+      "HomeTeam": "Pisa",
+      "AwayTeam": "Spal",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/08/2021",
+      "HomeTeam": "Pisa",
+      "AwayTeam": "Alessandria",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/08/2021",
+      "HomeTeam": "Brescia",
+      "AwayTeam": "Cosenza",
+      "FTHG": 5,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/08/2021",
+      "HomeTeam": "Vicenza",
+      "AwayTeam": "Frosinone",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "28/08/2021",
+      "HomeTeam": "Perugia",
+      "AwayTeam": "Ascoli",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "29/08/2021",
+      "HomeTeam": "Cittadella",
+      "AwayTeam": "Crotone",
+      "FTHG": 4,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/08/2021",
+      "HomeTeam": "Lecce",
+      "AwayTeam": "Como",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "29/08/2021",
+      "HomeTeam": "Monza",
+      "AwayTeam": "Cremonese",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/08/2021",
+      "HomeTeam": "Parma",
+      "AwayTeam": "Benevento",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/08/2021",
+      "HomeTeam": "Reggina",
+      "AwayTeam": "Ternana",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/08/2021",
+      "HomeTeam": "Spal",
+      "AwayTeam": "Pordenone",
+      "FTHG": 5,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/09/2021",
+      "HomeTeam": "Benevento",
+      "AwayTeam": "Lecce",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "11/09/2021",
+      "HomeTeam": "Alessandria",
+      "AwayTeam": "Brescia",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "11/09/2021",
+      "HomeTeam": "Como",
+      "AwayTeam": "Ascoli",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "11/09/2021",
+      "HomeTeam": "Frosinone",
+      "AwayTeam": "Perugia",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "11/09/2021",
+      "HomeTeam": "Spal",
+      "AwayTeam": "Monza",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "11/09/2021",
+      "HomeTeam": "Ternana",
+      "AwayTeam": "Pisa",
+      "FTHG": 1,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "11/09/2021",
+      "HomeTeam": "Crotone",
+      "AwayTeam": "Reggina",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "12/09/2021",
+      "HomeTeam": "Cosenza",
+      "AwayTeam": "Vicenza",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/09/2021",
+      "HomeTeam": "Cremonese",
+      "AwayTeam": "Cittadella",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/09/2021",
+      "HomeTeam": "Pordenone",
+      "AwayTeam": "Parma",
+      "FTHG": 0,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "17/09/2021",
+      "HomeTeam": "Como",
+      "AwayTeam": "Frosinone",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "17/09/2021",
+      "HomeTeam": "Brescia",
+      "AwayTeam": "Crotone",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "18/09/2021",
+      "HomeTeam": "Ascoli",
+      "AwayTeam": "Benevento",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "18/09/2021",
+      "HomeTeam": "Lecce",
+      "AwayTeam": "Alessandria",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "18/09/2021",
+      "HomeTeam": "Monza",
+      "AwayTeam": "Ternana",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "18/09/2021",
+      "HomeTeam": "Perugia",
+      "AwayTeam": "Cosenza",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "18/09/2021",
+      "HomeTeam": "Reggina",
+      "AwayTeam": "Spal",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "18/09/2021",
+      "HomeTeam": "Vicenza",
+      "AwayTeam": "Pisa",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "18/09/2021",
+      "HomeTeam": "Cittadella",
+      "AwayTeam": "Pordenone",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/09/2021",
+      "HomeTeam": "Parma",
+      "AwayTeam": "Cremonese",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/09/2021",
+      "HomeTeam": "Frosinone",
+      "AwayTeam": "Brescia",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "21/09/2021",
+      "HomeTeam": "Alessandria",
+      "AwayTeam": "Ascoli",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/09/2021",
+      "HomeTeam": "Benevento",
+      "AwayTeam": "Cittadella",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/09/2021",
+      "HomeTeam": "Cosenza",
+      "AwayTeam": "Como",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/09/2021",
+      "HomeTeam": "Crotone",
+      "AwayTeam": "Lecce",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/09/2021",
+      "HomeTeam": "Pisa",
+      "AwayTeam": "Monza",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/09/2021",
+      "HomeTeam": "Pordenone",
+      "AwayTeam": "Reggina",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "21/09/2021",
+      "HomeTeam": "Spal",
+      "AwayTeam": "Vicenza",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/09/2021",
+      "HomeTeam": "Ternana",
+      "AwayTeam": "Parma",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/09/2021",
+      "HomeTeam": "Cremonese",
+      "AwayTeam": "Perugia",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "25/09/2021",
+      "HomeTeam": "Ascoli",
+      "AwayTeam": "Brescia",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "25/09/2021",
+      "HomeTeam": "Cittadella",
+      "AwayTeam": "Lecce",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "25/09/2021",
+      "HomeTeam": "Como",
+      "AwayTeam": "Benevento",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "25/09/2021",
+      "HomeTeam": "Monza",
+      "AwayTeam": "Pordenone",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/09/2021",
+      "HomeTeam": "Reggina",
+      "AwayTeam": "Frosinone",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "25/09/2021",
+      "HomeTeam": "Cosenza",
+      "AwayTeam": "Crotone",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/09/2021",
+      "HomeTeam": "Perugia",
+      "AwayTeam": "Alessandria",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "26/09/2021",
+      "HomeTeam": "Parma",
+      "AwayTeam": "Pisa",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "26/09/2021",
+      "HomeTeam": "Ternana",
+      "AwayTeam": "Spal",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/09/2021",
+      "HomeTeam": "Vicenza",
+      "AwayTeam": "Cremonese",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/10/2021",
+      "HomeTeam": "Lecce",
+      "AwayTeam": "Monza",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/10/2021",
+      "HomeTeam": "Alessandria",
+      "AwayTeam": "Cosenza",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/10/2021",
+      "HomeTeam": "Cremonese",
+      "AwayTeam": "Ternana",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/10/2021",
+      "HomeTeam": "Crotone",
+      "AwayTeam": "Ascoli",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "02/10/2021",
+      "HomeTeam": "Frosinone",
+      "AwayTeam": "Cittadella",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "02/10/2021",
+      "HomeTeam": "Pisa",
+      "AwayTeam": "Reggina",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/10/2021",
+      "HomeTeam": "Spal",
+      "AwayTeam": "Parma",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "03/10/2021",
+      "HomeTeam": "Brescia",
+      "AwayTeam": "Como",
+      "FTHG": 2,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/10/2021",
+      "HomeTeam": "Pordenone",
+      "AwayTeam": "Vicenza",
+      "FTHG": 2,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/10/2021",
+      "HomeTeam": "Benevento",
+      "AwayTeam": "Perugia",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "16/10/2021",
+      "HomeTeam": "Ascoli",
+      "AwayTeam": "Lecce",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "16/10/2021",
+      "HomeTeam": "Crotone",
+      "AwayTeam": "Pisa",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/10/2021",
+      "HomeTeam": "Pordenone",
+      "AwayTeam": "Ternana",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "16/10/2021",
+      "HomeTeam": "Vicenza",
+      "AwayTeam": "Reggina",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "16/10/2021",
+      "HomeTeam": "Cosenza",
+      "AwayTeam": "Frosinone",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "16/10/2021",
+      "HomeTeam": "Perugia",
+      "AwayTeam": "Brescia",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/10/2021",
+      "HomeTeam": "Como",
+      "AwayTeam": "Alessandria",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/10/2021",
+      "HomeTeam": "Cremonese",
+      "AwayTeam": "Benevento",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "17/10/2021",
+      "HomeTeam": "Parma",
+      "AwayTeam": "Monza",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "17/10/2021",
+      "HomeTeam": "Cittadella",
+      "AwayTeam": "Spal",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "22/10/2021",
+      "HomeTeam": "Alessandria",
+      "AwayTeam": "Crotone",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/10/2021",
+      "HomeTeam": "Benevento",
+      "AwayTeam": "Cosenza",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/10/2021",
+      "HomeTeam": "Lecce",
+      "AwayTeam": "Perugia",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "23/10/2021",
+      "HomeTeam": "Monza",
+      "AwayTeam": "Cittadella",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/10/2021",
+      "HomeTeam": "Ternana",
+      "AwayTeam": "Vicenza",
+      "FTHG": 5,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/10/2021",
+      "HomeTeam": "Frosinone",
+      "AwayTeam": "Ascoli",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/10/2021",
+      "HomeTeam": "Brescia",
+      "AwayTeam": "Cremonese",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/10/2021",
+      "HomeTeam": "Pisa",
+      "AwayTeam": "Pordenone",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "24/10/2021",
+      "HomeTeam": "Reggina",
+      "AwayTeam": "Parma",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/10/2021",
+      "HomeTeam": "Spal",
+      "AwayTeam": "Como",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "27/10/2021",
+      "HomeTeam": "Cosenza",
+      "AwayTeam": "Ternana",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/10/2021",
+      "HomeTeam": "Vicenza",
+      "AwayTeam": "Monza",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "28/10/2021",
+      "HomeTeam": "Alessandria",
+      "AwayTeam": "Frosinone",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "28/10/2021",
+      "HomeTeam": "Ascoli",
+      "AwayTeam": "Spal",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "28/10/2021",
+      "HomeTeam": "Brescia",
+      "AwayTeam": "Lecce",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "28/10/2021",
+      "HomeTeam": "Cittadella",
+      "AwayTeam": "Parma",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "28/10/2021",
+      "HomeTeam": "Como",
+      "AwayTeam": "Pordenone",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/10/2021",
+      "HomeTeam": "Cremonese",
+      "AwayTeam": "Pisa",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "28/10/2021",
+      "HomeTeam": "Crotone",
+      "AwayTeam": "Benevento",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "28/10/2021",
+      "HomeTeam": "Perugia",
+      "AwayTeam": "Reggina",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/11/2021",
+      "HomeTeam": "Benevento",
+      "AwayTeam": "Brescia",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/11/2021",
+      "HomeTeam": "Frosinone",
+      "AwayTeam": "Crotone",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/11/2021",
+      "HomeTeam": "Lecce",
+      "AwayTeam": "Cosenza",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/11/2021",
+      "HomeTeam": "Monza",
+      "AwayTeam": "Alessandria",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/11/2021",
+      "HomeTeam": "Reggina",
+      "AwayTeam": "Cittadella",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/11/2021",
+      "HomeTeam": "Spal",
+      "AwayTeam": "Perugia",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/11/2021",
+      "HomeTeam": "Ternana",
+      "AwayTeam": "Como",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/11/2021",
+      "HomeTeam": "Parma",
+      "AwayTeam": "Vicenza",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/11/2021",
+      "HomeTeam": "Pisa",
+      "AwayTeam": "Ascoli",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "01/11/2021",
+      "HomeTeam": "Pordenone",
+      "AwayTeam": "Cremonese",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/11/2021",
+      "HomeTeam": "Cosenza",
+      "AwayTeam": "Reggina",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "06/11/2021",
+      "HomeTeam": "Alessandria",
+      "AwayTeam": "Ternana",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "06/11/2021",
+      "HomeTeam": "Ascoli",
+      "AwayTeam": "Vicenza",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/11/2021",
+      "HomeTeam": "Como",
+      "AwayTeam": "Perugia",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/11/2021",
+      "HomeTeam": "Cremonese",
+      "AwayTeam": "Spal",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "06/11/2021",
+      "HomeTeam": "Brescia",
+      "AwayTeam": "Pordenone",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/11/2021",
+      "HomeTeam": "Benevento",
+      "AwayTeam": "Frosinone",
+      "FTHG": 1,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "07/11/2021",
+      "HomeTeam": "Lecce",
+      "AwayTeam": "Parma",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/11/2021",
+      "HomeTeam": "Crotone",
+      "AwayTeam": "Monza",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "07/11/2021",
+      "HomeTeam": "Cittadella",
+      "AwayTeam": "Pisa",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/11/2021",
+      "HomeTeam": "Frosinone",
+      "AwayTeam": "Lecce",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "20/11/2021",
+      "HomeTeam": "Pordenone",
+      "AwayTeam": "Ascoli",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/11/2021",
+      "HomeTeam": "Spal",
+      "AwayTeam": "Alessandria",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/11/2021",
+      "HomeTeam": "Ternana",
+      "AwayTeam": "Cittadella",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "20/11/2021",
+      "HomeTeam": "Perugia",
+      "AwayTeam": "Crotone",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/11/2021",
+      "HomeTeam": "Vicenza",
+      "AwayTeam": "Brescia",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/11/2021",
+      "HomeTeam": "Parma",
+      "AwayTeam": "Cosenza",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "21/11/2021",
+      "HomeTeam": "Reggina",
+      "AwayTeam": "Cremonese",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/11/2021",
+      "HomeTeam": "Monza",
+      "AwayTeam": "Como",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/11/2021",
+      "HomeTeam": "Pisa",
+      "AwayTeam": "Benevento",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/11/2021",
+      "HomeTeam": "Crotone",
+      "AwayTeam": "Vicenza",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/11/2021",
+      "HomeTeam": "Lecce",
+      "AwayTeam": "Ternana",
+      "FTHG": 3,
+      "FTAG": 3,
+      "FTR": "D"
+    },
+    {
+      "Date": "27/11/2021",
+      "HomeTeam": "Alessandria",
+      "AwayTeam": "Cremonese",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/11/2021",
+      "HomeTeam": "Ascoli",
+      "AwayTeam": "Monza",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "27/11/2021",
+      "HomeTeam": "Benevento",
+      "AwayTeam": "Reggina",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/11/2021",
+      "HomeTeam": "Cosenza",
+      "AwayTeam": "Spal",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "27/11/2021",
+      "HomeTeam": "Frosinone",
+      "AwayTeam": "Pordenone",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "27/11/2021",
+      "HomeTeam": "Brescia",
+      "AwayTeam": "Pisa",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "27/11/2021",
+      "HomeTeam": "Perugia",
+      "AwayTeam": "Cittadella",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "28/11/2021",
+      "HomeTeam": "Como",
+      "AwayTeam": "Parma",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "29/11/2021",
+      "HomeTeam": "Ternana",
+      "AwayTeam": "Crotone",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/11/2021",
+      "HomeTeam": "Cremonese",
+      "AwayTeam": "Frosinone",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "30/11/2021",
+      "HomeTeam": "Pisa",
+      "AwayTeam": "Perugia",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "30/11/2021",
+      "HomeTeam": "Monza",
+      "AwayTeam": "Cosenza",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/11/2021",
+      "HomeTeam": "Pordenone",
+      "AwayTeam": "Alessandria",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/11/2021",
+      "HomeTeam": "Reggina",
+      "AwayTeam": "Ascoli",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "30/11/2021",
+      "HomeTeam": "Spal",
+      "AwayTeam": "Lecce",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "30/11/2021",
+      "HomeTeam": "Vicenza",
+      "AwayTeam": "Benevento",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/12/2021",
+      "HomeTeam": "Parma",
+      "AwayTeam": "Brescia",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/12/2021",
+      "HomeTeam": "Cittadella",
+      "AwayTeam": "Como",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "03/12/2021",
+      "HomeTeam": "Perugia",
+      "AwayTeam": "Vicenza",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/12/2021",
+      "HomeTeam": "Benevento",
+      "AwayTeam": "Pordenone",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/12/2021",
+      "HomeTeam": "Cosenza",
+      "AwayTeam": "Cremonese",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "04/12/2021",
+      "HomeTeam": "Crotone",
+      "AwayTeam": "Spal",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "04/12/2021",
+      "HomeTeam": "Frosinone",
+      "AwayTeam": "Ternana",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "04/12/2021",
+      "HomeTeam": "Lecce",
+      "AwayTeam": "Reggina",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/12/2021",
+      "HomeTeam": "Ascoli",
+      "AwayTeam": "Parma",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/12/2021",
+      "HomeTeam": "Como",
+      "AwayTeam": "Pisa",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "05/12/2021",
+      "HomeTeam": "Brescia",
+      "AwayTeam": "Monza",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "05/12/2021",
+      "HomeTeam": "Alessandria",
+      "AwayTeam": "Cittadella",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "10/12/2021",
+      "HomeTeam": "Cremonese",
+      "AwayTeam": "Crotone",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/12/2021",
+      "HomeTeam": "Ternana",
+      "AwayTeam": "Benevento",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "11/12/2021",
+      "HomeTeam": "Cittadella",
+      "AwayTeam": "Ascoli",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/12/2021",
+      "HomeTeam": "Monza",
+      "AwayTeam": "Frosinone",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/12/2021",
+      "HomeTeam": "Pordenone",
+      "AwayTeam": "Cosenza",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "11/12/2021",
+      "HomeTeam": "Spal",
+      "AwayTeam": "Brescia",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "11/12/2021",
+      "HomeTeam": "Pisa",
+      "AwayTeam": "Lecce",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/12/2021",
+      "HomeTeam": "Parma",
+      "AwayTeam": "Perugia",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "12/12/2021",
+      "HomeTeam": "Vicenza",
+      "AwayTeam": "Como",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/12/2021",
+      "HomeTeam": "Reggina",
+      "AwayTeam": "Alessandria",
+      "FTHG": 0,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "18/12/2021",
+      "HomeTeam": "Ascoli",
+      "AwayTeam": "Cremonese",
+      "FTHG": 1,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "18/12/2021",
+      "HomeTeam": "Como",
+      "AwayTeam": "Reggina",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "18/12/2021",
+      "HomeTeam": "Cosenza",
+      "AwayTeam": "Pisa",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "18/12/2021",
+      "HomeTeam": "Crotone",
+      "AwayTeam": "Pordenone",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "18/12/2021",
+      "HomeTeam": "Frosinone",
+      "AwayTeam": "Spal",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/12/2021",
+      "HomeTeam": "Alessandria",
+      "AwayTeam": "Parma",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/12/2021",
+      "HomeTeam": "Brescia",
+      "AwayTeam": "Cittadella",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/12/2021",
+      "HomeTeam": "Perugia",
+      "AwayTeam": "Ternana",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "13/01/2022",
+      "HomeTeam": "Benevento",
+      "AwayTeam": "Monza",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/01/2022",
+      "HomeTeam": "Ternana",
+      "AwayTeam": "Ascoli",
+      "FTHG": 2,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "15/01/2022",
+      "HomeTeam": "Cremonese",
+      "AwayTeam": "Como",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/01/2022",
+      "HomeTeam": "Reggina",
+      "AwayTeam": "Brescia",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "15/01/2022",
+      "HomeTeam": "Pisa",
+      "AwayTeam": "Frosinone",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "16/01/2022",
+      "HomeTeam": "Monza",
+      "AwayTeam": "Perugia",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "16/01/2022",
+      "HomeTeam": "Pordenone",
+      "AwayTeam": "Lecce",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "16/01/2022",
+      "HomeTeam": "Spal",
+      "AwayTeam": "Benevento",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "21/01/2022",
+      "HomeTeam": "Parma",
+      "AwayTeam": "Frosinone",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "22/01/2022",
+      "HomeTeam": "Alessandria",
+      "AwayTeam": "Benevento",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/01/2022",
+      "HomeTeam": "Brescia",
+      "AwayTeam": "Ternana",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "22/01/2022",
+      "HomeTeam": "Como",
+      "AwayTeam": "Crotone",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "22/01/2022",
+      "HomeTeam": "Cosenza",
+      "AwayTeam": "Ascoli",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "22/01/2022",
+      "HomeTeam": "Monza",
+      "AwayTeam": "Reggina",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/01/2022",
+      "HomeTeam": "Spal",
+      "AwayTeam": "Pisa",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "22/01/2022",
+      "HomeTeam": "Perugia",
+      "AwayTeam": "Pordenone",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "23/01/2022",
+      "HomeTeam": "Vicenza",
+      "AwayTeam": "Cittadella",
+      "FTHG": 3,
+      "FTAG": 3,
+      "FTR": "D"
+    },
+    {
+      "Date": "23/01/2022",
+      "HomeTeam": "Lecce",
+      "AwayTeam": "Cremonese",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/01/2022",
+      "HomeTeam": "Lecce",
+      "AwayTeam": "Vicenza",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/01/2022",
+      "HomeTeam": "Cittadella",
+      "AwayTeam": "Cosenza",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "30/01/2022",
+      "HomeTeam": "Parma",
+      "AwayTeam": "Crotone",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "30/01/2022",
+      "HomeTeam": "Vicenza",
+      "AwayTeam": "Alessandria",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/02/2022",
+      "HomeTeam": "Alessandria",
+      "AwayTeam": "Pisa",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/02/2022",
+      "HomeTeam": "Benevento",
+      "AwayTeam": "Parma",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/02/2022",
+      "HomeTeam": "Como",
+      "AwayTeam": "Lecce",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/02/2022",
+      "HomeTeam": "Cosenza",
+      "AwayTeam": "Brescia",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/02/2022",
+      "HomeTeam": "Crotone",
+      "AwayTeam": "Cittadella",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/02/2022",
+      "HomeTeam": "Ternana",
+      "AwayTeam": "Reggina",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/02/2022",
+      "HomeTeam": "Frosinone",
+      "AwayTeam": "Vicenza",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/02/2022",
+      "HomeTeam": "Ascoli",
+      "AwayTeam": "Perugia",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "06/02/2022",
+      "HomeTeam": "Cremonese",
+      "AwayTeam": "Monza",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/02/2022",
+      "HomeTeam": "Pordenone",
+      "AwayTeam": "Spal",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "12/02/2022",
+      "HomeTeam": "Cittadella",
+      "AwayTeam": "Cremonese",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/02/2022",
+      "HomeTeam": "Monza",
+      "AwayTeam": "Spal",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/02/2022",
+      "HomeTeam": "Parma",
+      "AwayTeam": "Pordenone",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/02/2022",
+      "HomeTeam": "Pisa",
+      "AwayTeam": "Ternana",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "12/02/2022",
+      "HomeTeam": "Vicenza",
+      "AwayTeam": "Cosenza",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "12/02/2022",
+      "HomeTeam": "Perugia",
+      "AwayTeam": "Frosinone",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/02/2022",
+      "HomeTeam": "Reggina",
+      "AwayTeam": "Crotone",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/02/2022",
+      "HomeTeam": "Ascoli",
+      "AwayTeam": "Como",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "13/02/2022",
+      "HomeTeam": "Brescia",
+      "AwayTeam": "Alessandria",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "13/02/2022",
+      "HomeTeam": "Lecce",
+      "AwayTeam": "Benevento",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "15/02/2022",
+      "HomeTeam": "Cosenza",
+      "AwayTeam": "Perugia",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "15/02/2022",
+      "HomeTeam": "Cremonese",
+      "AwayTeam": "Parma",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/02/2022",
+      "HomeTeam": "Pisa",
+      "AwayTeam": "Vicenza",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "15/02/2022",
+      "HomeTeam": "Pordenone",
+      "AwayTeam": "Cittadella",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "15/02/2022",
+      "HomeTeam": "Spal",
+      "AwayTeam": "Reggina",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "15/02/2022",
+      "HomeTeam": "Ternana",
+      "AwayTeam": "Monza",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "16/02/2022",
+      "HomeTeam": "Alessandria",
+      "AwayTeam": "Lecce",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "16/02/2022",
+      "HomeTeam": "Benevento",
+      "AwayTeam": "Ascoli",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "16/02/2022",
+      "HomeTeam": "Crotone",
+      "AwayTeam": "Brescia",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "16/02/2022",
+      "HomeTeam": "Frosinone",
+      "AwayTeam": "Como",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/02/2022",
+      "HomeTeam": "Ascoli",
+      "AwayTeam": "Alessandria",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/02/2022",
+      "HomeTeam": "Monza",
+      "AwayTeam": "Pisa",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/02/2022",
+      "HomeTeam": "Parma",
+      "AwayTeam": "Ternana",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/02/2022",
+      "HomeTeam": "Reggina",
+      "AwayTeam": "Pordenone",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/02/2022",
+      "HomeTeam": "Vicenza",
+      "AwayTeam": "Spal",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/02/2022",
+      "HomeTeam": "Perugia",
+      "AwayTeam": "Cremonese",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "20/02/2022",
+      "HomeTeam": "Brescia",
+      "AwayTeam": "Frosinone",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "20/02/2022",
+      "HomeTeam": "Cittadella",
+      "AwayTeam": "Benevento",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/02/2022",
+      "HomeTeam": "Como",
+      "AwayTeam": "Cosenza",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/02/2022",
+      "HomeTeam": "Lecce",
+      "AwayTeam": "Crotone",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/02/2022",
+      "HomeTeam": "Alessandria",
+      "AwayTeam": "Perugia",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "22/02/2022",
+      "HomeTeam": "Cremonese",
+      "AwayTeam": "Vicenza",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "22/02/2022",
+      "HomeTeam": "Pisa",
+      "AwayTeam": "Parma",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "22/02/2022",
+      "HomeTeam": "Pordenone",
+      "AwayTeam": "Monza",
+      "FTHG": 1,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "22/02/2022",
+      "HomeTeam": "Spal",
+      "AwayTeam": "Ternana",
+      "FTHG": 5,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/02/2022",
+      "HomeTeam": "Benevento",
+      "AwayTeam": "Como",
+      "FTHG": 5,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/02/2022",
+      "HomeTeam": "Brescia",
+      "AwayTeam": "Ascoli",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/02/2022",
+      "HomeTeam": "Crotone",
+      "AwayTeam": "Cosenza",
+      "FTHG": 3,
+      "FTAG": 3,
+      "FTR": "D"
+    },
+    {
+      "Date": "23/02/2022",
+      "HomeTeam": "Frosinone",
+      "AwayTeam": "Reggina",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/02/2022",
+      "HomeTeam": "Lecce",
+      "AwayTeam": "Cittadella",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/02/2022",
+      "HomeTeam": "Como",
+      "AwayTeam": "Brescia",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "26/02/2022",
+      "HomeTeam": "Cosenza",
+      "AwayTeam": "Alessandria",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/02/2022",
+      "HomeTeam": "Parma",
+      "AwayTeam": "Spal",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/02/2022",
+      "HomeTeam": "Ternana",
+      "AwayTeam": "Cremonese",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/02/2022",
+      "HomeTeam": "Vicenza",
+      "AwayTeam": "Pordenone",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/02/2022",
+      "HomeTeam": "Perugia",
+      "AwayTeam": "Benevento",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "27/02/2022",
+      "HomeTeam": "Ascoli",
+      "AwayTeam": "Crotone",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/02/2022",
+      "HomeTeam": "Cittadella",
+      "AwayTeam": "Frosinone",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/02/2022",
+      "HomeTeam": "Monza",
+      "AwayTeam": "Lecce",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "27/02/2022",
+      "HomeTeam": "Reggina",
+      "AwayTeam": "Pisa",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/03/2022",
+      "HomeTeam": "Benevento",
+      "AwayTeam": "Cremonese",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "01/03/2022",
+      "HomeTeam": "Brescia",
+      "AwayTeam": "Perugia",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/03/2022",
+      "HomeTeam": "Ternana",
+      "AwayTeam": "Pordenone",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/03/2022",
+      "HomeTeam": "Alessandria",
+      "AwayTeam": "Como",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "02/03/2022",
+      "HomeTeam": "Frosinone",
+      "AwayTeam": "Cosenza",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/03/2022",
+      "HomeTeam": "Lecce",
+      "AwayTeam": "Ascoli",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/03/2022",
+      "HomeTeam": "Monza",
+      "AwayTeam": "Parma",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "02/03/2022",
+      "HomeTeam": "Pisa",
+      "AwayTeam": "Crotone",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/03/2022",
+      "HomeTeam": "Reggina",
+      "AwayTeam": "Vicenza",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/03/2022",
+      "HomeTeam": "Spal",
+      "AwayTeam": "Cittadella",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/03/2022",
+      "HomeTeam": "Cittadella",
+      "AwayTeam": "Monza",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "05/03/2022",
+      "HomeTeam": "Como",
+      "AwayTeam": "Spal",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "05/03/2022",
+      "HomeTeam": "Parma",
+      "AwayTeam": "Reggina",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/03/2022",
+      "HomeTeam": "Pordenone",
+      "AwayTeam": "Pisa",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "05/03/2022",
+      "HomeTeam": "Cremonese",
+      "AwayTeam": "Brescia",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/03/2022",
+      "HomeTeam": "Ascoli",
+      "AwayTeam": "Frosinone",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "06/03/2022",
+      "HomeTeam": "Crotone",
+      "AwayTeam": "Alessandria",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "06/03/2022",
+      "HomeTeam": "Perugia",
+      "AwayTeam": "Lecce",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "06/03/2022",
+      "HomeTeam": "Vicenza",
+      "AwayTeam": "Ternana",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/03/2022",
+      "HomeTeam": "Parma",
+      "AwayTeam": "Cittadella",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "12/03/2022",
+      "HomeTeam": "Lecce",
+      "AwayTeam": "Brescia",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "12/03/2022",
+      "HomeTeam": "Reggina",
+      "AwayTeam": "Perugia",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/03/2022",
+      "HomeTeam": "Ternana",
+      "AwayTeam": "Cosenza",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/03/2022",
+      "HomeTeam": "Benevento",
+      "AwayTeam": "Crotone",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/03/2022",
+      "HomeTeam": "Frosinone",
+      "AwayTeam": "Alessandria",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/03/2022",
+      "HomeTeam": "Monza",
+      "AwayTeam": "Vicenza",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/03/2022",
+      "HomeTeam": "Pordenone",
+      "AwayTeam": "Como",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "12/03/2022",
+      "HomeTeam": "Spal",
+      "AwayTeam": "Ascoli",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "13/03/2022",
+      "HomeTeam": "Pisa",
+      "AwayTeam": "Cremonese",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/03/2022",
+      "HomeTeam": "Brescia",
+      "AwayTeam": "Benevento",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "15/03/2022",
+      "HomeTeam": "Cittadella",
+      "AwayTeam": "Reggina",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "15/03/2022",
+      "HomeTeam": "Como",
+      "AwayTeam": "Ternana",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "15/03/2022",
+      "HomeTeam": "Cosenza",
+      "AwayTeam": "Lecce",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "15/03/2022",
+      "HomeTeam": "Crotone",
+      "AwayTeam": "Frosinone",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/03/2022",
+      "HomeTeam": "Vicenza",
+      "AwayTeam": "Parma",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "15/03/2022",
+      "HomeTeam": "Alessandria",
+      "AwayTeam": "Monza",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "16/03/2022",
+      "HomeTeam": "Ascoli",
+      "AwayTeam": "Pisa",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/03/2022",
+      "HomeTeam": "Cremonese",
+      "AwayTeam": "Pordenone",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/03/2022",
+      "HomeTeam": "Perugia",
+      "AwayTeam": "Spal",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/03/2022",
+      "HomeTeam": "Monza",
+      "AwayTeam": "Crotone",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/03/2022",
+      "HomeTeam": "Parma",
+      "AwayTeam": "Lecce",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/03/2022",
+      "HomeTeam": "Reggina",
+      "AwayTeam": "Cosenza",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/03/2022",
+      "HomeTeam": "Ternana",
+      "AwayTeam": "Alessandria",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/03/2022",
+      "HomeTeam": "Frosinone",
+      "AwayTeam": "Benevento",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/03/2022",
+      "HomeTeam": "Perugia",
+      "AwayTeam": "Como",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/03/2022",
+      "HomeTeam": "Pisa",
+      "AwayTeam": "Cittadella",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/03/2022",
+      "HomeTeam": "Vicenza",
+      "AwayTeam": "Ascoli",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/03/2022",
+      "HomeTeam": "Pordenone",
+      "AwayTeam": "Brescia",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "20/03/2022",
+      "HomeTeam": "Spal",
+      "AwayTeam": "Cremonese",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "02/04/2022",
+      "HomeTeam": "Alessandria",
+      "AwayTeam": "Spal",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "02/04/2022",
+      "HomeTeam": "Ascoli",
+      "AwayTeam": "Pordenone",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/04/2022",
+      "HomeTeam": "Cittadella",
+      "AwayTeam": "Ternana",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "02/04/2022",
+      "HomeTeam": "Cosenza",
+      "AwayTeam": "Parma",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "02/04/2022",
+      "HomeTeam": "Cremonese",
+      "AwayTeam": "Reggina",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "02/04/2022",
+      "HomeTeam": "Lecce",
+      "AwayTeam": "Frosinone",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/04/2022",
+      "HomeTeam": "Benevento",
+      "AwayTeam": "Pisa",
+      "FTHG": 5,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/04/2022",
+      "HomeTeam": "Brescia",
+      "AwayTeam": "Vicenza",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/04/2022",
+      "HomeTeam": "Como",
+      "AwayTeam": "Monza",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/04/2022",
+      "HomeTeam": "Crotone",
+      "AwayTeam": "Perugia",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/04/2022",
+      "HomeTeam": "Cremonese",
+      "AwayTeam": "Alessandria",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/04/2022",
+      "HomeTeam": "Pordenone",
+      "AwayTeam": "Frosinone",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/04/2022",
+      "HomeTeam": "Reggina",
+      "AwayTeam": "Benevento",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "05/04/2022",
+      "HomeTeam": "Spal",
+      "AwayTeam": "Cosenza",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/04/2022",
+      "HomeTeam": "Ternana",
+      "AwayTeam": "Lecce",
+      "FTHG": 1,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "06/04/2022",
+      "HomeTeam": "Parma",
+      "AwayTeam": "Como",
+      "FTHG": 4,
+      "FTAG": 3,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/04/2022",
+      "HomeTeam": "Cittadella",
+      "AwayTeam": "Perugia",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "06/04/2022",
+      "HomeTeam": "Monza",
+      "AwayTeam": "Ascoli",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/04/2022",
+      "HomeTeam": "Pisa",
+      "AwayTeam": "Brescia",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "06/04/2022",
+      "HomeTeam": "Vicenza",
+      "AwayTeam": "Crotone",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "09/04/2022",
+      "HomeTeam": "Alessandria",
+      "AwayTeam": "Pordenone",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/04/2022",
+      "HomeTeam": "Como",
+      "AwayTeam": "Cittadella",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "09/04/2022",
+      "HomeTeam": "Lecce",
+      "AwayTeam": "Spal",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/04/2022",
+      "HomeTeam": "Frosinone",
+      "AwayTeam": "Cremonese",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/04/2022",
+      "HomeTeam": "Benevento",
+      "AwayTeam": "Vicenza",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/04/2022",
+      "HomeTeam": "Ascoli",
+      "AwayTeam": "Reggina",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/04/2022",
+      "HomeTeam": "Cosenza",
+      "AwayTeam": "Monza",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "10/04/2022",
+      "HomeTeam": "Crotone",
+      "AwayTeam": "Ternana",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "10/04/2022",
+      "HomeTeam": "Perugia",
+      "AwayTeam": "Pisa",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "11/04/2022",
+      "HomeTeam": "Brescia",
+      "AwayTeam": "Parma",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/04/2022",
+      "HomeTeam": "Cosenza",
+      "AwayTeam": "Benevento",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "18/04/2022",
+      "HomeTeam": "Spal",
+      "AwayTeam": "Crotone",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "18/04/2022",
+      "HomeTeam": "Cremonese",
+      "AwayTeam": "Cosenza",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "18/04/2022",
+      "HomeTeam": "Pordenone",
+      "AwayTeam": "Benevento",
+      "FTHG": 1,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "18/04/2022",
+      "HomeTeam": "Reggina",
+      "AwayTeam": "Lecce",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "18/04/2022",
+      "HomeTeam": "Vicenza",
+      "AwayTeam": "Perugia",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "18/04/2022",
+      "HomeTeam": "Cittadella",
+      "AwayTeam": "Alessandria",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "18/04/2022",
+      "HomeTeam": "Parma",
+      "AwayTeam": "Ascoli",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "18/04/2022",
+      "HomeTeam": "Pisa",
+      "AwayTeam": "Como",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "18/04/2022",
+      "HomeTeam": "Ternana",
+      "AwayTeam": "Frosinone",
+      "FTHG": 4,
+      "FTAG": 4,
+      "FTR": "D"
+    },
+    {
+      "Date": "18/04/2022",
+      "HomeTeam": "Monza",
+      "AwayTeam": "Brescia",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "25/04/2022",
+      "HomeTeam": "Ascoli",
+      "AwayTeam": "Cittadella",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "25/04/2022",
+      "HomeTeam": "Alessandria",
+      "AwayTeam": "Reggina",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "25/04/2022",
+      "HomeTeam": "Cosenza",
+      "AwayTeam": "Pordenone",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/04/2022",
+      "HomeTeam": "Crotone",
+      "AwayTeam": "Cremonese",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/04/2022",
+      "HomeTeam": "Frosinone",
+      "AwayTeam": "Monza",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/04/2022",
+      "HomeTeam": "Lecce",
+      "AwayTeam": "Pisa",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/04/2022",
+      "HomeTeam": "Benevento",
+      "AwayTeam": "Ternana",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "25/04/2022",
+      "HomeTeam": "Brescia",
+      "AwayTeam": "Spal",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "25/04/2022",
+      "HomeTeam": "Como",
+      "AwayTeam": "Vicenza",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "25/04/2022",
+      "HomeTeam": "Perugia",
+      "AwayTeam": "Parma",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/04/2022",
+      "HomeTeam": "Cittadella",
+      "AwayTeam": "Brescia",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/04/2022",
+      "HomeTeam": "Cremonese",
+      "AwayTeam": "Ascoli",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "30/04/2022",
+      "HomeTeam": "Monza",
+      "AwayTeam": "Benevento",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/04/2022",
+      "HomeTeam": "Parma",
+      "AwayTeam": "Alessandria",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "30/04/2022",
+      "HomeTeam": "Pisa",
+      "AwayTeam": "Cosenza",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "30/04/2022",
+      "HomeTeam": "Pordenone",
+      "AwayTeam": "Crotone",
+      "FTHG": 3,
+      "FTAG": 3,
+      "FTR": "D"
+    },
+    {
+      "Date": "30/04/2022",
+      "HomeTeam": "Spal",
+      "AwayTeam": "Frosinone",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/04/2022",
+      "HomeTeam": "Ternana",
+      "AwayTeam": "Perugia",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/04/2022",
+      "HomeTeam": "Vicenza",
+      "AwayTeam": "Lecce",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/04/2022",
+      "HomeTeam": "Reggina",
+      "AwayTeam": "Como",
+      "FTHG": 1,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "06/05/2022",
+      "HomeTeam": "Crotone",
+      "AwayTeam": "Parma",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "06/05/2022",
+      "HomeTeam": "Alessandria",
+      "AwayTeam": "Vicenza",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "06/05/2022",
+      "HomeTeam": "Ascoli",
+      "AwayTeam": "Ternana",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/05/2022",
+      "HomeTeam": "Benevento",
+      "AwayTeam": "Spal",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "06/05/2022",
+      "HomeTeam": "Brescia",
+      "AwayTeam": "Reggina",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/05/2022",
+      "HomeTeam": "Como",
+      "AwayTeam": "Cremonese",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "06/05/2022",
+      "HomeTeam": "Cosenza",
+      "AwayTeam": "Cittadella",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/05/2022",
+      "HomeTeam": "Frosinone",
+      "AwayTeam": "Pisa",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "06/05/2022",
+      "HomeTeam": "Lecce",
+      "AwayTeam": "Pordenone",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/05/2022",
+      "HomeTeam": "Perugia",
+      "AwayTeam": "Monza",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    }
+  ]
+}

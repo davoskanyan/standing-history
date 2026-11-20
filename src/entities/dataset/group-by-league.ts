@@ -1,4 +1,4 @@
-import type { DatasetEntry } from "./registry";
+import type { SeasonSummary } from "./registry";
 
 const SLUG_KEY_ALIASES: Record<string, string> = {
   ligue1: "ligue-1",
@@ -47,7 +47,7 @@ function seasonSortKey(slug: string): number {
   return 0;
 }
 
-function leagueLabelFromDatasets(seasons: DatasetEntry[]): string {
+function leagueLabelFromDatasets(seasons: SeasonSummary[]): string {
   const label = seasons[0]?.label ?? "";
   return label.replace(/\s*\d{4}\/\d{2}$/, "").trim();
 }
@@ -55,13 +55,13 @@ function leagueLabelFromDatasets(seasons: DatasetEntry[]): string {
 export interface LeagueGroup {
   leagueKey: string;
   leagueLabel: string;
-  seasons: DatasetEntry[];
+  seasons: SeasonSummary[];
 }
 
 export function getDatasetsGroupedByLeague(
-  datasets: DatasetEntry[]
+  datasets: SeasonSummary[]
 ): LeagueGroup[] {
-  const byKey = new Map<string, DatasetEntry[]>();
+  const byKey = new Map<string, SeasonSummary[]>();
 
   for (const d of datasets) {
     const raw = getLeagueKey(d.slug);

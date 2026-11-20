@@ -1,0 +1,3406 @@
+{
+  "matchweekDates": [
+    "14/09/2020",
+    "25/09/2020",
+    "02/10/2020",
+    "17/10/2020",
+    "24/10/2020",
+    "01/11/2020",
+    "08/11/2020",
+    "22/11/2020",
+    "29/11/2020",
+    "06/12/2020",
+    "12/12/2020",
+    "20/12/2020",
+    "23/12/2020",
+    "28/12/2020",
+    "03/01/2021",
+    "06/01/2021",
+    "10/01/2021",
+    "18/01/2021",
+    "21/01/2021",
+    "25/01/2021",
+    "31/01/2021",
+    "06/02/2021",
+    "12/02/2021",
+    "20/02/2021",
+    "26/02/2021",
+    "03/03/2021",
+    "07/03/2021",
+    "13/03/2021",
+    "20/03/2021",
+    "04/04/2021",
+    "07/04/2021",
+    "11/04/2021",
+    "17/04/2021",
+    "21/04/2021",
+    "25/04/2021",
+    "29/04/2021",
+    "03/05/2021",
+    "08/05/2021",
+    "11/05/2021",
+    "15/05/2021"
+  ],
+  "matches": [
+    {
+      "Date": "11/09/2020",
+      "HomeTeam": "Rizespor",
+      "AwayTeam": "Fenerbahce",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/09/2020",
+      "HomeTeam": "Karagumruk",
+      "AwayTeam": "Yeni Malatyaspor",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/09/2020",
+      "HomeTeam": "Sivasspor",
+      "AwayTeam": "Alanyaspor",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/09/2020",
+      "HomeTeam": "Galatasaray",
+      "AwayTeam": "Gaziantep",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/09/2020",
+      "HomeTeam": "Goztep",
+      "AwayTeam": "Denizlispor",
+      "FTHG": 5,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/09/2020",
+      "HomeTeam": "Ankaragucu",
+      "AwayTeam": "Erzurum BB",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "13/09/2020",
+      "HomeTeam": "Kayserispor",
+      "AwayTeam": "Kasimpasa",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/09/2020",
+      "HomeTeam": "Antalyaspor",
+      "AwayTeam": "Genclerbirligi",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/09/2020",
+      "HomeTeam": "Trabzonspor",
+      "AwayTeam": "Besiktas",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "14/09/2020",
+      "HomeTeam": "Hatayspor",
+      "AwayTeam": "Buyuksehyr",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "18/09/2020",
+      "HomeTeam": "Yeni Malatyaspor",
+      "AwayTeam": "Goztep",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/09/2020",
+      "HomeTeam": "Genclerbirligi",
+      "AwayTeam": "Konyaspor",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/09/2020",
+      "HomeTeam": "Denizlispor",
+      "AwayTeam": "Trabzonspor",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/09/2020",
+      "HomeTeam": "Alanyaspor",
+      "AwayTeam": "Kayserispor",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/09/2020",
+      "HomeTeam": "Besiktas",
+      "AwayTeam": "Antalyaspor",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "20/09/2020",
+      "HomeTeam": "Erzurum BB",
+      "AwayTeam": "Sivasspor",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/09/2020",
+      "HomeTeam": "Kasimpasa",
+      "AwayTeam": "Rizespor",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/09/2020",
+      "HomeTeam": "Buyuksehyr",
+      "AwayTeam": "Galatasaray",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/09/2020",
+      "HomeTeam": "Gaziantep",
+      "AwayTeam": "Karagumruk",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "21/09/2020",
+      "HomeTeam": "Fenerbahce",
+      "AwayTeam": "Hatayspor",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "25/09/2020",
+      "HomeTeam": "Karagumruk",
+      "AwayTeam": "Buyuksehyr",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/09/2020",
+      "HomeTeam": "Kayserispor",
+      "AwayTeam": "Erzurum BB",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/09/2020",
+      "HomeTeam": "Goztep",
+      "AwayTeam": "Gaziantep",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "26/09/2020",
+      "HomeTeam": "Hatayspor",
+      "AwayTeam": "Kasimpasa",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/09/2020",
+      "HomeTeam": "Trabzonspor",
+      "AwayTeam": "Yeni Malatyaspor",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/09/2020",
+      "HomeTeam": "Rizespor",
+      "AwayTeam": "Alanyaspor",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "27/09/2020",
+      "HomeTeam": "Konyaspor",
+      "AwayTeam": "Besiktas",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/09/2020",
+      "HomeTeam": "Sivasspor",
+      "AwayTeam": "Ankaragucu",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "27/09/2020",
+      "HomeTeam": "Galatasaray",
+      "AwayTeam": "Fenerbahce",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "28/09/2020",
+      "HomeTeam": "Antalyaspor",
+      "AwayTeam": "Denizlispor",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/10/2020",
+      "HomeTeam": "Ankaragucu",
+      "AwayTeam": "Kayserispor",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "02/10/2020",
+      "HomeTeam": "Gaziantep",
+      "AwayTeam": "Trabzonspor",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "03/10/2020",
+      "HomeTeam": "Yeni Malatyaspor",
+      "AwayTeam": "Antalyaspor",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/10/2020",
+      "HomeTeam": "Buyuksehyr",
+      "AwayTeam": "Goztep",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "03/10/2020",
+      "HomeTeam": "Erzurum BB",
+      "AwayTeam": "Rizespor",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "03/10/2020",
+      "HomeTeam": "Fenerbahce",
+      "AwayTeam": "Karagumruk",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/10/2020",
+      "HomeTeam": "Denizlispor",
+      "AwayTeam": "Konyaspor",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "04/10/2020",
+      "HomeTeam": "Alanyaspor",
+      "AwayTeam": "Hatayspor",
+      "FTHG": 6,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/10/2020",
+      "HomeTeam": "Besiktas",
+      "AwayTeam": "Genclerbirligi",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "04/10/2020",
+      "HomeTeam": "Kasimpasa",
+      "AwayTeam": "Galatasaray",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/10/2020",
+      "HomeTeam": "Rizespor",
+      "AwayTeam": "Ankaragucu",
+      "FTHG": 5,
+      "FTAG": 3,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/10/2020",
+      "HomeTeam": "Kayserispor",
+      "AwayTeam": "Sivasspor",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "17/10/2020",
+      "HomeTeam": "Konyaspor",
+      "AwayTeam": "Yeni Malatyaspor",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "17/10/2020",
+      "HomeTeam": "Trabzonspor",
+      "AwayTeam": "Buyuksehyr",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "18/10/2020",
+      "HomeTeam": "Antalyaspor",
+      "AwayTeam": "Gaziantep",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "18/10/2020",
+      "HomeTeam": "Karagumruk",
+      "AwayTeam": "Kasimpasa",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "18/10/2020",
+      "HomeTeam": "Goztep",
+      "AwayTeam": "Fenerbahce",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/10/2020",
+      "HomeTeam": "Galatasaray",
+      "AwayTeam": "Alanyaspor",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/10/2020",
+      "HomeTeam": "Genclerbirligi",
+      "AwayTeam": "Denizlispor",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "23/10/2020",
+      "HomeTeam": "Kasimpasa",
+      "AwayTeam": "Goztep",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "24/10/2020",
+      "HomeTeam": "Gaziantep",
+      "AwayTeam": "Konyaspor",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/10/2020",
+      "HomeTeam": "Buyuksehyr",
+      "AwayTeam": "Antalyaspor",
+      "FTHG": 5,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/10/2020",
+      "HomeTeam": "Erzurum BB",
+      "AwayTeam": "Galatasaray",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "25/10/2020",
+      "HomeTeam": "Yeni Malatyaspor",
+      "AwayTeam": "Genclerbirligi",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/10/2020",
+      "HomeTeam": "Alanyaspor",
+      "AwayTeam": "Karagumruk",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/10/2020",
+      "HomeTeam": "Fenerbahce",
+      "AwayTeam": "Trabzonspor",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/10/2020",
+      "HomeTeam": "Denizlispor",
+      "AwayTeam": "Besiktas",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/10/2020",
+      "HomeTeam": "Sivasspor",
+      "AwayTeam": "Rizespor",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "30/10/2020",
+      "HomeTeam": "Karagumruk",
+      "AwayTeam": "Erzurum BB",
+      "FTHG": 5,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/10/2020",
+      "HomeTeam": "Trabzonspor",
+      "AwayTeam": "Kasimpasa",
+      "FTHG": 3,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "31/10/2020",
+      "HomeTeam": "Genclerbirligi",
+      "AwayTeam": "Gaziantep",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "31/10/2020",
+      "HomeTeam": "Galatasaray",
+      "AwayTeam": "Ankaragucu",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/11/2020",
+      "HomeTeam": "Rizespor",
+      "AwayTeam": "Kayserispor",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/11/2020",
+      "HomeTeam": "Konyaspor",
+      "AwayTeam": "Buyuksehyr",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/11/2020",
+      "HomeTeam": "Besiktas",
+      "AwayTeam": "Yeni Malatyaspor",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/11/2020",
+      "HomeTeam": "Antalyaspor",
+      "AwayTeam": "Fenerbahce",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "02/11/2020",
+      "HomeTeam": "Hatayspor",
+      "AwayTeam": "Sivasspor",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "06/11/2020",
+      "HomeTeam": "Gaziantep",
+      "AwayTeam": "Besiktas",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/11/2020",
+      "HomeTeam": "Kasimpasa",
+      "AwayTeam": "Antalyaspor",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "07/11/2020",
+      "HomeTeam": "Alanyaspor",
+      "AwayTeam": "Trabzonspor",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "07/11/2020",
+      "HomeTeam": "Erzurum BB",
+      "AwayTeam": "Goztep",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "07/11/2020",
+      "HomeTeam": "Fenerbahce",
+      "AwayTeam": "Konyaspor",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "08/11/2020",
+      "HomeTeam": "Ankaragucu",
+      "AwayTeam": "Karagumruk",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "08/11/2020",
+      "HomeTeam": "Yeni Malatyaspor",
+      "AwayTeam": "Denizlispor",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/11/2020",
+      "HomeTeam": "Buyuksehyr",
+      "AwayTeam": "Genclerbirligi",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/11/2020",
+      "HomeTeam": "Kayserispor",
+      "AwayTeam": "Hatayspor",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "08/11/2020",
+      "HomeTeam": "Sivasspor",
+      "AwayTeam": "Galatasaray",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/11/2020",
+      "HomeTeam": "Karagumruk",
+      "AwayTeam": "Sivasspor",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "21/11/2020",
+      "HomeTeam": "Denizlispor",
+      "AwayTeam": "Gaziantep",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/11/2020",
+      "HomeTeam": "Genclerbirligi",
+      "AwayTeam": "Fenerbahce",
+      "FTHG": 1,
+      "FTAG": 5,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/11/2020",
+      "HomeTeam": "Besiktas",
+      "AwayTeam": "Buyuksehyr",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/11/2020",
+      "HomeTeam": "Hatayspor",
+      "AwayTeam": "Rizespor",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "22/11/2020",
+      "HomeTeam": "Goztep",
+      "AwayTeam": "Ankaragucu",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/11/2020",
+      "HomeTeam": "Konyaspor",
+      "AwayTeam": "Kasimpasa",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/11/2020",
+      "HomeTeam": "Antalyaspor",
+      "AwayTeam": "Alanyaspor",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "22/11/2020",
+      "HomeTeam": "Trabzonspor",
+      "AwayTeam": "Erzurum BB",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/11/2020",
+      "HomeTeam": "Galatasaray",
+      "AwayTeam": "Kayserispor",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "27/11/2020",
+      "HomeTeam": "Ankaragucu",
+      "AwayTeam": "Trabzonspor",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "28/11/2020",
+      "HomeTeam": "Gaziantep",
+      "AwayTeam": "Yeni Malatyaspor",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "28/11/2020",
+      "HomeTeam": "Buyuksehyr",
+      "AwayTeam": "Denizlispor",
+      "FTHG": 3,
+      "FTAG": 3,
+      "FTR": "D"
+    },
+    {
+      "Date": "28/11/2020",
+      "HomeTeam": "Rizespor",
+      "AwayTeam": "Galatasaray",
+      "FTHG": 0,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "29/11/2020",
+      "HomeTeam": "Erzurum BB",
+      "AwayTeam": "Antalyaspor",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "29/11/2020",
+      "HomeTeam": "Alanyaspor",
+      "AwayTeam": "Konyaspor",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/11/2020",
+      "HomeTeam": "Kasimpasa",
+      "AwayTeam": "Genclerbirligi",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/11/2020",
+      "HomeTeam": "Fenerbahce",
+      "AwayTeam": "Besiktas",
+      "FTHG": 3,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "30/11/2020",
+      "HomeTeam": "Kayserispor",
+      "AwayTeam": "Karagumruk",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "30/11/2020",
+      "HomeTeam": "Sivasspor",
+      "AwayTeam": "Goztep",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "04/12/2020",
+      "HomeTeam": "Besiktas",
+      "AwayTeam": "Kasimpasa",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/12/2020",
+      "HomeTeam": "Genclerbirligi",
+      "AwayTeam": "Alanyaspor",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/12/2020",
+      "HomeTeam": "Goztep",
+      "AwayTeam": "Kayserispor",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/12/2020",
+      "HomeTeam": "Konyaspor",
+      "AwayTeam": "Erzurum BB",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/12/2020",
+      "HomeTeam": "Yeni Malatyaspor",
+      "AwayTeam": "Buyuksehyr",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/12/2020",
+      "HomeTeam": "Galatasaray",
+      "AwayTeam": "Hatayspor",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/12/2020",
+      "HomeTeam": "Karagumruk",
+      "AwayTeam": "Rizespor",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/12/2020",
+      "HomeTeam": "Antalyaspor",
+      "AwayTeam": "Ankaragucu",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/12/2020",
+      "HomeTeam": "Denizlispor",
+      "AwayTeam": "Fenerbahce",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "07/12/2020",
+      "HomeTeam": "Trabzonspor",
+      "AwayTeam": "Sivasspor",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "09/12/2020",
+      "HomeTeam": "Goztep",
+      "AwayTeam": "Alanyaspor",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/12/2020",
+      "HomeTeam": "Hatayspor",
+      "AwayTeam": "Erzurum BB",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/12/2020",
+      "HomeTeam": "Kasimpasa",
+      "AwayTeam": "Denizlispor",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/12/2020",
+      "HomeTeam": "Hatayspor",
+      "AwayTeam": "Karagumruk",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/12/2020",
+      "HomeTeam": "Kayserispor",
+      "AwayTeam": "Trabzonspor",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "12/12/2020",
+      "HomeTeam": "Rizespor",
+      "AwayTeam": "Goztep",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/12/2020",
+      "HomeTeam": "Ankaragucu",
+      "AwayTeam": "Konyaspor",
+      "FTHG": 4,
+      "FTAG": 3,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/12/2020",
+      "HomeTeam": "Fenerbahce",
+      "AwayTeam": "Yeni Malatyaspor",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "13/12/2020",
+      "HomeTeam": "Erzurum BB",
+      "AwayTeam": "Genclerbirligi",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "13/12/2020",
+      "HomeTeam": "Alanyaspor",
+      "AwayTeam": "Besiktas",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/12/2020",
+      "HomeTeam": "Buyuksehyr",
+      "AwayTeam": "Gaziantep",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "14/12/2020",
+      "HomeTeam": "Sivasspor",
+      "AwayTeam": "Antalyaspor",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "15/12/2020",
+      "HomeTeam": "Ankaragucu",
+      "AwayTeam": "Hatayspor",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "18/12/2020",
+      "HomeTeam": "Karagumruk",
+      "AwayTeam": "Galatasaray",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/12/2020",
+      "HomeTeam": "Goztep",
+      "AwayTeam": "Hatayspor",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/12/2020",
+      "HomeTeam": "Trabzonspor",
+      "AwayTeam": "Rizespor",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/12/2020",
+      "HomeTeam": "Yeni Malatyaspor",
+      "AwayTeam": "Kasimpasa",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/12/2020",
+      "HomeTeam": "Gaziantep",
+      "AwayTeam": "Fenerbahce",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/12/2020",
+      "HomeTeam": "Genclerbirligi",
+      "AwayTeam": "Ankaragucu",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "20/12/2020",
+      "HomeTeam": "Denizlispor",
+      "AwayTeam": "Alanyaspor",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/12/2020",
+      "HomeTeam": "Besiktas",
+      "AwayTeam": "Erzurum BB",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/12/2020",
+      "HomeTeam": "Antalyaspor",
+      "AwayTeam": "Kayserispor",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/12/2020",
+      "HomeTeam": "Konyaspor",
+      "AwayTeam": "Sivasspor",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "22/12/2020",
+      "HomeTeam": "Hatayspor",
+      "AwayTeam": "Trabzonspor",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "22/12/2020",
+      "HomeTeam": "Galatasaray",
+      "AwayTeam": "Goztep",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/12/2020",
+      "HomeTeam": "Alanyaspor",
+      "AwayTeam": "Yeni Malatyaspor",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "23/12/2020",
+      "HomeTeam": "Erzurum BB",
+      "AwayTeam": "Denizlispor",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "23/12/2020",
+      "HomeTeam": "Fenerbahce",
+      "AwayTeam": "Buyuksehyr",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/12/2020",
+      "HomeTeam": "Kasimpasa",
+      "AwayTeam": "Gaziantep",
+      "FTHG": 0,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "24/12/2020",
+      "HomeTeam": "Kayserispor",
+      "AwayTeam": "Konyaspor",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "24/12/2020",
+      "HomeTeam": "Sivasspor",
+      "AwayTeam": "Genclerbirligi",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/12/2020",
+      "HomeTeam": "Ankaragucu",
+      "AwayTeam": "Besiktas",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "24/12/2020",
+      "HomeTeam": "Rizespor",
+      "AwayTeam": "Antalyaspor",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/12/2020",
+      "HomeTeam": "Goztep",
+      "AwayTeam": "Karagumruk",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "26/12/2020",
+      "HomeTeam": "Trabzonspor",
+      "AwayTeam": "Galatasaray",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "27/12/2020",
+      "HomeTeam": "Gaziantep",
+      "AwayTeam": "Alanyaspor",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/12/2020",
+      "HomeTeam": "Denizlispor",
+      "AwayTeam": "Ankaragucu",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "27/12/2020",
+      "HomeTeam": "Yeni Malatyaspor",
+      "AwayTeam": "Erzurum BB",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "27/12/2020",
+      "HomeTeam": "Buyuksehyr",
+      "AwayTeam": "Kasimpasa",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "28/12/2020",
+      "HomeTeam": "Genclerbirligi",
+      "AwayTeam": "Kayserispor",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/12/2020",
+      "HomeTeam": "Konyaspor",
+      "AwayTeam": "Rizespor",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "28/12/2020",
+      "HomeTeam": "Besiktas",
+      "AwayTeam": "Sivasspor",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/12/2020",
+      "HomeTeam": "Antalyaspor",
+      "AwayTeam": "Hatayspor",
+      "FTHG": 0,
+      "FTAG": 6,
+      "FTR": "A"
+    },
+    {
+      "Date": "02/01/2021",
+      "HomeTeam": "Erzurum BB",
+      "AwayTeam": "Gaziantep",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "02/01/2021",
+      "HomeTeam": "Sivasspor",
+      "AwayTeam": "Denizlispor",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "02/01/2021",
+      "HomeTeam": "Alanyaspor",
+      "AwayTeam": "Buyuksehyr",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/01/2021",
+      "HomeTeam": "Ankaragucu",
+      "AwayTeam": "Yeni Malatyaspor",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/01/2021",
+      "HomeTeam": "Galatasaray",
+      "AwayTeam": "Antalyaspor",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "02/01/2021",
+      "HomeTeam": "Hatayspor",
+      "AwayTeam": "Konyaspor",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/01/2021",
+      "HomeTeam": "Rizespor",
+      "AwayTeam": "Genclerbirligi",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "03/01/2021",
+      "HomeTeam": "Karagumruk",
+      "AwayTeam": "Trabzonspor",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/01/2021",
+      "HomeTeam": "Kayserispor",
+      "AwayTeam": "Besiktas",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "04/01/2021",
+      "HomeTeam": "Kasimpasa",
+      "AwayTeam": "Fenerbahce",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "05/01/2021",
+      "HomeTeam": "Gaziantep",
+      "AwayTeam": "Ankaragucu",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/01/2021",
+      "HomeTeam": "Yeni Malatyaspor",
+      "AwayTeam": "Sivasspor",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/01/2021",
+      "HomeTeam": "Konyaspor",
+      "AwayTeam": "Galatasaray",
+      "FTHG": 4,
+      "FTAG": 3,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/01/2021",
+      "HomeTeam": "Denizlispor",
+      "AwayTeam": "Kayserispor",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "06/01/2021",
+      "HomeTeam": "Buyuksehyr",
+      "AwayTeam": "Erzurum BB",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/01/2021",
+      "HomeTeam": "Genclerbirligi",
+      "AwayTeam": "Hatayspor",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/01/2021",
+      "HomeTeam": "Trabzonspor",
+      "AwayTeam": "Goztep",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/01/2021",
+      "HomeTeam": "Antalyaspor",
+      "AwayTeam": "Karagumruk",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/01/2021",
+      "HomeTeam": "Besiktas",
+      "AwayTeam": "Rizespor",
+      "FTHG": 6,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/01/2021",
+      "HomeTeam": "Fenerbahce",
+      "AwayTeam": "Alanyaspor",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/01/2021",
+      "HomeTeam": "Sivasspor",
+      "AwayTeam": "Gaziantep",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/01/2021",
+      "HomeTeam": "Goztep",
+      "AwayTeam": "Antalyaspor",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "09/01/2021",
+      "HomeTeam": "Kayserispor",
+      "AwayTeam": "Yeni Malatyaspor",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/01/2021",
+      "HomeTeam": "Galatasaray",
+      "AwayTeam": "Genclerbirligi",
+      "FTHG": 6,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/01/2021",
+      "HomeTeam": "Karagumruk",
+      "AwayTeam": "Konyaspor",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/01/2021",
+      "HomeTeam": "Ankaragucu",
+      "AwayTeam": "Buyuksehyr",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "10/01/2021",
+      "HomeTeam": "Rizespor",
+      "AwayTeam": "Denizlispor",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "10/01/2021",
+      "HomeTeam": "Hatayspor",
+      "AwayTeam": "Besiktas",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "11/01/2021",
+      "HomeTeam": "Erzurum BB",
+      "AwayTeam": "Fenerbahce",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "11/01/2021",
+      "HomeTeam": "Alanyaspor",
+      "AwayTeam": "Kasimpasa",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "15/01/2021",
+      "HomeTeam": "Genclerbirligi",
+      "AwayTeam": "Karagumruk",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "16/01/2021",
+      "HomeTeam": "Konyaspor",
+      "AwayTeam": "Goztep",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "16/01/2021",
+      "HomeTeam": "Buyuksehyr",
+      "AwayTeam": "Sivasspor",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "16/01/2021",
+      "HomeTeam": "Gaziantep",
+      "AwayTeam": "Kayserispor",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/01/2021",
+      "HomeTeam": "Antalyaspor",
+      "AwayTeam": "Trabzonspor",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "17/01/2021",
+      "HomeTeam": "Denizlispor",
+      "AwayTeam": "Hatayspor",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "17/01/2021",
+      "HomeTeam": "Yeni Malatyaspor",
+      "AwayTeam": "Rizespor",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/01/2021",
+      "HomeTeam": "Besiktas",
+      "AwayTeam": "Galatasaray",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "18/01/2021",
+      "HomeTeam": "Fenerbahce",
+      "AwayTeam": "Ankaragucu",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "18/01/2021",
+      "HomeTeam": "Kasimpasa",
+      "AwayTeam": "Erzurum BB",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/01/2021",
+      "HomeTeam": "Goztep",
+      "AwayTeam": "Genclerbirligi",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/01/2021",
+      "HomeTeam": "Kayserispor",
+      "AwayTeam": "Buyuksehyr",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/01/2021",
+      "HomeTeam": "Trabzonspor",
+      "AwayTeam": "Konyaspor",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/01/2021",
+      "HomeTeam": "Hatayspor",
+      "AwayTeam": "Yeni Malatyaspor",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/01/2021",
+      "HomeTeam": "Rizespor",
+      "AwayTeam": "Gaziantep",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/01/2021",
+      "HomeTeam": "Galatasaray",
+      "AwayTeam": "Denizlispor",
+      "FTHG": 6,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/01/2021",
+      "HomeTeam": "Erzurum BB",
+      "AwayTeam": "Alanyaspor",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "21/01/2021",
+      "HomeTeam": "Karagumruk",
+      "AwayTeam": "Besiktas",
+      "FTHG": 1,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/01/2021",
+      "HomeTeam": "Ankaragucu",
+      "AwayTeam": "Kasimpasa",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/01/2021",
+      "HomeTeam": "Sivasspor",
+      "AwayTeam": "Fenerbahce",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "23/01/2021",
+      "HomeTeam": "Genclerbirligi",
+      "AwayTeam": "Trabzonspor",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "23/01/2021",
+      "HomeTeam": "Buyuksehyr",
+      "AwayTeam": "Rizespor",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "24/01/2021",
+      "HomeTeam": "Konyaspor",
+      "AwayTeam": "Antalyaspor",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "24/01/2021",
+      "HomeTeam": "Denizlispor",
+      "AwayTeam": "Karagumruk",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "24/01/2021",
+      "HomeTeam": "Yeni Malatyaspor",
+      "AwayTeam": "Galatasaray",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "24/01/2021",
+      "HomeTeam": "Besiktas",
+      "AwayTeam": "Goztep",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/01/2021",
+      "HomeTeam": "Gaziantep",
+      "AwayTeam": "Hatayspor",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "25/01/2021",
+      "HomeTeam": "Kasimpasa",
+      "AwayTeam": "Sivasspor",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/01/2021",
+      "HomeTeam": "Alanyaspor",
+      "AwayTeam": "Ankaragucu",
+      "FTHG": 4,
+      "FTAG": 3,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/01/2021",
+      "HomeTeam": "Fenerbahce",
+      "AwayTeam": "Kayserispor",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/01/2021",
+      "HomeTeam": "Yeni Malatyaspor",
+      "AwayTeam": "Karagumruk",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "29/01/2021",
+      "HomeTeam": "Gaziantep",
+      "AwayTeam": "Galatasaray",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "30/01/2021",
+      "HomeTeam": "Kasimpasa",
+      "AwayTeam": "Kayserispor",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "30/01/2021",
+      "HomeTeam": "Buyuksehyr",
+      "AwayTeam": "Hatayspor",
+      "FTHG": 1,
+      "FTAG": 5,
+      "FTR": "A"
+    },
+    {
+      "Date": "30/01/2021",
+      "HomeTeam": "Fenerbahce",
+      "AwayTeam": "Rizespor",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "31/01/2021",
+      "HomeTeam": "Erzurum BB",
+      "AwayTeam": "Ankaragucu",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "31/01/2021",
+      "HomeTeam": "Alanyaspor",
+      "AwayTeam": "Sivasspor",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "31/01/2021",
+      "HomeTeam": "Denizlispor",
+      "AwayTeam": "Goztep",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "31/01/2021",
+      "HomeTeam": "Genclerbirligi",
+      "AwayTeam": "Antalyaspor",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "31/01/2021",
+      "HomeTeam": "Besiktas",
+      "AwayTeam": "Trabzonspor",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "02/02/2021",
+      "HomeTeam": "Hatayspor",
+      "AwayTeam": "Fenerbahce",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "02/02/2021",
+      "HomeTeam": "Galatasaray",
+      "AwayTeam": "Buyuksehyr",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/02/2021",
+      "HomeTeam": "Rizespor",
+      "AwayTeam": "Kasimpasa",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "03/02/2021",
+      "HomeTeam": "Sivasspor",
+      "AwayTeam": "Erzurum BB",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "03/02/2021",
+      "HomeTeam": "Karagumruk",
+      "AwayTeam": "Gaziantep",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/02/2021",
+      "HomeTeam": "Kayserispor",
+      "AwayTeam": "Alanyaspor",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "03/02/2021",
+      "HomeTeam": "Antalyaspor",
+      "AwayTeam": "Besiktas",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "03/02/2021",
+      "HomeTeam": "Konyaspor",
+      "AwayTeam": "Genclerbirligi",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "04/02/2021",
+      "HomeTeam": "Goztep",
+      "AwayTeam": "Yeni Malatyaspor",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "04/02/2021",
+      "HomeTeam": "Trabzonspor",
+      "AwayTeam": "Denizlispor",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/02/2021",
+      "HomeTeam": "Kasimpasa",
+      "AwayTeam": "Hatayspor",
+      "FTHG": 1,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "06/02/2021",
+      "HomeTeam": "Alanyaspor",
+      "AwayTeam": "Rizespor",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/02/2021",
+      "HomeTeam": "Buyuksehyr",
+      "AwayTeam": "Karagumruk",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "06/02/2021",
+      "HomeTeam": "Fenerbahce",
+      "AwayTeam": "Galatasaray",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "07/02/2021",
+      "HomeTeam": "Erzurum BB",
+      "AwayTeam": "Kayserispor",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "07/02/2021",
+      "HomeTeam": "Ankaragucu",
+      "AwayTeam": "Sivasspor",
+      "FTHG": 1,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "07/02/2021",
+      "HomeTeam": "Denizlispor",
+      "AwayTeam": "Antalyaspor",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "07/02/2021",
+      "HomeTeam": "Besiktas",
+      "AwayTeam": "Konyaspor",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/02/2021",
+      "HomeTeam": "Gaziantep",
+      "AwayTeam": "Goztep",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/02/2021",
+      "HomeTeam": "Yeni Malatyaspor",
+      "AwayTeam": "Trabzonspor",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/02/2021",
+      "HomeTeam": "Rizespor",
+      "AwayTeam": "Erzurum BB",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "13/02/2021",
+      "HomeTeam": "Kayserispor",
+      "AwayTeam": "Ankaragucu",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "13/02/2021",
+      "HomeTeam": "Trabzonspor",
+      "AwayTeam": "Gaziantep",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/02/2021",
+      "HomeTeam": "Karagumruk",
+      "AwayTeam": "Fenerbahce",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "14/02/2021",
+      "HomeTeam": "Konyaspor",
+      "AwayTeam": "Denizlispor",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/02/2021",
+      "HomeTeam": "Galatasaray",
+      "AwayTeam": "Kasimpasa",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/02/2021",
+      "HomeTeam": "Goztep",
+      "AwayTeam": "Buyuksehyr",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/02/2021",
+      "HomeTeam": "Hatayspor",
+      "AwayTeam": "Alanyaspor",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "15/02/2021",
+      "HomeTeam": "Genclerbirligi",
+      "AwayTeam": "Besiktas",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "15/02/2021",
+      "HomeTeam": "Antalyaspor",
+      "AwayTeam": "Yeni Malatyaspor",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/02/2021",
+      "HomeTeam": "Buyuksehyr",
+      "AwayTeam": "Trabzonspor",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/02/2021",
+      "HomeTeam": "Kasimpasa",
+      "AwayTeam": "Karagumruk",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/02/2021",
+      "HomeTeam": "Denizlispor",
+      "AwayTeam": "Genclerbirligi",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/02/2021",
+      "HomeTeam": "Yeni Malatyaspor",
+      "AwayTeam": "Konyaspor",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/02/2021",
+      "HomeTeam": "Alanyaspor",
+      "AwayTeam": "Galatasaray",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/02/2021",
+      "HomeTeam": "Erzurum BB",
+      "AwayTeam": "Hatayspor",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/02/2021",
+      "HomeTeam": "Gaziantep",
+      "AwayTeam": "Antalyaspor",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "21/02/2021",
+      "HomeTeam": "Sivasspor",
+      "AwayTeam": "Kayserispor",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/02/2021",
+      "HomeTeam": "Fenerbahce",
+      "AwayTeam": "Goztep",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "22/02/2021",
+      "HomeTeam": "Ankaragucu",
+      "AwayTeam": "Rizespor",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "26/02/2021",
+      "HomeTeam": "Genclerbirligi",
+      "AwayTeam": "Yeni Malatyaspor",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "26/02/2021",
+      "HomeTeam": "Konyaspor",
+      "AwayTeam": "Gaziantep",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "26/02/2021",
+      "HomeTeam": "Besiktas",
+      "AwayTeam": "Denizlispor",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/02/2021",
+      "HomeTeam": "Hatayspor",
+      "AwayTeam": "Ankaragucu",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/02/2021",
+      "HomeTeam": "Karagumruk",
+      "AwayTeam": "Alanyaspor",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/02/2021",
+      "HomeTeam": "Antalyaspor",
+      "AwayTeam": "Buyuksehyr",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "27/02/2021",
+      "HomeTeam": "Rizespor",
+      "AwayTeam": "Sivasspor",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "27/02/2021",
+      "HomeTeam": "Galatasaray",
+      "AwayTeam": "Erzurum BB",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/02/2021",
+      "HomeTeam": "Goztep",
+      "AwayTeam": "Kasimpasa",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/02/2021",
+      "HomeTeam": "Trabzonspor",
+      "AwayTeam": "Fenerbahce",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "02/03/2021",
+      "HomeTeam": "Gaziantep",
+      "AwayTeam": "Genclerbirligi",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/03/2021",
+      "HomeTeam": "Yeni Malatyaspor",
+      "AwayTeam": "Besiktas",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/03/2021",
+      "HomeTeam": "Erzurum BB",
+      "AwayTeam": "Karagumruk",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "03/03/2021",
+      "HomeTeam": "Buyuksehyr",
+      "AwayTeam": "Konyaspor",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "03/03/2021",
+      "HomeTeam": "Sivasspor",
+      "AwayTeam": "Hatayspor",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "03/03/2021",
+      "HomeTeam": "Ankaragucu",
+      "AwayTeam": "Galatasaray",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/03/2021",
+      "HomeTeam": "Kayserispor",
+      "AwayTeam": "Rizespor",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/03/2021",
+      "HomeTeam": "Alanyaspor",
+      "AwayTeam": "Goztep",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "04/03/2021",
+      "HomeTeam": "Kasimpasa",
+      "AwayTeam": "Trabzonspor",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "04/03/2021",
+      "HomeTeam": "Fenerbahce",
+      "AwayTeam": "Antalyaspor",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "06/03/2021",
+      "HomeTeam": "Denizlispor",
+      "AwayTeam": "Yeni Malatyaspor",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/03/2021",
+      "HomeTeam": "Besiktas",
+      "AwayTeam": "Gaziantep",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/03/2021",
+      "HomeTeam": "Karagumruk",
+      "AwayTeam": "Ankaragucu",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "07/03/2021",
+      "HomeTeam": "Genclerbirligi",
+      "AwayTeam": "Buyuksehyr",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "07/03/2021",
+      "HomeTeam": "Hatayspor",
+      "AwayTeam": "Kayserispor",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "07/03/2021",
+      "HomeTeam": "Galatasaray",
+      "AwayTeam": "Sivasspor",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "08/03/2021",
+      "HomeTeam": "Antalyaspor",
+      "AwayTeam": "Kasimpasa",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "08/03/2021",
+      "HomeTeam": "Trabzonspor",
+      "AwayTeam": "Alanyaspor",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "08/03/2021",
+      "HomeTeam": "Goztep",
+      "AwayTeam": "Erzurum BB",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/03/2021",
+      "HomeTeam": "Konyaspor",
+      "AwayTeam": "Fenerbahce",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/03/2021",
+      "HomeTeam": "Buyuksehyr",
+      "AwayTeam": "Besiktas",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "13/03/2021",
+      "HomeTeam": "Sivasspor",
+      "AwayTeam": "Karagumruk",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/03/2021",
+      "HomeTeam": "Alanyaspor",
+      "AwayTeam": "Antalyaspor",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/03/2021",
+      "HomeTeam": "Rizespor",
+      "AwayTeam": "Hatayspor",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/03/2021",
+      "HomeTeam": "Kayserispor",
+      "AwayTeam": "Galatasaray",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "14/03/2021",
+      "HomeTeam": "Ankaragucu",
+      "AwayTeam": "Goztep",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/03/2021",
+      "HomeTeam": "Erzurum BB",
+      "AwayTeam": "Trabzonspor",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "14/03/2021",
+      "HomeTeam": "Gaziantep",
+      "AwayTeam": "Denizlispor",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/03/2021",
+      "HomeTeam": "Fenerbahce",
+      "AwayTeam": "Genclerbirligi",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "15/03/2021",
+      "HomeTeam": "Kasimpasa",
+      "AwayTeam": "Konyaspor",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/03/2021",
+      "HomeTeam": "Karagumruk",
+      "AwayTeam": "Kayserispor",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/03/2021",
+      "HomeTeam": "Galatasaray",
+      "AwayTeam": "Rizespor",
+      "FTHG": 3,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/03/2021",
+      "HomeTeam": "Genclerbirligi",
+      "AwayTeam": "Kasimpasa",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/03/2021",
+      "HomeTeam": "Goztep",
+      "AwayTeam": "Sivasspor",
+      "FTHG": 3,
+      "FTAG": 5,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/03/2021",
+      "HomeTeam": "Yeni Malatyaspor",
+      "AwayTeam": "Gaziantep",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "20/03/2021",
+      "HomeTeam": "Trabzonspor",
+      "AwayTeam": "Ankaragucu",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/03/2021",
+      "HomeTeam": "Antalyaspor",
+      "AwayTeam": "Erzurum BB",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/03/2021",
+      "HomeTeam": "Konyaspor",
+      "AwayTeam": "Alanyaspor",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/03/2021",
+      "HomeTeam": "Denizlispor",
+      "AwayTeam": "Buyuksehyr",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "21/03/2021",
+      "HomeTeam": "Besiktas",
+      "AwayTeam": "Fenerbahce",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "03/04/2021",
+      "HomeTeam": "Kayserispor",
+      "AwayTeam": "Goztep",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "03/04/2021",
+      "HomeTeam": "Rizespor",
+      "AwayTeam": "Karagumruk",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "03/04/2021",
+      "HomeTeam": "Sivasspor",
+      "AwayTeam": "Trabzonspor",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "03/04/2021",
+      "HomeTeam": "Hatayspor",
+      "AwayTeam": "Galatasaray",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/04/2021",
+      "HomeTeam": "Erzurum BB",
+      "AwayTeam": "Konyaspor",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "04/04/2021",
+      "HomeTeam": "Alanyaspor",
+      "AwayTeam": "Genclerbirligi",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "04/04/2021",
+      "HomeTeam": "Ankaragucu",
+      "AwayTeam": "Antalyaspor",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/04/2021",
+      "HomeTeam": "Buyuksehyr",
+      "AwayTeam": "Yeni Malatyaspor",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/04/2021",
+      "HomeTeam": "Kasimpasa",
+      "AwayTeam": "Besiktas",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/04/2021",
+      "HomeTeam": "Fenerbahce",
+      "AwayTeam": "Denizlispor",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/04/2021",
+      "HomeTeam": "Goztep",
+      "AwayTeam": "Rizespor",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/04/2021",
+      "HomeTeam": "Karagumruk",
+      "AwayTeam": "Hatayspor",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/04/2021",
+      "HomeTeam": "Trabzonspor",
+      "AwayTeam": "Kayserispor",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "07/04/2021",
+      "HomeTeam": "Genclerbirligi",
+      "AwayTeam": "Erzurum BB",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "07/04/2021",
+      "HomeTeam": "Konyaspor",
+      "AwayTeam": "Ankaragucu",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "07/04/2021",
+      "HomeTeam": "Antalyaspor",
+      "AwayTeam": "Sivasspor",
+      "FTHG": 2,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "07/04/2021",
+      "HomeTeam": "Besiktas",
+      "AwayTeam": "Alanyaspor",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/04/2021",
+      "HomeTeam": "Denizlispor",
+      "AwayTeam": "Kasimpasa",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "08/04/2021",
+      "HomeTeam": "Gaziantep",
+      "AwayTeam": "Buyuksehyr",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/04/2021",
+      "HomeTeam": "Yeni Malatyaspor",
+      "AwayTeam": "Fenerbahce",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "10/04/2021",
+      "HomeTeam": "Hatayspor",
+      "AwayTeam": "Goztep",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "10/04/2021",
+      "HomeTeam": "Rizespor",
+      "AwayTeam": "Trabzonspor",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "10/04/2021",
+      "HomeTeam": "Galatasaray",
+      "AwayTeam": "Karagumruk",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "11/04/2021",
+      "HomeTeam": "Sivasspor",
+      "AwayTeam": "Konyaspor",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/04/2021",
+      "HomeTeam": "Ankaragucu",
+      "AwayTeam": "Genclerbirligi",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/04/2021",
+      "HomeTeam": "Kayserispor",
+      "AwayTeam": "Antalyaspor",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "11/04/2021",
+      "HomeTeam": "Erzurum BB",
+      "AwayTeam": "Besiktas",
+      "FTHG": 2,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/04/2021",
+      "HomeTeam": "Kasimpasa",
+      "AwayTeam": "Yeni Malatyaspor",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "12/04/2021",
+      "HomeTeam": "Alanyaspor",
+      "AwayTeam": "Denizlispor",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/04/2021",
+      "HomeTeam": "Fenerbahce",
+      "AwayTeam": "Gaziantep",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/04/2021",
+      "HomeTeam": "Genclerbirligi",
+      "AwayTeam": "Sivasspor",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "16/04/2021",
+      "HomeTeam": "Konyaspor",
+      "AwayTeam": "Kayserispor",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "16/04/2021",
+      "HomeTeam": "Antalyaspor",
+      "AwayTeam": "Rizespor",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "16/04/2021",
+      "HomeTeam": "Besiktas",
+      "AwayTeam": "Ankaragucu",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "17/04/2021",
+      "HomeTeam": "Denizlispor",
+      "AwayTeam": "Erzurum BB",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "17/04/2021",
+      "HomeTeam": "Trabzonspor",
+      "AwayTeam": "Hatayspor",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "17/04/2021",
+      "HomeTeam": "Yeni Malatyaspor",
+      "AwayTeam": "Alanyaspor",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/04/2021",
+      "HomeTeam": "Goztep",
+      "AwayTeam": "Galatasaray",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "18/04/2021",
+      "HomeTeam": "Gaziantep",
+      "AwayTeam": "Kasimpasa",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "18/04/2021",
+      "HomeTeam": "Buyuksehyr",
+      "AwayTeam": "Fenerbahce",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/04/2021",
+      "HomeTeam": "Karagumruk",
+      "AwayTeam": "Goztep",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "20/04/2021",
+      "HomeTeam": "Kayserispor",
+      "AwayTeam": "Genclerbirligi",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "20/04/2021",
+      "HomeTeam": "Rizespor",
+      "AwayTeam": "Konyaspor",
+      "FTHG": 5,
+      "FTAG": 3,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/04/2021",
+      "HomeTeam": "Hatayspor",
+      "AwayTeam": "Antalyaspor",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/04/2021",
+      "HomeTeam": "Sivasspor",
+      "AwayTeam": "Besiktas",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "21/04/2021",
+      "HomeTeam": "Ankaragucu",
+      "AwayTeam": "Denizlispor",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "21/04/2021",
+      "HomeTeam": "Erzurum BB",
+      "AwayTeam": "Yeni Malatyaspor",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/04/2021",
+      "HomeTeam": "Galatasaray",
+      "AwayTeam": "Trabzonspor",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "22/04/2021",
+      "HomeTeam": "Alanyaspor",
+      "AwayTeam": "Gaziantep",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/04/2021",
+      "HomeTeam": "Kasimpasa",
+      "AwayTeam": "Buyuksehyr",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "23/04/2021",
+      "HomeTeam": "Genclerbirligi",
+      "AwayTeam": "Rizespor",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/04/2021",
+      "HomeTeam": "Konyaspor",
+      "AwayTeam": "Hatayspor",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "24/04/2021",
+      "HomeTeam": "Trabzonspor",
+      "AwayTeam": "Karagumruk",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/04/2021",
+      "HomeTeam": "Antalyaspor",
+      "AwayTeam": "Galatasaray",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "24/04/2021",
+      "HomeTeam": "Besiktas",
+      "AwayTeam": "Kayserispor",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/04/2021",
+      "HomeTeam": "Denizlispor",
+      "AwayTeam": "Sivasspor",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "25/04/2021",
+      "HomeTeam": "Yeni Malatyaspor",
+      "AwayTeam": "Ankaragucu",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/04/2021",
+      "HomeTeam": "Buyuksehyr",
+      "AwayTeam": "Alanyaspor",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "25/04/2021",
+      "HomeTeam": "Gaziantep",
+      "AwayTeam": "Erzurum BB",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "25/04/2021",
+      "HomeTeam": "Fenerbahce",
+      "AwayTeam": "Kasimpasa",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/04/2021",
+      "HomeTeam": "Hatayspor",
+      "AwayTeam": "Genclerbirligi",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/04/2021",
+      "HomeTeam": "Goztep",
+      "AwayTeam": "Trabzonspor",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "28/04/2021",
+      "HomeTeam": "Karagumruk",
+      "AwayTeam": "Antalyaspor",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "28/04/2021",
+      "HomeTeam": "Kayserispor",
+      "AwayTeam": "Denizlispor",
+      "FTHG": 6,
+      "FTAG": 3,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/04/2021",
+      "HomeTeam": "Galatasaray",
+      "AwayTeam": "Konyaspor",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/04/2021",
+      "HomeTeam": "Rizespor",
+      "AwayTeam": "Besiktas",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "29/04/2021",
+      "HomeTeam": "Erzurum BB",
+      "AwayTeam": "Buyuksehyr",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "29/04/2021",
+      "HomeTeam": "Sivasspor",
+      "AwayTeam": "Yeni Malatyaspor",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/04/2021",
+      "HomeTeam": "Alanyaspor",
+      "AwayTeam": "Fenerbahce",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "29/04/2021",
+      "HomeTeam": "Ankaragucu",
+      "AwayTeam": "Gaziantep",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/05/2021",
+      "HomeTeam": "Besiktas",
+      "AwayTeam": "Hatayspor",
+      "FTHG": 7,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/05/2021",
+      "HomeTeam": "Antalyaspor",
+      "AwayTeam": "Goztep",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "02/05/2021",
+      "HomeTeam": "Denizlispor",
+      "AwayTeam": "Rizespor",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "02/05/2021",
+      "HomeTeam": "Konyaspor",
+      "AwayTeam": "Karagumruk",
+      "FTHG": 5,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/05/2021",
+      "HomeTeam": "Genclerbirligi",
+      "AwayTeam": "Galatasaray",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/05/2021",
+      "HomeTeam": "Buyuksehyr",
+      "AwayTeam": "Ankaragucu",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/05/2021",
+      "HomeTeam": "Kasimpasa",
+      "AwayTeam": "Alanyaspor",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/05/2021",
+      "HomeTeam": "Yeni Malatyaspor",
+      "AwayTeam": "Kayserispor",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "03/05/2021",
+      "HomeTeam": "Fenerbahce",
+      "AwayTeam": "Erzurum BB",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/05/2021",
+      "HomeTeam": "Gaziantep",
+      "AwayTeam": "Sivasspor",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "08/05/2021",
+      "HomeTeam": "Ankaragucu",
+      "AwayTeam": "Fenerbahce",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "08/05/2021",
+      "HomeTeam": "Erzurum BB",
+      "AwayTeam": "Kasimpasa",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "08/05/2021",
+      "HomeTeam": "Galatasaray",
+      "AwayTeam": "Besiktas",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/05/2021",
+      "HomeTeam": "Goztep",
+      "AwayTeam": "Konyaspor",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "08/05/2021",
+      "HomeTeam": "Hatayspor",
+      "AwayTeam": "Denizlispor",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/05/2021",
+      "HomeTeam": "Karagumruk",
+      "AwayTeam": "Genclerbirligi",
+      "FTHG": 5,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/05/2021",
+      "HomeTeam": "Kayserispor",
+      "AwayTeam": "Gaziantep",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "08/05/2021",
+      "HomeTeam": "Rizespor",
+      "AwayTeam": "Yeni Malatyaspor",
+      "FTHG": 0,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "08/05/2021",
+      "HomeTeam": "Sivasspor",
+      "AwayTeam": "Buyuksehyr",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "08/05/2021",
+      "HomeTeam": "Trabzonspor",
+      "AwayTeam": "Antalyaspor",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/05/2021",
+      "HomeTeam": "Konyaspor",
+      "AwayTeam": "Trabzonspor",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "11/05/2021",
+      "HomeTeam": "Alanyaspor",
+      "AwayTeam": "Erzurum BB",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "11/05/2021",
+      "HomeTeam": "Besiktas",
+      "AwayTeam": "Karagumruk",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "11/05/2021",
+      "HomeTeam": "Buyuksehyr",
+      "AwayTeam": "Kayserispor",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "11/05/2021",
+      "HomeTeam": "Denizlispor",
+      "AwayTeam": "Galatasaray",
+      "FTHG": 1,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "11/05/2021",
+      "HomeTeam": "Fenerbahce",
+      "AwayTeam": "Sivasspor",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "11/05/2021",
+      "HomeTeam": "Gaziantep",
+      "AwayTeam": "Rizespor",
+      "FTHG": 4,
+      "FTAG": 5,
+      "FTR": "A"
+    },
+    {
+      "Date": "11/05/2021",
+      "HomeTeam": "Genclerbirligi",
+      "AwayTeam": "Goztep",
+      "FTHG": 5,
+      "FTAG": 3,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/05/2021",
+      "HomeTeam": "Kasimpasa",
+      "AwayTeam": "Ankaragucu",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/05/2021",
+      "HomeTeam": "Yeni Malatyaspor",
+      "AwayTeam": "Hatayspor",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "15/05/2021",
+      "HomeTeam": "Ankaragucu",
+      "AwayTeam": "Alanyaspor",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "15/05/2021",
+      "HomeTeam": "Antalyaspor",
+      "AwayTeam": "Konyaspor",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "15/05/2021",
+      "HomeTeam": "Hatayspor",
+      "AwayTeam": "Gaziantep",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "15/05/2021",
+      "HomeTeam": "Karagumruk",
+      "AwayTeam": "Denizlispor",
+      "FTHG": 5,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/05/2021",
+      "HomeTeam": "Rizespor",
+      "AwayTeam": "Buyuksehyr",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "15/05/2021",
+      "HomeTeam": "Sivasspor",
+      "AwayTeam": "Kasimpasa",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/05/2021",
+      "HomeTeam": "Galatasaray",
+      "AwayTeam": "Yeni Malatyaspor",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/05/2021",
+      "HomeTeam": "Goztep",
+      "AwayTeam": "Besiktas",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "15/05/2021",
+      "HomeTeam": "Kayserispor",
+      "AwayTeam": "Fenerbahce",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "15/05/2021",
+      "HomeTeam": "Trabzonspor",
+      "AwayTeam": "Genclerbirligi",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    }
+  ]
+}

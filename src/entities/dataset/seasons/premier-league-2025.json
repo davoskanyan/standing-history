@@ -1,0 +1,2364 @@
+{
+  "matchweekDates": [
+    "18/08/2025",
+    "25/08/2025",
+    "31/08/2025",
+    "14/09/2025",
+    "21/09/2025",
+    "29/09/2025",
+    "05/10/2025",
+    "20/10/2025",
+    "26/10/2025",
+    "03/11/2025",
+    "09/11/2025",
+    "24/11/2025",
+    "30/11/2025",
+    "04/12/2025",
+    "08/12/2025",
+    "15/12/2025",
+    "22/12/2025",
+    "28/12/2025",
+    "01/01/2026",
+    "04/01/2026",
+    "08/01/2026",
+    "19/01/2026",
+    "26/01/2026",
+    "02/02/2026",
+    "08/02/2026",
+    "12/02/2026",
+    "22/02/2026",
+    "01/03/2026",
+    "04/03/2026",
+    "05/03/2026"
+  ],
+  "matches": [
+    {
+      "Date": "15/08/2025",
+      "HomeTeam": "Liverpool",
+      "AwayTeam": "Bournemouth",
+      "FTHG": 4,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/08/2025",
+      "HomeTeam": "Aston Villa",
+      "AwayTeam": "Newcastle",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "16/08/2025",
+      "HomeTeam": "Brighton",
+      "AwayTeam": "Fulham",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "16/08/2025",
+      "HomeTeam": "Sunderland",
+      "AwayTeam": "West Ham",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/08/2025",
+      "HomeTeam": "Tottenham",
+      "AwayTeam": "Burnley",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/08/2025",
+      "HomeTeam": "Wolves",
+      "AwayTeam": "Man City",
+      "FTHG": 0,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "17/08/2025",
+      "HomeTeam": "Chelsea",
+      "AwayTeam": "Crystal Palace",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "17/08/2025",
+      "HomeTeam": "Nott'm Forest",
+      "AwayTeam": "Brentford",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/08/2025",
+      "HomeTeam": "Man United",
+      "AwayTeam": "Arsenal",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "18/08/2025",
+      "HomeTeam": "Leeds",
+      "AwayTeam": "Everton",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/08/2025",
+      "HomeTeam": "West Ham",
+      "AwayTeam": "Chelsea",
+      "FTHG": 1,
+      "FTAG": 5,
+      "FTR": "A"
+    },
+    {
+      "Date": "23/08/2025",
+      "HomeTeam": "Man City",
+      "AwayTeam": "Tottenham",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "23/08/2025",
+      "HomeTeam": "Bournemouth",
+      "AwayTeam": "Wolves",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/08/2025",
+      "HomeTeam": "Brentford",
+      "AwayTeam": "Aston Villa",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/08/2025",
+      "HomeTeam": "Burnley",
+      "AwayTeam": "Sunderland",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/08/2025",
+      "HomeTeam": "Arsenal",
+      "AwayTeam": "Leeds",
+      "FTHG": 5,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/08/2025",
+      "HomeTeam": "Crystal Palace",
+      "AwayTeam": "Nott'm Forest",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "24/08/2025",
+      "HomeTeam": "Everton",
+      "AwayTeam": "Brighton",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/08/2025",
+      "HomeTeam": "Fulham",
+      "AwayTeam": "Man United",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "25/08/2025",
+      "HomeTeam": "Newcastle",
+      "AwayTeam": "Liverpool",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "30/08/2025",
+      "HomeTeam": "Chelsea",
+      "AwayTeam": "Fulham",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/08/2025",
+      "HomeTeam": "Man United",
+      "AwayTeam": "Burnley",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/08/2025",
+      "HomeTeam": "Sunderland",
+      "AwayTeam": "Brentford",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/08/2025",
+      "HomeTeam": "Tottenham",
+      "AwayTeam": "Bournemouth",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "30/08/2025",
+      "HomeTeam": "Wolves",
+      "AwayTeam": "Everton",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "30/08/2025",
+      "HomeTeam": "Leeds",
+      "AwayTeam": "Newcastle",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "31/08/2025",
+      "HomeTeam": "Brighton",
+      "AwayTeam": "Man City",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "31/08/2025",
+      "HomeTeam": "Nott'm Forest",
+      "AwayTeam": "West Ham",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "31/08/2025",
+      "HomeTeam": "Liverpool",
+      "AwayTeam": "Arsenal",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "31/08/2025",
+      "HomeTeam": "Aston Villa",
+      "AwayTeam": "Crystal Palace",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "13/09/2025",
+      "HomeTeam": "Arsenal",
+      "AwayTeam": "Nott'm Forest",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/09/2025",
+      "HomeTeam": "Bournemouth",
+      "AwayTeam": "Brighton",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/09/2025",
+      "HomeTeam": "Crystal Palace",
+      "AwayTeam": "Sunderland",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "13/09/2025",
+      "HomeTeam": "Everton",
+      "AwayTeam": "Aston Villa",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "13/09/2025",
+      "HomeTeam": "Fulham",
+      "AwayTeam": "Leeds",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/09/2025",
+      "HomeTeam": "Newcastle",
+      "AwayTeam": "Wolves",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/09/2025",
+      "HomeTeam": "West Ham",
+      "AwayTeam": "Tottenham",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "13/09/2025",
+      "HomeTeam": "Brentford",
+      "AwayTeam": "Chelsea",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "14/09/2025",
+      "HomeTeam": "Burnley",
+      "AwayTeam": "Liverpool",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "14/09/2025",
+      "HomeTeam": "Man City",
+      "AwayTeam": "Man United",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/09/2025",
+      "HomeTeam": "Liverpool",
+      "AwayTeam": "Everton",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/09/2025",
+      "HomeTeam": "Brighton",
+      "AwayTeam": "Tottenham",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "20/09/2025",
+      "HomeTeam": "Burnley",
+      "AwayTeam": "Nott'm Forest",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "20/09/2025",
+      "HomeTeam": "West Ham",
+      "AwayTeam": "Crystal Palace",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/09/2025",
+      "HomeTeam": "Wolves",
+      "AwayTeam": "Leeds",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/09/2025",
+      "HomeTeam": "Man United",
+      "AwayTeam": "Chelsea",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/09/2025",
+      "HomeTeam": "Fulham",
+      "AwayTeam": "Brentford",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/09/2025",
+      "HomeTeam": "Bournemouth",
+      "AwayTeam": "Newcastle",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "21/09/2025",
+      "HomeTeam": "Sunderland",
+      "AwayTeam": "Aston Villa",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "21/09/2025",
+      "HomeTeam": "Arsenal",
+      "AwayTeam": "Man City",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "27/09/2025",
+      "HomeTeam": "Brentford",
+      "AwayTeam": "Man United",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/09/2025",
+      "HomeTeam": "Chelsea",
+      "AwayTeam": "Brighton",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "27/09/2025",
+      "HomeTeam": "Crystal Palace",
+      "AwayTeam": "Liverpool",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/09/2025",
+      "HomeTeam": "Leeds",
+      "AwayTeam": "Bournemouth",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "27/09/2025",
+      "HomeTeam": "Man City",
+      "AwayTeam": "Burnley",
+      "FTHG": 5,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/09/2025",
+      "HomeTeam": "Nott'm Forest",
+      "AwayTeam": "Sunderland",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "27/09/2025",
+      "HomeTeam": "Tottenham",
+      "AwayTeam": "Wolves",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "28/09/2025",
+      "HomeTeam": "Aston Villa",
+      "AwayTeam": "Fulham",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/09/2025",
+      "HomeTeam": "Newcastle",
+      "AwayTeam": "Arsenal",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "29/09/2025",
+      "HomeTeam": "Everton",
+      "AwayTeam": "West Ham",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "03/10/2025",
+      "HomeTeam": "Bournemouth",
+      "AwayTeam": "Fulham",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/10/2025",
+      "HomeTeam": "Leeds",
+      "AwayTeam": "Tottenham",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "04/10/2025",
+      "HomeTeam": "Arsenal",
+      "AwayTeam": "West Ham",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/10/2025",
+      "HomeTeam": "Man United",
+      "AwayTeam": "Sunderland",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/10/2025",
+      "HomeTeam": "Chelsea",
+      "AwayTeam": "Liverpool",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/10/2025",
+      "HomeTeam": "Aston Villa",
+      "AwayTeam": "Burnley",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/10/2025",
+      "HomeTeam": "Everton",
+      "AwayTeam": "Crystal Palace",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/10/2025",
+      "HomeTeam": "Newcastle",
+      "AwayTeam": "Nott'm Forest",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/10/2025",
+      "HomeTeam": "Wolves",
+      "AwayTeam": "Brighton",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/10/2025",
+      "HomeTeam": "Brentford",
+      "AwayTeam": "Man City",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "18/10/2025",
+      "HomeTeam": "Nott'm Forest",
+      "AwayTeam": "Chelsea",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "18/10/2025",
+      "HomeTeam": "Brighton",
+      "AwayTeam": "Newcastle",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "18/10/2025",
+      "HomeTeam": "Burnley",
+      "AwayTeam": "Leeds",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "18/10/2025",
+      "HomeTeam": "Crystal Palace",
+      "AwayTeam": "Bournemouth",
+      "FTHG": 3,
+      "FTAG": 3,
+      "FTR": "D"
+    },
+    {
+      "Date": "18/10/2025",
+      "HomeTeam": "Man City",
+      "AwayTeam": "Everton",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "18/10/2025",
+      "HomeTeam": "Sunderland",
+      "AwayTeam": "Wolves",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "18/10/2025",
+      "HomeTeam": "Fulham",
+      "AwayTeam": "Arsenal",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/10/2025",
+      "HomeTeam": "Tottenham",
+      "AwayTeam": "Aston Villa",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/10/2025",
+      "HomeTeam": "Liverpool",
+      "AwayTeam": "Man United",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/10/2025",
+      "HomeTeam": "West Ham",
+      "AwayTeam": "Brentford",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "24/10/2025",
+      "HomeTeam": "Leeds",
+      "AwayTeam": "West Ham",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/10/2025",
+      "HomeTeam": "Chelsea",
+      "AwayTeam": "Sunderland",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "25/10/2025",
+      "HomeTeam": "Newcastle",
+      "AwayTeam": "Fulham",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/10/2025",
+      "HomeTeam": "Man United",
+      "AwayTeam": "Brighton",
+      "FTHG": 4,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/10/2025",
+      "HomeTeam": "Brentford",
+      "AwayTeam": "Liverpool",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/10/2025",
+      "HomeTeam": "Arsenal",
+      "AwayTeam": "Crystal Palace",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/10/2025",
+      "HomeTeam": "Aston Villa",
+      "AwayTeam": "Man City",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/10/2025",
+      "HomeTeam": "Bournemouth",
+      "AwayTeam": "Nott'm Forest",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/10/2025",
+      "HomeTeam": "Wolves",
+      "AwayTeam": "Burnley",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/10/2025",
+      "HomeTeam": "Everton",
+      "AwayTeam": "Tottenham",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/11/2025",
+      "HomeTeam": "Brighton",
+      "AwayTeam": "Leeds",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/11/2025",
+      "HomeTeam": "Burnley",
+      "AwayTeam": "Arsenal",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/11/2025",
+      "HomeTeam": "Crystal Palace",
+      "AwayTeam": "Brentford",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/11/2025",
+      "HomeTeam": "Fulham",
+      "AwayTeam": "Wolves",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/11/2025",
+      "HomeTeam": "Nott'm Forest",
+      "AwayTeam": "Man United",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "01/11/2025",
+      "HomeTeam": "Tottenham",
+      "AwayTeam": "Chelsea",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/11/2025",
+      "HomeTeam": "Liverpool",
+      "AwayTeam": "Aston Villa",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/11/2025",
+      "HomeTeam": "West Ham",
+      "AwayTeam": "Newcastle",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/11/2025",
+      "HomeTeam": "Man City",
+      "AwayTeam": "Bournemouth",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/11/2025",
+      "HomeTeam": "Sunderland",
+      "AwayTeam": "Everton",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "08/11/2025",
+      "HomeTeam": "Tottenham",
+      "AwayTeam": "Man United",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "08/11/2025",
+      "HomeTeam": "Everton",
+      "AwayTeam": "Fulham",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/11/2025",
+      "HomeTeam": "West Ham",
+      "AwayTeam": "Burnley",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/11/2025",
+      "HomeTeam": "Sunderland",
+      "AwayTeam": "Arsenal",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "08/11/2025",
+      "HomeTeam": "Chelsea",
+      "AwayTeam": "Wolves",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/11/2025",
+      "HomeTeam": "Aston Villa",
+      "AwayTeam": "Bournemouth",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/11/2025",
+      "HomeTeam": "Brentford",
+      "AwayTeam": "Newcastle",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/11/2025",
+      "HomeTeam": "Crystal Palace",
+      "AwayTeam": "Brighton",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "09/11/2025",
+      "HomeTeam": "Nott'm Forest",
+      "AwayTeam": "Leeds",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/11/2025",
+      "HomeTeam": "Man City",
+      "AwayTeam": "Liverpool",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/11/2025",
+      "HomeTeam": "Burnley",
+      "AwayTeam": "Chelsea",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "22/11/2025",
+      "HomeTeam": "Bournemouth",
+      "AwayTeam": "West Ham",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "22/11/2025",
+      "HomeTeam": "Brighton",
+      "AwayTeam": "Brentford",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/11/2025",
+      "HomeTeam": "Fulham",
+      "AwayTeam": "Sunderland",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/11/2025",
+      "HomeTeam": "Liverpool",
+      "AwayTeam": "Nott'm Forest",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "22/11/2025",
+      "HomeTeam": "Wolves",
+      "AwayTeam": "Crystal Palace",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "22/11/2025",
+      "HomeTeam": "Newcastle",
+      "AwayTeam": "Man City",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/11/2025",
+      "HomeTeam": "Leeds",
+      "AwayTeam": "Aston Villa",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "23/11/2025",
+      "HomeTeam": "Arsenal",
+      "AwayTeam": "Tottenham",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/11/2025",
+      "HomeTeam": "Man United",
+      "AwayTeam": "Everton",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "29/11/2025",
+      "HomeTeam": "Brentford",
+      "AwayTeam": "Burnley",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/11/2025",
+      "HomeTeam": "Man City",
+      "AwayTeam": "Leeds",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/11/2025",
+      "HomeTeam": "Sunderland",
+      "AwayTeam": "Bournemouth",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/11/2025",
+      "HomeTeam": "Everton",
+      "AwayTeam": "Newcastle",
+      "FTHG": 1,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "29/11/2025",
+      "HomeTeam": "Tottenham",
+      "AwayTeam": "Fulham",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "30/11/2025",
+      "HomeTeam": "Crystal Palace",
+      "AwayTeam": "Man United",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "30/11/2025",
+      "HomeTeam": "Aston Villa",
+      "AwayTeam": "Wolves",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/11/2025",
+      "HomeTeam": "Nott'm Forest",
+      "AwayTeam": "Brighton",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "30/11/2025",
+      "HomeTeam": "West Ham",
+      "AwayTeam": "Liverpool",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "30/11/2025",
+      "HomeTeam": "Chelsea",
+      "AwayTeam": "Arsenal",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "02/12/2025",
+      "HomeTeam": "Bournemouth",
+      "AwayTeam": "Everton",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "02/12/2025",
+      "HomeTeam": "Fulham",
+      "AwayTeam": "Man City",
+      "FTHG": 4,
+      "FTAG": 5,
+      "FTR": "A"
+    },
+    {
+      "Date": "02/12/2025",
+      "HomeTeam": "Newcastle",
+      "AwayTeam": "Tottenham",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "03/12/2025",
+      "HomeTeam": "Arsenal",
+      "AwayTeam": "Brentford",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/12/2025",
+      "HomeTeam": "Brighton",
+      "AwayTeam": "Aston Villa",
+      "FTHG": 3,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/12/2025",
+      "HomeTeam": "Burnley",
+      "AwayTeam": "Crystal Palace",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/12/2025",
+      "HomeTeam": "Wolves",
+      "AwayTeam": "Nott'm Forest",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/12/2025",
+      "HomeTeam": "Leeds",
+      "AwayTeam": "Chelsea",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/12/2025",
+      "HomeTeam": "Liverpool",
+      "AwayTeam": "Sunderland",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "04/12/2025",
+      "HomeTeam": "Man United",
+      "AwayTeam": "West Ham",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "06/12/2025",
+      "HomeTeam": "Aston Villa",
+      "AwayTeam": "Arsenal",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/12/2025",
+      "HomeTeam": "Bournemouth",
+      "AwayTeam": "Chelsea",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "06/12/2025",
+      "HomeTeam": "Everton",
+      "AwayTeam": "Nott'm Forest",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/12/2025",
+      "HomeTeam": "Man City",
+      "AwayTeam": "Sunderland",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/12/2025",
+      "HomeTeam": "Newcastle",
+      "AwayTeam": "Burnley",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/12/2025",
+      "HomeTeam": "Tottenham",
+      "AwayTeam": "Brentford",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/12/2025",
+      "HomeTeam": "Leeds",
+      "AwayTeam": "Liverpool",
+      "FTHG": 3,
+      "FTAG": 3,
+      "FTR": "D"
+    },
+    {
+      "Date": "07/12/2025",
+      "HomeTeam": "Brighton",
+      "AwayTeam": "West Ham",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "07/12/2025",
+      "HomeTeam": "Fulham",
+      "AwayTeam": "Crystal Palace",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "08/12/2025",
+      "HomeTeam": "Wolves",
+      "AwayTeam": "Man United",
+      "FTHG": 1,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "13/12/2025",
+      "HomeTeam": "Chelsea",
+      "AwayTeam": "Everton",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/12/2025",
+      "HomeTeam": "Liverpool",
+      "AwayTeam": "Brighton",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/12/2025",
+      "HomeTeam": "Burnley",
+      "AwayTeam": "Fulham",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "13/12/2025",
+      "HomeTeam": "Arsenal",
+      "AwayTeam": "Wolves",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/12/2025",
+      "HomeTeam": "Crystal Palace",
+      "AwayTeam": "Man City",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "14/12/2025",
+      "HomeTeam": "Nott'm Forest",
+      "AwayTeam": "Tottenham",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/12/2025",
+      "HomeTeam": "Sunderland",
+      "AwayTeam": "Newcastle",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/12/2025",
+      "HomeTeam": "West Ham",
+      "AwayTeam": "Aston Villa",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "14/12/2025",
+      "HomeTeam": "Brentford",
+      "AwayTeam": "Leeds",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "15/12/2025",
+      "HomeTeam": "Man United",
+      "AwayTeam": "Bournemouth",
+      "FTHG": 4,
+      "FTAG": 4,
+      "FTR": "D"
+    },
+    {
+      "Date": "20/12/2025",
+      "HomeTeam": "Newcastle",
+      "AwayTeam": "Chelsea",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "20/12/2025",
+      "HomeTeam": "Bournemouth",
+      "AwayTeam": "Burnley",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "20/12/2025",
+      "HomeTeam": "Brighton",
+      "AwayTeam": "Sunderland",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "20/12/2025",
+      "HomeTeam": "Man City",
+      "AwayTeam": "West Ham",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/12/2025",
+      "HomeTeam": "Wolves",
+      "AwayTeam": "Brentford",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/12/2025",
+      "HomeTeam": "Tottenham",
+      "AwayTeam": "Liverpool",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/12/2025",
+      "HomeTeam": "Everton",
+      "AwayTeam": "Arsenal",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/12/2025",
+      "HomeTeam": "Leeds",
+      "AwayTeam": "Crystal Palace",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/12/2025",
+      "HomeTeam": "Aston Villa",
+      "AwayTeam": "Man United",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/12/2025",
+      "HomeTeam": "Fulham",
+      "AwayTeam": "Nott'm Forest",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/12/2025",
+      "HomeTeam": "Man United",
+      "AwayTeam": "Newcastle",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/12/2025",
+      "HomeTeam": "Nott'm Forest",
+      "AwayTeam": "Man City",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "27/12/2025",
+      "HomeTeam": "Arsenal",
+      "AwayTeam": "Brighton",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/12/2025",
+      "HomeTeam": "Brentford",
+      "AwayTeam": "Bournemouth",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/12/2025",
+      "HomeTeam": "Burnley",
+      "AwayTeam": "Everton",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "27/12/2025",
+      "HomeTeam": "Liverpool",
+      "AwayTeam": "Wolves",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/12/2025",
+      "HomeTeam": "West Ham",
+      "AwayTeam": "Fulham",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "27/12/2025",
+      "HomeTeam": "Chelsea",
+      "AwayTeam": "Aston Villa",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "28/12/2025",
+      "HomeTeam": "Sunderland",
+      "AwayTeam": "Leeds",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "28/12/2025",
+      "HomeTeam": "Crystal Palace",
+      "AwayTeam": "Tottenham",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "30/12/2025",
+      "HomeTeam": "Burnley",
+      "AwayTeam": "Newcastle",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "30/12/2025",
+      "HomeTeam": "Chelsea",
+      "AwayTeam": "Bournemouth",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "30/12/2025",
+      "HomeTeam": "Nott'm Forest",
+      "AwayTeam": "Everton",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "30/12/2025",
+      "HomeTeam": "West Ham",
+      "AwayTeam": "Brighton",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "30/12/2025",
+      "HomeTeam": "Arsenal",
+      "AwayTeam": "Aston Villa",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/12/2025",
+      "HomeTeam": "Man United",
+      "AwayTeam": "Wolves",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "01/01/2026",
+      "HomeTeam": "Crystal Palace",
+      "AwayTeam": "Fulham",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "01/01/2026",
+      "HomeTeam": "Liverpool",
+      "AwayTeam": "Leeds",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "01/01/2026",
+      "HomeTeam": "Brentford",
+      "AwayTeam": "Tottenham",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "01/01/2026",
+      "HomeTeam": "Sunderland",
+      "AwayTeam": "Man City",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "03/01/2026",
+      "HomeTeam": "Aston Villa",
+      "AwayTeam": "Nott'm Forest",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/01/2026",
+      "HomeTeam": "Brighton",
+      "AwayTeam": "Burnley",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/01/2026",
+      "HomeTeam": "Wolves",
+      "AwayTeam": "West Ham",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/01/2026",
+      "HomeTeam": "Bournemouth",
+      "AwayTeam": "Arsenal",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "04/01/2026",
+      "HomeTeam": "Leeds",
+      "AwayTeam": "Man United",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "04/01/2026",
+      "HomeTeam": "Everton",
+      "AwayTeam": "Brentford",
+      "FTHG": 2,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "04/01/2026",
+      "HomeTeam": "Newcastle",
+      "AwayTeam": "Crystal Palace",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/01/2026",
+      "HomeTeam": "Tottenham",
+      "AwayTeam": "Sunderland",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "04/01/2026",
+      "HomeTeam": "Fulham",
+      "AwayTeam": "Liverpool",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "04/01/2026",
+      "HomeTeam": "Man City",
+      "AwayTeam": "Chelsea",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "06/01/2026",
+      "HomeTeam": "West Ham",
+      "AwayTeam": "Nott'm Forest",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "07/01/2026",
+      "HomeTeam": "Bournemouth",
+      "AwayTeam": "Tottenham",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/01/2026",
+      "HomeTeam": "Brentford",
+      "AwayTeam": "Sunderland",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/01/2026",
+      "HomeTeam": "Crystal Palace",
+      "AwayTeam": "Aston Villa",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "07/01/2026",
+      "HomeTeam": "Everton",
+      "AwayTeam": "Wolves",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "07/01/2026",
+      "HomeTeam": "Fulham",
+      "AwayTeam": "Chelsea",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/01/2026",
+      "HomeTeam": "Man City",
+      "AwayTeam": "Brighton",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "07/01/2026",
+      "HomeTeam": "Burnley",
+      "AwayTeam": "Man United",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "07/01/2026",
+      "HomeTeam": "Newcastle",
+      "AwayTeam": "Leeds",
+      "FTHG": 4,
+      "FTAG": 3,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/01/2026",
+      "HomeTeam": "Arsenal",
+      "AwayTeam": "Liverpool",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "17/01/2026",
+      "HomeTeam": "Man United",
+      "AwayTeam": "Man City",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/01/2026",
+      "HomeTeam": "Chelsea",
+      "AwayTeam": "Brentford",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/01/2026",
+      "HomeTeam": "Leeds",
+      "AwayTeam": "Fulham",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/01/2026",
+      "HomeTeam": "Liverpool",
+      "AwayTeam": "Burnley",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "17/01/2026",
+      "HomeTeam": "Sunderland",
+      "AwayTeam": "Crystal Palace",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/01/2026",
+      "HomeTeam": "Tottenham",
+      "AwayTeam": "West Ham",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "17/01/2026",
+      "HomeTeam": "Nott'm Forest",
+      "AwayTeam": "Arsenal",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "18/01/2026",
+      "HomeTeam": "Wolves",
+      "AwayTeam": "Newcastle",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "18/01/2026",
+      "HomeTeam": "Aston Villa",
+      "AwayTeam": "Everton",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/01/2026",
+      "HomeTeam": "Brighton",
+      "AwayTeam": "Bournemouth",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "24/01/2026",
+      "HomeTeam": "West Ham",
+      "AwayTeam": "Sunderland",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/01/2026",
+      "HomeTeam": "Burnley",
+      "AwayTeam": "Tottenham",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "24/01/2026",
+      "HomeTeam": "Fulham",
+      "AwayTeam": "Brighton",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/01/2026",
+      "HomeTeam": "Man City",
+      "AwayTeam": "Wolves",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/01/2026",
+      "HomeTeam": "Bournemouth",
+      "AwayTeam": "Liverpool",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/01/2026",
+      "HomeTeam": "Brentford",
+      "AwayTeam": "Nott'm Forest",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "25/01/2026",
+      "HomeTeam": "Crystal Palace",
+      "AwayTeam": "Chelsea",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "25/01/2026",
+      "HomeTeam": "Newcastle",
+      "AwayTeam": "Aston Villa",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "25/01/2026",
+      "HomeTeam": "Arsenal",
+      "AwayTeam": "Man United",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/01/2026",
+      "HomeTeam": "Everton",
+      "AwayTeam": "Leeds",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "31/01/2026",
+      "HomeTeam": "Brighton",
+      "AwayTeam": "Everton",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "31/01/2026",
+      "HomeTeam": "Leeds",
+      "AwayTeam": "Arsenal",
+      "FTHG": 0,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "31/01/2026",
+      "HomeTeam": "Wolves",
+      "AwayTeam": "Bournemouth",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "31/01/2026",
+      "HomeTeam": "Chelsea",
+      "AwayTeam": "West Ham",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "31/01/2026",
+      "HomeTeam": "Liverpool",
+      "AwayTeam": "Newcastle",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/02/2026",
+      "HomeTeam": "Aston Villa",
+      "AwayTeam": "Brentford",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/02/2026",
+      "HomeTeam": "Man United",
+      "AwayTeam": "Fulham",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/02/2026",
+      "HomeTeam": "Nott'm Forest",
+      "AwayTeam": "Crystal Palace",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "01/02/2026",
+      "HomeTeam": "Tottenham",
+      "AwayTeam": "Man City",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "02/02/2026",
+      "HomeTeam": "Sunderland",
+      "AwayTeam": "Burnley",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/02/2026",
+      "HomeTeam": "Leeds",
+      "AwayTeam": "Nott'm Forest",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/02/2026",
+      "HomeTeam": "Man United",
+      "AwayTeam": "Tottenham",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/02/2026",
+      "HomeTeam": "Arsenal",
+      "AwayTeam": "Sunderland",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/02/2026",
+      "HomeTeam": "Bournemouth",
+      "AwayTeam": "Aston Villa",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "07/02/2026",
+      "HomeTeam": "Burnley",
+      "AwayTeam": "West Ham",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "07/02/2026",
+      "HomeTeam": "Fulham",
+      "AwayTeam": "Everton",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "07/02/2026",
+      "HomeTeam": "Wolves",
+      "AwayTeam": "Chelsea",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "07/02/2026",
+      "HomeTeam": "Newcastle",
+      "AwayTeam": "Brentford",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "08/02/2026",
+      "HomeTeam": "Brighton",
+      "AwayTeam": "Crystal Palace",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "08/02/2026",
+      "HomeTeam": "Liverpool",
+      "AwayTeam": "Man City",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "10/02/2026",
+      "HomeTeam": "Chelsea",
+      "AwayTeam": "Leeds",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "10/02/2026",
+      "HomeTeam": "Everton",
+      "AwayTeam": "Bournemouth",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "10/02/2026",
+      "HomeTeam": "Tottenham",
+      "AwayTeam": "Newcastle",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "10/02/2026",
+      "HomeTeam": "West Ham",
+      "AwayTeam": "Man United",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "11/02/2026",
+      "HomeTeam": "Aston Villa",
+      "AwayTeam": "Brighton",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/02/2026",
+      "HomeTeam": "Crystal Palace",
+      "AwayTeam": "Burnley",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "11/02/2026",
+      "HomeTeam": "Man City",
+      "AwayTeam": "Fulham",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/02/2026",
+      "HomeTeam": "Nott'm Forest",
+      "AwayTeam": "Wolves",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "11/02/2026",
+      "HomeTeam": "Sunderland",
+      "AwayTeam": "Liverpool",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/02/2026",
+      "HomeTeam": "Brentford",
+      "AwayTeam": "Arsenal",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "18/02/2026",
+      "HomeTeam": "Wolves",
+      "AwayTeam": "Arsenal",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "21/02/2026",
+      "HomeTeam": "Aston Villa",
+      "AwayTeam": "Leeds",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "21/02/2026",
+      "HomeTeam": "Brentford",
+      "AwayTeam": "Brighton",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/02/2026",
+      "HomeTeam": "Chelsea",
+      "AwayTeam": "Burnley",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "21/02/2026",
+      "HomeTeam": "West Ham",
+      "AwayTeam": "Bournemouth",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "21/02/2026",
+      "HomeTeam": "Man City",
+      "AwayTeam": "Newcastle",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/02/2026",
+      "HomeTeam": "Crystal Palace",
+      "AwayTeam": "Wolves",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/02/2026",
+      "HomeTeam": "Nott'm Forest",
+      "AwayTeam": "Liverpool",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "22/02/2026",
+      "HomeTeam": "Sunderland",
+      "AwayTeam": "Fulham",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "22/02/2026",
+      "HomeTeam": "Tottenham",
+      "AwayTeam": "Arsenal",
+      "FTHG": 1,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "23/02/2026",
+      "HomeTeam": "Everton",
+      "AwayTeam": "Man United",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "27/02/2026",
+      "HomeTeam": "Wolves",
+      "AwayTeam": "Aston Villa",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/02/2026",
+      "HomeTeam": "Bournemouth",
+      "AwayTeam": "Sunderland",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "28/02/2026",
+      "HomeTeam": "Burnley",
+      "AwayTeam": "Brentford",
+      "FTHG": 3,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "28/02/2026",
+      "HomeTeam": "Liverpool",
+      "AwayTeam": "West Ham",
+      "FTHG": 5,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/02/2026",
+      "HomeTeam": "Newcastle",
+      "AwayTeam": "Everton",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "28/02/2026",
+      "HomeTeam": "Leeds",
+      "AwayTeam": "Man City",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/03/2026",
+      "HomeTeam": "Brighton",
+      "AwayTeam": "Nott'm Forest",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/03/2026",
+      "HomeTeam": "Fulham",
+      "AwayTeam": "Tottenham",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/03/2026",
+      "HomeTeam": "Man United",
+      "AwayTeam": "Crystal Palace",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/03/2026",
+      "HomeTeam": "Arsenal",
+      "AwayTeam": "Chelsea",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/03/2026",
+      "HomeTeam": "Bournemouth",
+      "AwayTeam": "Brentford",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "03/03/2026",
+      "HomeTeam": "Everton",
+      "AwayTeam": "Burnley",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/03/2026",
+      "HomeTeam": "Leeds",
+      "AwayTeam": "Sunderland",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/03/2026",
+      "HomeTeam": "Wolves",
+      "AwayTeam": "Liverpool",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/03/2026",
+      "HomeTeam": "Aston Villa",
+      "AwayTeam": "Chelsea",
+      "FTHG": 1,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "04/03/2026",
+      "HomeTeam": "Brighton",
+      "AwayTeam": "Arsenal",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "04/03/2026",
+      "HomeTeam": "Fulham",
+      "AwayTeam": "West Ham",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "04/03/2026",
+      "HomeTeam": "Man City",
+      "AwayTeam": "Nott'm Forest",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "04/03/2026",
+      "HomeTeam": "Newcastle",
+      "AwayTeam": "Man United",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/03/2026",
+      "HomeTeam": "Tottenham",
+      "AwayTeam": "Crystal Palace",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    }
+  ]
+}

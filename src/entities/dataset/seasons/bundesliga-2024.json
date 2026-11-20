@@ -1,0 +1,2488 @@
+{
+  "matchweekDates": [
+    "25/08/2024",
+    "01/09/2024",
+    "15/09/2024",
+    "22/09/2024",
+    "29/09/2024",
+    "06/10/2024",
+    "20/10/2024",
+    "27/10/2024",
+    "03/11/2024",
+    "10/11/2024",
+    "24/11/2024",
+    "01/12/2024",
+    "08/12/2024",
+    "15/12/2024",
+    "22/12/2024",
+    "12/01/2025",
+    "15/01/2025",
+    "19/01/2025",
+    "26/01/2025",
+    "02/02/2025",
+    "09/02/2025",
+    "16/02/2025",
+    "23/02/2025",
+    "02/03/2025",
+    "09/03/2025",
+    "16/03/2025",
+    "30/03/2025",
+    "06/04/2025",
+    "13/04/2025",
+    "20/04/2025",
+    "27/04/2025",
+    "04/05/2025",
+    "11/05/2025",
+    "17/05/2025"
+  ],
+  "matches": [
+    {
+      "Date": "23/08/2024",
+      "HomeTeam": "M'gladbach",
+      "AwayTeam": "Leverkusen",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "24/08/2024",
+      "HomeTeam": "Augsburg",
+      "AwayTeam": "Werder Bremen",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "24/08/2024",
+      "HomeTeam": "Freiburg",
+      "AwayTeam": "Stuttgart",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/08/2024",
+      "HomeTeam": "Hoffenheim",
+      "AwayTeam": "Holstein Kiel",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/08/2024",
+      "HomeTeam": "Mainz",
+      "AwayTeam": "Union Berlin",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "24/08/2024",
+      "HomeTeam": "RB Leipzig",
+      "AwayTeam": "Bochum",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/08/2024",
+      "HomeTeam": "Dortmund",
+      "AwayTeam": "Ein Frankfurt",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/08/2024",
+      "HomeTeam": "Wolfsburg",
+      "AwayTeam": "Bayern Munich",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "25/08/2024",
+      "HomeTeam": "St Pauli",
+      "AwayTeam": "Heidenheim",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "30/08/2024",
+      "HomeTeam": "Union Berlin",
+      "AwayTeam": "St Pauli",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "31/08/2024",
+      "HomeTeam": "Bochum",
+      "AwayTeam": "M'gladbach",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "31/08/2024",
+      "HomeTeam": "Ein Frankfurt",
+      "AwayTeam": "Hoffenheim",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "31/08/2024",
+      "HomeTeam": "Holstein Kiel",
+      "AwayTeam": "Wolfsburg",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "31/08/2024",
+      "HomeTeam": "Stuttgart",
+      "AwayTeam": "Mainz",
+      "FTHG": 3,
+      "FTAG": 3,
+      "FTR": "D"
+    },
+    {
+      "Date": "31/08/2024",
+      "HomeTeam": "Werder Bremen",
+      "AwayTeam": "Dortmund",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "31/08/2024",
+      "HomeTeam": "Leverkusen",
+      "AwayTeam": "RB Leipzig",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/09/2024",
+      "HomeTeam": "Heidenheim",
+      "AwayTeam": "Augsburg",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/09/2024",
+      "HomeTeam": "Bayern Munich",
+      "AwayTeam": "Freiburg",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/09/2024",
+      "HomeTeam": "Dortmund",
+      "AwayTeam": "Heidenheim",
+      "FTHG": 4,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/09/2024",
+      "HomeTeam": "Freiburg",
+      "AwayTeam": "Bochum",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/09/2024",
+      "HomeTeam": "Hoffenheim",
+      "AwayTeam": "Leverkusen",
+      "FTHG": 1,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "14/09/2024",
+      "HomeTeam": "M'gladbach",
+      "AwayTeam": "Stuttgart",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "14/09/2024",
+      "HomeTeam": "RB Leipzig",
+      "AwayTeam": "Union Berlin",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "14/09/2024",
+      "HomeTeam": "Wolfsburg",
+      "AwayTeam": "Ein Frankfurt",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "14/09/2024",
+      "HomeTeam": "Holstein Kiel",
+      "AwayTeam": "Bayern Munich",
+      "FTHG": 1,
+      "FTAG": 6,
+      "FTR": "A"
+    },
+    {
+      "Date": "15/09/2024",
+      "HomeTeam": "Augsburg",
+      "AwayTeam": "St Pauli",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/09/2024",
+      "HomeTeam": "Mainz",
+      "AwayTeam": "Werder Bremen",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/09/2024",
+      "HomeTeam": "Augsburg",
+      "AwayTeam": "Mainz",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/09/2024",
+      "HomeTeam": "Bochum",
+      "AwayTeam": "Holstein Kiel",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "21/09/2024",
+      "HomeTeam": "Heidenheim",
+      "AwayTeam": "Freiburg",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/09/2024",
+      "HomeTeam": "Union Berlin",
+      "AwayTeam": "Hoffenheim",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/09/2024",
+      "HomeTeam": "Werder Bremen",
+      "AwayTeam": "Bayern Munich",
+      "FTHG": 0,
+      "FTAG": 5,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/09/2024",
+      "HomeTeam": "Ein Frankfurt",
+      "AwayTeam": "M'gladbach",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/09/2024",
+      "HomeTeam": "Leverkusen",
+      "AwayTeam": "Wolfsburg",
+      "FTHG": 4,
+      "FTAG": 3,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/09/2024",
+      "HomeTeam": "Stuttgart",
+      "AwayTeam": "Dortmund",
+      "FTHG": 5,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/09/2024",
+      "HomeTeam": "St Pauli",
+      "AwayTeam": "RB Leipzig",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "27/09/2024",
+      "HomeTeam": "Dortmund",
+      "AwayTeam": "Bochum",
+      "FTHG": 4,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/09/2024",
+      "HomeTeam": "Freiburg",
+      "AwayTeam": "St Pauli",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "28/09/2024",
+      "HomeTeam": "Mainz",
+      "AwayTeam": "Heidenheim",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "28/09/2024",
+      "HomeTeam": "M'gladbach",
+      "AwayTeam": "Union Berlin",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/09/2024",
+      "HomeTeam": "RB Leipzig",
+      "AwayTeam": "Augsburg",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/09/2024",
+      "HomeTeam": "Wolfsburg",
+      "AwayTeam": "Stuttgart",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "28/09/2024",
+      "HomeTeam": "Bayern Munich",
+      "AwayTeam": "Leverkusen",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "29/09/2024",
+      "HomeTeam": "Holstein Kiel",
+      "AwayTeam": "Ein Frankfurt",
+      "FTHG": 2,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "29/09/2024",
+      "HomeTeam": "Hoffenheim",
+      "AwayTeam": "Werder Bremen",
+      "FTHG": 3,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "04/10/2024",
+      "HomeTeam": "Augsburg",
+      "AwayTeam": "M'gladbach",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/10/2024",
+      "HomeTeam": "Bochum",
+      "AwayTeam": "Wolfsburg",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "05/10/2024",
+      "HomeTeam": "Leverkusen",
+      "AwayTeam": "Holstein Kiel",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/10/2024",
+      "HomeTeam": "Union Berlin",
+      "AwayTeam": "Dortmund",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/10/2024",
+      "HomeTeam": "Werder Bremen",
+      "AwayTeam": "Freiburg",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "05/10/2024",
+      "HomeTeam": "St Pauli",
+      "AwayTeam": "Mainz",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "06/10/2024",
+      "HomeTeam": "Heidenheim",
+      "AwayTeam": "RB Leipzig",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "06/10/2024",
+      "HomeTeam": "Ein Frankfurt",
+      "AwayTeam": "Bayern Munich",
+      "FTHG": 3,
+      "FTAG": 3,
+      "FTR": "D"
+    },
+    {
+      "Date": "06/10/2024",
+      "HomeTeam": "Stuttgart",
+      "AwayTeam": "Hoffenheim",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "18/10/2024",
+      "HomeTeam": "Dortmund",
+      "AwayTeam": "St Pauli",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/10/2024",
+      "HomeTeam": "Freiburg",
+      "AwayTeam": "Augsburg",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/10/2024",
+      "HomeTeam": "Hoffenheim",
+      "AwayTeam": "Bochum",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/10/2024",
+      "HomeTeam": "Leverkusen",
+      "AwayTeam": "Ein Frankfurt",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/10/2024",
+      "HomeTeam": "Mainz",
+      "AwayTeam": "RB Leipzig",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/10/2024",
+      "HomeTeam": "M'gladbach",
+      "AwayTeam": "Heidenheim",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/10/2024",
+      "HomeTeam": "Bayern Munich",
+      "AwayTeam": "Stuttgart",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/10/2024",
+      "HomeTeam": "Holstein Kiel",
+      "AwayTeam": "Union Berlin",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/10/2024",
+      "HomeTeam": "Wolfsburg",
+      "AwayTeam": "Werder Bremen",
+      "FTHG": 2,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "25/10/2024",
+      "HomeTeam": "Mainz",
+      "AwayTeam": "M'gladbach",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "26/10/2024",
+      "HomeTeam": "Augsburg",
+      "AwayTeam": "Dortmund",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/10/2024",
+      "HomeTeam": "RB Leipzig",
+      "AwayTeam": "Freiburg",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/10/2024",
+      "HomeTeam": "St Pauli",
+      "AwayTeam": "Wolfsburg",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "26/10/2024",
+      "HomeTeam": "Stuttgart",
+      "AwayTeam": "Holstein Kiel",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/10/2024",
+      "HomeTeam": "Werder Bremen",
+      "AwayTeam": "Leverkusen",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "27/10/2024",
+      "HomeTeam": "Bochum",
+      "AwayTeam": "Bayern Munich",
+      "FTHG": 0,
+      "FTAG": 5,
+      "FTR": "A"
+    },
+    {
+      "Date": "27/10/2024",
+      "HomeTeam": "Union Berlin",
+      "AwayTeam": "Ein Frankfurt",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "27/10/2024",
+      "HomeTeam": "Heidenheim",
+      "AwayTeam": "Hoffenheim",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "01/11/2024",
+      "HomeTeam": "Leverkusen",
+      "AwayTeam": "Stuttgart",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "02/11/2024",
+      "HomeTeam": "Bayern Munich",
+      "AwayTeam": "Union Berlin",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/11/2024",
+      "HomeTeam": "Ein Frankfurt",
+      "AwayTeam": "Bochum",
+      "FTHG": 7,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/11/2024",
+      "HomeTeam": "Hoffenheim",
+      "AwayTeam": "St Pauli",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "02/11/2024",
+      "HomeTeam": "Holstein Kiel",
+      "AwayTeam": "Heidenheim",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/11/2024",
+      "HomeTeam": "Wolfsburg",
+      "AwayTeam": "Augsburg",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "02/11/2024",
+      "HomeTeam": "Dortmund",
+      "AwayTeam": "RB Leipzig",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/11/2024",
+      "HomeTeam": "Freiburg",
+      "AwayTeam": "Mainz",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "03/11/2024",
+      "HomeTeam": "M'gladbach",
+      "AwayTeam": "Werder Bremen",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/11/2024",
+      "HomeTeam": "Union Berlin",
+      "AwayTeam": "Freiburg",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "09/11/2024",
+      "HomeTeam": "Bochum",
+      "AwayTeam": "Leverkusen",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "09/11/2024",
+      "HomeTeam": "Mainz",
+      "AwayTeam": "Dortmund",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/11/2024",
+      "HomeTeam": "St Pauli",
+      "AwayTeam": "Bayern Munich",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "09/11/2024",
+      "HomeTeam": "Werder Bremen",
+      "AwayTeam": "Holstein Kiel",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/11/2024",
+      "HomeTeam": "RB Leipzig",
+      "AwayTeam": "M'gladbach",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "10/11/2024",
+      "HomeTeam": "Augsburg",
+      "AwayTeam": "Hoffenheim",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "10/11/2024",
+      "HomeTeam": "Stuttgart",
+      "AwayTeam": "Ein Frankfurt",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "10/11/2024",
+      "HomeTeam": "Heidenheim",
+      "AwayTeam": "Wolfsburg",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "22/11/2024",
+      "HomeTeam": "Bayern Munich",
+      "AwayTeam": "Augsburg",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/11/2024",
+      "HomeTeam": "Dortmund",
+      "AwayTeam": "Freiburg",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/11/2024",
+      "HomeTeam": "Hoffenheim",
+      "AwayTeam": "RB Leipzig",
+      "FTHG": 4,
+      "FTAG": 3,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/11/2024",
+      "HomeTeam": "Leverkusen",
+      "AwayTeam": "Heidenheim",
+      "FTHG": 5,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/11/2024",
+      "HomeTeam": "Stuttgart",
+      "AwayTeam": "Bochum",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/11/2024",
+      "HomeTeam": "Wolfsburg",
+      "AwayTeam": "Union Berlin",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/11/2024",
+      "HomeTeam": "Ein Frankfurt",
+      "AwayTeam": "Werder Bremen",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/11/2024",
+      "HomeTeam": "Holstein Kiel",
+      "AwayTeam": "Mainz",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "24/11/2024",
+      "HomeTeam": "M'gladbach",
+      "AwayTeam": "St Pauli",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/11/2024",
+      "HomeTeam": "St Pauli",
+      "AwayTeam": "Holstein Kiel",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/11/2024",
+      "HomeTeam": "Augsburg",
+      "AwayTeam": "Bochum",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/11/2024",
+      "HomeTeam": "Freiburg",
+      "AwayTeam": "M'gladbach",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/11/2024",
+      "HomeTeam": "RB Leipzig",
+      "AwayTeam": "Wolfsburg",
+      "FTHG": 1,
+      "FTAG": 5,
+      "FTR": "A"
+    },
+    {
+      "Date": "30/11/2024",
+      "HomeTeam": "Union Berlin",
+      "AwayTeam": "Leverkusen",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "30/11/2024",
+      "HomeTeam": "Werder Bremen",
+      "AwayTeam": "Stuttgart",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "30/11/2024",
+      "HomeTeam": "Dortmund",
+      "AwayTeam": "Bayern Munich",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "01/12/2024",
+      "HomeTeam": "Mainz",
+      "AwayTeam": "Hoffenheim",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/12/2024",
+      "HomeTeam": "Heidenheim",
+      "AwayTeam": "Ein Frankfurt",
+      "FTHG": 0,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "06/12/2024",
+      "HomeTeam": "Stuttgart",
+      "AwayTeam": "Union Berlin",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/12/2024",
+      "HomeTeam": "Bayern Munich",
+      "AwayTeam": "Heidenheim",
+      "FTHG": 4,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/12/2024",
+      "HomeTeam": "Bochum",
+      "AwayTeam": "Werder Bremen",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "07/12/2024",
+      "HomeTeam": "Ein Frankfurt",
+      "AwayTeam": "Augsburg",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "07/12/2024",
+      "HomeTeam": "Holstein Kiel",
+      "AwayTeam": "RB Leipzig",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "07/12/2024",
+      "HomeTeam": "Leverkusen",
+      "AwayTeam": "St Pauli",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/12/2024",
+      "HomeTeam": "M'gladbach",
+      "AwayTeam": "Dortmund",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "08/12/2024",
+      "HomeTeam": "Wolfsburg",
+      "AwayTeam": "Mainz",
+      "FTHG": 4,
+      "FTAG": 3,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/12/2024",
+      "HomeTeam": "Hoffenheim",
+      "AwayTeam": "Freiburg",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "13/12/2024",
+      "HomeTeam": "Freiburg",
+      "AwayTeam": "Wolfsburg",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/12/2024",
+      "HomeTeam": "Augsburg",
+      "AwayTeam": "Leverkusen",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "14/12/2024",
+      "HomeTeam": "Mainz",
+      "AwayTeam": "Bayern Munich",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/12/2024",
+      "HomeTeam": "M'gladbach",
+      "AwayTeam": "Holstein Kiel",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/12/2024",
+      "HomeTeam": "Union Berlin",
+      "AwayTeam": "Bochum",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "14/12/2024",
+      "HomeTeam": "St Pauli",
+      "AwayTeam": "Werder Bremen",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "15/12/2024",
+      "HomeTeam": "Heidenheim",
+      "AwayTeam": "Stuttgart",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "15/12/2024",
+      "HomeTeam": "Dortmund",
+      "AwayTeam": "Hoffenheim",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "15/12/2024",
+      "HomeTeam": "RB Leipzig",
+      "AwayTeam": "Ein Frankfurt",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/12/2024",
+      "HomeTeam": "Bayern Munich",
+      "AwayTeam": "RB Leipzig",
+      "FTHG": 5,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/12/2024",
+      "HomeTeam": "Ein Frankfurt",
+      "AwayTeam": "Mainz",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/12/2024",
+      "HomeTeam": "Hoffenheim",
+      "AwayTeam": "M'gladbach",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/12/2024",
+      "HomeTeam": "Holstein Kiel",
+      "AwayTeam": "Augsburg",
+      "FTHG": 5,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/12/2024",
+      "HomeTeam": "Stuttgart",
+      "AwayTeam": "St Pauli",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/12/2024",
+      "HomeTeam": "Werder Bremen",
+      "AwayTeam": "Union Berlin",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/12/2024",
+      "HomeTeam": "Leverkusen",
+      "AwayTeam": "Freiburg",
+      "FTHG": 5,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/12/2024",
+      "HomeTeam": "Bochum",
+      "AwayTeam": "Heidenheim",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/12/2024",
+      "HomeTeam": "Wolfsburg",
+      "AwayTeam": "Dortmund",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "10/01/2025",
+      "HomeTeam": "Dortmund",
+      "AwayTeam": "Leverkusen",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "11/01/2025",
+      "HomeTeam": "Freiburg",
+      "AwayTeam": "Holstein Kiel",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/01/2025",
+      "HomeTeam": "Heidenheim",
+      "AwayTeam": "Union Berlin",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/01/2025",
+      "HomeTeam": "Hoffenheim",
+      "AwayTeam": "Wolfsburg",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "11/01/2025",
+      "HomeTeam": "Mainz",
+      "AwayTeam": "Bochum",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/01/2025",
+      "HomeTeam": "St Pauli",
+      "AwayTeam": "Ein Frankfurt",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "11/01/2025",
+      "HomeTeam": "M'gladbach",
+      "AwayTeam": "Bayern Munich",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/01/2025",
+      "HomeTeam": "RB Leipzig",
+      "AwayTeam": "Werder Bremen",
+      "FTHG": 4,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/01/2025",
+      "HomeTeam": "Augsburg",
+      "AwayTeam": "Stuttgart",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "14/01/2025",
+      "HomeTeam": "Holstein Kiel",
+      "AwayTeam": "Dortmund",
+      "FTHG": 4,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/01/2025",
+      "HomeTeam": "Ein Frankfurt",
+      "AwayTeam": "Freiburg",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/01/2025",
+      "HomeTeam": "Leverkusen",
+      "AwayTeam": "Mainz",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/01/2025",
+      "HomeTeam": "Wolfsburg",
+      "AwayTeam": "M'gladbach",
+      "FTHG": 5,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/01/2025",
+      "HomeTeam": "Bochum",
+      "AwayTeam": "St Pauli",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/01/2025",
+      "HomeTeam": "Bayern Munich",
+      "AwayTeam": "Hoffenheim",
+      "FTHG": 5,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/01/2025",
+      "HomeTeam": "Stuttgart",
+      "AwayTeam": "RB Leipzig",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/01/2025",
+      "HomeTeam": "Union Berlin",
+      "AwayTeam": "Augsburg",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "15/01/2025",
+      "HomeTeam": "Werder Bremen",
+      "AwayTeam": "Heidenheim",
+      "FTHG": 3,
+      "FTAG": 3,
+      "FTR": "D"
+    },
+    {
+      "Date": "17/01/2025",
+      "HomeTeam": "Ein Frankfurt",
+      "AwayTeam": "Dortmund",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "18/01/2025",
+      "HomeTeam": "Bayern Munich",
+      "AwayTeam": "Wolfsburg",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "18/01/2025",
+      "HomeTeam": "Bochum",
+      "AwayTeam": "RB Leipzig",
+      "FTHG": 3,
+      "FTAG": 3,
+      "FTR": "D"
+    },
+    {
+      "Date": "18/01/2025",
+      "HomeTeam": "Heidenheim",
+      "AwayTeam": "St Pauli",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "18/01/2025",
+      "HomeTeam": "Holstein Kiel",
+      "AwayTeam": "Hoffenheim",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "18/01/2025",
+      "HomeTeam": "Stuttgart",
+      "AwayTeam": "Freiburg",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "18/01/2025",
+      "HomeTeam": "Leverkusen",
+      "AwayTeam": "M'gladbach",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/01/2025",
+      "HomeTeam": "Union Berlin",
+      "AwayTeam": "Mainz",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/01/2025",
+      "HomeTeam": "Werder Bremen",
+      "AwayTeam": "Augsburg",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "24/01/2025",
+      "HomeTeam": "Wolfsburg",
+      "AwayTeam": "Holstein Kiel",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "25/01/2025",
+      "HomeTeam": "Augsburg",
+      "AwayTeam": "Heidenheim",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/01/2025",
+      "HomeTeam": "Dortmund",
+      "AwayTeam": "Werder Bremen",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "25/01/2025",
+      "HomeTeam": "Freiburg",
+      "AwayTeam": "Bayern Munich",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "25/01/2025",
+      "HomeTeam": "Mainz",
+      "AwayTeam": "Stuttgart",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/01/2025",
+      "HomeTeam": "RB Leipzig",
+      "AwayTeam": "Leverkusen",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "25/01/2025",
+      "HomeTeam": "M'gladbach",
+      "AwayTeam": "Bochum",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/01/2025",
+      "HomeTeam": "Hoffenheim",
+      "AwayTeam": "Ein Frankfurt",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "26/01/2025",
+      "HomeTeam": "St Pauli",
+      "AwayTeam": "Union Berlin",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "31/01/2025",
+      "HomeTeam": "Werder Bremen",
+      "AwayTeam": "Mainz",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/02/2025",
+      "HomeTeam": "Bayern Munich",
+      "AwayTeam": "Holstein Kiel",
+      "FTHG": 4,
+      "FTAG": 3,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/02/2025",
+      "HomeTeam": "Bochum",
+      "AwayTeam": "Freiburg",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/02/2025",
+      "HomeTeam": "Heidenheim",
+      "AwayTeam": "Dortmund",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/02/2025",
+      "HomeTeam": "St Pauli",
+      "AwayTeam": "Augsburg",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "01/02/2025",
+      "HomeTeam": "Stuttgart",
+      "AwayTeam": "M'gladbach",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/02/2025",
+      "HomeTeam": "Union Berlin",
+      "AwayTeam": "RB Leipzig",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "02/02/2025",
+      "HomeTeam": "Ein Frankfurt",
+      "AwayTeam": "Wolfsburg",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "02/02/2025",
+      "HomeTeam": "Leverkusen",
+      "AwayTeam": "Hoffenheim",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/02/2025",
+      "HomeTeam": "Bayern Munich",
+      "AwayTeam": "Werder Bremen",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/02/2025",
+      "HomeTeam": "Dortmund",
+      "AwayTeam": "Stuttgart",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "08/02/2025",
+      "HomeTeam": "Freiburg",
+      "AwayTeam": "Heidenheim",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/02/2025",
+      "HomeTeam": "Hoffenheim",
+      "AwayTeam": "Union Berlin",
+      "FTHG": 0,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "08/02/2025",
+      "HomeTeam": "Mainz",
+      "AwayTeam": "Augsburg",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "08/02/2025",
+      "HomeTeam": "Wolfsburg",
+      "AwayTeam": "Leverkusen",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "08/02/2025",
+      "HomeTeam": "M'gladbach",
+      "AwayTeam": "Ein Frankfurt",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "09/02/2025",
+      "HomeTeam": "Holstein Kiel",
+      "AwayTeam": "Bochum",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "09/02/2025",
+      "HomeTeam": "RB Leipzig",
+      "AwayTeam": "St Pauli",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/02/2025",
+      "HomeTeam": "Augsburg",
+      "AwayTeam": "RB Leipzig",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "15/02/2025",
+      "HomeTeam": "Bochum",
+      "AwayTeam": "Dortmund",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/02/2025",
+      "HomeTeam": "St Pauli",
+      "AwayTeam": "Freiburg",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "15/02/2025",
+      "HomeTeam": "Stuttgart",
+      "AwayTeam": "Wolfsburg",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "15/02/2025",
+      "HomeTeam": "Union Berlin",
+      "AwayTeam": "M'gladbach",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "15/02/2025",
+      "HomeTeam": "Leverkusen",
+      "AwayTeam": "Bayern Munich",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "16/02/2025",
+      "HomeTeam": "Werder Bremen",
+      "AwayTeam": "Hoffenheim",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "16/02/2025",
+      "HomeTeam": "Ein Frankfurt",
+      "AwayTeam": "Holstein Kiel",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/02/2025",
+      "HomeTeam": "Heidenheim",
+      "AwayTeam": "Mainz",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/02/2025",
+      "HomeTeam": "Freiburg",
+      "AwayTeam": "Werder Bremen",
+      "FTHG": 5,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/02/2025",
+      "HomeTeam": "Holstein Kiel",
+      "AwayTeam": "Leverkusen",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "22/02/2025",
+      "HomeTeam": "Mainz",
+      "AwayTeam": "St Pauli",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/02/2025",
+      "HomeTeam": "M'gladbach",
+      "AwayTeam": "Augsburg",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "22/02/2025",
+      "HomeTeam": "Wolfsburg",
+      "AwayTeam": "Bochum",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "22/02/2025",
+      "HomeTeam": "Dortmund",
+      "AwayTeam": "Union Berlin",
+      "FTHG": 6,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/02/2025",
+      "HomeTeam": "RB Leipzig",
+      "AwayTeam": "Heidenheim",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "23/02/2025",
+      "HomeTeam": "Bayern Munich",
+      "AwayTeam": "Ein Frankfurt",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/02/2025",
+      "HomeTeam": "Hoffenheim",
+      "AwayTeam": "Stuttgart",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "28/02/2025",
+      "HomeTeam": "Stuttgart",
+      "AwayTeam": "Bayern Munich",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/03/2025",
+      "HomeTeam": "Bochum",
+      "AwayTeam": "Hoffenheim",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/03/2025",
+      "HomeTeam": "Heidenheim",
+      "AwayTeam": "M'gladbach",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/03/2025",
+      "HomeTeam": "RB Leipzig",
+      "AwayTeam": "Mainz",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/03/2025",
+      "HomeTeam": "St Pauli",
+      "AwayTeam": "Dortmund",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/03/2025",
+      "HomeTeam": "Werder Bremen",
+      "AwayTeam": "Wolfsburg",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/03/2025",
+      "HomeTeam": "Ein Frankfurt",
+      "AwayTeam": "Leverkusen",
+      "FTHG": 1,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "02/03/2025",
+      "HomeTeam": "Union Berlin",
+      "AwayTeam": "Holstein Kiel",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "02/03/2025",
+      "HomeTeam": "Augsburg",
+      "AwayTeam": "Freiburg",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "07/03/2025",
+      "HomeTeam": "M'gladbach",
+      "AwayTeam": "Mainz",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "08/03/2025",
+      "HomeTeam": "Bayern Munich",
+      "AwayTeam": "Bochum",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "08/03/2025",
+      "HomeTeam": "Dortmund",
+      "AwayTeam": "Augsburg",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "08/03/2025",
+      "HomeTeam": "Holstein Kiel",
+      "AwayTeam": "Stuttgart",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "08/03/2025",
+      "HomeTeam": "Leverkusen",
+      "AwayTeam": "Werder Bremen",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "08/03/2025",
+      "HomeTeam": "Wolfsburg",
+      "AwayTeam": "St Pauli",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "08/03/2025",
+      "HomeTeam": "Freiburg",
+      "AwayTeam": "RB Leipzig",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "09/03/2025",
+      "HomeTeam": "Ein Frankfurt",
+      "AwayTeam": "Union Berlin",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "09/03/2025",
+      "HomeTeam": "Hoffenheim",
+      "AwayTeam": "Heidenheim",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "14/03/2025",
+      "HomeTeam": "St Pauli",
+      "AwayTeam": "Hoffenheim",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/03/2025",
+      "HomeTeam": "Augsburg",
+      "AwayTeam": "Wolfsburg",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/03/2025",
+      "HomeTeam": "Mainz",
+      "AwayTeam": "Freiburg",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "15/03/2025",
+      "HomeTeam": "Union Berlin",
+      "AwayTeam": "Bayern Munich",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "15/03/2025",
+      "HomeTeam": "Werder Bremen",
+      "AwayTeam": "M'gladbach",
+      "FTHG": 2,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "15/03/2025",
+      "HomeTeam": "RB Leipzig",
+      "AwayTeam": "Dortmund",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/03/2025",
+      "HomeTeam": "Bochum",
+      "AwayTeam": "Ein Frankfurt",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "16/03/2025",
+      "HomeTeam": "Heidenheim",
+      "AwayTeam": "Holstein Kiel",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/03/2025",
+      "HomeTeam": "Stuttgart",
+      "AwayTeam": "Leverkusen",
+      "FTHG": 3,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "28/03/2025",
+      "HomeTeam": "Leverkusen",
+      "AwayTeam": "Bochum",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/03/2025",
+      "HomeTeam": "Bayern Munich",
+      "AwayTeam": "St Pauli",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/03/2025",
+      "HomeTeam": "Hoffenheim",
+      "AwayTeam": "Augsburg",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "29/03/2025",
+      "HomeTeam": "Holstein Kiel",
+      "AwayTeam": "Werder Bremen",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "29/03/2025",
+      "HomeTeam": "M'gladbach",
+      "AwayTeam": "RB Leipzig",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/03/2025",
+      "HomeTeam": "Wolfsburg",
+      "AwayTeam": "Heidenheim",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "29/03/2025",
+      "HomeTeam": "Ein Frankfurt",
+      "AwayTeam": "Stuttgart",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/03/2025",
+      "HomeTeam": "Freiburg",
+      "AwayTeam": "Union Berlin",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "30/03/2025",
+      "HomeTeam": "Dortmund",
+      "AwayTeam": "Mainz",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/04/2025",
+      "HomeTeam": "Augsburg",
+      "AwayTeam": "Bayern Munich",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "05/04/2025",
+      "HomeTeam": "Bochum",
+      "AwayTeam": "Stuttgart",
+      "FTHG": 0,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "05/04/2025",
+      "HomeTeam": "Freiburg",
+      "AwayTeam": "Dortmund",
+      "FTHG": 1,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "05/04/2025",
+      "HomeTeam": "Heidenheim",
+      "AwayTeam": "Leverkusen",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "05/04/2025",
+      "HomeTeam": "Mainz",
+      "AwayTeam": "Holstein Kiel",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/04/2025",
+      "HomeTeam": "RB Leipzig",
+      "AwayTeam": "Hoffenheim",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/04/2025",
+      "HomeTeam": "Werder Bremen",
+      "AwayTeam": "Ein Frankfurt",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/04/2025",
+      "HomeTeam": "St Pauli",
+      "AwayTeam": "M'gladbach",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "06/04/2025",
+      "HomeTeam": "Union Berlin",
+      "AwayTeam": "Wolfsburg",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/04/2025",
+      "HomeTeam": "Wolfsburg",
+      "AwayTeam": "RB Leipzig",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/04/2025",
+      "HomeTeam": "Bochum",
+      "AwayTeam": "Augsburg",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/04/2025",
+      "HomeTeam": "Hoffenheim",
+      "AwayTeam": "Mainz",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/04/2025",
+      "HomeTeam": "Holstein Kiel",
+      "AwayTeam": "St Pauli",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/04/2025",
+      "HomeTeam": "Leverkusen",
+      "AwayTeam": "Union Berlin",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "12/04/2025",
+      "HomeTeam": "M'gladbach",
+      "AwayTeam": "Freiburg",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/04/2025",
+      "HomeTeam": "Bayern Munich",
+      "AwayTeam": "Dortmund",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "13/04/2025",
+      "HomeTeam": "Stuttgart",
+      "AwayTeam": "Werder Bremen",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "13/04/2025",
+      "HomeTeam": "Ein Frankfurt",
+      "AwayTeam": "Heidenheim",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/04/2025",
+      "HomeTeam": "Freiburg",
+      "AwayTeam": "Hoffenheim",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/04/2025",
+      "HomeTeam": "Heidenheim",
+      "AwayTeam": "Bayern Munich",
+      "FTHG": 0,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/04/2025",
+      "HomeTeam": "Mainz",
+      "AwayTeam": "Wolfsburg",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/04/2025",
+      "HomeTeam": "RB Leipzig",
+      "AwayTeam": "Holstein Kiel",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/04/2025",
+      "HomeTeam": "Werder Bremen",
+      "AwayTeam": "Bochum",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/04/2025",
+      "HomeTeam": "Union Berlin",
+      "AwayTeam": "Stuttgart",
+      "FTHG": 4,
+      "FTAG": 4,
+      "FTR": "D"
+    },
+    {
+      "Date": "20/04/2025",
+      "HomeTeam": "Augsburg",
+      "AwayTeam": "Ein Frankfurt",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "20/04/2025",
+      "HomeTeam": "Dortmund",
+      "AwayTeam": "M'gladbach",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/04/2025",
+      "HomeTeam": "St Pauli",
+      "AwayTeam": "Leverkusen",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "25/04/2025",
+      "HomeTeam": "Stuttgart",
+      "AwayTeam": "Heidenheim",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/04/2025",
+      "HomeTeam": "Bayern Munich",
+      "AwayTeam": "Mainz",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/04/2025",
+      "HomeTeam": "Hoffenheim",
+      "AwayTeam": "Dortmund",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/04/2025",
+      "HomeTeam": "Holstein Kiel",
+      "AwayTeam": "M'gladbach",
+      "FTHG": 4,
+      "FTAG": 3,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/04/2025",
+      "HomeTeam": "Leverkusen",
+      "AwayTeam": "Augsburg",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/04/2025",
+      "HomeTeam": "Wolfsburg",
+      "AwayTeam": "Freiburg",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/04/2025",
+      "HomeTeam": "Ein Frankfurt",
+      "AwayTeam": "RB Leipzig",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/04/2025",
+      "HomeTeam": "Bochum",
+      "AwayTeam": "Union Berlin",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "27/04/2025",
+      "HomeTeam": "Werder Bremen",
+      "AwayTeam": "St Pauli",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "02/05/2025",
+      "HomeTeam": "Heidenheim",
+      "AwayTeam": "Bochum",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "03/05/2025",
+      "HomeTeam": "M'gladbach",
+      "AwayTeam": "Hoffenheim",
+      "FTHG": 4,
+      "FTAG": 4,
+      "FTR": "D"
+    },
+    {
+      "Date": "03/05/2025",
+      "HomeTeam": "RB Leipzig",
+      "AwayTeam": "Bayern Munich",
+      "FTHG": 3,
+      "FTAG": 3,
+      "FTR": "D"
+    },
+    {
+      "Date": "03/05/2025",
+      "HomeTeam": "St Pauli",
+      "AwayTeam": "Stuttgart",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/05/2025",
+      "HomeTeam": "Union Berlin",
+      "AwayTeam": "Werder Bremen",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "03/05/2025",
+      "HomeTeam": "Dortmund",
+      "AwayTeam": "Wolfsburg",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/05/2025",
+      "HomeTeam": "Augsburg",
+      "AwayTeam": "Holstein Kiel",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "04/05/2025",
+      "HomeTeam": "Freiburg",
+      "AwayTeam": "Leverkusen",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "04/05/2025",
+      "HomeTeam": "Mainz",
+      "AwayTeam": "Ein Frankfurt",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "09/05/2025",
+      "HomeTeam": "Wolfsburg",
+      "AwayTeam": "Hoffenheim",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "10/05/2025",
+      "HomeTeam": "Bochum",
+      "AwayTeam": "Mainz",
+      "FTHG": 1,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "10/05/2025",
+      "HomeTeam": "Holstein Kiel",
+      "AwayTeam": "Freiburg",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "10/05/2025",
+      "HomeTeam": "Union Berlin",
+      "AwayTeam": "Heidenheim",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "10/05/2025",
+      "HomeTeam": "Werder Bremen",
+      "AwayTeam": "RB Leipzig",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "10/05/2025",
+      "HomeTeam": "Bayern Munich",
+      "AwayTeam": "M'gladbach",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/05/2025",
+      "HomeTeam": "Leverkusen",
+      "AwayTeam": "Dortmund",
+      "FTHG": 2,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "11/05/2025",
+      "HomeTeam": "Ein Frankfurt",
+      "AwayTeam": "St Pauli",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "11/05/2025",
+      "HomeTeam": "Stuttgart",
+      "AwayTeam": "Augsburg",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/05/2025",
+      "HomeTeam": "Augsburg",
+      "AwayTeam": "Union Berlin",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "17/05/2025",
+      "HomeTeam": "Dortmund",
+      "AwayTeam": "Holstein Kiel",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/05/2025",
+      "HomeTeam": "Freiburg",
+      "AwayTeam": "Ein Frankfurt",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "17/05/2025",
+      "HomeTeam": "Heidenheim",
+      "AwayTeam": "Werder Bremen",
+      "FTHG": 1,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "17/05/2025",
+      "HomeTeam": "Hoffenheim",
+      "AwayTeam": "Bayern Munich",
+      "FTHG": 0,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "17/05/2025",
+      "HomeTeam": "Mainz",
+      "AwayTeam": "Leverkusen",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "17/05/2025",
+      "HomeTeam": "M'gladbach",
+      "AwayTeam": "Wolfsburg",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "17/05/2025",
+      "HomeTeam": "RB Leipzig",
+      "AwayTeam": "Stuttgart",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "17/05/2025",
+      "HomeTeam": "St Pauli",
+      "AwayTeam": "Bochum",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    }
+  ]
+}

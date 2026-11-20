@@ -1,0 +1,2488 @@
+{
+  "matchweekDates": [
+    "25/07/2021",
+    "01/08/2021",
+    "15/08/2021",
+    "22/08/2021",
+    "29/08/2021",
+    "12/09/2021",
+    "19/09/2021",
+    "26/09/2021",
+    "03/10/2021",
+    "17/10/2021",
+    "24/10/2021",
+    "31/10/2021",
+    "19/11/2021",
+    "24/11/2021",
+    "28/11/2021",
+    "05/12/2021",
+    "12/12/2021",
+    "19/12/2021",
+    "16/01/2022",
+    "04/02/2022",
+    "08/02/2022",
+    "13/02/2022",
+    "20/02/2022",
+    "27/02/2022",
+    "06/03/2022",
+    "18/03/2022",
+    "01/04/2022",
+    "05/04/2022",
+    "10/04/2022",
+    "17/04/2022",
+    "24/04/2022",
+    "30/04/2022",
+    "08/05/2022",
+    "15/05/2022"
+  ],
+  "matches": [
+    {
+      "Date": "23/07/2021",
+      "HomeTeam": "Schalke 04",
+      "AwayTeam": "Hamburg",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "24/07/2021",
+      "HomeTeam": "Darmstadt",
+      "AwayTeam": "Regensburg",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "24/07/2021",
+      "HomeTeam": "Dresden",
+      "AwayTeam": "Ingolstadt",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/07/2021",
+      "HomeTeam": "Hansa Rostock",
+      "AwayTeam": "Karlsruhe",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "24/07/2021",
+      "HomeTeam": "Heidenheim",
+      "AwayTeam": "Paderborn",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "24/07/2021",
+      "HomeTeam": "Werder Bremen",
+      "AwayTeam": "Hannover",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "25/07/2021",
+      "HomeTeam": "Nurnberg",
+      "AwayTeam": "Erzgebirge Aue",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "25/07/2021",
+      "HomeTeam": "Sandhausen",
+      "AwayTeam": "Fortuna Dusseldorf",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "25/07/2021",
+      "HomeTeam": "St Pauli",
+      "AwayTeam": "Holstein Kiel",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/07/2021",
+      "HomeTeam": "Karlsruhe",
+      "AwayTeam": "Darmstadt",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/07/2021",
+      "HomeTeam": "Paderborn",
+      "AwayTeam": "Nurnberg",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "31/07/2021",
+      "HomeTeam": "Hannover",
+      "AwayTeam": "Hansa Rostock",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "31/07/2021",
+      "HomeTeam": "Ingolstadt",
+      "AwayTeam": "Heidenheim",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "31/07/2021",
+      "HomeTeam": "Regensburg",
+      "AwayTeam": "Sandhausen",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "31/07/2021",
+      "HomeTeam": "Fortuna Dusseldorf",
+      "AwayTeam": "Werder Bremen",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/08/2021",
+      "HomeTeam": "Erzgebirge Aue",
+      "AwayTeam": "St Pauli",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "01/08/2021",
+      "HomeTeam": "Hamburg",
+      "AwayTeam": "Dresden",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "01/08/2021",
+      "HomeTeam": "Holstein Kiel",
+      "AwayTeam": "Schalke 04",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "13/08/2021",
+      "HomeTeam": "Schalke 04",
+      "AwayTeam": "Erzgebirge Aue",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "13/08/2021",
+      "HomeTeam": "St Pauli",
+      "AwayTeam": "Hamburg",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/08/2021",
+      "HomeTeam": "Holstein Kiel",
+      "AwayTeam": "Regensburg",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "14/08/2021",
+      "HomeTeam": "Nurnberg",
+      "AwayTeam": "Fortuna Dusseldorf",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/08/2021",
+      "HomeTeam": "Sandhausen",
+      "AwayTeam": "Karlsruhe",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "14/08/2021",
+      "HomeTeam": "Dresden",
+      "AwayTeam": "Hannover",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/08/2021",
+      "HomeTeam": "Darmstadt",
+      "AwayTeam": "Ingolstadt",
+      "FTHG": 6,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/08/2021",
+      "HomeTeam": "Heidenheim",
+      "AwayTeam": "Hansa Rostock",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "15/08/2021",
+      "HomeTeam": "Werder Bremen",
+      "AwayTeam": "Paderborn",
+      "FTHG": 1,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/08/2021",
+      "HomeTeam": "Fortuna Dusseldorf",
+      "AwayTeam": "Holstein Kiel",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "20/08/2021",
+      "HomeTeam": "Hannover",
+      "AwayTeam": "Heidenheim",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/08/2021",
+      "HomeTeam": "Karlsruhe",
+      "AwayTeam": "Werder Bremen",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "21/08/2021",
+      "HomeTeam": "Paderborn",
+      "AwayTeam": "St Pauli",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/08/2021",
+      "HomeTeam": "Regensburg",
+      "AwayTeam": "Schalke 04",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/08/2021",
+      "HomeTeam": "Hansa Rostock",
+      "AwayTeam": "Dresden",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "22/08/2021",
+      "HomeTeam": "Erzgebirge Aue",
+      "AwayTeam": "Sandhausen",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "22/08/2021",
+      "HomeTeam": "Hamburg",
+      "AwayTeam": "Darmstadt",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "22/08/2021",
+      "HomeTeam": "Ingolstadt",
+      "AwayTeam": "Nurnberg",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "27/08/2021",
+      "HomeTeam": "Nurnberg",
+      "AwayTeam": "Karlsruhe",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/08/2021",
+      "HomeTeam": "Sandhausen",
+      "AwayTeam": "Ingolstadt",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "28/08/2021",
+      "HomeTeam": "Darmstadt",
+      "AwayTeam": "Hannover",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/08/2021",
+      "HomeTeam": "Heidenheim",
+      "AwayTeam": "Hamburg",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "28/08/2021",
+      "HomeTeam": "Holstein Kiel",
+      "AwayTeam": "Erzgebirge Aue",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/08/2021",
+      "HomeTeam": "Schalke 04",
+      "AwayTeam": "Fortuna Dusseldorf",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/08/2021",
+      "HomeTeam": "Dresden",
+      "AwayTeam": "Paderborn",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "29/08/2021",
+      "HomeTeam": "St Pauli",
+      "AwayTeam": "Regensburg",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/08/2021",
+      "HomeTeam": "Werder Bremen",
+      "AwayTeam": "Hansa Rostock",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/09/2021",
+      "HomeTeam": "Hannover",
+      "AwayTeam": "St Pauli",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/09/2021",
+      "HomeTeam": "Ingolstadt",
+      "AwayTeam": "Werder Bremen",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "11/09/2021",
+      "HomeTeam": "Karlsruhe",
+      "AwayTeam": "Holstein Kiel",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "11/09/2021",
+      "HomeTeam": "Hamburg",
+      "AwayTeam": "Sandhausen",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/09/2021",
+      "HomeTeam": "Erzgebirge Aue",
+      "AwayTeam": "Fortuna Dusseldorf",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/09/2021",
+      "HomeTeam": "Hansa Rostock",
+      "AwayTeam": "Darmstadt",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/09/2021",
+      "HomeTeam": "Heidenheim",
+      "AwayTeam": "Dresden",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/09/2021",
+      "HomeTeam": "Paderborn",
+      "AwayTeam": "Schalke 04",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/09/2021",
+      "HomeTeam": "Regensburg",
+      "AwayTeam": "Nurnberg",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "17/09/2021",
+      "HomeTeam": "Nurnberg",
+      "AwayTeam": "Hansa Rostock",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/09/2021",
+      "HomeTeam": "Schalke 04",
+      "AwayTeam": "Karlsruhe",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "18/09/2021",
+      "HomeTeam": "Fortuna Dusseldorf",
+      "AwayTeam": "Regensburg",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "18/09/2021",
+      "HomeTeam": "Holstein Kiel",
+      "AwayTeam": "Hannover",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "18/09/2021",
+      "HomeTeam": "Sandhausen",
+      "AwayTeam": "Heidenheim",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "18/09/2021",
+      "HomeTeam": "Werder Bremen",
+      "AwayTeam": "Hamburg",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/09/2021",
+      "HomeTeam": "Darmstadt",
+      "AwayTeam": "Dresden",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/09/2021",
+      "HomeTeam": "Erzgebirge Aue",
+      "AwayTeam": "Paderborn",
+      "FTHG": 1,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/09/2021",
+      "HomeTeam": "St Pauli",
+      "AwayTeam": "Ingolstadt",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/09/2021",
+      "HomeTeam": "Heidenheim",
+      "AwayTeam": "Darmstadt",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/09/2021",
+      "HomeTeam": "Regensburg",
+      "AwayTeam": "Erzgebirge Aue",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/09/2021",
+      "HomeTeam": "Ingolstadt",
+      "AwayTeam": "Fortuna Dusseldorf",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "25/09/2021",
+      "HomeTeam": "Karlsruhe",
+      "AwayTeam": "St Pauli",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "25/09/2021",
+      "HomeTeam": "Paderborn",
+      "AwayTeam": "Holstein Kiel",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "25/09/2021",
+      "HomeTeam": "Hansa Rostock",
+      "AwayTeam": "Schalke 04",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/09/2021",
+      "HomeTeam": "Dresden",
+      "AwayTeam": "Werder Bremen",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/09/2021",
+      "HomeTeam": "Hamburg",
+      "AwayTeam": "Nurnberg",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "26/09/2021",
+      "HomeTeam": "Hannover",
+      "AwayTeam": "Sandhausen",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/10/2021",
+      "HomeTeam": "Erzgebirge Aue",
+      "AwayTeam": "Hamburg",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "01/10/2021",
+      "HomeTeam": "Werder Bremen",
+      "AwayTeam": "Heidenheim",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/10/2021",
+      "HomeTeam": "Fortuna Dusseldorf",
+      "AwayTeam": "Paderborn",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "02/10/2021",
+      "HomeTeam": "Holstein Kiel",
+      "AwayTeam": "Hansa Rostock",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "02/10/2021",
+      "HomeTeam": "Regensburg",
+      "AwayTeam": "Karlsruhe",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "02/10/2021",
+      "HomeTeam": "Nurnberg",
+      "AwayTeam": "Hannover",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "03/10/2021",
+      "HomeTeam": "Sandhausen",
+      "AwayTeam": "Darmstadt",
+      "FTHG": 1,
+      "FTAG": 6,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/10/2021",
+      "HomeTeam": "Schalke 04",
+      "AwayTeam": "Ingolstadt",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/10/2021",
+      "HomeTeam": "St Pauli",
+      "AwayTeam": "Dresden",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/10/2021",
+      "HomeTeam": "Hannover",
+      "AwayTeam": "Schalke 04",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "15/10/2021",
+      "HomeTeam": "Paderborn",
+      "AwayTeam": "Regensburg",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "16/10/2021",
+      "HomeTeam": "Heidenheim",
+      "AwayTeam": "St Pauli",
+      "FTHG": 2,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "16/10/2021",
+      "HomeTeam": "Ingolstadt",
+      "AwayTeam": "Holstein Kiel",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "16/10/2021",
+      "HomeTeam": "Karlsruhe",
+      "AwayTeam": "Erzgebirge Aue",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/10/2021",
+      "HomeTeam": "Hamburg",
+      "AwayTeam": "Fortuna Dusseldorf",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "17/10/2021",
+      "HomeTeam": "Darmstadt",
+      "AwayTeam": "Werder Bremen",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/10/2021",
+      "HomeTeam": "Dresden",
+      "AwayTeam": "Nurnberg",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "17/10/2021",
+      "HomeTeam": "Hansa Rostock",
+      "AwayTeam": "Sandhausen",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "22/10/2021",
+      "HomeTeam": "Erzgebirge Aue",
+      "AwayTeam": "Ingolstadt",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/10/2021",
+      "HomeTeam": "Paderborn",
+      "AwayTeam": "Hamburg",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "23/10/2021",
+      "HomeTeam": "Fortuna Dusseldorf",
+      "AwayTeam": "Karlsruhe",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/10/2021",
+      "HomeTeam": "Holstein Kiel",
+      "AwayTeam": "Darmstadt",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "23/10/2021",
+      "HomeTeam": "Nurnberg",
+      "AwayTeam": "Heidenheim",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/10/2021",
+      "HomeTeam": "Schalke 04",
+      "AwayTeam": "Dresden",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/10/2021",
+      "HomeTeam": "Regensburg",
+      "AwayTeam": "Hannover",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/10/2021",
+      "HomeTeam": "Sandhausen",
+      "AwayTeam": "Werder Bremen",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "24/10/2021",
+      "HomeTeam": "St Pauli",
+      "AwayTeam": "Hansa Rostock",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/10/2021",
+      "HomeTeam": "Darmstadt",
+      "AwayTeam": "Nurnberg",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/10/2021",
+      "HomeTeam": "Heidenheim",
+      "AwayTeam": "Schalke 04",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/10/2021",
+      "HomeTeam": "Dresden",
+      "AwayTeam": "Sandhausen",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "30/10/2021",
+      "HomeTeam": "Hannover",
+      "AwayTeam": "Erzgebirge Aue",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "30/10/2021",
+      "HomeTeam": "Werder Bremen",
+      "AwayTeam": "St Pauli",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "30/10/2021",
+      "HomeTeam": "Hamburg",
+      "AwayTeam": "Holstein Kiel",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "31/10/2021",
+      "HomeTeam": "Hansa Rostock",
+      "AwayTeam": "Fortuna Dusseldorf",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "31/10/2021",
+      "HomeTeam": "Ingolstadt",
+      "AwayTeam": "Regensburg",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "31/10/2021",
+      "HomeTeam": "Karlsruhe",
+      "AwayTeam": "Paderborn",
+      "FTHG": 2,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "05/11/2021",
+      "HomeTeam": "Holstein Kiel",
+      "AwayTeam": "Dresden",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/11/2021",
+      "HomeTeam": "Nurnberg",
+      "AwayTeam": "Werder Bremen",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "06/11/2021",
+      "HomeTeam": "Fortuna Dusseldorf",
+      "AwayTeam": "Hannover",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "06/11/2021",
+      "HomeTeam": "Paderborn",
+      "AwayTeam": "Ingolstadt",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/11/2021",
+      "HomeTeam": "Regensburg",
+      "AwayTeam": "Hansa Rostock",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "06/11/2021",
+      "HomeTeam": "Karlsruhe",
+      "AwayTeam": "Hamburg",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "07/11/2021",
+      "HomeTeam": "Erzgebirge Aue",
+      "AwayTeam": "Heidenheim",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/11/2021",
+      "HomeTeam": "Schalke 04",
+      "AwayTeam": "Darmstadt",
+      "FTHG": 2,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/11/2021",
+      "HomeTeam": "Hannover",
+      "AwayTeam": "Paderborn",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/11/2021",
+      "HomeTeam": "Sandhausen",
+      "AwayTeam": "Nurnberg",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/11/2021",
+      "HomeTeam": "Darmstadt",
+      "AwayTeam": "St Pauli",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/11/2021",
+      "HomeTeam": "Hamburg",
+      "AwayTeam": "Regensburg",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/11/2021",
+      "HomeTeam": "Hansa Rostock",
+      "AwayTeam": "Erzgebirge Aue",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/11/2021",
+      "HomeTeam": "Werder Bremen",
+      "AwayTeam": "Schalke 04",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "21/11/2021",
+      "HomeTeam": "Dresden",
+      "AwayTeam": "Fortuna Dusseldorf",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/11/2021",
+      "HomeTeam": "Heidenheim",
+      "AwayTeam": "Holstein Kiel",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/11/2021",
+      "HomeTeam": "Ingolstadt",
+      "AwayTeam": "Karlsruhe",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "24/11/2021",
+      "HomeTeam": "St Pauli",
+      "AwayTeam": "Sandhausen",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/11/2021",
+      "HomeTeam": "Fortuna Dusseldorf",
+      "AwayTeam": "Heidenheim",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/11/2021",
+      "HomeTeam": "Regensburg",
+      "AwayTeam": "Dresden",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/11/2021",
+      "HomeTeam": "Erzgebirge Aue",
+      "AwayTeam": "Darmstadt",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "27/11/2021",
+      "HomeTeam": "Karlsruhe",
+      "AwayTeam": "Hannover",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/11/2021",
+      "HomeTeam": "Schalke 04",
+      "AwayTeam": "Sandhausen",
+      "FTHG": 5,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/11/2021",
+      "HomeTeam": "Holstein Kiel",
+      "AwayTeam": "Werder Bremen",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/11/2021",
+      "HomeTeam": "Hamburg",
+      "AwayTeam": "Ingolstadt",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/11/2021",
+      "HomeTeam": "Nurnberg",
+      "AwayTeam": "St Pauli",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "28/11/2021",
+      "HomeTeam": "Paderborn",
+      "AwayTeam": "Hansa Rostock",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "03/12/2021",
+      "HomeTeam": "Darmstadt",
+      "AwayTeam": "Fortuna Dusseldorf",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/12/2021",
+      "HomeTeam": "Werder Bremen",
+      "AwayTeam": "Erzgebirge Aue",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/12/2021",
+      "HomeTeam": "Hansa Rostock",
+      "AwayTeam": "Ingolstadt",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "04/12/2021",
+      "HomeTeam": "Nurnberg",
+      "AwayTeam": "Holstein Kiel",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/12/2021",
+      "HomeTeam": "Sandhausen",
+      "AwayTeam": "Paderborn",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "04/12/2021",
+      "HomeTeam": "St Pauli",
+      "AwayTeam": "Schalke 04",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/12/2021",
+      "HomeTeam": "Dresden",
+      "AwayTeam": "Karlsruhe",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/12/2021",
+      "HomeTeam": "Hannover",
+      "AwayTeam": "Hamburg",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/12/2021",
+      "HomeTeam": "Heidenheim",
+      "AwayTeam": "Regensburg",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/12/2021",
+      "HomeTeam": "Regensburg",
+      "AwayTeam": "Werder Bremen",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "10/12/2021",
+      "HomeTeam": "Schalke 04",
+      "AwayTeam": "Nurnberg",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/12/2021",
+      "HomeTeam": "Holstein Kiel",
+      "AwayTeam": "Sandhausen",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "11/12/2021",
+      "HomeTeam": "Ingolstadt",
+      "AwayTeam": "Hannover",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "11/12/2021",
+      "HomeTeam": "Paderborn",
+      "AwayTeam": "Darmstadt",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "11/12/2021",
+      "HomeTeam": "Fortuna Dusseldorf",
+      "AwayTeam": "St Pauli",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "12/12/2021",
+      "HomeTeam": "Erzgebirge Aue",
+      "AwayTeam": "Dresden",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/12/2021",
+      "HomeTeam": "Hamburg",
+      "AwayTeam": "Hansa Rostock",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/12/2021",
+      "HomeTeam": "Karlsruhe",
+      "AwayTeam": "Heidenheim",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/12/2021",
+      "HomeTeam": "Fortuna Dusseldorf",
+      "AwayTeam": "Sandhausen",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "17/12/2021",
+      "HomeTeam": "Holstein Kiel",
+      "AwayTeam": "St Pauli",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "18/12/2021",
+      "HomeTeam": "Erzgebirge Aue",
+      "AwayTeam": "Nurnberg",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "18/12/2021",
+      "HomeTeam": "Ingolstadt",
+      "AwayTeam": "Dresden",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "18/12/2021",
+      "HomeTeam": "Paderborn",
+      "AwayTeam": "Heidenheim",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "18/12/2021",
+      "HomeTeam": "Hamburg",
+      "AwayTeam": "Schalke 04",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/12/2021",
+      "HomeTeam": "Hannover",
+      "AwayTeam": "Werder Bremen",
+      "FTHG": 1,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/12/2021",
+      "HomeTeam": "Karlsruhe",
+      "AwayTeam": "Hansa Rostock",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/12/2021",
+      "HomeTeam": "Regensburg",
+      "AwayTeam": "Darmstadt",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "14/01/2022",
+      "HomeTeam": "Dresden",
+      "AwayTeam": "Hamburg",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "14/01/2022",
+      "HomeTeam": "Hansa Rostock",
+      "AwayTeam": "Hannover",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "15/01/2022",
+      "HomeTeam": "Nurnberg",
+      "AwayTeam": "Paderborn",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "15/01/2022",
+      "HomeTeam": "St Pauli",
+      "AwayTeam": "Erzgebirge Aue",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "15/01/2022",
+      "HomeTeam": "Werder Bremen",
+      "AwayTeam": "Fortuna Dusseldorf",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/01/2022",
+      "HomeTeam": "Darmstadt",
+      "AwayTeam": "Karlsruhe",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "16/01/2022",
+      "HomeTeam": "Heidenheim",
+      "AwayTeam": "Ingolstadt",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/01/2022",
+      "HomeTeam": "Sandhausen",
+      "AwayTeam": "Regensburg",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "16/01/2022",
+      "HomeTeam": "Schalke 04",
+      "AwayTeam": "Holstein Kiel",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "21/01/2022",
+      "HomeTeam": "Fortuna Dusseldorf",
+      "AwayTeam": "Nurnberg",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/01/2022",
+      "HomeTeam": "Hamburg",
+      "AwayTeam": "St Pauli",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/01/2022",
+      "HomeTeam": "Hansa Rostock",
+      "AwayTeam": "Heidenheim",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "22/01/2022",
+      "HomeTeam": "Ingolstadt",
+      "AwayTeam": "Darmstadt",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "22/01/2022",
+      "HomeTeam": "Paderborn",
+      "AwayTeam": "Werder Bremen",
+      "FTHG": 3,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "22/01/2022",
+      "HomeTeam": "Erzgebirge Aue",
+      "AwayTeam": "Schalke 04",
+      "FTHG": 0,
+      "FTAG": 5,
+      "FTR": "A"
+    },
+    {
+      "Date": "23/01/2022",
+      "HomeTeam": "Hannover",
+      "AwayTeam": "Dresden",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "23/01/2022",
+      "HomeTeam": "Regensburg",
+      "AwayTeam": "Holstein Kiel",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "04/02/2022",
+      "HomeTeam": "Heidenheim",
+      "AwayTeam": "Hannover",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/02/2022",
+      "HomeTeam": "Nurnberg",
+      "AwayTeam": "Ingolstadt",
+      "FTHG": 0,
+      "FTAG": 5,
+      "FTR": "A"
+    },
+    {
+      "Date": "05/02/2022",
+      "HomeTeam": "Sandhausen",
+      "AwayTeam": "Erzgebirge Aue",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/02/2022",
+      "HomeTeam": "Schalke 04",
+      "AwayTeam": "Regensburg",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/02/2022",
+      "HomeTeam": "Werder Bremen",
+      "AwayTeam": "Karlsruhe",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/02/2022",
+      "HomeTeam": "St Pauli",
+      "AwayTeam": "Paderborn",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "06/02/2022",
+      "HomeTeam": "Darmstadt",
+      "AwayTeam": "Hamburg",
+      "FTHG": 0,
+      "FTAG": 5,
+      "FTR": "A"
+    },
+    {
+      "Date": "06/02/2022",
+      "HomeTeam": "Dresden",
+      "AwayTeam": "Hansa Rostock",
+      "FTHG": 1,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "06/02/2022",
+      "HomeTeam": "Holstein Kiel",
+      "AwayTeam": "Fortuna Dusseldorf",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/02/2022",
+      "HomeTeam": "Karlsruhe",
+      "AwayTeam": "Sandhausen",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "11/02/2022",
+      "HomeTeam": "Erzgebirge Aue",
+      "AwayTeam": "Holstein Kiel",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "11/02/2022",
+      "HomeTeam": "Hansa Rostock",
+      "AwayTeam": "Werder Bremen",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/02/2022",
+      "HomeTeam": "Hamburg",
+      "AwayTeam": "Heidenheim",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/02/2022",
+      "HomeTeam": "Karlsruhe",
+      "AwayTeam": "Nurnberg",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/02/2022",
+      "HomeTeam": "Paderborn",
+      "AwayTeam": "Dresden",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "12/02/2022",
+      "HomeTeam": "Regensburg",
+      "AwayTeam": "St Pauli",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "13/02/2022",
+      "HomeTeam": "Fortuna Dusseldorf",
+      "AwayTeam": "Schalke 04",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/02/2022",
+      "HomeTeam": "Hannover",
+      "AwayTeam": "Darmstadt",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "13/02/2022",
+      "HomeTeam": "Ingolstadt",
+      "AwayTeam": "Sandhausen",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "18/02/2022",
+      "HomeTeam": "Dresden",
+      "AwayTeam": "Heidenheim",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "18/02/2022",
+      "HomeTeam": "Schalke 04",
+      "AwayTeam": "Paderborn",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/02/2022",
+      "HomeTeam": "Holstein Kiel",
+      "AwayTeam": "Karlsruhe",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/02/2022",
+      "HomeTeam": "Sandhausen",
+      "AwayTeam": "Hamburg",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/02/2022",
+      "HomeTeam": "Werder Bremen",
+      "AwayTeam": "Ingolstadt",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/02/2022",
+      "HomeTeam": "Nurnberg",
+      "AwayTeam": "Regensburg",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/02/2022",
+      "HomeTeam": "Darmstadt",
+      "AwayTeam": "Hansa Rostock",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "20/02/2022",
+      "HomeTeam": "Fortuna Dusseldorf",
+      "AwayTeam": "Erzgebirge Aue",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/02/2022",
+      "HomeTeam": "St Pauli",
+      "AwayTeam": "Hannover",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "25/02/2022",
+      "HomeTeam": "Hannover",
+      "AwayTeam": "Holstein Kiel",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/02/2022",
+      "HomeTeam": "Paderborn",
+      "AwayTeam": "Erzgebirge Aue",
+      "FTHG": 3,
+      "FTAG": 3,
+      "FTR": "D"
+    },
+    {
+      "Date": "26/02/2022",
+      "HomeTeam": "Hansa Rostock",
+      "AwayTeam": "Nurnberg",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/02/2022",
+      "HomeTeam": "Ingolstadt",
+      "AwayTeam": "St Pauli",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/02/2022",
+      "HomeTeam": "Karlsruhe",
+      "AwayTeam": "Schalke 04",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "26/02/2022",
+      "HomeTeam": "Dresden",
+      "AwayTeam": "Darmstadt",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "27/02/2022",
+      "HomeTeam": "Hamburg",
+      "AwayTeam": "Werder Bremen",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "27/02/2022",
+      "HomeTeam": "Heidenheim",
+      "AwayTeam": "Sandhausen",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "27/02/2022",
+      "HomeTeam": "Regensburg",
+      "AwayTeam": "Fortuna Dusseldorf",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "04/03/2022",
+      "HomeTeam": "Darmstadt",
+      "AwayTeam": "Heidenheim",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/03/2022",
+      "HomeTeam": "Holstein Kiel",
+      "AwayTeam": "Paderborn",
+      "FTHG": 3,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "05/03/2022",
+      "HomeTeam": "Sandhausen",
+      "AwayTeam": "Hannover",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/03/2022",
+      "HomeTeam": "Schalke 04",
+      "AwayTeam": "Hansa Rostock",
+      "FTHG": 3,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "05/03/2022",
+      "HomeTeam": "St Pauli",
+      "AwayTeam": "Karlsruhe",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/03/2022",
+      "HomeTeam": "Nurnberg",
+      "AwayTeam": "Hamburg",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/03/2022",
+      "HomeTeam": "Erzgebirge Aue",
+      "AwayTeam": "Regensburg",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/03/2022",
+      "HomeTeam": "Fortuna Dusseldorf",
+      "AwayTeam": "Ingolstadt",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/03/2022",
+      "HomeTeam": "Werder Bremen",
+      "AwayTeam": "Dresden",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/03/2022",
+      "HomeTeam": "Darmstadt",
+      "AwayTeam": "Sandhausen",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "11/03/2022",
+      "HomeTeam": "Hansa Rostock",
+      "AwayTeam": "Holstein Kiel",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/03/2022",
+      "HomeTeam": "Dresden",
+      "AwayTeam": "St Pauli",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "12/03/2022",
+      "HomeTeam": "Paderborn",
+      "AwayTeam": "Fortuna Dusseldorf",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "12/03/2022",
+      "HomeTeam": "Heidenheim",
+      "AwayTeam": "Werder Bremen",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/03/2022",
+      "HomeTeam": "Hannover",
+      "AwayTeam": "Nurnberg",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "13/03/2022",
+      "HomeTeam": "Ingolstadt",
+      "AwayTeam": "Schalke 04",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "13/03/2022",
+      "HomeTeam": "Karlsruhe",
+      "AwayTeam": "Regensburg",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "18/03/2022",
+      "HomeTeam": "Erzgebirge Aue",
+      "AwayTeam": "Karlsruhe",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "18/03/2022",
+      "HomeTeam": "St Pauli",
+      "AwayTeam": "Heidenheim",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/03/2022",
+      "HomeTeam": "Fortuna Dusseldorf",
+      "AwayTeam": "Hamburg",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/03/2022",
+      "HomeTeam": "Sandhausen",
+      "AwayTeam": "Hansa Rostock",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/03/2022",
+      "HomeTeam": "Schalke 04",
+      "AwayTeam": "Hannover",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/03/2022",
+      "HomeTeam": "Werder Bremen",
+      "AwayTeam": "Darmstadt",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/03/2022",
+      "HomeTeam": "Holstein Kiel",
+      "AwayTeam": "Ingolstadt",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/03/2022",
+      "HomeTeam": "Nurnberg",
+      "AwayTeam": "Dresden",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "20/03/2022",
+      "HomeTeam": "Regensburg",
+      "AwayTeam": "Paderborn",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/04/2022",
+      "HomeTeam": "Dresden",
+      "AwayTeam": "Schalke 04",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/04/2022",
+      "HomeTeam": "Ingolstadt",
+      "AwayTeam": "Erzgebirge Aue",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/04/2022",
+      "HomeTeam": "Darmstadt",
+      "AwayTeam": "Holstein Kiel",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/04/2022",
+      "HomeTeam": "Hamburg",
+      "AwayTeam": "Paderborn",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "02/04/2022",
+      "HomeTeam": "Hannover",
+      "AwayTeam": "Regensburg",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "02/04/2022",
+      "HomeTeam": "Hansa Rostock",
+      "AwayTeam": "St Pauli",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/04/2022",
+      "HomeTeam": "Heidenheim",
+      "AwayTeam": "Nurnberg",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/04/2022",
+      "HomeTeam": "Karlsruhe",
+      "AwayTeam": "Fortuna Dusseldorf",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "03/04/2022",
+      "HomeTeam": "Werder Bremen",
+      "AwayTeam": "Sandhausen",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/04/2022",
+      "HomeTeam": "Hamburg",
+      "AwayTeam": "Erzgebirge Aue",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/04/2022",
+      "HomeTeam": "Fortuna Dusseldorf",
+      "AwayTeam": "Hansa Rostock",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/04/2022",
+      "HomeTeam": "Regensburg",
+      "AwayTeam": "Ingolstadt",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "09/04/2022",
+      "HomeTeam": "Erzgebirge Aue",
+      "AwayTeam": "Hannover",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "09/04/2022",
+      "HomeTeam": "Schalke 04",
+      "AwayTeam": "Heidenheim",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/04/2022",
+      "HomeTeam": "St Pauli",
+      "AwayTeam": "Werder Bremen",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "09/04/2022",
+      "HomeTeam": "Nurnberg",
+      "AwayTeam": "Darmstadt",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/04/2022",
+      "HomeTeam": "Holstein Kiel",
+      "AwayTeam": "Hamburg",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/04/2022",
+      "HomeTeam": "Paderborn",
+      "AwayTeam": "Karlsruhe",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "10/04/2022",
+      "HomeTeam": "Sandhausen",
+      "AwayTeam": "Dresden",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/04/2022",
+      "HomeTeam": "Dresden",
+      "AwayTeam": "Holstein Kiel",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "16/04/2022",
+      "HomeTeam": "Hannover",
+      "AwayTeam": "Fortuna Dusseldorf",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "16/04/2022",
+      "HomeTeam": "Sandhausen",
+      "AwayTeam": "St Pauli",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "16/04/2022",
+      "HomeTeam": "Hamburg",
+      "AwayTeam": "Karlsruhe",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/04/2022",
+      "HomeTeam": "Darmstadt",
+      "AwayTeam": "Schalke 04",
+      "FTHG": 2,
+      "FTAG": 5,
+      "FTR": "A"
+    },
+    {
+      "Date": "17/04/2022",
+      "HomeTeam": "Hansa Rostock",
+      "AwayTeam": "Regensburg",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "17/04/2022",
+      "HomeTeam": "Heidenheim",
+      "AwayTeam": "Erzgebirge Aue",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "17/04/2022",
+      "HomeTeam": "Ingolstadt",
+      "AwayTeam": "Paderborn",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "17/04/2022",
+      "HomeTeam": "Werder Bremen",
+      "AwayTeam": "Nurnberg",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "22/04/2022",
+      "HomeTeam": "Fortuna Dusseldorf",
+      "AwayTeam": "Dresden",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "22/04/2022",
+      "HomeTeam": "Karlsruhe",
+      "AwayTeam": "Ingolstadt",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "23/04/2022",
+      "HomeTeam": "Holstein Kiel",
+      "AwayTeam": "Heidenheim",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "23/04/2022",
+      "HomeTeam": "Regensburg",
+      "AwayTeam": "Hamburg",
+      "FTHG": 2,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "23/04/2022",
+      "HomeTeam": "Schalke 04",
+      "AwayTeam": "Werder Bremen",
+      "FTHG": 1,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "23/04/2022",
+      "HomeTeam": "St Pauli",
+      "AwayTeam": "Darmstadt",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "24/04/2022",
+      "HomeTeam": "Erzgebirge Aue",
+      "AwayTeam": "Hansa Rostock",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "24/04/2022",
+      "HomeTeam": "Nurnberg",
+      "AwayTeam": "Sandhausen",
+      "FTHG": 2,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "24/04/2022",
+      "HomeTeam": "Paderborn",
+      "AwayTeam": "Hannover",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/04/2022",
+      "HomeTeam": "Hannover",
+      "AwayTeam": "Karlsruhe",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/04/2022",
+      "HomeTeam": "Heidenheim",
+      "AwayTeam": "Fortuna Dusseldorf",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "29/04/2022",
+      "HomeTeam": "Sandhausen",
+      "AwayTeam": "Schalke 04",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "29/04/2022",
+      "HomeTeam": "St Pauli",
+      "AwayTeam": "Nurnberg",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "29/04/2022",
+      "HomeTeam": "Werder Bremen",
+      "AwayTeam": "Holstein Kiel",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "30/04/2022",
+      "HomeTeam": "Dresden",
+      "AwayTeam": "Regensburg",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "30/04/2022",
+      "HomeTeam": "Hansa Rostock",
+      "AwayTeam": "Paderborn",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "30/04/2022",
+      "HomeTeam": "Ingolstadt",
+      "AwayTeam": "Hamburg",
+      "FTHG": 0,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "30/04/2022",
+      "HomeTeam": "Darmstadt",
+      "AwayTeam": "Erzgebirge Aue",
+      "FTHG": 6,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/05/2022",
+      "HomeTeam": "Fortuna Dusseldorf",
+      "AwayTeam": "Darmstadt",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/05/2022",
+      "HomeTeam": "Paderborn",
+      "AwayTeam": "Sandhausen",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/05/2022",
+      "HomeTeam": "Hamburg",
+      "AwayTeam": "Hannover",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/05/2022",
+      "HomeTeam": "Ingolstadt",
+      "AwayTeam": "Hansa Rostock",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "07/05/2022",
+      "HomeTeam": "Regensburg",
+      "AwayTeam": "Heidenheim",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "07/05/2022",
+      "HomeTeam": "Schalke 04",
+      "AwayTeam": "St Pauli",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/05/2022",
+      "HomeTeam": "Erzgebirge Aue",
+      "AwayTeam": "Werder Bremen",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "08/05/2022",
+      "HomeTeam": "Holstein Kiel",
+      "AwayTeam": "Nurnberg",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/05/2022",
+      "HomeTeam": "Karlsruhe",
+      "AwayTeam": "Dresden",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "15/05/2022",
+      "HomeTeam": "Darmstadt",
+      "AwayTeam": "Paderborn",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/05/2022",
+      "HomeTeam": "Dresden",
+      "AwayTeam": "Erzgebirge Aue",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "15/05/2022",
+      "HomeTeam": "Hannover",
+      "AwayTeam": "Ingolstadt",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/05/2022",
+      "HomeTeam": "Hansa Rostock",
+      "AwayTeam": "Hamburg",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "15/05/2022",
+      "HomeTeam": "Heidenheim",
+      "AwayTeam": "Karlsruhe",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/05/2022",
+      "HomeTeam": "Nurnberg",
+      "AwayTeam": "Schalke 04",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "15/05/2022",
+      "HomeTeam": "Sandhausen",
+      "AwayTeam": "Holstein Kiel",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/05/2022",
+      "HomeTeam": "St Pauli",
+      "AwayTeam": "Fortuna Dusseldorf",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/05/2022",
+      "HomeTeam": "Werder Bremen",
+      "AwayTeam": "Regensburg",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    }
+  ]
+}

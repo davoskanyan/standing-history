@@ -1,0 +1,4468 @@
+{
+  "matchweekDates": [
+    "30/07/2022",
+    "06/08/2022",
+    "13/08/2022",
+    "20/08/2022",
+    "27/08/2022",
+    "03/09/2022",
+    "13/09/2022",
+    "17/09/2022",
+    "24/09/2022",
+    "27/09/2022",
+    "01/10/2022",
+    "08/10/2022",
+    "15/10/2022",
+    "22/10/2022",
+    "25/10/2022",
+    "29/10/2022",
+    "12/11/2022",
+    "19/11/2022",
+    "02/12/2022",
+    "09/12/2022",
+    "26/12/2022",
+    "29/12/2022",
+    "01/01/2023",
+    "07/01/2023",
+    "14/01/2023",
+    "28/01/2023",
+    "04/02/2023",
+    "11/02/2023",
+    "14/02/2023",
+    "18/02/2023",
+    "21/02/2023",
+    "25/02/2023",
+    "04/03/2023",
+    "07/03/2023",
+    "11/03/2023",
+    "18/03/2023",
+    "25/03/2023",
+    "01/04/2023",
+    "07/04/2023",
+    "10/04/2023",
+    "15/04/2023",
+    "18/04/2023",
+    "22/04/2023",
+    "29/04/2023",
+    "03/05/2023",
+    "08/05/2023"
+  ],
+  "matches": [
+    {
+      "Date": "30/07/2022",
+      "HomeTeam": "AFC Wimbledon",
+      "AwayTeam": "Gillingham",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/07/2022",
+      "HomeTeam": "Bradford",
+      "AwayTeam": "Doncaster",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "30/07/2022",
+      "HomeTeam": "Carlisle",
+      "AwayTeam": "Crawley Town",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/07/2022",
+      "HomeTeam": "Harrogate",
+      "AwayTeam": "Swindon",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/07/2022",
+      "HomeTeam": "Leyton Orient",
+      "AwayTeam": "Grimsby",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/07/2022",
+      "HomeTeam": "Northampton",
+      "AwayTeam": "Colchester",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/07/2022",
+      "HomeTeam": "Rochdale",
+      "AwayTeam": "Crewe",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "30/07/2022",
+      "HomeTeam": "Salford",
+      "AwayTeam": "Mansfield",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/07/2022",
+      "HomeTeam": "Stockport",
+      "AwayTeam": "Barrow",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "30/07/2022",
+      "HomeTeam": "Sutton",
+      "AwayTeam": "Newport County",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "30/07/2022",
+      "HomeTeam": "Tranmere",
+      "AwayTeam": "Stevenage",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "30/07/2022",
+      "HomeTeam": "Walsall",
+      "AwayTeam": "Hartlepool",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/08/2022",
+      "HomeTeam": "Barrow",
+      "AwayTeam": "Bradford",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/08/2022",
+      "HomeTeam": "Colchester",
+      "AwayTeam": "Carlisle",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "06/08/2022",
+      "HomeTeam": "Crawley Town",
+      "AwayTeam": "Leyton Orient",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "06/08/2022",
+      "HomeTeam": "Crewe",
+      "AwayTeam": "Harrogate",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/08/2022",
+      "HomeTeam": "Doncaster",
+      "AwayTeam": "Sutton",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/08/2022",
+      "HomeTeam": "Gillingham",
+      "AwayTeam": "Rochdale",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/08/2022",
+      "HomeTeam": "Grimsby",
+      "AwayTeam": "Northampton",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "06/08/2022",
+      "HomeTeam": "Hartlepool",
+      "AwayTeam": "AFC Wimbledon",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "06/08/2022",
+      "HomeTeam": "Mansfield",
+      "AwayTeam": "Tranmere",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/08/2022",
+      "HomeTeam": "Newport County",
+      "AwayTeam": "Walsall",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "06/08/2022",
+      "HomeTeam": "Stevenage",
+      "AwayTeam": "Stockport",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/08/2022",
+      "HomeTeam": "Swindon",
+      "AwayTeam": "Salford",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "13/08/2022",
+      "HomeTeam": "AFC Wimbledon",
+      "AwayTeam": "Doncaster",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "13/08/2022",
+      "HomeTeam": "Bradford",
+      "AwayTeam": "Newport County",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/08/2022",
+      "HomeTeam": "Carlisle",
+      "AwayTeam": "Swindon",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "13/08/2022",
+      "HomeTeam": "Harrogate",
+      "AwayTeam": "Crawley Town",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "13/08/2022",
+      "HomeTeam": "Leyton Orient",
+      "AwayTeam": "Mansfield",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/08/2022",
+      "HomeTeam": "Northampton",
+      "AwayTeam": "Hartlepool",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/08/2022",
+      "HomeTeam": "Rochdale",
+      "AwayTeam": "Grimsby",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "13/08/2022",
+      "HomeTeam": "Salford",
+      "AwayTeam": "Crewe",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/08/2022",
+      "HomeTeam": "Stockport",
+      "AwayTeam": "Colchester",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/08/2022",
+      "HomeTeam": "Sutton",
+      "AwayTeam": "Barrow",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/08/2022",
+      "HomeTeam": "Tranmere",
+      "AwayTeam": "Gillingham",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/08/2022",
+      "HomeTeam": "Walsall",
+      "AwayTeam": "Stevenage",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "16/08/2022",
+      "HomeTeam": "Barrow",
+      "AwayTeam": "Walsall",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/08/2022",
+      "HomeTeam": "Colchester",
+      "AwayTeam": "Bradford",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/08/2022",
+      "HomeTeam": "Crawley Town",
+      "AwayTeam": "Northampton",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "16/08/2022",
+      "HomeTeam": "Crewe",
+      "AwayTeam": "Sutton",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/08/2022",
+      "HomeTeam": "Doncaster",
+      "AwayTeam": "Stockport",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/08/2022",
+      "HomeTeam": "Gillingham",
+      "AwayTeam": "Harrogate",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "16/08/2022",
+      "HomeTeam": "Hartlepool",
+      "AwayTeam": "Tranmere",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "16/08/2022",
+      "HomeTeam": "Mansfield",
+      "AwayTeam": "AFC Wimbledon",
+      "FTHG": 5,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/08/2022",
+      "HomeTeam": "Newport County",
+      "AwayTeam": "Salford",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "16/08/2022",
+      "HomeTeam": "Stevenage",
+      "AwayTeam": "Rochdale",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/08/2022",
+      "HomeTeam": "Swindon",
+      "AwayTeam": "Leyton Orient",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "20/08/2022",
+      "HomeTeam": "Hartlepool",
+      "AwayTeam": "Bradford",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/08/2022",
+      "HomeTeam": "Barrow",
+      "AwayTeam": "Harrogate",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/08/2022",
+      "HomeTeam": "Colchester",
+      "AwayTeam": "Leyton Orient",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/08/2022",
+      "HomeTeam": "Crawley Town",
+      "AwayTeam": "AFC Wimbledon",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/08/2022",
+      "HomeTeam": "Crewe",
+      "AwayTeam": "Northampton",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "20/08/2022",
+      "HomeTeam": "Doncaster",
+      "AwayTeam": "Salford",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/08/2022",
+      "HomeTeam": "Gillingham",
+      "AwayTeam": "Walsall",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "20/08/2022",
+      "HomeTeam": "Grimsby",
+      "AwayTeam": "Sutton",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "20/08/2022",
+      "HomeTeam": "Mansfield",
+      "AwayTeam": "Stockport",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/08/2022",
+      "HomeTeam": "Newport County",
+      "AwayTeam": "Tranmere",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/08/2022",
+      "HomeTeam": "Stevenage",
+      "AwayTeam": "Carlisle",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/08/2022",
+      "HomeTeam": "Swindon",
+      "AwayTeam": "Rochdale",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/08/2022",
+      "HomeTeam": "AFC Wimbledon",
+      "AwayTeam": "Barrow",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "27/08/2022",
+      "HomeTeam": "Bradford",
+      "AwayTeam": "Crewe",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "27/08/2022",
+      "HomeTeam": "Carlisle",
+      "AwayTeam": "Gillingham",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/08/2022",
+      "HomeTeam": "Harrogate",
+      "AwayTeam": "Newport County",
+      "FTHG": 0,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "27/08/2022",
+      "HomeTeam": "Leyton Orient",
+      "AwayTeam": "Hartlepool",
+      "FTHG": 4,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/08/2022",
+      "HomeTeam": "Northampton",
+      "AwayTeam": "Doncaster",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "27/08/2022",
+      "HomeTeam": "Rochdale",
+      "AwayTeam": "Crawley Town",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "27/08/2022",
+      "HomeTeam": "Salford",
+      "AwayTeam": "Stevenage",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/08/2022",
+      "HomeTeam": "Stockport",
+      "AwayTeam": "Swindon",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "27/08/2022",
+      "HomeTeam": "Sutton",
+      "AwayTeam": "Mansfield",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/08/2022",
+      "HomeTeam": "Tranmere",
+      "AwayTeam": "Colchester",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/08/2022",
+      "HomeTeam": "Walsall",
+      "AwayTeam": "Grimsby",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/09/2022",
+      "HomeTeam": "Bradford",
+      "AwayTeam": "Walsall",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/09/2022",
+      "HomeTeam": "Carlisle",
+      "AwayTeam": "Rochdale",
+      "FTHG": 3,
+      "FTAG": 3,
+      "FTR": "D"
+    },
+    {
+      "Date": "03/09/2022",
+      "HomeTeam": "Colchester",
+      "AwayTeam": "Hartlepool",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "03/09/2022",
+      "HomeTeam": "Crewe",
+      "AwayTeam": "Stevenage",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/09/2022",
+      "HomeTeam": "Doncaster",
+      "AwayTeam": "Mansfield",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/09/2022",
+      "HomeTeam": "Gillingham",
+      "AwayTeam": "Swindon",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "03/09/2022",
+      "HomeTeam": "Leyton Orient",
+      "AwayTeam": "Tranmere",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/09/2022",
+      "HomeTeam": "Newport County",
+      "AwayTeam": "Grimsby",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/09/2022",
+      "HomeTeam": "Northampton",
+      "AwayTeam": "Barrow",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/09/2022",
+      "HomeTeam": "Salford",
+      "AwayTeam": "Crawley Town",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "03/09/2022",
+      "HomeTeam": "Stockport",
+      "AwayTeam": "AFC Wimbledon",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/09/2022",
+      "HomeTeam": "Sutton",
+      "AwayTeam": "Harrogate",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/09/2022",
+      "HomeTeam": "AFC Wimbledon",
+      "AwayTeam": "Northampton",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "13/09/2022",
+      "HomeTeam": "Barrow",
+      "AwayTeam": "Doncaster",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/09/2022",
+      "HomeTeam": "Crawley Town",
+      "AwayTeam": "Stockport",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/09/2022",
+      "HomeTeam": "Grimsby",
+      "AwayTeam": "Gillingham",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "13/09/2022",
+      "HomeTeam": "Harrogate",
+      "AwayTeam": "Salford",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "13/09/2022",
+      "HomeTeam": "Hartlepool",
+      "AwayTeam": "Crewe",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "13/09/2022",
+      "HomeTeam": "Mansfield",
+      "AwayTeam": "Carlisle",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "13/09/2022",
+      "HomeTeam": "Rochdale",
+      "AwayTeam": "Leyton Orient",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "13/09/2022",
+      "HomeTeam": "Stevenage",
+      "AwayTeam": "Newport County",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/09/2022",
+      "HomeTeam": "Swindon",
+      "AwayTeam": "Sutton",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/09/2022",
+      "HomeTeam": "Tranmere",
+      "AwayTeam": "Bradford",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "13/09/2022",
+      "HomeTeam": "Walsall",
+      "AwayTeam": "Colchester",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "17/09/2022",
+      "HomeTeam": "Bradford",
+      "AwayTeam": "Stevenage",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/09/2022",
+      "HomeTeam": "Carlisle",
+      "AwayTeam": "AFC Wimbledon",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/09/2022",
+      "HomeTeam": "Colchester",
+      "AwayTeam": "Grimsby",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "17/09/2022",
+      "HomeTeam": "Crewe",
+      "AwayTeam": "Crawley Town",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/09/2022",
+      "HomeTeam": "Doncaster",
+      "AwayTeam": "Swindon",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "17/09/2022",
+      "HomeTeam": "Gillingham",
+      "AwayTeam": "Mansfield",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "17/09/2022",
+      "HomeTeam": "Leyton Orient",
+      "AwayTeam": "Walsall",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/09/2022",
+      "HomeTeam": "Newport County",
+      "AwayTeam": "Barrow",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "17/09/2022",
+      "HomeTeam": "Northampton",
+      "AwayTeam": "Rochdale",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/09/2022",
+      "HomeTeam": "Salford",
+      "AwayTeam": "Tranmere",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "17/09/2022",
+      "HomeTeam": "Stockport",
+      "AwayTeam": "Harrogate",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "17/09/2022",
+      "HomeTeam": "Sutton",
+      "AwayTeam": "Hartlepool",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/09/2022",
+      "HomeTeam": "Northampton",
+      "AwayTeam": "Stockport",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/09/2022",
+      "HomeTeam": "Barrow",
+      "AwayTeam": "Leyton Orient",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "24/09/2022",
+      "HomeTeam": "Bradford",
+      "AwayTeam": "AFC Wimbledon",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "24/09/2022",
+      "HomeTeam": "Colchester",
+      "AwayTeam": "Rochdale",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "24/09/2022",
+      "HomeTeam": "Crewe",
+      "AwayTeam": "Mansfield",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "24/09/2022",
+      "HomeTeam": "Doncaster",
+      "AwayTeam": "Crawley Town",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/09/2022",
+      "HomeTeam": "Grimsby",
+      "AwayTeam": "Swindon",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "24/09/2022",
+      "HomeTeam": "Hartlepool",
+      "AwayTeam": "Gillingham",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "24/09/2022",
+      "HomeTeam": "Newport County",
+      "AwayTeam": "Carlisle",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "24/09/2022",
+      "HomeTeam": "Stevenage",
+      "AwayTeam": "Harrogate",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/09/2022",
+      "HomeTeam": "Sutton",
+      "AwayTeam": "Salford",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "24/09/2022",
+      "HomeTeam": "Walsall",
+      "AwayTeam": "Tranmere",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "27/09/2022",
+      "HomeTeam": "Grimsby",
+      "AwayTeam": "Carlisle",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "30/09/2022",
+      "HomeTeam": "Mansfield",
+      "AwayTeam": "Hartlepool",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "01/10/2022",
+      "HomeTeam": "Harrogate",
+      "AwayTeam": "Bradford",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/10/2022",
+      "HomeTeam": "AFC Wimbledon",
+      "AwayTeam": "Colchester",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/10/2022",
+      "HomeTeam": "Carlisle",
+      "AwayTeam": "Crewe",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "01/10/2022",
+      "HomeTeam": "Crawley Town",
+      "AwayTeam": "Stevenage",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/10/2022",
+      "HomeTeam": "Gillingham",
+      "AwayTeam": "Sutton",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/10/2022",
+      "HomeTeam": "Leyton Orient",
+      "AwayTeam": "Newport County",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/10/2022",
+      "HomeTeam": "Rochdale",
+      "AwayTeam": "Doncaster",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/10/2022",
+      "HomeTeam": "Salford",
+      "AwayTeam": "Grimsby",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "01/10/2022",
+      "HomeTeam": "Stockport",
+      "AwayTeam": "Walsall",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "01/10/2022",
+      "HomeTeam": "Swindon",
+      "AwayTeam": "Northampton",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/10/2022",
+      "HomeTeam": "Tranmere",
+      "AwayTeam": "Barrow",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/10/2022",
+      "HomeTeam": "Hartlepool",
+      "AwayTeam": "Doncaster",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/10/2022",
+      "HomeTeam": "Stevenage",
+      "AwayTeam": "Sutton",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/10/2022",
+      "HomeTeam": "Swindon",
+      "AwayTeam": "Newport County",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/10/2022",
+      "HomeTeam": "Walsall",
+      "AwayTeam": "Northampton",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/10/2022",
+      "HomeTeam": "Barrow",
+      "AwayTeam": "Mansfield",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "08/10/2022",
+      "HomeTeam": "Bradford",
+      "AwayTeam": "Stockport",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "08/10/2022",
+      "HomeTeam": "Colchester",
+      "AwayTeam": "Harrogate",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/10/2022",
+      "HomeTeam": "Crewe",
+      "AwayTeam": "Gillingham",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "08/10/2022",
+      "HomeTeam": "Doncaster",
+      "AwayTeam": "Leyton Orient",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "08/10/2022",
+      "HomeTeam": "Grimsby",
+      "AwayTeam": "Crawley Town",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/10/2022",
+      "HomeTeam": "Hartlepool",
+      "AwayTeam": "Carlisle",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "08/10/2022",
+      "HomeTeam": "Newport County",
+      "AwayTeam": "Rochdale",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "08/10/2022",
+      "HomeTeam": "Northampton",
+      "AwayTeam": "Salford",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "08/10/2022",
+      "HomeTeam": "Stevenage",
+      "AwayTeam": "Swindon",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/10/2022",
+      "HomeTeam": "Sutton",
+      "AwayTeam": "Tranmere",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "08/10/2022",
+      "HomeTeam": "Walsall",
+      "AwayTeam": "AFC Wimbledon",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/10/2022",
+      "HomeTeam": "Tranmere",
+      "AwayTeam": "Crewe",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/10/2022",
+      "HomeTeam": "Harrogate",
+      "AwayTeam": "Hartlepool",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/10/2022",
+      "HomeTeam": "Mansfield",
+      "AwayTeam": "Walsall",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/10/2022",
+      "HomeTeam": "AFC Wimbledon",
+      "AwayTeam": "Sutton",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "15/10/2022",
+      "HomeTeam": "Carlisle",
+      "AwayTeam": "Doncaster",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/10/2022",
+      "HomeTeam": "Crawley Town",
+      "AwayTeam": "Newport County",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/10/2022",
+      "HomeTeam": "Gillingham",
+      "AwayTeam": "Stevenage",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "15/10/2022",
+      "HomeTeam": "Leyton Orient",
+      "AwayTeam": "Northampton",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "15/10/2022",
+      "HomeTeam": "Rochdale",
+      "AwayTeam": "Barrow",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/10/2022",
+      "HomeTeam": "Salford",
+      "AwayTeam": "Bradford",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "15/10/2022",
+      "HomeTeam": "Stockport",
+      "AwayTeam": "Grimsby",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "15/10/2022",
+      "HomeTeam": "Swindon",
+      "AwayTeam": "Colchester",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/10/2022",
+      "HomeTeam": "Carlisle",
+      "AwayTeam": "Leyton Orient",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "22/10/2022",
+      "HomeTeam": "Crawley Town",
+      "AwayTeam": "Mansfield",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/10/2022",
+      "HomeTeam": "Crewe",
+      "AwayTeam": "Doncaster",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "22/10/2022",
+      "HomeTeam": "Gillingham",
+      "AwayTeam": "Barrow",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "22/10/2022",
+      "HomeTeam": "Grimsby",
+      "AwayTeam": "Bradford",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "22/10/2022",
+      "HomeTeam": "Harrogate",
+      "AwayTeam": "Tranmere",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "22/10/2022",
+      "HomeTeam": "Newport County",
+      "AwayTeam": "Colchester",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/10/2022",
+      "HomeTeam": "Rochdale",
+      "AwayTeam": "AFC Wimbledon",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "22/10/2022",
+      "HomeTeam": "Salford",
+      "AwayTeam": "Stockport",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "22/10/2022",
+      "HomeTeam": "Stevenage",
+      "AwayTeam": "Northampton",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "22/10/2022",
+      "HomeTeam": "Sutton",
+      "AwayTeam": "Walsall",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "22/10/2022",
+      "HomeTeam": "Swindon",
+      "AwayTeam": "Hartlepool",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/10/2022",
+      "HomeTeam": "AFC Wimbledon",
+      "AwayTeam": "Crewe",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "25/10/2022",
+      "HomeTeam": "Barrow",
+      "AwayTeam": "Grimsby",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/10/2022",
+      "HomeTeam": "Bradford",
+      "AwayTeam": "Swindon",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "25/10/2022",
+      "HomeTeam": "Colchester",
+      "AwayTeam": "Crawley Town",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "25/10/2022",
+      "HomeTeam": "Doncaster",
+      "AwayTeam": "Stevenage",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "25/10/2022",
+      "HomeTeam": "Hartlepool",
+      "AwayTeam": "Salford",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "25/10/2022",
+      "HomeTeam": "Leyton Orient",
+      "AwayTeam": "Gillingham",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/10/2022",
+      "HomeTeam": "Mansfield",
+      "AwayTeam": "Newport County",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "25/10/2022",
+      "HomeTeam": "Northampton",
+      "AwayTeam": "Sutton",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "25/10/2022",
+      "HomeTeam": "Stockport",
+      "AwayTeam": "Carlisle",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/10/2022",
+      "HomeTeam": "Tranmere",
+      "AwayTeam": "Rochdale",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "25/10/2022",
+      "HomeTeam": "Walsall",
+      "AwayTeam": "Harrogate",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/10/2022",
+      "HomeTeam": "Northampton",
+      "AwayTeam": "Newport County",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "29/10/2022",
+      "HomeTeam": "AFC Wimbledon",
+      "AwayTeam": "Harrogate",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/10/2022",
+      "HomeTeam": "Barrow",
+      "AwayTeam": "Crewe",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/10/2022",
+      "HomeTeam": "Bradford",
+      "AwayTeam": "Crawley Town",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "29/10/2022",
+      "HomeTeam": "Colchester",
+      "AwayTeam": "Stevenage",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "29/10/2022",
+      "HomeTeam": "Doncaster",
+      "AwayTeam": "Gillingham",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/10/2022",
+      "HomeTeam": "Hartlepool",
+      "AwayTeam": "Grimsby",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/10/2022",
+      "HomeTeam": "Leyton Orient",
+      "AwayTeam": "Salford",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/10/2022",
+      "HomeTeam": "Mansfield",
+      "AwayTeam": "Swindon",
+      "FTHG": 2,
+      "FTAG": 5,
+      "FTR": "A"
+    },
+    {
+      "Date": "29/10/2022",
+      "HomeTeam": "Stockport",
+      "AwayTeam": "Sutton",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/10/2022",
+      "HomeTeam": "Tranmere",
+      "AwayTeam": "Carlisle",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "29/10/2022",
+      "HomeTeam": "Walsall",
+      "AwayTeam": "Rochdale",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/11/2022",
+      "HomeTeam": "Barrow",
+      "AwayTeam": "Colchester",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/11/2022",
+      "HomeTeam": "Tranmere",
+      "AwayTeam": "Stockport",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "08/11/2022",
+      "HomeTeam": "AFC Wimbledon",
+      "AwayTeam": "Leyton Orient",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/11/2022",
+      "HomeTeam": "Harrogate",
+      "AwayTeam": "Carlisle",
+      "FTHG": 3,
+      "FTAG": 3,
+      "FTR": "D"
+    },
+    {
+      "Date": "08/11/2022",
+      "HomeTeam": "Mansfield",
+      "AwayTeam": "Bradford",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "08/11/2022",
+      "HomeTeam": "Rochdale",
+      "AwayTeam": "Salford",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/11/2022",
+      "HomeTeam": "Carlisle",
+      "AwayTeam": "Walsall",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "12/11/2022",
+      "HomeTeam": "Crawley Town",
+      "AwayTeam": "Barrow",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/11/2022",
+      "HomeTeam": "Crewe",
+      "AwayTeam": "Colchester",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/11/2022",
+      "HomeTeam": "Gillingham",
+      "AwayTeam": "Northampton",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/11/2022",
+      "HomeTeam": "Grimsby",
+      "AwayTeam": "Doncaster",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/11/2022",
+      "HomeTeam": "Harrogate",
+      "AwayTeam": "Leyton Orient",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/11/2022",
+      "HomeTeam": "Newport County",
+      "AwayTeam": "Stockport",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/11/2022",
+      "HomeTeam": "Rochdale",
+      "AwayTeam": "Mansfield",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/11/2022",
+      "HomeTeam": "Salford",
+      "AwayTeam": "AFC Wimbledon",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "12/11/2022",
+      "HomeTeam": "Stevenage",
+      "AwayTeam": "Hartlepool",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/11/2022",
+      "HomeTeam": "Sutton",
+      "AwayTeam": "Bradford",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/11/2022",
+      "HomeTeam": "Swindon",
+      "AwayTeam": "Tranmere",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/11/2022",
+      "HomeTeam": "Barrow",
+      "AwayTeam": "Hartlepool",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/11/2022",
+      "HomeTeam": "Bradford",
+      "AwayTeam": "Northampton",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/11/2022",
+      "HomeTeam": "Colchester",
+      "AwayTeam": "Doncaster",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/11/2022",
+      "HomeTeam": "Grimsby",
+      "AwayTeam": "Stevenage",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/11/2022",
+      "HomeTeam": "Harrogate",
+      "AwayTeam": "Mansfield",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/11/2022",
+      "HomeTeam": "Newport County",
+      "AwayTeam": "Gillingham",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/11/2022",
+      "HomeTeam": "Salford",
+      "AwayTeam": "Carlisle",
+      "FTHG": 1,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/11/2022",
+      "HomeTeam": "Stockport",
+      "AwayTeam": "Leyton Orient",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/11/2022",
+      "HomeTeam": "Sutton",
+      "AwayTeam": "Rochdale",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/11/2022",
+      "HomeTeam": "Swindon",
+      "AwayTeam": "Crewe",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/11/2022",
+      "HomeTeam": "Tranmere",
+      "AwayTeam": "AFC Wimbledon",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/11/2022",
+      "HomeTeam": "Walsall",
+      "AwayTeam": "Crawley Town",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/11/2022",
+      "HomeTeam": "Crawley Town",
+      "AwayTeam": "Gillingham",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "02/12/2022",
+      "HomeTeam": "Crewe",
+      "AwayTeam": "Newport County",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "02/12/2022",
+      "HomeTeam": "Doncaster",
+      "AwayTeam": "Walsall",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "02/12/2022",
+      "HomeTeam": "Stevenage",
+      "AwayTeam": "Barrow",
+      "FTHG": 5,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/12/2022",
+      "HomeTeam": "AFC Wimbledon",
+      "AwayTeam": "Grimsby",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/12/2022",
+      "HomeTeam": "Gillingham",
+      "AwayTeam": "Salford",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/12/2022",
+      "HomeTeam": "Leyton Orient",
+      "AwayTeam": "Bradford",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/12/2022",
+      "HomeTeam": "Carlisle",
+      "AwayTeam": "Sutton",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "03/12/2022",
+      "HomeTeam": "Crawley Town",
+      "AwayTeam": "Swindon",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/12/2022",
+      "HomeTeam": "Hartlepool",
+      "AwayTeam": "Stockport",
+      "FTHG": 0,
+      "FTAG": 5,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/12/2022",
+      "HomeTeam": "Mansfield",
+      "AwayTeam": "Colchester",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/12/2022",
+      "HomeTeam": "Northampton",
+      "AwayTeam": "Tranmere",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "03/12/2022",
+      "HomeTeam": "Rochdale",
+      "AwayTeam": "Harrogate",
+      "FTHG": 1,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "09/12/2022",
+      "HomeTeam": "Crawley Town",
+      "AwayTeam": "Hartlepool",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "10/12/2022",
+      "HomeTeam": "Grimsby",
+      "AwayTeam": "Tranmere",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/12/2022",
+      "HomeTeam": "Newport County",
+      "AwayTeam": "Doncaster",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "10/12/2022",
+      "HomeTeam": "Stevenage",
+      "AwayTeam": "Mansfield",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "10/12/2022",
+      "HomeTeam": "Sutton",
+      "AwayTeam": "Colchester",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/12/2022",
+      "HomeTeam": "Swindon",
+      "AwayTeam": "AFC Wimbledon",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "17/12/2022",
+      "HomeTeam": "Barrow",
+      "AwayTeam": "Swindon",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "17/12/2022",
+      "HomeTeam": "Leyton Orient",
+      "AwayTeam": "Sutton",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/12/2022",
+      "HomeTeam": "Northampton",
+      "AwayTeam": "Carlisle",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/12/2022",
+      "HomeTeam": "AFC Wimbledon",
+      "AwayTeam": "Newport County",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "26/12/2022",
+      "HomeTeam": "Carlisle",
+      "AwayTeam": "Bradford",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/12/2022",
+      "HomeTeam": "Crawley Town",
+      "AwayTeam": "Sutton",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/12/2022",
+      "HomeTeam": "Gillingham",
+      "AwayTeam": "Colchester",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/12/2022",
+      "HomeTeam": "Harrogate",
+      "AwayTeam": "Grimsby",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/12/2022",
+      "HomeTeam": "Mansfield",
+      "AwayTeam": "Northampton",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "26/12/2022",
+      "HomeTeam": "Rochdale",
+      "AwayTeam": "Hartlepool",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/12/2022",
+      "HomeTeam": "Salford",
+      "AwayTeam": "Barrow",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "26/12/2022",
+      "HomeTeam": "Stockport",
+      "AwayTeam": "Crewe",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/12/2022",
+      "HomeTeam": "Swindon",
+      "AwayTeam": "Walsall",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/12/2022",
+      "HomeTeam": "Tranmere",
+      "AwayTeam": "Doncaster",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/12/2022",
+      "HomeTeam": "Leyton Orient",
+      "AwayTeam": "Stevenage",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "29/12/2022",
+      "HomeTeam": "Crewe",
+      "AwayTeam": "Carlisle",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "29/12/2022",
+      "HomeTeam": "Barrow",
+      "AwayTeam": "Tranmere",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "29/12/2022",
+      "HomeTeam": "Bradford",
+      "AwayTeam": "Harrogate",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/12/2022",
+      "HomeTeam": "Colchester",
+      "AwayTeam": "AFC Wimbledon",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "29/12/2022",
+      "HomeTeam": "Doncaster",
+      "AwayTeam": "Rochdale",
+      "FTHG": 4,
+      "FTAG": 3,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/12/2022",
+      "HomeTeam": "Grimsby",
+      "AwayTeam": "Salford",
+      "FTHG": 1,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "29/12/2022",
+      "HomeTeam": "Hartlepool",
+      "AwayTeam": "Mansfield",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "29/12/2022",
+      "HomeTeam": "Northampton",
+      "AwayTeam": "Swindon",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "29/12/2022",
+      "HomeTeam": "Sutton",
+      "AwayTeam": "Gillingham",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/12/2022",
+      "HomeTeam": "Walsall",
+      "AwayTeam": "Stockport",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "30/12/2022",
+      "HomeTeam": "Newport County",
+      "AwayTeam": "Leyton Orient",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "30/12/2022",
+      "HomeTeam": "Stevenage",
+      "AwayTeam": "Crawley Town",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/01/2023",
+      "HomeTeam": "Bradford",
+      "AwayTeam": "Salford",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/01/2023",
+      "HomeTeam": "Colchester",
+      "AwayTeam": "Swindon",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/01/2023",
+      "HomeTeam": "Crewe",
+      "AwayTeam": "Tranmere",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/01/2023",
+      "HomeTeam": "Doncaster",
+      "AwayTeam": "Carlisle",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/01/2023",
+      "HomeTeam": "Grimsby",
+      "AwayTeam": "Stockport",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/01/2023",
+      "HomeTeam": "Hartlepool",
+      "AwayTeam": "Harrogate",
+      "FTHG": 3,
+      "FTAG": 3,
+      "FTR": "D"
+    },
+    {
+      "Date": "01/01/2023",
+      "HomeTeam": "Sutton",
+      "AwayTeam": "AFC Wimbledon",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/01/2023",
+      "HomeTeam": "Walsall",
+      "AwayTeam": "Mansfield",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/01/2023",
+      "HomeTeam": "Barrow",
+      "AwayTeam": "Rochdale",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "02/01/2023",
+      "HomeTeam": "Newport County",
+      "AwayTeam": "Crawley Town",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "02/01/2023",
+      "HomeTeam": "Northampton",
+      "AwayTeam": "Leyton Orient",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/01/2023",
+      "HomeTeam": "Stevenage",
+      "AwayTeam": "Gillingham",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/01/2023",
+      "HomeTeam": "Salford",
+      "AwayTeam": "Northampton",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/01/2023",
+      "HomeTeam": "Crewe",
+      "AwayTeam": "AFC Wimbledon",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "07/01/2023",
+      "HomeTeam": "Harrogate",
+      "AwayTeam": "Colchester",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "07/01/2023",
+      "HomeTeam": "Leyton Orient",
+      "AwayTeam": "Doncaster",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/01/2023",
+      "HomeTeam": "Mansfield",
+      "AwayTeam": "Barrow",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "07/01/2023",
+      "HomeTeam": "Rochdale",
+      "AwayTeam": "Newport County",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "07/01/2023",
+      "HomeTeam": "Tranmere",
+      "AwayTeam": "Sutton",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "10/01/2023",
+      "HomeTeam": "Bradford",
+      "AwayTeam": "Rochdale",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "14/01/2023",
+      "HomeTeam": "AFC Wimbledon",
+      "AwayTeam": "Bradford",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "14/01/2023",
+      "HomeTeam": "Carlisle",
+      "AwayTeam": "Newport County",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/01/2023",
+      "HomeTeam": "Gillingham",
+      "AwayTeam": "Hartlepool",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/01/2023",
+      "HomeTeam": "Harrogate",
+      "AwayTeam": "Stevenage",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "14/01/2023",
+      "HomeTeam": "Leyton Orient",
+      "AwayTeam": "Barrow",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "14/01/2023",
+      "HomeTeam": "Mansfield",
+      "AwayTeam": "Crewe",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "14/01/2023",
+      "HomeTeam": "Rochdale",
+      "AwayTeam": "Colchester",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "14/01/2023",
+      "HomeTeam": "Salford",
+      "AwayTeam": "Sutton",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/01/2023",
+      "HomeTeam": "Stockport",
+      "AwayTeam": "Northampton",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/01/2023",
+      "HomeTeam": "Swindon",
+      "AwayTeam": "Grimsby",
+      "FTHG": 5,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/01/2023",
+      "HomeTeam": "Tranmere",
+      "AwayTeam": "Walsall",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "21/01/2023",
+      "HomeTeam": "Colchester",
+      "AwayTeam": "Gillingham",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/01/2023",
+      "HomeTeam": "Hartlepool",
+      "AwayTeam": "Rochdale",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/01/2023",
+      "HomeTeam": "Stevenage",
+      "AwayTeam": "Leyton Orient",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/01/2023",
+      "HomeTeam": "Carlisle",
+      "AwayTeam": "Hartlepool",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/01/2023",
+      "HomeTeam": "Colchester",
+      "AwayTeam": "Salford",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "24/01/2023",
+      "HomeTeam": "Stockport",
+      "AwayTeam": "Bradford",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "28/01/2023",
+      "HomeTeam": "AFC Wimbledon",
+      "AwayTeam": "Stockport",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/01/2023",
+      "HomeTeam": "Barrow",
+      "AwayTeam": "Northampton",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "28/01/2023",
+      "HomeTeam": "Crawley Town",
+      "AwayTeam": "Salford",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/01/2023",
+      "HomeTeam": "Harrogate",
+      "AwayTeam": "Sutton",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "28/01/2023",
+      "HomeTeam": "Hartlepool",
+      "AwayTeam": "Colchester",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "28/01/2023",
+      "HomeTeam": "Mansfield",
+      "AwayTeam": "Doncaster",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/01/2023",
+      "HomeTeam": "Rochdale",
+      "AwayTeam": "Carlisle",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "28/01/2023",
+      "HomeTeam": "Swindon",
+      "AwayTeam": "Gillingham",
+      "FTHG": 3,
+      "FTAG": 3,
+      "FTR": "D"
+    },
+    {
+      "Date": "28/01/2023",
+      "HomeTeam": "Tranmere",
+      "AwayTeam": "Leyton Orient",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "31/01/2023",
+      "HomeTeam": "Carlisle",
+      "AwayTeam": "Barrow",
+      "FTHG": 5,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "31/01/2023",
+      "HomeTeam": "Crewe",
+      "AwayTeam": "Stockport",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "31/01/2023",
+      "HomeTeam": "Salford",
+      "AwayTeam": "Walsall",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/02/2023",
+      "HomeTeam": "Newport County",
+      "AwayTeam": "Swindon",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/02/2023",
+      "HomeTeam": "Bradford",
+      "AwayTeam": "Mansfield",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "04/02/2023",
+      "HomeTeam": "Carlisle",
+      "AwayTeam": "Harrogate",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "04/02/2023",
+      "HomeTeam": "Colchester",
+      "AwayTeam": "Barrow",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "04/02/2023",
+      "HomeTeam": "Crewe",
+      "AwayTeam": "Grimsby",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "04/02/2023",
+      "HomeTeam": "Doncaster",
+      "AwayTeam": "Hartlepool",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "04/02/2023",
+      "HomeTeam": "Gillingham",
+      "AwayTeam": "Crawley Town",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/02/2023",
+      "HomeTeam": "Leyton Orient",
+      "AwayTeam": "AFC Wimbledon",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/02/2023",
+      "HomeTeam": "Northampton",
+      "AwayTeam": "Walsall",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "04/02/2023",
+      "HomeTeam": "Salford",
+      "AwayTeam": "Rochdale",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/02/2023",
+      "HomeTeam": "Stockport",
+      "AwayTeam": "Tranmere",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/02/2023",
+      "HomeTeam": "Sutton",
+      "AwayTeam": "Stevenage",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "07/02/2023",
+      "HomeTeam": "Crewe",
+      "AwayTeam": "Leyton Orient",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "07/02/2023",
+      "HomeTeam": "Doncaster",
+      "AwayTeam": "Tranmere",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/02/2023",
+      "HomeTeam": "AFC Wimbledon",
+      "AwayTeam": "Carlisle",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "11/02/2023",
+      "HomeTeam": "Barrow",
+      "AwayTeam": "Newport County",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "11/02/2023",
+      "HomeTeam": "Crawley Town",
+      "AwayTeam": "Crewe",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "11/02/2023",
+      "HomeTeam": "Grimsby",
+      "AwayTeam": "Colchester",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "11/02/2023",
+      "HomeTeam": "Harrogate",
+      "AwayTeam": "Stockport",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "11/02/2023",
+      "HomeTeam": "Hartlepool",
+      "AwayTeam": "Sutton",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "11/02/2023",
+      "HomeTeam": "Mansfield",
+      "AwayTeam": "Gillingham",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/02/2023",
+      "HomeTeam": "Rochdale",
+      "AwayTeam": "Northampton",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "11/02/2023",
+      "HomeTeam": "Stevenage",
+      "AwayTeam": "Bradford",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "11/02/2023",
+      "HomeTeam": "Swindon",
+      "AwayTeam": "Doncaster",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "11/02/2023",
+      "HomeTeam": "Tranmere",
+      "AwayTeam": "Salford",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/02/2023",
+      "HomeTeam": "Walsall",
+      "AwayTeam": "Leyton Orient",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "14/02/2023",
+      "HomeTeam": "Bradford",
+      "AwayTeam": "Tranmere",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/02/2023",
+      "HomeTeam": "Carlisle",
+      "AwayTeam": "Mansfield",
+      "FTHG": 0,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "14/02/2023",
+      "HomeTeam": "Colchester",
+      "AwayTeam": "Walsall",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "14/02/2023",
+      "HomeTeam": "Crewe",
+      "AwayTeam": "Hartlepool",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/02/2023",
+      "HomeTeam": "Doncaster",
+      "AwayTeam": "Barrow",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/02/2023",
+      "HomeTeam": "Gillingham",
+      "AwayTeam": "Grimsby",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/02/2023",
+      "HomeTeam": "Leyton Orient",
+      "AwayTeam": "Rochdale",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/02/2023",
+      "HomeTeam": "Newport County",
+      "AwayTeam": "Stevenage",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "14/02/2023",
+      "HomeTeam": "Northampton",
+      "AwayTeam": "AFC Wimbledon",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "14/02/2023",
+      "HomeTeam": "Salford",
+      "AwayTeam": "Harrogate",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "14/02/2023",
+      "HomeTeam": "Stockport",
+      "AwayTeam": "Crawley Town",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/02/2023",
+      "HomeTeam": "Sutton",
+      "AwayTeam": "Swindon",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "18/02/2023",
+      "HomeTeam": "Northampton",
+      "AwayTeam": "Grimsby",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "18/02/2023",
+      "HomeTeam": "AFC Wimbledon",
+      "AwayTeam": "Hartlepool",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "18/02/2023",
+      "HomeTeam": "Bradford",
+      "AwayTeam": "Barrow",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "18/02/2023",
+      "HomeTeam": "Carlisle",
+      "AwayTeam": "Colchester",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "18/02/2023",
+      "HomeTeam": "Harrogate",
+      "AwayTeam": "Crewe",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "18/02/2023",
+      "HomeTeam": "Leyton Orient",
+      "AwayTeam": "Crawley Town",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "18/02/2023",
+      "HomeTeam": "Rochdale",
+      "AwayTeam": "Gillingham",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "18/02/2023",
+      "HomeTeam": "Salford",
+      "AwayTeam": "Swindon",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "18/02/2023",
+      "HomeTeam": "Stockport",
+      "AwayTeam": "Stevenage",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "18/02/2023",
+      "HomeTeam": "Sutton",
+      "AwayTeam": "Doncaster",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "18/02/2023",
+      "HomeTeam": "Tranmere",
+      "AwayTeam": "Mansfield",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "18/02/2023",
+      "HomeTeam": "Walsall",
+      "AwayTeam": "Newport County",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "21/02/2023",
+      "HomeTeam": "Grimsby",
+      "AwayTeam": "Harrogate",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "21/02/2023",
+      "HomeTeam": "Hartlepool",
+      "AwayTeam": "Newport County",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/02/2023",
+      "HomeTeam": "Rochdale",
+      "AwayTeam": "Stockport",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/02/2023",
+      "HomeTeam": "Walsall",
+      "AwayTeam": "Crewe",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "25/02/2023",
+      "HomeTeam": "Barrow",
+      "AwayTeam": "Stockport",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/02/2023",
+      "HomeTeam": "Colchester",
+      "AwayTeam": "Northampton",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "25/02/2023",
+      "HomeTeam": "Crawley Town",
+      "AwayTeam": "Carlisle",
+      "FTHG": 2,
+      "FTAG": 5,
+      "FTR": "A"
+    },
+    {
+      "Date": "25/02/2023",
+      "HomeTeam": "Crewe",
+      "AwayTeam": "Rochdale",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "25/02/2023",
+      "HomeTeam": "Doncaster",
+      "AwayTeam": "Bradford",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "25/02/2023",
+      "HomeTeam": "Gillingham",
+      "AwayTeam": "AFC Wimbledon",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/02/2023",
+      "HomeTeam": "Grimsby",
+      "AwayTeam": "Leyton Orient",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "25/02/2023",
+      "HomeTeam": "Hartlepool",
+      "AwayTeam": "Walsall",
+      "FTHG": 3,
+      "FTAG": 3,
+      "FTR": "D"
+    },
+    {
+      "Date": "25/02/2023",
+      "HomeTeam": "Mansfield",
+      "AwayTeam": "Salford",
+      "FTHG": 2,
+      "FTAG": 5,
+      "FTR": "A"
+    },
+    {
+      "Date": "25/02/2023",
+      "HomeTeam": "Newport County",
+      "AwayTeam": "Sutton",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "25/02/2023",
+      "HomeTeam": "Stevenage",
+      "AwayTeam": "Tranmere",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "25/02/2023",
+      "HomeTeam": "Swindon",
+      "AwayTeam": "Harrogate",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/02/2023",
+      "HomeTeam": "AFC Wimbledon",
+      "AwayTeam": "Stevenage",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "28/02/2023",
+      "HomeTeam": "Barrow",
+      "AwayTeam": "Salford",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "28/02/2023",
+      "HomeTeam": "Gillingham",
+      "AwayTeam": "Bradford",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "28/02/2023",
+      "HomeTeam": "Harrogate",
+      "AwayTeam": "Northampton",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "28/02/2023",
+      "HomeTeam": "Tranmere",
+      "AwayTeam": "Crawley Town",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/03/2023",
+      "HomeTeam": "AFC Wimbledon",
+      "AwayTeam": "Mansfield",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "04/03/2023",
+      "HomeTeam": "Bradford",
+      "AwayTeam": "Colchester",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/03/2023",
+      "HomeTeam": "Carlisle",
+      "AwayTeam": "Grimsby",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/03/2023",
+      "HomeTeam": "Harrogate",
+      "AwayTeam": "Gillingham",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "04/03/2023",
+      "HomeTeam": "Leyton Orient",
+      "AwayTeam": "Swindon",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "04/03/2023",
+      "HomeTeam": "Northampton",
+      "AwayTeam": "Crawley Town",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/03/2023",
+      "HomeTeam": "Rochdale",
+      "AwayTeam": "Stevenage",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/03/2023",
+      "HomeTeam": "Salford",
+      "AwayTeam": "Newport County",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/03/2023",
+      "HomeTeam": "Stockport",
+      "AwayTeam": "Doncaster",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "04/03/2023",
+      "HomeTeam": "Sutton",
+      "AwayTeam": "Crewe",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "04/03/2023",
+      "HomeTeam": "Tranmere",
+      "AwayTeam": "Hartlepool",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "04/03/2023",
+      "HomeTeam": "Walsall",
+      "AwayTeam": "Barrow",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "07/03/2023",
+      "HomeTeam": "Doncaster",
+      "AwayTeam": "Harrogate",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "07/03/2023",
+      "HomeTeam": "Grimsby",
+      "AwayTeam": "Newport County",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "07/03/2023",
+      "HomeTeam": "Stockport",
+      "AwayTeam": "Gillingham",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "07/03/2023",
+      "HomeTeam": "Sutton",
+      "AwayTeam": "Crawley Town",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/03/2023",
+      "HomeTeam": "Walsall",
+      "AwayTeam": "Bradford",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "10/03/2023",
+      "HomeTeam": "Crewe",
+      "AwayTeam": "Salford",
+      "FTHG": 4,
+      "FTAG": 3,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/03/2023",
+      "HomeTeam": "Barrow",
+      "AwayTeam": "Sutton",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "11/03/2023",
+      "HomeTeam": "Colchester",
+      "AwayTeam": "Stockport",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "11/03/2023",
+      "HomeTeam": "Crawley Town",
+      "AwayTeam": "Harrogate",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/03/2023",
+      "HomeTeam": "Doncaster",
+      "AwayTeam": "AFC Wimbledon",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/03/2023",
+      "HomeTeam": "Gillingham",
+      "AwayTeam": "Tranmere",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/03/2023",
+      "HomeTeam": "Grimsby",
+      "AwayTeam": "Rochdale",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/03/2023",
+      "HomeTeam": "Hartlepool",
+      "AwayTeam": "Northampton",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "11/03/2023",
+      "HomeTeam": "Newport County",
+      "AwayTeam": "Bradford",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "11/03/2023",
+      "HomeTeam": "Stevenage",
+      "AwayTeam": "Walsall",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/03/2023",
+      "HomeTeam": "Swindon",
+      "AwayTeam": "Carlisle",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "14/03/2023",
+      "HomeTeam": "Newport County",
+      "AwayTeam": "AFC Wimbledon",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "14/03/2023",
+      "HomeTeam": "Northampton",
+      "AwayTeam": "Mansfield",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/03/2023",
+      "HomeTeam": "Stevenage",
+      "AwayTeam": "Crewe",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/03/2023",
+      "HomeTeam": "Sutton",
+      "AwayTeam": "Grimsby",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "14/03/2023",
+      "HomeTeam": "Walsall",
+      "AwayTeam": "Swindon",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "18/03/2023",
+      "HomeTeam": "Bradford",
+      "AwayTeam": "Hartlepool",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "18/03/2023",
+      "HomeTeam": "AFC Wimbledon",
+      "AwayTeam": "Crawley Town",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "18/03/2023",
+      "HomeTeam": "Carlisle",
+      "AwayTeam": "Stevenage",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "18/03/2023",
+      "HomeTeam": "Harrogate",
+      "AwayTeam": "Barrow",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "18/03/2023",
+      "HomeTeam": "Leyton Orient",
+      "AwayTeam": "Colchester",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "18/03/2023",
+      "HomeTeam": "Northampton",
+      "AwayTeam": "Crewe",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "18/03/2023",
+      "HomeTeam": "Rochdale",
+      "AwayTeam": "Swindon",
+      "FTHG": 4,
+      "FTAG": 4,
+      "FTR": "D"
+    },
+    {
+      "Date": "18/03/2023",
+      "HomeTeam": "Salford",
+      "AwayTeam": "Doncaster",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "18/03/2023",
+      "HomeTeam": "Stockport",
+      "AwayTeam": "Mansfield",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "18/03/2023",
+      "HomeTeam": "Tranmere",
+      "AwayTeam": "Newport County",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "18/03/2023",
+      "HomeTeam": "Walsall",
+      "AwayTeam": "Gillingham",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/03/2023",
+      "HomeTeam": "Bradford",
+      "AwayTeam": "Carlisle",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "21/03/2023",
+      "HomeTeam": "Crawley Town",
+      "AwayTeam": "Doncaster",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "21/03/2023",
+      "HomeTeam": "Gillingham",
+      "AwayTeam": "Crewe",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/03/2023",
+      "HomeTeam": "Mansfield",
+      "AwayTeam": "Grimsby",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "25/03/2023",
+      "HomeTeam": "Barrow",
+      "AwayTeam": "AFC Wimbledon",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/03/2023",
+      "HomeTeam": "Colchester",
+      "AwayTeam": "Tranmere",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "25/03/2023",
+      "HomeTeam": "Crawley Town",
+      "AwayTeam": "Rochdale",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/03/2023",
+      "HomeTeam": "Doncaster",
+      "AwayTeam": "Northampton",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "25/03/2023",
+      "HomeTeam": "Gillingham",
+      "AwayTeam": "Carlisle",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/03/2023",
+      "HomeTeam": "Grimsby",
+      "AwayTeam": "Walsall",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "25/03/2023",
+      "HomeTeam": "Hartlepool",
+      "AwayTeam": "Leyton Orient",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "25/03/2023",
+      "HomeTeam": "Mansfield",
+      "AwayTeam": "Sutton",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "25/03/2023",
+      "HomeTeam": "Stevenage",
+      "AwayTeam": "Salford",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "25/03/2023",
+      "HomeTeam": "Swindon",
+      "AwayTeam": "Stockport",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "28/03/2023",
+      "HomeTeam": "AFC Wimbledon",
+      "AwayTeam": "Walsall",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/03/2023",
+      "HomeTeam": "Crawley Town",
+      "AwayTeam": "Grimsby",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "31/03/2023",
+      "HomeTeam": "Stockport",
+      "AwayTeam": "Salford",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "31/03/2023",
+      "HomeTeam": "Tranmere",
+      "AwayTeam": "Harrogate",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "01/04/2023",
+      "HomeTeam": "Bradford",
+      "AwayTeam": "Grimsby",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/04/2023",
+      "HomeTeam": "AFC Wimbledon",
+      "AwayTeam": "Rochdale",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/04/2023",
+      "HomeTeam": "Barrow",
+      "AwayTeam": "Gillingham",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/04/2023",
+      "HomeTeam": "Colchester",
+      "AwayTeam": "Newport County",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "01/04/2023",
+      "HomeTeam": "Doncaster",
+      "AwayTeam": "Crewe",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/04/2023",
+      "HomeTeam": "Hartlepool",
+      "AwayTeam": "Swindon",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/04/2023",
+      "HomeTeam": "Leyton Orient",
+      "AwayTeam": "Carlisle",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/04/2023",
+      "HomeTeam": "Mansfield",
+      "AwayTeam": "Crawley Town",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/04/2023",
+      "HomeTeam": "Northampton",
+      "AwayTeam": "Stevenage",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "01/04/2023",
+      "HomeTeam": "Walsall",
+      "AwayTeam": "Sutton",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "07/04/2023",
+      "HomeTeam": "Carlisle",
+      "AwayTeam": "Tranmere",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/04/2023",
+      "HomeTeam": "Crawley Town",
+      "AwayTeam": "Bradford",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "07/04/2023",
+      "HomeTeam": "Crewe",
+      "AwayTeam": "Barrow",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/04/2023",
+      "HomeTeam": "Gillingham",
+      "AwayTeam": "Doncaster",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/04/2023",
+      "HomeTeam": "Grimsby",
+      "AwayTeam": "Hartlepool",
+      "FTHG": 1,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "07/04/2023",
+      "HomeTeam": "Harrogate",
+      "AwayTeam": "AFC Wimbledon",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "07/04/2023",
+      "HomeTeam": "Newport County",
+      "AwayTeam": "Northampton",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/04/2023",
+      "HomeTeam": "Rochdale",
+      "AwayTeam": "Walsall",
+      "FTHG": 4,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/04/2023",
+      "HomeTeam": "Salford",
+      "AwayTeam": "Leyton Orient",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "07/04/2023",
+      "HomeTeam": "Stevenage",
+      "AwayTeam": "Colchester",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "07/04/2023",
+      "HomeTeam": "Sutton",
+      "AwayTeam": "Stockport",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "07/04/2023",
+      "HomeTeam": "Swindon",
+      "AwayTeam": "Mansfield",
+      "FTHG": 2,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "10/04/2023",
+      "HomeTeam": "AFC Wimbledon",
+      "AwayTeam": "Salford",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "10/04/2023",
+      "HomeTeam": "Barrow",
+      "AwayTeam": "Crawley Town",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/04/2023",
+      "HomeTeam": "Bradford",
+      "AwayTeam": "Sutton",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/04/2023",
+      "HomeTeam": "Colchester",
+      "AwayTeam": "Crewe",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/04/2023",
+      "HomeTeam": "Doncaster",
+      "AwayTeam": "Grimsby",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "10/04/2023",
+      "HomeTeam": "Hartlepool",
+      "AwayTeam": "Stevenage",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "10/04/2023",
+      "HomeTeam": "Leyton Orient",
+      "AwayTeam": "Harrogate",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "10/04/2023",
+      "HomeTeam": "Mansfield",
+      "AwayTeam": "Rochdale",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "10/04/2023",
+      "HomeTeam": "Northampton",
+      "AwayTeam": "Gillingham",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/04/2023",
+      "HomeTeam": "Stockport",
+      "AwayTeam": "Newport County",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/04/2023",
+      "HomeTeam": "Tranmere",
+      "AwayTeam": "Swindon",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/04/2023",
+      "HomeTeam": "Walsall",
+      "AwayTeam": "Carlisle",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "15/04/2023",
+      "HomeTeam": "Carlisle",
+      "AwayTeam": "Northampton",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "15/04/2023",
+      "HomeTeam": "Crawley Town",
+      "AwayTeam": "Tranmere",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/04/2023",
+      "HomeTeam": "Crewe",
+      "AwayTeam": "Walsall",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/04/2023",
+      "HomeTeam": "Gillingham",
+      "AwayTeam": "Stockport",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "15/04/2023",
+      "HomeTeam": "Grimsby",
+      "AwayTeam": "Mansfield",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "15/04/2023",
+      "HomeTeam": "Harrogate",
+      "AwayTeam": "Doncaster",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "15/04/2023",
+      "HomeTeam": "Newport County",
+      "AwayTeam": "Hartlepool",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/04/2023",
+      "HomeTeam": "Rochdale",
+      "AwayTeam": "Bradford",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "15/04/2023",
+      "HomeTeam": "Salford",
+      "AwayTeam": "Colchester",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "15/04/2023",
+      "HomeTeam": "Stevenage",
+      "AwayTeam": "AFC Wimbledon",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/04/2023",
+      "HomeTeam": "Sutton",
+      "AwayTeam": "Leyton Orient",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "15/04/2023",
+      "HomeTeam": "Swindon",
+      "AwayTeam": "Barrow",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "18/04/2023",
+      "HomeTeam": "Carlisle",
+      "AwayTeam": "Stockport",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "18/04/2023",
+      "HomeTeam": "Crawley Town",
+      "AwayTeam": "Colchester",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "18/04/2023",
+      "HomeTeam": "Gillingham",
+      "AwayTeam": "Leyton Orient",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "18/04/2023",
+      "HomeTeam": "Grimsby",
+      "AwayTeam": "Barrow",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "18/04/2023",
+      "HomeTeam": "Harrogate",
+      "AwayTeam": "Walsall",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "18/04/2023",
+      "HomeTeam": "Newport County",
+      "AwayTeam": "Mansfield",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "18/04/2023",
+      "HomeTeam": "Rochdale",
+      "AwayTeam": "Tranmere",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "18/04/2023",
+      "HomeTeam": "Salford",
+      "AwayTeam": "Hartlepool",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "18/04/2023",
+      "HomeTeam": "Stevenage",
+      "AwayTeam": "Doncaster",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "18/04/2023",
+      "HomeTeam": "Sutton",
+      "AwayTeam": "Northampton",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "18/04/2023",
+      "HomeTeam": "Swindon",
+      "AwayTeam": "Bradford",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/04/2023",
+      "HomeTeam": "AFC Wimbledon",
+      "AwayTeam": "Swindon",
+      "FTHG": 1,
+      "FTAG": 5,
+      "FTR": "A"
+    },
+    {
+      "Date": "22/04/2023",
+      "HomeTeam": "Barrow",
+      "AwayTeam": "Carlisle",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "22/04/2023",
+      "HomeTeam": "Bradford",
+      "AwayTeam": "Gillingham",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "22/04/2023",
+      "HomeTeam": "Colchester",
+      "AwayTeam": "Sutton",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/04/2023",
+      "HomeTeam": "Doncaster",
+      "AwayTeam": "Newport County",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "22/04/2023",
+      "HomeTeam": "Hartlepool",
+      "AwayTeam": "Crawley Town",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "22/04/2023",
+      "HomeTeam": "Leyton Orient",
+      "AwayTeam": "Crewe",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/04/2023",
+      "HomeTeam": "Mansfield",
+      "AwayTeam": "Stevenage",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/04/2023",
+      "HomeTeam": "Northampton",
+      "AwayTeam": "Harrogate",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/04/2023",
+      "HomeTeam": "Stockport",
+      "AwayTeam": "Rochdale",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/04/2023",
+      "HomeTeam": "Tranmere",
+      "AwayTeam": "Grimsby",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/04/2023",
+      "HomeTeam": "Walsall",
+      "AwayTeam": "Salford",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "25/04/2023",
+      "HomeTeam": "Grimsby",
+      "AwayTeam": "Crewe",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/04/2023",
+      "HomeTeam": "Mansfield",
+      "AwayTeam": "Leyton Orient",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "25/04/2023",
+      "HomeTeam": "Newport County",
+      "AwayTeam": "Harrogate",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "25/04/2023",
+      "HomeTeam": "Swindon",
+      "AwayTeam": "Stevenage",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "29/04/2023",
+      "HomeTeam": "AFC Wimbledon",
+      "AwayTeam": "Tranmere",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "29/04/2023",
+      "HomeTeam": "Carlisle",
+      "AwayTeam": "Salford",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "29/04/2023",
+      "HomeTeam": "Crawley Town",
+      "AwayTeam": "Walsall",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "29/04/2023",
+      "HomeTeam": "Crewe",
+      "AwayTeam": "Swindon",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/04/2023",
+      "HomeTeam": "Doncaster",
+      "AwayTeam": "Colchester",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/04/2023",
+      "HomeTeam": "Gillingham",
+      "AwayTeam": "Newport County",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "29/04/2023",
+      "HomeTeam": "Hartlepool",
+      "AwayTeam": "Barrow",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/04/2023",
+      "HomeTeam": "Leyton Orient",
+      "AwayTeam": "Stockport",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "29/04/2023",
+      "HomeTeam": "Mansfield",
+      "AwayTeam": "Harrogate",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "29/04/2023",
+      "HomeTeam": "Northampton",
+      "AwayTeam": "Bradford",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "29/04/2023",
+      "HomeTeam": "Rochdale",
+      "AwayTeam": "Sutton",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/04/2023",
+      "HomeTeam": "Stevenage",
+      "AwayTeam": "Grimsby",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/05/2023",
+      "HomeTeam": "Crewe",
+      "AwayTeam": "Bradford",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/05/2023",
+      "HomeTeam": "Barrow",
+      "AwayTeam": "Stevenage",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "08/05/2023",
+      "HomeTeam": "Bradford",
+      "AwayTeam": "Leyton Orient",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "08/05/2023",
+      "HomeTeam": "Colchester",
+      "AwayTeam": "Mansfield",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "08/05/2023",
+      "HomeTeam": "Grimsby",
+      "AwayTeam": "AFC Wimbledon",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/05/2023",
+      "HomeTeam": "Harrogate",
+      "AwayTeam": "Rochdale",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "08/05/2023",
+      "HomeTeam": "Newport County",
+      "AwayTeam": "Crewe",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "08/05/2023",
+      "HomeTeam": "Salford",
+      "AwayTeam": "Gillingham",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "08/05/2023",
+      "HomeTeam": "Stockport",
+      "AwayTeam": "Hartlepool",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "08/05/2023",
+      "HomeTeam": "Sutton",
+      "AwayTeam": "Carlisle",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "08/05/2023",
+      "HomeTeam": "Swindon",
+      "AwayTeam": "Crawley Town",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/05/2023",
+      "HomeTeam": "Tranmere",
+      "AwayTeam": "Northampton",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "08/05/2023",
+      "HomeTeam": "Walsall",
+      "AwayTeam": "Doncaster",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    }
+  ]
+}

@@ -1,0 +1,3084 @@
+{
+  "matchweekDates": [
+    "27/09/2020",
+    "04/10/2020",
+    "20/10/2020",
+    "23/10/2020",
+    "31/10/2020",
+    "07/11/2020",
+    "21/11/2020",
+    "28/11/2020",
+    "05/12/2020",
+    "11/12/2020",
+    "15/12/2020",
+    "18/12/2020",
+    "22/12/2020",
+    "27/12/2020",
+    "30/12/2020",
+    "04/01/2021",
+    "16/01/2021",
+    "23/01/2021",
+    "29/01/2021",
+    "02/02/2021",
+    "07/02/2021",
+    "10/02/2021",
+    "15/02/2021",
+    "21/02/2021",
+    "27/02/2021",
+    "02/03/2021",
+    "08/03/2021",
+    "13/03/2021",
+    "16/03/2021",
+    "02/04/2021",
+    "05/04/2021",
+    "10/04/2021",
+    "17/04/2021",
+    "27/04/2021",
+    "01/05/2021",
+    "04/05/2021",
+    "07/05/2021",
+    "10/05/2021"
+  ],
+  "matches": [
+    {
+      "Date": "25/09/2020",
+      "HomeTeam": "Monza",
+      "AwayTeam": "Spal",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "26/09/2020",
+      "HomeTeam": "Brescia",
+      "AwayTeam": "Ascoli",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "26/09/2020",
+      "HomeTeam": "Cosenza",
+      "AwayTeam": "Virtus Entella",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "26/09/2020",
+      "HomeTeam": "Frosinone",
+      "AwayTeam": "Empoli",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/09/2020",
+      "HomeTeam": "Lecce",
+      "AwayTeam": "Pordenone",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "26/09/2020",
+      "HomeTeam": "Pescara",
+      "AwayTeam": "Chievo",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "26/09/2020",
+      "HomeTeam": "Salernitana",
+      "AwayTeam": "Reggina",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "26/09/2020",
+      "HomeTeam": "Venezia",
+      "AwayTeam": "Vicenza",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/09/2020",
+      "HomeTeam": "Cremonese",
+      "AwayTeam": "Cittadella",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "27/09/2020",
+      "HomeTeam": "Reggiana",
+      "AwayTeam": "Pisa",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "03/10/2020",
+      "HomeTeam": "Chievo",
+      "AwayTeam": "Salernitana",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/10/2020",
+      "HomeTeam": "Ascoli",
+      "AwayTeam": "Lecce",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/10/2020",
+      "HomeTeam": "Empoli",
+      "AwayTeam": "Monza",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "03/10/2020",
+      "HomeTeam": "Reggina",
+      "AwayTeam": "Pescara",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/10/2020",
+      "HomeTeam": "Spal",
+      "AwayTeam": "Cosenza",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "03/10/2020",
+      "HomeTeam": "Venezia",
+      "AwayTeam": "Frosinone",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/10/2020",
+      "HomeTeam": "Vicenza",
+      "AwayTeam": "Pordenone",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "03/10/2020",
+      "HomeTeam": "Virtus Entella",
+      "AwayTeam": "Reggiana",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "04/10/2020",
+      "HomeTeam": "Pisa",
+      "AwayTeam": "Cremonese",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "04/10/2020",
+      "HomeTeam": "Cittadella",
+      "AwayTeam": "Brescia",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/10/2020",
+      "HomeTeam": "Brescia",
+      "AwayTeam": "Lecce",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/10/2020",
+      "HomeTeam": "Cosenza",
+      "AwayTeam": "Cittadella",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "17/10/2020",
+      "HomeTeam": "Cremonese",
+      "AwayTeam": "Venezia",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "17/10/2020",
+      "HomeTeam": "Frosinone",
+      "AwayTeam": "Ascoli",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/10/2020",
+      "HomeTeam": "Pordenone",
+      "AwayTeam": "Spal",
+      "FTHG": 3,
+      "FTAG": 3,
+      "FTR": "D"
+    },
+    {
+      "Date": "17/10/2020",
+      "HomeTeam": "Reggiana",
+      "AwayTeam": "Chievo",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "17/10/2020",
+      "HomeTeam": "Salernitana",
+      "AwayTeam": "Pisa",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/10/2020",
+      "HomeTeam": "Virtus Entella",
+      "AwayTeam": "Reggina",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "17/10/2020",
+      "HomeTeam": "Pescara",
+      "AwayTeam": "Empoli",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/10/2020",
+      "HomeTeam": "Ascoli",
+      "AwayTeam": "Reggiana",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/10/2020",
+      "HomeTeam": "Chievo",
+      "AwayTeam": "Brescia",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/10/2020",
+      "HomeTeam": "Cittadella",
+      "AwayTeam": "Pordenone",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/10/2020",
+      "HomeTeam": "Empoli",
+      "AwayTeam": "Spal",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/10/2020",
+      "HomeTeam": "Frosinone",
+      "AwayTeam": "Virtus Entella",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "20/10/2020",
+      "HomeTeam": "Pisa",
+      "AwayTeam": "Monza",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "20/10/2020",
+      "HomeTeam": "Reggina",
+      "AwayTeam": "Cosenza",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "20/10/2020",
+      "HomeTeam": "Venezia",
+      "AwayTeam": "Pescara",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/10/2020",
+      "HomeTeam": "Vicenza",
+      "AwayTeam": "Salernitana",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "21/10/2020",
+      "HomeTeam": "Lecce",
+      "AwayTeam": "Cremonese",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "23/10/2020",
+      "HomeTeam": "Empoli",
+      "AwayTeam": "Pisa",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/10/2020",
+      "HomeTeam": "Monza",
+      "AwayTeam": "Chievo",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "24/10/2020",
+      "HomeTeam": "Pordenone",
+      "AwayTeam": "Reggina",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "24/10/2020",
+      "HomeTeam": "Salernitana",
+      "AwayTeam": "Ascoli",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/10/2020",
+      "HomeTeam": "Spal",
+      "AwayTeam": "Vicenza",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/10/2020",
+      "HomeTeam": "Pescara",
+      "AwayTeam": "Frosinone",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "25/10/2020",
+      "HomeTeam": "Cosenza",
+      "AwayTeam": "Lecce",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "31/10/2020",
+      "HomeTeam": "Cittadella",
+      "AwayTeam": "Monza",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "31/10/2020",
+      "HomeTeam": "Ascoli",
+      "AwayTeam": "Pordenone",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "31/10/2020",
+      "HomeTeam": "Brescia",
+      "AwayTeam": "Virtus Entella",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "31/10/2020",
+      "HomeTeam": "Chievo",
+      "AwayTeam": "Cosenza",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "31/10/2020",
+      "HomeTeam": "Salernitana",
+      "AwayTeam": "Reggiana",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "31/10/2020",
+      "HomeTeam": "Venezia",
+      "AwayTeam": "Empoli",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "31/10/2020",
+      "HomeTeam": "Vicenza",
+      "AwayTeam": "Pisa",
+      "FTHG": 4,
+      "FTAG": 4,
+      "FTR": "D"
+    },
+    {
+      "Date": "01/11/2020",
+      "HomeTeam": "Reggina",
+      "AwayTeam": "Spal",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/11/2020",
+      "HomeTeam": "Frosinone",
+      "AwayTeam": "Cremonese",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/11/2020",
+      "HomeTeam": "Lecce",
+      "AwayTeam": "Pescara",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/11/2020",
+      "HomeTeam": "Spal",
+      "AwayTeam": "Salernitana",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/11/2020",
+      "HomeTeam": "Cosenza",
+      "AwayTeam": "Brescia",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "07/11/2020",
+      "HomeTeam": "Cremonese",
+      "AwayTeam": "Vicenza",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "07/11/2020",
+      "HomeTeam": "Monza",
+      "AwayTeam": "Frosinone",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/11/2020",
+      "HomeTeam": "Pordenone",
+      "AwayTeam": "Chievo",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "07/11/2020",
+      "HomeTeam": "Empoli",
+      "AwayTeam": "Reggina",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/11/2020",
+      "HomeTeam": "Pescara",
+      "AwayTeam": "Cittadella",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/11/2020",
+      "HomeTeam": "Reggiana",
+      "AwayTeam": "Venezia",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/11/2020",
+      "HomeTeam": "Virtus Entella",
+      "AwayTeam": "Lecce",
+      "FTHG": 1,
+      "FTAG": 5,
+      "FTR": "A"
+    },
+    {
+      "Date": "14/11/2020",
+      "HomeTeam": "Virtus Entella",
+      "AwayTeam": "Venezia",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/11/2020",
+      "HomeTeam": "Frosinone",
+      "AwayTeam": "Cosenza",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/11/2020",
+      "HomeTeam": "Brescia",
+      "AwayTeam": "Venezia",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "21/11/2020",
+      "HomeTeam": "Cittadella",
+      "AwayTeam": "Empoli",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "21/11/2020",
+      "HomeTeam": "Lecce",
+      "AwayTeam": "Reggiana",
+      "FTHG": 7,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/11/2020",
+      "HomeTeam": "Pordenone",
+      "AwayTeam": "Monza",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "21/11/2020",
+      "HomeTeam": "Spal",
+      "AwayTeam": "Pescara",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/11/2020",
+      "HomeTeam": "Ascoli",
+      "AwayTeam": "Virtus Entella",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "22/11/2020",
+      "HomeTeam": "Reggina",
+      "AwayTeam": "Pisa",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "23/11/2020",
+      "HomeTeam": "Salernitana",
+      "AwayTeam": "Cremonese",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/11/2020",
+      "HomeTeam": "Chievo",
+      "AwayTeam": "Lecce",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "28/11/2020",
+      "HomeTeam": "Brescia",
+      "AwayTeam": "Frosinone",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "28/11/2020",
+      "HomeTeam": "Empoli",
+      "AwayTeam": "Vicenza",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "28/11/2020",
+      "HomeTeam": "Pescara",
+      "AwayTeam": "Pordenone",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "28/11/2020",
+      "HomeTeam": "Pisa",
+      "AwayTeam": "Cittadella",
+      "FTHG": 1,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "28/11/2020",
+      "HomeTeam": "Venezia",
+      "AwayTeam": "Ascoli",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/11/2020",
+      "HomeTeam": "Monza",
+      "AwayTeam": "Reggina",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/11/2020",
+      "HomeTeam": "Reggiana",
+      "AwayTeam": "Cremonese",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "29/11/2020",
+      "HomeTeam": "Cosenza",
+      "AwayTeam": "Salernitana",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "30/11/2020",
+      "HomeTeam": "Virtus Entella",
+      "AwayTeam": "Spal",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "02/12/2020",
+      "HomeTeam": "Monza",
+      "AwayTeam": "Vicenza",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "04/12/2020",
+      "HomeTeam": "Ascoli",
+      "AwayTeam": "Pescara",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "05/12/2020",
+      "HomeTeam": "Cremonese",
+      "AwayTeam": "Virtus Entella",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/12/2020",
+      "HomeTeam": "Frosinone",
+      "AwayTeam": "Chievo",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/12/2020",
+      "HomeTeam": "Lecce",
+      "AwayTeam": "Venezia",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/12/2020",
+      "HomeTeam": "Salernitana",
+      "AwayTeam": "Cittadella",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/12/2020",
+      "HomeTeam": "Spal",
+      "AwayTeam": "Pisa",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/12/2020",
+      "HomeTeam": "Reggina",
+      "AwayTeam": "Brescia",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/12/2020",
+      "HomeTeam": "Reggiana",
+      "AwayTeam": "Monza",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/12/2020",
+      "HomeTeam": "Vicenza",
+      "AwayTeam": "Cosenza",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "07/12/2020",
+      "HomeTeam": "Pordenone",
+      "AwayTeam": "Empoli",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "08/12/2020",
+      "HomeTeam": "Cremonese",
+      "AwayTeam": "Brescia",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "08/12/2020",
+      "HomeTeam": "Pisa",
+      "AwayTeam": "Ascoli",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/12/2020",
+      "HomeTeam": "Venezia",
+      "AwayTeam": "Monza",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "11/12/2020",
+      "HomeTeam": "Chievo",
+      "AwayTeam": "Reggina",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/12/2020",
+      "HomeTeam": "Brescia",
+      "AwayTeam": "Salernitana",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/12/2020",
+      "HomeTeam": "Cosenza",
+      "AwayTeam": "Reggiana",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/12/2020",
+      "HomeTeam": "Cremonese",
+      "AwayTeam": "Ascoli",
+      "FTHG": 3,
+      "FTAG": 3,
+      "FTR": "D"
+    },
+    {
+      "Date": "12/12/2020",
+      "HomeTeam": "Lecce",
+      "AwayTeam": "Frosinone",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "12/12/2020",
+      "HomeTeam": "Pisa",
+      "AwayTeam": "Pordenone",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/12/2020",
+      "HomeTeam": "Virtus Entella",
+      "AwayTeam": "Empoli",
+      "FTHG": 2,
+      "FTAG": 5,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/12/2020",
+      "HomeTeam": "Pescara",
+      "AwayTeam": "Vicenza",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/12/2020",
+      "HomeTeam": "Cittadella",
+      "AwayTeam": "Spal",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/12/2020",
+      "HomeTeam": "Reggina",
+      "AwayTeam": "Venezia",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "15/12/2020",
+      "HomeTeam": "Reggiana",
+      "AwayTeam": "Frosinone",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "15/12/2020",
+      "HomeTeam": "Ascoli",
+      "AwayTeam": "Cosenza",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "15/12/2020",
+      "HomeTeam": "Cittadella",
+      "AwayTeam": "Vicenza",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/12/2020",
+      "HomeTeam": "Empoli",
+      "AwayTeam": "Cremonese",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/12/2020",
+      "HomeTeam": "Monza",
+      "AwayTeam": "Virtus Entella",
+      "FTHG": 5,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/12/2020",
+      "HomeTeam": "Pisa",
+      "AwayTeam": "Pescara",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "15/12/2020",
+      "HomeTeam": "Pordenone",
+      "AwayTeam": "Brescia",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "15/12/2020",
+      "HomeTeam": "Salernitana",
+      "AwayTeam": "Lecce",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "15/12/2020",
+      "HomeTeam": "Spal",
+      "AwayTeam": "Chievo",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "18/12/2020",
+      "HomeTeam": "Virtus Entella",
+      "AwayTeam": "Pordenone",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "18/12/2020",
+      "HomeTeam": "Frosinone",
+      "AwayTeam": "Salernitana",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/12/2020",
+      "HomeTeam": "Brescia",
+      "AwayTeam": "Reggiana",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/12/2020",
+      "HomeTeam": "Chievo",
+      "AwayTeam": "Empoli",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/12/2020",
+      "HomeTeam": "Cremonese",
+      "AwayTeam": "Cosenza",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/12/2020",
+      "HomeTeam": "Lecce",
+      "AwayTeam": "Pisa",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/12/2020",
+      "HomeTeam": "Reggina",
+      "AwayTeam": "Cittadella",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/12/2020",
+      "HomeTeam": "Vicenza",
+      "AwayTeam": "Ascoli",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/12/2020",
+      "HomeTeam": "Pescara",
+      "AwayTeam": "Monza",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/12/2020",
+      "HomeTeam": "Venezia",
+      "AwayTeam": "Spal",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "21/12/2020",
+      "HomeTeam": "Salernitana",
+      "AwayTeam": "Virtus Entella",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/12/2020",
+      "HomeTeam": "Cittadella",
+      "AwayTeam": "Frosinone",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/12/2020",
+      "HomeTeam": "Cosenza",
+      "AwayTeam": "Venezia",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "22/12/2020",
+      "HomeTeam": "Monza",
+      "AwayTeam": "Ascoli",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/12/2020",
+      "HomeTeam": "Pescara",
+      "AwayTeam": "Brescia",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "22/12/2020",
+      "HomeTeam": "Pisa",
+      "AwayTeam": "Chievo",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "22/12/2020",
+      "HomeTeam": "Pordenone",
+      "AwayTeam": "Cremonese",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "22/12/2020",
+      "HomeTeam": "Spal",
+      "AwayTeam": "Lecce",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/12/2020",
+      "HomeTeam": "Vicenza",
+      "AwayTeam": "Reggina",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "22/12/2020",
+      "HomeTeam": "Empoli",
+      "AwayTeam": "Reggiana",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "27/12/2020",
+      "HomeTeam": "Reggiana",
+      "AwayTeam": "Reggina",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "27/12/2020",
+      "HomeTeam": "Ascoli",
+      "AwayTeam": "Spal",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/12/2020",
+      "HomeTeam": "Cosenza",
+      "AwayTeam": "Pisa",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "27/12/2020",
+      "HomeTeam": "Frosinone",
+      "AwayTeam": "Pordenone",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "27/12/2020",
+      "HomeTeam": "Lecce",
+      "AwayTeam": "Vicenza",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/12/2020",
+      "HomeTeam": "Venezia",
+      "AwayTeam": "Salernitana",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "27/12/2020",
+      "HomeTeam": "Virtus Entella",
+      "AwayTeam": "Pescara",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/12/2020",
+      "HomeTeam": "Brescia",
+      "AwayTeam": "Empoli",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "27/12/2020",
+      "HomeTeam": "Cremonese",
+      "AwayTeam": "Monza",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "30/12/2020",
+      "HomeTeam": "Cittadella",
+      "AwayTeam": "Lecce",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "30/12/2020",
+      "HomeTeam": "Pescara",
+      "AwayTeam": "Cosenza",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "30/12/2020",
+      "HomeTeam": "Pordenone",
+      "AwayTeam": "Reggiana",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/12/2020",
+      "HomeTeam": "Reggina",
+      "AwayTeam": "Cremonese",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/12/2020",
+      "HomeTeam": "Monza",
+      "AwayTeam": "Salernitana",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/12/2020",
+      "HomeTeam": "Empoli",
+      "AwayTeam": "Ascoli",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "30/12/2020",
+      "HomeTeam": "Spal",
+      "AwayTeam": "Brescia",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "30/12/2020",
+      "HomeTeam": "Vicenza",
+      "AwayTeam": "Virtus Entella",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "30/12/2020",
+      "HomeTeam": "Chievo",
+      "AwayTeam": "Venezia",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "04/01/2021",
+      "HomeTeam": "Cosenza",
+      "AwayTeam": "Empoli",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "04/01/2021",
+      "HomeTeam": "Venezia",
+      "AwayTeam": "Pisa",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "04/01/2021",
+      "HomeTeam": "Lecce",
+      "AwayTeam": "Monza",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "04/01/2021",
+      "HomeTeam": "Ascoli",
+      "AwayTeam": "Reggina",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/01/2021",
+      "HomeTeam": "Cremonese",
+      "AwayTeam": "Chievo",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "04/01/2021",
+      "HomeTeam": "Frosinone",
+      "AwayTeam": "Spal",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "04/01/2021",
+      "HomeTeam": "Reggiana",
+      "AwayTeam": "Pescara",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "04/01/2021",
+      "HomeTeam": "Salernitana",
+      "AwayTeam": "Pordenone",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "04/01/2021",
+      "HomeTeam": "Virtus Entella",
+      "AwayTeam": "Cittadella",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/01/2021",
+      "HomeTeam": "Brescia",
+      "AwayTeam": "Vicenza",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "09/01/2021",
+      "HomeTeam": "Reggiana",
+      "AwayTeam": "Cittadella",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "15/01/2021",
+      "HomeTeam": "Chievo",
+      "AwayTeam": "Virtus Entella",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/01/2021",
+      "HomeTeam": "Vicenza",
+      "AwayTeam": "Frosinone",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "16/01/2021",
+      "HomeTeam": "Cittadella",
+      "AwayTeam": "Ascoli",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/01/2021",
+      "HomeTeam": "Monza",
+      "AwayTeam": "Cosenza",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "16/01/2021",
+      "HomeTeam": "Pisa",
+      "AwayTeam": "Brescia",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/01/2021",
+      "HomeTeam": "Pordenone",
+      "AwayTeam": "Venezia",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/01/2021",
+      "HomeTeam": "Reggina",
+      "AwayTeam": "Lecce",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "17/01/2021",
+      "HomeTeam": "Pescara",
+      "AwayTeam": "Cremonese",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "17/01/2021",
+      "HomeTeam": "Empoli",
+      "AwayTeam": "Salernitana",
+      "FTHG": 5,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "18/01/2021",
+      "HomeTeam": "Spal",
+      "AwayTeam": "Reggiana",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/01/2021",
+      "HomeTeam": "Vicenza",
+      "AwayTeam": "Chievo",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "22/01/2021",
+      "HomeTeam": "Virtus Entella",
+      "AwayTeam": "Pisa",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/01/2021",
+      "HomeTeam": "Ascoli",
+      "AwayTeam": "Chievo",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "23/01/2021",
+      "HomeTeam": "Cosenza",
+      "AwayTeam": "Pordenone",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "23/01/2021",
+      "HomeTeam": "Frosinone",
+      "AwayTeam": "Reggina",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "23/01/2021",
+      "HomeTeam": "Reggiana",
+      "AwayTeam": "Vicenza",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/01/2021",
+      "HomeTeam": "Venezia",
+      "AwayTeam": "Cittadella",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/01/2021",
+      "HomeTeam": "Salernitana",
+      "AwayTeam": "Pescara",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/01/2021",
+      "HomeTeam": "Lecce",
+      "AwayTeam": "Empoli",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "24/01/2021",
+      "HomeTeam": "Cremonese",
+      "AwayTeam": "Spal",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "25/01/2021",
+      "HomeTeam": "Brescia",
+      "AwayTeam": "Monza",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "27/01/2021",
+      "HomeTeam": "Chievo",
+      "AwayTeam": "Cittadella",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/01/2021",
+      "HomeTeam": "Vicenza",
+      "AwayTeam": "Venezia",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "30/01/2021",
+      "HomeTeam": "Ascoli",
+      "AwayTeam": "Brescia",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/01/2021",
+      "HomeTeam": "Empoli",
+      "AwayTeam": "Frosinone",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/01/2021",
+      "HomeTeam": "Pordenone",
+      "AwayTeam": "Lecce",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "30/01/2021",
+      "HomeTeam": "Virtus Entella",
+      "AwayTeam": "Cosenza",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "30/01/2021",
+      "HomeTeam": "Pisa",
+      "AwayTeam": "Reggiana",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "31/01/2021",
+      "HomeTeam": "Chievo",
+      "AwayTeam": "Pescara",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "31/01/2021",
+      "HomeTeam": "Spal",
+      "AwayTeam": "Monza",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "31/01/2021",
+      "HomeTeam": "Cittadella",
+      "AwayTeam": "Cremonese",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "01/02/2021",
+      "HomeTeam": "Reggina",
+      "AwayTeam": "Salernitana",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "02/02/2021",
+      "HomeTeam": "Pisa",
+      "AwayTeam": "Frosinone",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/02/2021",
+      "HomeTeam": "Lecce",
+      "AwayTeam": "Ascoli",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "06/02/2021",
+      "HomeTeam": "Brescia",
+      "AwayTeam": "Cittadella",
+      "FTHG": 3,
+      "FTAG": 3,
+      "FTR": "D"
+    },
+    {
+      "Date": "06/02/2021",
+      "HomeTeam": "Cosenza",
+      "AwayTeam": "Spal",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "06/02/2021",
+      "HomeTeam": "Cremonese",
+      "AwayTeam": "Pisa",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/02/2021",
+      "HomeTeam": "Frosinone",
+      "AwayTeam": "Venezia",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "06/02/2021",
+      "HomeTeam": "Pescara",
+      "AwayTeam": "Reggina",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "06/02/2021",
+      "HomeTeam": "Salernitana",
+      "AwayTeam": "Chievo",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "06/02/2021",
+      "HomeTeam": "Monza",
+      "AwayTeam": "Empoli",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "06/02/2021",
+      "HomeTeam": "Pordenone",
+      "AwayTeam": "Vicenza",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "07/02/2021",
+      "HomeTeam": "Reggiana",
+      "AwayTeam": "Virtus Entella",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/02/2021",
+      "HomeTeam": "Cittadella",
+      "AwayTeam": "Cosenza",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "09/02/2021",
+      "HomeTeam": "Empoli",
+      "AwayTeam": "Pescara",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "09/02/2021",
+      "HomeTeam": "Lecce",
+      "AwayTeam": "Brescia",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "09/02/2021",
+      "HomeTeam": "Pisa",
+      "AwayTeam": "Salernitana",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "09/02/2021",
+      "HomeTeam": "Spal",
+      "AwayTeam": "Pordenone",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "09/02/2021",
+      "HomeTeam": "Venezia",
+      "AwayTeam": "Cremonese",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/02/2021",
+      "HomeTeam": "Vicenza",
+      "AwayTeam": "Monza",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "09/02/2021",
+      "HomeTeam": "Ascoli",
+      "AwayTeam": "Frosinone",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "10/02/2021",
+      "HomeTeam": "Reggina",
+      "AwayTeam": "Virtus Entella",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/02/2021",
+      "HomeTeam": "Chievo",
+      "AwayTeam": "Reggiana",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/02/2021",
+      "HomeTeam": "Monza",
+      "AwayTeam": "Pisa",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "13/02/2021",
+      "HomeTeam": "Salernitana",
+      "AwayTeam": "Vicenza",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "13/02/2021",
+      "HomeTeam": "Cremonese",
+      "AwayTeam": "Lecce",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "13/02/2021",
+      "HomeTeam": "Pescara",
+      "AwayTeam": "Venezia",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "13/02/2021",
+      "HomeTeam": "Pordenone",
+      "AwayTeam": "Cittadella",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "13/02/2021",
+      "HomeTeam": "Spal",
+      "AwayTeam": "Empoli",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "14/02/2021",
+      "HomeTeam": "Virtus Entella",
+      "AwayTeam": "Frosinone",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "14/02/2021",
+      "HomeTeam": "Reggiana",
+      "AwayTeam": "Ascoli",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/02/2021",
+      "HomeTeam": "Brescia",
+      "AwayTeam": "Chievo",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/02/2021",
+      "HomeTeam": "Cosenza",
+      "AwayTeam": "Reggina",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/02/2021",
+      "HomeTeam": "Frosinone",
+      "AwayTeam": "Pescara",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "20/02/2021",
+      "HomeTeam": "Ascoli",
+      "AwayTeam": "Salernitana",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/02/2021",
+      "HomeTeam": "Brescia",
+      "AwayTeam": "Cremonese",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/02/2021",
+      "HomeTeam": "Cittadella",
+      "AwayTeam": "Reggiana",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/02/2021",
+      "HomeTeam": "Venezia",
+      "AwayTeam": "Virtus Entella",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/02/2021",
+      "HomeTeam": "Vicenza",
+      "AwayTeam": "Spal",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "20/02/2021",
+      "HomeTeam": "Chievo",
+      "AwayTeam": "Monza",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/02/2021",
+      "HomeTeam": "Pisa",
+      "AwayTeam": "Empoli",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "21/02/2021",
+      "HomeTeam": "Reggina",
+      "AwayTeam": "Pordenone",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/02/2021",
+      "HomeTeam": "Lecce",
+      "AwayTeam": "Cosenza",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/02/2021",
+      "HomeTeam": "Reggiana",
+      "AwayTeam": "Salernitana",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "26/02/2021",
+      "HomeTeam": "Empoli",
+      "AwayTeam": "Venezia",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "27/02/2021",
+      "HomeTeam": "Cosenza",
+      "AwayTeam": "Chievo",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/02/2021",
+      "HomeTeam": "Cremonese",
+      "AwayTeam": "Frosinone",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/02/2021",
+      "HomeTeam": "Pescara",
+      "AwayTeam": "Lecce",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "27/02/2021",
+      "HomeTeam": "Pisa",
+      "AwayTeam": "Vicenza",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "27/02/2021",
+      "HomeTeam": "Pordenone",
+      "AwayTeam": "Ascoli",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "27/02/2021",
+      "HomeTeam": "Spal",
+      "AwayTeam": "Reggina",
+      "FTHG": 1,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "27/02/2021",
+      "HomeTeam": "Monza",
+      "AwayTeam": "Cittadella",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "27/02/2021",
+      "HomeTeam": "Virtus Entella",
+      "AwayTeam": "Brescia",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "01/03/2021",
+      "HomeTeam": "Venezia",
+      "AwayTeam": "Reggiana",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/03/2021",
+      "HomeTeam": "Frosinone",
+      "AwayTeam": "Monza",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "02/03/2021",
+      "HomeTeam": "Ascoli",
+      "AwayTeam": "Pisa",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "02/03/2021",
+      "HomeTeam": "Brescia",
+      "AwayTeam": "Cosenza",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/03/2021",
+      "HomeTeam": "Chievo",
+      "AwayTeam": "Pordenone",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/03/2021",
+      "HomeTeam": "Cittadella",
+      "AwayTeam": "Pescara",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "02/03/2021",
+      "HomeTeam": "Lecce",
+      "AwayTeam": "Virtus Entella",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "02/03/2021",
+      "HomeTeam": "Reggina",
+      "AwayTeam": "Empoli",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "02/03/2021",
+      "HomeTeam": "Salernitana",
+      "AwayTeam": "Spal",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "02/03/2021",
+      "HomeTeam": "Vicenza",
+      "AwayTeam": "Cremonese",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/03/2021",
+      "HomeTeam": "Cosenza",
+      "AwayTeam": "Frosinone",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "06/03/2021",
+      "HomeTeam": "Cremonese",
+      "AwayTeam": "Salernitana",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "06/03/2021",
+      "HomeTeam": "Pescara",
+      "AwayTeam": "Spal",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "06/03/2021",
+      "HomeTeam": "Pisa",
+      "AwayTeam": "Reggina",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "06/03/2021",
+      "HomeTeam": "Virtus Entella",
+      "AwayTeam": "Ascoli",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "06/03/2021",
+      "HomeTeam": "Venezia",
+      "AwayTeam": "Brescia",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "06/03/2021",
+      "HomeTeam": "Monza",
+      "AwayTeam": "Pordenone",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/03/2021",
+      "HomeTeam": "Empoli",
+      "AwayTeam": "Cittadella",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "07/03/2021",
+      "HomeTeam": "Reggiana",
+      "AwayTeam": "Lecce",
+      "FTHG": 0,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "08/03/2021",
+      "HomeTeam": "Chievo",
+      "AwayTeam": "Vicenza",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/03/2021",
+      "HomeTeam": "Cittadella",
+      "AwayTeam": "Pisa",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/03/2021",
+      "HomeTeam": "Spal",
+      "AwayTeam": "Virtus Entella",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "13/03/2021",
+      "HomeTeam": "Ascoli",
+      "AwayTeam": "Venezia",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "13/03/2021",
+      "HomeTeam": "Cremonese",
+      "AwayTeam": "Reggiana",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/03/2021",
+      "HomeTeam": "Frosinone",
+      "AwayTeam": "Brescia",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "13/03/2021",
+      "HomeTeam": "Lecce",
+      "AwayTeam": "Chievo",
+      "FTHG": 4,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/03/2021",
+      "HomeTeam": "Pordenone",
+      "AwayTeam": "Pescara",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "13/03/2021",
+      "HomeTeam": "Reggina",
+      "AwayTeam": "Monza",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/03/2021",
+      "HomeTeam": "Salernitana",
+      "AwayTeam": "Cosenza",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "13/03/2021",
+      "HomeTeam": "Vicenza",
+      "AwayTeam": "Empoli",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "15/03/2021",
+      "HomeTeam": "Pisa",
+      "AwayTeam": "Spal",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/03/2021",
+      "HomeTeam": "Virtus Entella",
+      "AwayTeam": "Cremonese",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "16/03/2021",
+      "HomeTeam": "Cosenza",
+      "AwayTeam": "Vicenza",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "16/03/2021",
+      "HomeTeam": "Venezia",
+      "AwayTeam": "Lecce",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "16/03/2021",
+      "HomeTeam": "Brescia",
+      "AwayTeam": "Reggina",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/03/2021",
+      "HomeTeam": "Chievo",
+      "AwayTeam": "Frosinone",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "16/03/2021",
+      "HomeTeam": "Cittadella",
+      "AwayTeam": "Salernitana",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "16/03/2021",
+      "HomeTeam": "Empoli",
+      "AwayTeam": "Pordenone",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/03/2021",
+      "HomeTeam": "Monza",
+      "AwayTeam": "Reggiana",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/03/2021",
+      "HomeTeam": "Pescara",
+      "AwayTeam": "Ascoli",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/03/2021",
+      "HomeTeam": "Ascoli",
+      "AwayTeam": "Cremonese",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "20/03/2021",
+      "HomeTeam": "Empoli",
+      "AwayTeam": "Virtus Entella",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/03/2021",
+      "HomeTeam": "Frosinone",
+      "AwayTeam": "Lecce",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/03/2021",
+      "HomeTeam": "Reggiana",
+      "AwayTeam": "Cosenza",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "20/03/2021",
+      "HomeTeam": "Vicenza",
+      "AwayTeam": "Pescara",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/03/2021",
+      "HomeTeam": "Monza",
+      "AwayTeam": "Venezia",
+      "FTHG": 1,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/03/2021",
+      "HomeTeam": "Spal",
+      "AwayTeam": "Cittadella",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/03/2021",
+      "HomeTeam": "Reggina",
+      "AwayTeam": "Chievo",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "21/03/2021",
+      "HomeTeam": "Salernitana",
+      "AwayTeam": "Brescia",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/04/2021",
+      "HomeTeam": "Cosenza",
+      "AwayTeam": "Ascoli",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/04/2021",
+      "HomeTeam": "Frosinone",
+      "AwayTeam": "Reggiana",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "02/04/2021",
+      "HomeTeam": "Pescara",
+      "AwayTeam": "Pisa",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/04/2021",
+      "HomeTeam": "Brescia",
+      "AwayTeam": "Pordenone",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/04/2021",
+      "HomeTeam": "Chievo",
+      "AwayTeam": "Spal",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "02/04/2021",
+      "HomeTeam": "Lecce",
+      "AwayTeam": "Salernitana",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/04/2021",
+      "HomeTeam": "Venezia",
+      "AwayTeam": "Reggina",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "02/04/2021",
+      "HomeTeam": "Vicenza",
+      "AwayTeam": "Cittadella",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/04/2021",
+      "HomeTeam": "Virtus Entella",
+      "AwayTeam": "Monza",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/04/2021",
+      "HomeTeam": "Pordenone",
+      "AwayTeam": "Virtus Entella",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/04/2021",
+      "HomeTeam": "Ascoli",
+      "AwayTeam": "Vicenza",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/04/2021",
+      "HomeTeam": "Cittadella",
+      "AwayTeam": "Reggina",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/04/2021",
+      "HomeTeam": "Cosenza",
+      "AwayTeam": "Cremonese",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "05/04/2021",
+      "HomeTeam": "Monza",
+      "AwayTeam": "Pescara",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/04/2021",
+      "HomeTeam": "Pisa",
+      "AwayTeam": "Lecce",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "05/04/2021",
+      "HomeTeam": "Reggiana",
+      "AwayTeam": "Brescia",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/04/2021",
+      "HomeTeam": "Spal",
+      "AwayTeam": "Venezia",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/04/2021",
+      "HomeTeam": "Salernitana",
+      "AwayTeam": "Frosinone",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/04/2021",
+      "HomeTeam": "Reggiana",
+      "AwayTeam": "Empoli",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "10/04/2021",
+      "HomeTeam": "Ascoli",
+      "AwayTeam": "Monza",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/04/2021",
+      "HomeTeam": "Brescia",
+      "AwayTeam": "Pescara",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "10/04/2021",
+      "HomeTeam": "Cremonese",
+      "AwayTeam": "Pordenone",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/04/2021",
+      "HomeTeam": "Lecce",
+      "AwayTeam": "Spal",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "10/04/2021",
+      "HomeTeam": "Virtus Entella",
+      "AwayTeam": "Salernitana",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "10/04/2021",
+      "HomeTeam": "Frosinone",
+      "AwayTeam": "Cittadella",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "11/04/2021",
+      "HomeTeam": "Reggina",
+      "AwayTeam": "Vicenza",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/04/2021",
+      "HomeTeam": "Venezia",
+      "AwayTeam": "Cosenza",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/04/2021",
+      "HomeTeam": "Chievo",
+      "AwayTeam": "Pisa",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/04/2021",
+      "HomeTeam": "Cremonese",
+      "AwayTeam": "Empoli",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "16/04/2021",
+      "HomeTeam": "Spal",
+      "AwayTeam": "Ascoli",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "17/04/2021",
+      "HomeTeam": "Empoli",
+      "AwayTeam": "Brescia",
+      "FTHG": 4,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/04/2021",
+      "HomeTeam": "Monza",
+      "AwayTeam": "Cremonese",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/04/2021",
+      "HomeTeam": "Pisa",
+      "AwayTeam": "Cosenza",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/04/2021",
+      "HomeTeam": "Reggina",
+      "AwayTeam": "Reggiana",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/04/2021",
+      "HomeTeam": "Salernitana",
+      "AwayTeam": "Venezia",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/04/2021",
+      "HomeTeam": "Vicenza",
+      "AwayTeam": "Lecce",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "17/04/2021",
+      "HomeTeam": "Cittadella",
+      "AwayTeam": "Chievo",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/04/2021",
+      "HomeTeam": "Pordenone",
+      "AwayTeam": "Frosinone",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/04/2021",
+      "HomeTeam": "Pordenone",
+      "AwayTeam": "Pisa",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "27/04/2021",
+      "HomeTeam": "Pescara",
+      "AwayTeam": "Virtus Entella",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "27/04/2021",
+      "HomeTeam": "Empoli",
+      "AwayTeam": "Chievo",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "01/05/2021",
+      "HomeTeam": "Ascoli",
+      "AwayTeam": "Empoli",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/05/2021",
+      "HomeTeam": "Brescia",
+      "AwayTeam": "Spal",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/05/2021",
+      "HomeTeam": "Cosenza",
+      "AwayTeam": "Pescara",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/05/2021",
+      "HomeTeam": "Cremonese",
+      "AwayTeam": "Reggina",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "01/05/2021",
+      "HomeTeam": "Frosinone",
+      "AwayTeam": "Pisa",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/05/2021",
+      "HomeTeam": "Lecce",
+      "AwayTeam": "Cittadella",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/05/2021",
+      "HomeTeam": "Reggiana",
+      "AwayTeam": "Pordenone",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/05/2021",
+      "HomeTeam": "Salernitana",
+      "AwayTeam": "Monza",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/05/2021",
+      "HomeTeam": "Venezia",
+      "AwayTeam": "Chievo",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/05/2021",
+      "HomeTeam": "Virtus Entella",
+      "AwayTeam": "Vicenza",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "04/05/2021",
+      "HomeTeam": "Chievo",
+      "AwayTeam": "Cremonese",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "04/05/2021",
+      "HomeTeam": "Cittadella",
+      "AwayTeam": "Virtus Entella",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/05/2021",
+      "HomeTeam": "Empoli",
+      "AwayTeam": "Cosenza",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/05/2021",
+      "HomeTeam": "Monza",
+      "AwayTeam": "Lecce",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/05/2021",
+      "HomeTeam": "Pescara",
+      "AwayTeam": "Reggiana",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/05/2021",
+      "HomeTeam": "Pisa",
+      "AwayTeam": "Venezia",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "04/05/2021",
+      "HomeTeam": "Pordenone",
+      "AwayTeam": "Salernitana",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "04/05/2021",
+      "HomeTeam": "Reggina",
+      "AwayTeam": "Ascoli",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "04/05/2021",
+      "HomeTeam": "Spal",
+      "AwayTeam": "Frosinone",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "04/05/2021",
+      "HomeTeam": "Vicenza",
+      "AwayTeam": "Brescia",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "07/05/2021",
+      "HomeTeam": "Ascoli",
+      "AwayTeam": "Cittadella",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/05/2021",
+      "HomeTeam": "Brescia",
+      "AwayTeam": "Pisa",
+      "FTHG": 4,
+      "FTAG": 3,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/05/2021",
+      "HomeTeam": "Cosenza",
+      "AwayTeam": "Monza",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "07/05/2021",
+      "HomeTeam": "Cremonese",
+      "AwayTeam": "Pescara",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/05/2021",
+      "HomeTeam": "Frosinone",
+      "AwayTeam": "Vicenza",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "07/05/2021",
+      "HomeTeam": "Lecce",
+      "AwayTeam": "Reggina",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "07/05/2021",
+      "HomeTeam": "Reggiana",
+      "AwayTeam": "Spal",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "07/05/2021",
+      "HomeTeam": "Salernitana",
+      "AwayTeam": "Empoli",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/05/2021",
+      "HomeTeam": "Venezia",
+      "AwayTeam": "Pordenone",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "07/05/2021",
+      "HomeTeam": "Virtus Entella",
+      "AwayTeam": "Chievo",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "10/05/2021",
+      "HomeTeam": "Chievo",
+      "AwayTeam": "Ascoli",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/05/2021",
+      "HomeTeam": "Cittadella",
+      "AwayTeam": "Venezia",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "10/05/2021",
+      "HomeTeam": "Empoli",
+      "AwayTeam": "Lecce",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/05/2021",
+      "HomeTeam": "Monza",
+      "AwayTeam": "Brescia",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "10/05/2021",
+      "HomeTeam": "Pescara",
+      "AwayTeam": "Salernitana",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "10/05/2021",
+      "HomeTeam": "Pisa",
+      "AwayTeam": "Virtus Entella",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/05/2021",
+      "HomeTeam": "Pordenone",
+      "AwayTeam": "Cosenza",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/05/2021",
+      "HomeTeam": "Reggina",
+      "AwayTeam": "Frosinone",
+      "FTHG": 0,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "10/05/2021",
+      "HomeTeam": "Spal",
+      "AwayTeam": "Cremonese",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/05/2021",
+      "HomeTeam": "Vicenza",
+      "AwayTeam": "Reggiana",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    }
+  ]
+}

@@ -4,7 +4,7 @@ import {
   getDatasetsGroupedByLeague,
   type LeagueGroup,
 } from "@/entities/dataset/group-by-league";
-import { getAllDatasets } from "@/entities/dataset/registry";
+import { getAllSeasons } from "@/entities/dataset/registry";
 
 const TOP_LEAGUES_COUNT = 5;
 
@@ -36,18 +36,16 @@ const LEAGUE_FLAGS: Record<string, string> = {
 function SeasonChip({
   slug,
   label,
-  weekCount,
   leagueLabel,
 }: {
   slug: string;
   label: string;
-  weekCount: number;
   leagueLabel: string;
 }) {
   const season = label.match(/\d{4}\/\d{2}$/)?.[0] ?? label;
   return (
     <Link
-      href={`/league/${slug}/matchweek/${weekCount}`}
+      href={`/league/${slug}`}
       className="inline-flex items-center rounded-full border border-border/60 bg-muted/50 px-2.5 py-1 text-xs font-medium text-muted-foreground transition-all duration-200 hover:border-primary/50 hover:bg-primary/15 hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
       title={`${leagueLabel} ${season}`}
     >
@@ -104,7 +102,7 @@ function LeagueCard({
         </div>
         {latestSeason && (
           <Link
-            href={`/league/${latestSeason.slug}/matchweek/${latestSeason.matchweekDates.length}`}
+            href={`/league/${latestSeason.slug}`}
             className="shrink-0 rounded-lg border border-primary/30 bg-primary/10 px-2.5 py-1 text-xs font-semibold text-primary transition-colors hover:bg-primary/20"
           >
             Latest →
@@ -118,7 +116,6 @@ function LeagueCard({
             <SeasonChip
               slug={d.slug}
               label={d.label}
-              weekCount={d.matchweekDates.length}
               leagueLabel={group.leagueLabel}
             />
           </li>
@@ -129,15 +126,13 @@ function LeagueCard({
 }
 
 export default function Home() {
-  const datasets = getAllDatasets();
-  const groups = getDatasetsGroupedByLeague(datasets);
+  const groups = getDatasetsGroupedByLeague(getAllSeasons());
   const topLeagues = groups.slice(0, TOP_LEAGUES_COUNT);
   const restLeagues = groups.slice(TOP_LEAGUES_COUNT);
 
   const totalSeasons = groups.reduce((acc, g) => acc + g.seasons.length, 0);
   const totalMatchweeks = groups.reduce(
-    (acc, g) =>
-      acc + g.seasons.reduce((a, s) => a + s.matchweekDates.length, 0),
+    (acc, g) => acc + g.seasons.reduce((a, s) => a + s.matchweekCount, 0),
     0
   );
 

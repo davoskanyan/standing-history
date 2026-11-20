@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 
 import { Header } from "@/app/_components/Header";
+import { SiteAnalytics } from "@/app/_components/SiteAnalytics";
 
 import "./globals.css";
 
@@ -97,6 +98,7 @@ export default function RootLayout({
         <div className="flex min-h-[calc(100vh-3.5rem)] flex-1 flex-col">
           {children}
         </div>
+        <SiteAnalytics />
       </body>
     </html>
   );

@@ -12,6 +12,14 @@ const securityHeaders = [
 ];
 
 const nextConfig: NextConfig = {
+  async rewrites() {
+    return [
+      {
+        source: "/league/:slug/matchweek/:week",
+        destination: "/league/:slug",
+      },
+    ];
+  },
   async headers() {
     return [
       {

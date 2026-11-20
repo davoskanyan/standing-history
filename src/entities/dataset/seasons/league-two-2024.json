@@ -1,0 +1,4468 @@
+{
+  "matchweekDates": [
+    "10/08/2024",
+    "18/08/2024",
+    "24/08/2024",
+    "02/09/2024",
+    "14/09/2024",
+    "21/09/2024",
+    "28/09/2024",
+    "01/10/2024",
+    "05/10/2024",
+    "12/10/2024",
+    "19/10/2024",
+    "22/10/2024",
+    "26/10/2024",
+    "09/11/2024",
+    "16/11/2024",
+    "23/11/2024",
+    "03/12/2024",
+    "07/12/2024",
+    "14/12/2024",
+    "21/12/2024",
+    "26/12/2024",
+    "29/12/2024",
+    "01/01/2025",
+    "11/01/2025",
+    "18/01/2025",
+    "25/01/2025",
+    "28/01/2025",
+    "01/02/2025",
+    "08/02/2025",
+    "15/02/2025",
+    "18/02/2025",
+    "22/02/2025",
+    "01/03/2025",
+    "04/03/2025",
+    "08/03/2025",
+    "15/03/2025",
+    "22/03/2025",
+    "28/03/2025",
+    "01/04/2025",
+    "05/04/2025",
+    "10/04/2025",
+    "15/04/2025",
+    "18/04/2025",
+    "21/04/2025",
+    "26/04/2025",
+    "03/05/2025"
+  ],
+  "matches": [
+    {
+      "Date": "09/08/2024",
+      "HomeTeam": "Chesterfield",
+      "AwayTeam": "Swindon",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "10/08/2024",
+      "HomeTeam": "AFC Wimbledon",
+      "AwayTeam": "Colchester",
+      "FTHG": 4,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/08/2024",
+      "HomeTeam": "Barrow",
+      "AwayTeam": "Crewe",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/08/2024",
+      "HomeTeam": "Cheltenham",
+      "AwayTeam": "Newport County",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/08/2024",
+      "HomeTeam": "Doncaster",
+      "AwayTeam": "Accrington",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/08/2024",
+      "HomeTeam": "Fleetwood Town",
+      "AwayTeam": "Grimsby",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/08/2024",
+      "HomeTeam": "Gillingham",
+      "AwayTeam": "Carlisle",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/08/2024",
+      "HomeTeam": "Harrogate",
+      "AwayTeam": "Bromley",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "10/08/2024",
+      "HomeTeam": "Milton Keynes Dons",
+      "AwayTeam": "Bradford",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "10/08/2024",
+      "HomeTeam": "Salford",
+      "AwayTeam": "Port Vale",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "10/08/2024",
+      "HomeTeam": "Tranmere",
+      "AwayTeam": "Notts County",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "10/08/2024",
+      "HomeTeam": "Walsall",
+      "AwayTeam": "Morecambe",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/08/2024",
+      "HomeTeam": "Bromley",
+      "AwayTeam": "AFC Wimbledon",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/08/2024",
+      "HomeTeam": "Carlisle",
+      "AwayTeam": "Barrow",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/08/2024",
+      "HomeTeam": "Accrington",
+      "AwayTeam": "Harrogate",
+      "FTHG": 3,
+      "FTAG": 3,
+      "FTR": "D"
+    },
+    {
+      "Date": "17/08/2024",
+      "HomeTeam": "Bradford",
+      "AwayTeam": "Salford",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "17/08/2024",
+      "HomeTeam": "Colchester",
+      "AwayTeam": "Milton Keynes Dons",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/08/2024",
+      "HomeTeam": "Crewe",
+      "AwayTeam": "Chesterfield",
+      "FTHG": 0,
+      "FTAG": 5,
+      "FTR": "A"
+    },
+    {
+      "Date": "17/08/2024",
+      "HomeTeam": "Grimsby",
+      "AwayTeam": "Cheltenham",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/08/2024",
+      "HomeTeam": "Morecambe",
+      "AwayTeam": "Gillingham",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "17/08/2024",
+      "HomeTeam": "Newport County",
+      "AwayTeam": "Doncaster",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/08/2024",
+      "HomeTeam": "Port Vale",
+      "AwayTeam": "Tranmere",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "17/08/2024",
+      "HomeTeam": "Swindon",
+      "AwayTeam": "Walsall",
+      "FTHG": 0,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "18/08/2024",
+      "HomeTeam": "Notts County",
+      "AwayTeam": "Fleetwood Town",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "22/08/2024",
+      "HomeTeam": "Notts County",
+      "AwayTeam": "Grimsby",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/08/2024",
+      "HomeTeam": "Crewe",
+      "AwayTeam": "Swindon",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "24/08/2024",
+      "HomeTeam": "Tranmere",
+      "AwayTeam": "Walsall",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/08/2024",
+      "HomeTeam": "Barrow",
+      "AwayTeam": "Port Vale",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/08/2024",
+      "HomeTeam": "Bradford",
+      "AwayTeam": "Bromley",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/08/2024",
+      "HomeTeam": "Cheltenham",
+      "AwayTeam": "AFC Wimbledon",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "24/08/2024",
+      "HomeTeam": "Chesterfield",
+      "AwayTeam": "Salford",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "24/08/2024",
+      "HomeTeam": "Colchester",
+      "AwayTeam": "Harrogate",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "24/08/2024",
+      "HomeTeam": "Doncaster",
+      "AwayTeam": "Morecambe",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/08/2024",
+      "HomeTeam": "Fleetwood Town",
+      "AwayTeam": "Gillingham",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "24/08/2024",
+      "HomeTeam": "Milton Keynes Dons",
+      "AwayTeam": "Carlisle",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/08/2024",
+      "HomeTeam": "Newport County",
+      "AwayTeam": "Accrington",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "31/08/2024",
+      "HomeTeam": "Gillingham",
+      "AwayTeam": "Chesterfield",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "31/08/2024",
+      "HomeTeam": "Port Vale",
+      "AwayTeam": "Doncaster",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "31/08/2024",
+      "HomeTeam": "Accrington",
+      "AwayTeam": "Colchester",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "31/08/2024",
+      "HomeTeam": "AFC Wimbledon",
+      "AwayTeam": "Fleetwood Town",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "31/08/2024",
+      "HomeTeam": "Bromley",
+      "AwayTeam": "Crewe",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "31/08/2024",
+      "HomeTeam": "Carlisle",
+      "AwayTeam": "Tranmere",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "31/08/2024",
+      "HomeTeam": "Grimsby",
+      "AwayTeam": "Bradford",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "31/08/2024",
+      "HomeTeam": "Harrogate",
+      "AwayTeam": "Barrow",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "31/08/2024",
+      "HomeTeam": "Morecambe",
+      "AwayTeam": "Newport County",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "31/08/2024",
+      "HomeTeam": "Swindon",
+      "AwayTeam": "Notts County",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "31/08/2024",
+      "HomeTeam": "Walsall",
+      "AwayTeam": "Cheltenham",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/09/2024",
+      "HomeTeam": "Salford",
+      "AwayTeam": "Milton Keynes Dons",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/09/2024",
+      "HomeTeam": "Barrow",
+      "AwayTeam": "Swindon",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "07/09/2024",
+      "HomeTeam": "Bradford",
+      "AwayTeam": "Carlisle",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/09/2024",
+      "HomeTeam": "Cheltenham",
+      "AwayTeam": "Harrogate",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/09/2024",
+      "HomeTeam": "Chesterfield",
+      "AwayTeam": "Grimsby",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/09/2024",
+      "HomeTeam": "Colchester",
+      "AwayTeam": "Bromley",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "07/09/2024",
+      "HomeTeam": "Crewe",
+      "AwayTeam": "Morecambe",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/09/2024",
+      "HomeTeam": "Doncaster",
+      "AwayTeam": "Gillingham",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/09/2024",
+      "HomeTeam": "Milton Keynes Dons",
+      "AwayTeam": "Walsall",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/09/2024",
+      "HomeTeam": "Newport County",
+      "AwayTeam": "Port Vale",
+      "FTHG": 1,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "07/09/2024",
+      "HomeTeam": "Notts County",
+      "AwayTeam": "Accrington",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/09/2024",
+      "HomeTeam": "Harrogate",
+      "AwayTeam": "Doncaster",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/09/2024",
+      "HomeTeam": "AFC Wimbledon",
+      "AwayTeam": "Milton Keynes Dons",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/09/2024",
+      "HomeTeam": "Swindon",
+      "AwayTeam": "Newport County",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/09/2024",
+      "HomeTeam": "Accrington",
+      "AwayTeam": "Crewe",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "14/09/2024",
+      "HomeTeam": "Bromley",
+      "AwayTeam": "Notts County",
+      "FTHG": 2,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "14/09/2024",
+      "HomeTeam": "Carlisle",
+      "AwayTeam": "Fleetwood Town",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "14/09/2024",
+      "HomeTeam": "Gillingham",
+      "AwayTeam": "Tranmere",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/09/2024",
+      "HomeTeam": "Grimsby",
+      "AwayTeam": "Barrow",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "14/09/2024",
+      "HomeTeam": "Morecambe",
+      "AwayTeam": "Colchester",
+      "FTHG": 3,
+      "FTAG": 3,
+      "FTR": "D"
+    },
+    {
+      "Date": "14/09/2024",
+      "HomeTeam": "Port Vale",
+      "AwayTeam": "Chesterfield",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/09/2024",
+      "HomeTeam": "Salford",
+      "AwayTeam": "Cheltenham",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/09/2024",
+      "HomeTeam": "Walsall",
+      "AwayTeam": "Bradford",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/09/2024",
+      "HomeTeam": "Accrington",
+      "AwayTeam": "Port Vale",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "21/09/2024",
+      "HomeTeam": "Chesterfield",
+      "AwayTeam": "Cheltenham",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "21/09/2024",
+      "HomeTeam": "Barrow",
+      "AwayTeam": "Newport County",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/09/2024",
+      "HomeTeam": "Bradford",
+      "AwayTeam": "AFC Wimbledon",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "21/09/2024",
+      "HomeTeam": "Colchester",
+      "AwayTeam": "Tranmere",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/09/2024",
+      "HomeTeam": "Crewe",
+      "AwayTeam": "Harrogate",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/09/2024",
+      "HomeTeam": "Grimsby",
+      "AwayTeam": "Bromley",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/09/2024",
+      "HomeTeam": "Milton Keynes Dons",
+      "AwayTeam": "Doncaster",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "21/09/2024",
+      "HomeTeam": "Notts County",
+      "AwayTeam": "Gillingham",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/09/2024",
+      "HomeTeam": "Salford",
+      "AwayTeam": "Walsall",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/09/2024",
+      "HomeTeam": "Swindon",
+      "AwayTeam": "Carlisle",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "23/09/2024",
+      "HomeTeam": "Fleetwood Town",
+      "AwayTeam": "Morecambe",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "27/09/2024",
+      "HomeTeam": "Tranmere",
+      "AwayTeam": "Salford",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "28/09/2024",
+      "HomeTeam": "Harrogate",
+      "AwayTeam": "Bradford",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/09/2024",
+      "HomeTeam": "Walsall",
+      "AwayTeam": "Colchester",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/09/2024",
+      "HomeTeam": "Bromley",
+      "AwayTeam": "Milton Keynes Dons",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "28/09/2024",
+      "HomeTeam": "Carlisle",
+      "AwayTeam": "Grimsby",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "28/09/2024",
+      "HomeTeam": "Cheltenham",
+      "AwayTeam": "Fleetwood Town",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "28/09/2024",
+      "HomeTeam": "Doncaster",
+      "AwayTeam": "Chesterfield",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "28/09/2024",
+      "HomeTeam": "Gillingham",
+      "AwayTeam": "Barrow",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/09/2024",
+      "HomeTeam": "Morecambe",
+      "AwayTeam": "Notts County",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "28/09/2024",
+      "HomeTeam": "Newport County",
+      "AwayTeam": "Crewe",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/09/2024",
+      "HomeTeam": "Port Vale",
+      "AwayTeam": "Swindon",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/10/2024",
+      "HomeTeam": "Bromley",
+      "AwayTeam": "Chesterfield",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "01/10/2024",
+      "HomeTeam": "Carlisle",
+      "AwayTeam": "Notts County",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/10/2024",
+      "HomeTeam": "Cheltenham",
+      "AwayTeam": "Accrington",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/10/2024",
+      "HomeTeam": "Doncaster",
+      "AwayTeam": "Barrow",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/10/2024",
+      "HomeTeam": "Gillingham",
+      "AwayTeam": "Grimsby",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/10/2024",
+      "HomeTeam": "Harrogate",
+      "AwayTeam": "Milton Keynes Dons",
+      "FTHG": 1,
+      "FTAG": 5,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/10/2024",
+      "HomeTeam": "Morecambe",
+      "AwayTeam": "Bradford",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "01/10/2024",
+      "HomeTeam": "Newport County",
+      "AwayTeam": "Salford",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/10/2024",
+      "HomeTeam": "Port Vale",
+      "AwayTeam": "Colchester",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "01/10/2024",
+      "HomeTeam": "Tranmere",
+      "AwayTeam": "Swindon",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "01/10/2024",
+      "HomeTeam": "Walsall",
+      "AwayTeam": "Fleetwood Town",
+      "FTHG": 2,
+      "FTAG": 6,
+      "FTR": "A"
+    },
+    {
+      "Date": "05/10/2024",
+      "HomeTeam": "Fleetwood Town",
+      "AwayTeam": "Bromley",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/10/2024",
+      "HomeTeam": "Grimsby",
+      "AwayTeam": "Doncaster",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "05/10/2024",
+      "HomeTeam": "Accrington",
+      "AwayTeam": "Morecambe",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/10/2024",
+      "HomeTeam": "Barrow",
+      "AwayTeam": "Cheltenham",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/10/2024",
+      "HomeTeam": "Chesterfield",
+      "AwayTeam": "Walsall",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/10/2024",
+      "HomeTeam": "Colchester",
+      "AwayTeam": "Carlisle",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/10/2024",
+      "HomeTeam": "Crewe",
+      "AwayTeam": "Gillingham",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/10/2024",
+      "HomeTeam": "Milton Keynes Dons",
+      "AwayTeam": "Tranmere",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/10/2024",
+      "HomeTeam": "Notts County",
+      "AwayTeam": "Port Vale",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "05/10/2024",
+      "HomeTeam": "Salford",
+      "AwayTeam": "AFC Wimbledon",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/10/2024",
+      "HomeTeam": "Swindon",
+      "AwayTeam": "Harrogate",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "07/10/2024",
+      "HomeTeam": "Bradford",
+      "AwayTeam": "Newport County",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/10/2024",
+      "HomeTeam": "Chesterfield",
+      "AwayTeam": "Notts County",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "12/10/2024",
+      "HomeTeam": "AFC Wimbledon",
+      "AwayTeam": "Carlisle",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/10/2024",
+      "HomeTeam": "Barrow",
+      "AwayTeam": "Morecambe",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/10/2024",
+      "HomeTeam": "Cheltenham",
+      "AwayTeam": "Swindon",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/10/2024",
+      "HomeTeam": "Doncaster",
+      "AwayTeam": "Crewe",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "12/10/2024",
+      "HomeTeam": "Gillingham",
+      "AwayTeam": "Accrington",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/10/2024",
+      "HomeTeam": "Harrogate",
+      "AwayTeam": "Newport County",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/10/2024",
+      "HomeTeam": "Milton Keynes Dons",
+      "AwayTeam": "Port Vale",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/10/2024",
+      "HomeTeam": "Salford",
+      "AwayTeam": "Grimsby",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/10/2024",
+      "HomeTeam": "Tranmere",
+      "AwayTeam": "Bradford",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "18/10/2024",
+      "HomeTeam": "Newport County",
+      "AwayTeam": "Chesterfield",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/10/2024",
+      "HomeTeam": "Accrington",
+      "AwayTeam": "Barrow",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/10/2024",
+      "HomeTeam": "Bradford",
+      "AwayTeam": "Gillingham",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/10/2024",
+      "HomeTeam": "Bromley",
+      "AwayTeam": "Tranmere",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/10/2024",
+      "HomeTeam": "Carlisle",
+      "AwayTeam": "Harrogate",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/10/2024",
+      "HomeTeam": "Colchester",
+      "AwayTeam": "Cheltenham",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/10/2024",
+      "HomeTeam": "Crewe",
+      "AwayTeam": "Salford",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/10/2024",
+      "HomeTeam": "Grimsby",
+      "AwayTeam": "Walsall",
+      "FTHG": 1,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/10/2024",
+      "HomeTeam": "Morecambe",
+      "AwayTeam": "Milton Keynes Dons",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/10/2024",
+      "HomeTeam": "Notts County",
+      "AwayTeam": "AFC Wimbledon",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/10/2024",
+      "HomeTeam": "Port Vale",
+      "AwayTeam": "Fleetwood Town",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/10/2024",
+      "HomeTeam": "Swindon",
+      "AwayTeam": "Doncaster",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "22/10/2024",
+      "HomeTeam": "AFC Wimbledon",
+      "AwayTeam": "Morecambe",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/10/2024",
+      "HomeTeam": "Barrow",
+      "AwayTeam": "Notts County",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "22/10/2024",
+      "HomeTeam": "Cheltenham",
+      "AwayTeam": "Bradford",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "22/10/2024",
+      "HomeTeam": "Chesterfield",
+      "AwayTeam": "Colchester",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "22/10/2024",
+      "HomeTeam": "Doncaster",
+      "AwayTeam": "Bromley",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "22/10/2024",
+      "HomeTeam": "Fleetwood Town",
+      "AwayTeam": "Crewe",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "22/10/2024",
+      "HomeTeam": "Gillingham",
+      "AwayTeam": "Newport County",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "22/10/2024",
+      "HomeTeam": "Harrogate",
+      "AwayTeam": "Port Vale",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "22/10/2024",
+      "HomeTeam": "Milton Keynes Dons",
+      "AwayTeam": "Accrington",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/10/2024",
+      "HomeTeam": "Salford",
+      "AwayTeam": "Swindon",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/10/2024",
+      "HomeTeam": "Tranmere",
+      "AwayTeam": "Grimsby",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "22/10/2024",
+      "HomeTeam": "Walsall",
+      "AwayTeam": "Carlisle",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/10/2024",
+      "HomeTeam": "Colchester",
+      "AwayTeam": "Salford",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/10/2024",
+      "HomeTeam": "Morecambe",
+      "AwayTeam": "Chesterfield",
+      "FTHG": 2,
+      "FTAG": 5,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/10/2024",
+      "HomeTeam": "Accrington",
+      "AwayTeam": "Walsall",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "26/10/2024",
+      "HomeTeam": "Bradford",
+      "AwayTeam": "Doncaster",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/10/2024",
+      "HomeTeam": "Bromley",
+      "AwayTeam": "Barrow",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "26/10/2024",
+      "HomeTeam": "Carlisle",
+      "AwayTeam": "Cheltenham",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/10/2024",
+      "HomeTeam": "Crewe",
+      "AwayTeam": "Tranmere",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/10/2024",
+      "HomeTeam": "Grimsby",
+      "AwayTeam": "Milton Keynes Dons",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/10/2024",
+      "HomeTeam": "Newport County",
+      "AwayTeam": "Fleetwood Town",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "26/10/2024",
+      "HomeTeam": "Notts County",
+      "AwayTeam": "Harrogate",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/10/2024",
+      "HomeTeam": "Port Vale",
+      "AwayTeam": "AFC Wimbledon",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/10/2024",
+      "HomeTeam": "Swindon",
+      "AwayTeam": "Gillingham",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "29/10/2024",
+      "HomeTeam": "Fleetwood Town",
+      "AwayTeam": "Salford",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "09/11/2024",
+      "HomeTeam": "Harrogate",
+      "AwayTeam": "Morecambe",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "09/11/2024",
+      "HomeTeam": "Salford",
+      "AwayTeam": "Carlisle",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "09/11/2024",
+      "HomeTeam": "AFC Wimbledon",
+      "AwayTeam": "Grimsby",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "09/11/2024",
+      "HomeTeam": "Barrow",
+      "AwayTeam": "Colchester",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "09/11/2024",
+      "HomeTeam": "Cheltenham",
+      "AwayTeam": "Bromley",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "09/11/2024",
+      "HomeTeam": "Chesterfield",
+      "AwayTeam": "Accrington",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "09/11/2024",
+      "HomeTeam": "Doncaster",
+      "AwayTeam": "Notts County",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "09/11/2024",
+      "HomeTeam": "Fleetwood Town",
+      "AwayTeam": "Bradford",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/11/2024",
+      "HomeTeam": "Gillingham",
+      "AwayTeam": "Port Vale",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/11/2024",
+      "HomeTeam": "Milton Keynes Dons",
+      "AwayTeam": "Swindon",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/11/2024",
+      "HomeTeam": "Tranmere",
+      "AwayTeam": "Newport County",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/11/2024",
+      "HomeTeam": "Walsall",
+      "AwayTeam": "Crewe",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "16/11/2024",
+      "HomeTeam": "Accrington",
+      "AwayTeam": "Swindon",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "16/11/2024",
+      "HomeTeam": "Barrow",
+      "AwayTeam": "AFC Wimbledon",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "16/11/2024",
+      "HomeTeam": "Bromley",
+      "AwayTeam": "Carlisle",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "16/11/2024",
+      "HomeTeam": "Colchester",
+      "AwayTeam": "Bradford",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "16/11/2024",
+      "HomeTeam": "Crewe",
+      "AwayTeam": "Notts County",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/11/2024",
+      "HomeTeam": "Doncaster",
+      "AwayTeam": "Salford",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "16/11/2024",
+      "HomeTeam": "Harrogate",
+      "AwayTeam": "Chesterfield",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/11/2024",
+      "HomeTeam": "Milton Keynes Dons",
+      "AwayTeam": "Cheltenham",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/11/2024",
+      "HomeTeam": "Morecambe",
+      "AwayTeam": "Port Vale",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "16/11/2024",
+      "HomeTeam": "Newport County",
+      "AwayTeam": "Grimsby",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/11/2024",
+      "HomeTeam": "AFC Wimbledon",
+      "AwayTeam": "Accrington",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "22/11/2024",
+      "HomeTeam": "Cheltenham",
+      "AwayTeam": "Tranmere",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/11/2024",
+      "HomeTeam": "Grimsby",
+      "AwayTeam": "Colchester",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "23/11/2024",
+      "HomeTeam": "Notts County",
+      "AwayTeam": "Newport County",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "23/11/2024",
+      "HomeTeam": "AFC Wimbledon",
+      "AwayTeam": "Walsall",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "23/11/2024",
+      "HomeTeam": "Carlisle",
+      "AwayTeam": "Doncaster",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "23/11/2024",
+      "HomeTeam": "Chesterfield",
+      "AwayTeam": "Barrow",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/11/2024",
+      "HomeTeam": "Gillingham",
+      "AwayTeam": "Harrogate",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "23/11/2024",
+      "HomeTeam": "Swindon",
+      "AwayTeam": "Morecambe",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "25/11/2024",
+      "HomeTeam": "Port Vale",
+      "AwayTeam": "Crewe",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "26/11/2024",
+      "HomeTeam": "Tranmere",
+      "AwayTeam": "AFC Wimbledon",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/11/2024",
+      "HomeTeam": "Walsall",
+      "AwayTeam": "Bromley",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "30/11/2024",
+      "HomeTeam": "Carlisle",
+      "AwayTeam": "Crewe",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "30/11/2024",
+      "HomeTeam": "Fleetwood Town",
+      "AwayTeam": "Colchester",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "03/12/2024",
+      "HomeTeam": "AFC Wimbledon",
+      "AwayTeam": "Newport County",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "03/12/2024",
+      "HomeTeam": "Bradford",
+      "AwayTeam": "Barrow",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "03/12/2024",
+      "HomeTeam": "Cheltenham",
+      "AwayTeam": "Port Vale",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "03/12/2024",
+      "HomeTeam": "Colchester",
+      "AwayTeam": "Swindon",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/12/2024",
+      "HomeTeam": "Grimsby",
+      "AwayTeam": "Accrington",
+      "FTHG": 5,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/12/2024",
+      "HomeTeam": "Milton Keynes Dons",
+      "AwayTeam": "Chesterfield",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/12/2024",
+      "HomeTeam": "Salford",
+      "AwayTeam": "Harrogate",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/12/2024",
+      "HomeTeam": "Tranmere",
+      "AwayTeam": "Morecambe",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "03/12/2024",
+      "HomeTeam": "Walsall",
+      "AwayTeam": "Notts County",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/12/2024",
+      "HomeTeam": "Bromley",
+      "AwayTeam": "Gillingham",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/12/2024",
+      "HomeTeam": "Fleetwood Town",
+      "AwayTeam": "Doncaster",
+      "FTHG": 2,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "07/12/2024",
+      "HomeTeam": "Crewe",
+      "AwayTeam": "Bradford",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "07/12/2024",
+      "HomeTeam": "Port Vale",
+      "AwayTeam": "Walsall",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "07/12/2024",
+      "HomeTeam": "Accrington",
+      "AwayTeam": "Bromley",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "07/12/2024",
+      "HomeTeam": "Chesterfield",
+      "AwayTeam": "Tranmere",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/12/2024",
+      "HomeTeam": "Doncaster",
+      "AwayTeam": "Cheltenham",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "07/12/2024",
+      "HomeTeam": "Gillingham",
+      "AwayTeam": "Salford",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/12/2024",
+      "HomeTeam": "Harrogate",
+      "AwayTeam": "AFC Wimbledon",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "07/12/2024",
+      "HomeTeam": "Morecambe",
+      "AwayTeam": "Grimsby",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "07/12/2024",
+      "HomeTeam": "Swindon",
+      "AwayTeam": "Fleetwood Town",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/12/2024",
+      "HomeTeam": "Salford",
+      "AwayTeam": "Notts County",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/12/2024",
+      "HomeTeam": "Tranmere",
+      "AwayTeam": "Harrogate",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/12/2024",
+      "HomeTeam": "AFC Wimbledon",
+      "AwayTeam": "Doncaster",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/12/2024",
+      "HomeTeam": "Bradford",
+      "AwayTeam": "Swindon",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/12/2024",
+      "HomeTeam": "Bromley",
+      "AwayTeam": "Port Vale",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "14/12/2024",
+      "HomeTeam": "Carlisle",
+      "AwayTeam": "Chesterfield",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "14/12/2024",
+      "HomeTeam": "Cheltenham",
+      "AwayTeam": "Morecambe",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/12/2024",
+      "HomeTeam": "Colchester",
+      "AwayTeam": "Newport County",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "14/12/2024",
+      "HomeTeam": "Grimsby",
+      "AwayTeam": "Crewe",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "14/12/2024",
+      "HomeTeam": "Milton Keynes Dons",
+      "AwayTeam": "Gillingham",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "14/12/2024",
+      "HomeTeam": "Walsall",
+      "AwayTeam": "Barrow",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/12/2024",
+      "HomeTeam": "Fleetwood Town",
+      "AwayTeam": "Accrington",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "20/12/2024",
+      "HomeTeam": "Crewe",
+      "AwayTeam": "Colchester",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "20/12/2024",
+      "HomeTeam": "Gillingham",
+      "AwayTeam": "Cheltenham",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "21/12/2024",
+      "HomeTeam": "Barrow",
+      "AwayTeam": "Fleetwood Town",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/12/2024",
+      "HomeTeam": "Doncaster",
+      "AwayTeam": "Tranmere",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/12/2024",
+      "HomeTeam": "Accrington",
+      "AwayTeam": "Salford",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/12/2024",
+      "HomeTeam": "Chesterfield",
+      "AwayTeam": "AFC Wimbledon",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/12/2024",
+      "HomeTeam": "Harrogate",
+      "AwayTeam": "Walsall",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/12/2024",
+      "HomeTeam": "Morecambe",
+      "AwayTeam": "Bromley",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/12/2024",
+      "HomeTeam": "Newport County",
+      "AwayTeam": "Milton Keynes Dons",
+      "FTHG": 6,
+      "FTAG": 3,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/12/2024",
+      "HomeTeam": "Notts County",
+      "AwayTeam": "Bradford",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/12/2024",
+      "HomeTeam": "Port Vale",
+      "AwayTeam": "Carlisle",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "21/12/2024",
+      "HomeTeam": "Swindon",
+      "AwayTeam": "Grimsby",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/12/2024",
+      "HomeTeam": "AFC Wimbledon",
+      "AwayTeam": "Swindon",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "26/12/2024",
+      "HomeTeam": "Bradford",
+      "AwayTeam": "Port Vale",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/12/2024",
+      "HomeTeam": "Bromley",
+      "AwayTeam": "Newport County",
+      "FTHG": 5,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/12/2024",
+      "HomeTeam": "Carlisle",
+      "AwayTeam": "Morecambe",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/12/2024",
+      "HomeTeam": "Cheltenham",
+      "AwayTeam": "Crewe",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/12/2024",
+      "HomeTeam": "Colchester",
+      "AwayTeam": "Gillingham",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/12/2024",
+      "HomeTeam": "Fleetwood Town",
+      "AwayTeam": "Chesterfield",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/12/2024",
+      "HomeTeam": "Grimsby",
+      "AwayTeam": "Harrogate",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/12/2024",
+      "HomeTeam": "Milton Keynes Dons",
+      "AwayTeam": "Notts County",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/12/2024",
+      "HomeTeam": "Salford",
+      "AwayTeam": "Barrow",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/12/2024",
+      "HomeTeam": "Walsall",
+      "AwayTeam": "Doncaster",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/12/2024",
+      "HomeTeam": "Bromley",
+      "AwayTeam": "Swindon",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "29/12/2024",
+      "HomeTeam": "Carlisle",
+      "AwayTeam": "Accrington",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/12/2024",
+      "HomeTeam": "Bradford",
+      "AwayTeam": "Chesterfield",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/12/2024",
+      "HomeTeam": "Cheltenham",
+      "AwayTeam": "Notts County",
+      "FTHG": 3,
+      "FTAG": 5,
+      "FTR": "A"
+    },
+    {
+      "Date": "29/12/2024",
+      "HomeTeam": "Colchester",
+      "AwayTeam": "Doncaster",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "29/12/2024",
+      "HomeTeam": "Fleetwood Town",
+      "AwayTeam": "Harrogate",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "29/12/2024",
+      "HomeTeam": "Grimsby",
+      "AwayTeam": "Port Vale",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/12/2024",
+      "HomeTeam": "Milton Keynes Dons",
+      "AwayTeam": "Crewe",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "29/12/2024",
+      "HomeTeam": "Salford",
+      "AwayTeam": "Morecambe",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/12/2024",
+      "HomeTeam": "Tranmere",
+      "AwayTeam": "Barrow",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "29/12/2024",
+      "HomeTeam": "Walsall",
+      "AwayTeam": "Newport County",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/12/2024",
+      "HomeTeam": "AFC Wimbledon",
+      "AwayTeam": "Gillingham",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/01/2025",
+      "HomeTeam": "Accrington",
+      "AwayTeam": "Grimsby",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/01/2025",
+      "HomeTeam": "Barrow",
+      "AwayTeam": "Bradford",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "01/01/2025",
+      "HomeTeam": "Chesterfield",
+      "AwayTeam": "Milton Keynes Dons",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/01/2025",
+      "HomeTeam": "Crewe",
+      "AwayTeam": "Carlisle",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/01/2025",
+      "HomeTeam": "Doncaster",
+      "AwayTeam": "Fleetwood Town",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/01/2025",
+      "HomeTeam": "Harrogate",
+      "AwayTeam": "Salford",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/01/2025",
+      "HomeTeam": "Morecambe",
+      "AwayTeam": "Tranmere",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/01/2025",
+      "HomeTeam": "Notts County",
+      "AwayTeam": "Walsall",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/01/2025",
+      "HomeTeam": "Port Vale",
+      "AwayTeam": "Cheltenham",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "01/01/2025",
+      "HomeTeam": "Swindon",
+      "AwayTeam": "Colchester",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/01/2025",
+      "HomeTeam": "Gillingham",
+      "AwayTeam": "Bromley",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "02/01/2025",
+      "HomeTeam": "Newport County",
+      "AwayTeam": "AFC Wimbledon",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "04/01/2025",
+      "HomeTeam": "Notts County",
+      "AwayTeam": "Swindon",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/01/2025",
+      "HomeTeam": "Bradford",
+      "AwayTeam": "Grimsby",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/01/2025",
+      "HomeTeam": "Barrow",
+      "AwayTeam": "Harrogate",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "04/01/2025",
+      "HomeTeam": "Colchester",
+      "AwayTeam": "Accrington",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "04/01/2025",
+      "HomeTeam": "Doncaster",
+      "AwayTeam": "Port Vale",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "04/01/2025",
+      "HomeTeam": "Milton Keynes Dons",
+      "AwayTeam": "Salford",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "04/01/2025",
+      "HomeTeam": "Tranmere",
+      "AwayTeam": "Carlisle",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/01/2025",
+      "HomeTeam": "Crewe",
+      "AwayTeam": "Bromley",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/01/2025",
+      "HomeTeam": "Walsall",
+      "AwayTeam": "Tranmere",
+      "FTHG": 5,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/01/2025",
+      "HomeTeam": "Swindon",
+      "AwayTeam": "Crewe",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "17/01/2025",
+      "HomeTeam": "Harrogate",
+      "AwayTeam": "Cheltenham",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "18/01/2025",
+      "HomeTeam": "Carlisle",
+      "AwayTeam": "Bradford",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "18/01/2025",
+      "HomeTeam": "Gillingham",
+      "AwayTeam": "Doncaster",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "18/01/2025",
+      "HomeTeam": "Accrington",
+      "AwayTeam": "Notts County",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "18/01/2025",
+      "HomeTeam": "AFC Wimbledon",
+      "AwayTeam": "Tranmere",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "18/01/2025",
+      "HomeTeam": "Bromley",
+      "AwayTeam": "Colchester",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "18/01/2025",
+      "HomeTeam": "Grimsby",
+      "AwayTeam": "Chesterfield",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "18/01/2025",
+      "HomeTeam": "Morecambe",
+      "AwayTeam": "Crewe",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "18/01/2025",
+      "HomeTeam": "Port Vale",
+      "AwayTeam": "Newport County",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "18/01/2025",
+      "HomeTeam": "Salford",
+      "AwayTeam": "Fleetwood Town",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "18/01/2025",
+      "HomeTeam": "Swindon",
+      "AwayTeam": "Barrow",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "18/01/2025",
+      "HomeTeam": "Walsall",
+      "AwayTeam": "Milton Keynes Dons",
+      "FTHG": 4,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/01/2025",
+      "HomeTeam": "Fleetwood Town",
+      "AwayTeam": "Milton Keynes Dons",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/01/2025",
+      "HomeTeam": "Harrogate",
+      "AwayTeam": "Colchester",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "24/01/2025",
+      "HomeTeam": "Newport County",
+      "AwayTeam": "Swindon",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "25/01/2025",
+      "HomeTeam": "Bradford",
+      "AwayTeam": "Walsall",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/01/2025",
+      "HomeTeam": "Milton Keynes Dons",
+      "AwayTeam": "AFC Wimbledon",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "25/01/2025",
+      "HomeTeam": "Barrow",
+      "AwayTeam": "Grimsby",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/01/2025",
+      "HomeTeam": "Cheltenham",
+      "AwayTeam": "Salford",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/01/2025",
+      "HomeTeam": "Chesterfield",
+      "AwayTeam": "Port Vale",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "25/01/2025",
+      "HomeTeam": "Colchester",
+      "AwayTeam": "Morecambe",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/01/2025",
+      "HomeTeam": "Crewe",
+      "AwayTeam": "Accrington",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "25/01/2025",
+      "HomeTeam": "Doncaster",
+      "AwayTeam": "Harrogate",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/01/2025",
+      "HomeTeam": "Fleetwood Town",
+      "AwayTeam": "Carlisle",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "25/01/2025",
+      "HomeTeam": "Notts County",
+      "AwayTeam": "Bromley",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "25/01/2025",
+      "HomeTeam": "Tranmere",
+      "AwayTeam": "Gillingham",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "28/01/2025",
+      "HomeTeam": "Accrington",
+      "AwayTeam": "Cheltenham",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "28/01/2025",
+      "HomeTeam": "Bradford",
+      "AwayTeam": "Morecambe",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/01/2025",
+      "HomeTeam": "Chesterfield",
+      "AwayTeam": "Bromley",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/01/2025",
+      "HomeTeam": "Crewe",
+      "AwayTeam": "AFC Wimbledon",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "28/01/2025",
+      "HomeTeam": "Fleetwood Town",
+      "AwayTeam": "Walsall",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/01/2025",
+      "HomeTeam": "Grimsby",
+      "AwayTeam": "Gillingham",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "28/01/2025",
+      "HomeTeam": "Milton Keynes Dons",
+      "AwayTeam": "Harrogate",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/01/2025",
+      "HomeTeam": "Notts County",
+      "AwayTeam": "Carlisle",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/01/2025",
+      "HomeTeam": "Salford",
+      "AwayTeam": "Newport County",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "28/01/2025",
+      "HomeTeam": "Swindon",
+      "AwayTeam": "Tranmere",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/01/2025",
+      "HomeTeam": "Barrow",
+      "AwayTeam": "Doncaster",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/02/2025",
+      "HomeTeam": "Cheltenham",
+      "AwayTeam": "Chesterfield",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/02/2025",
+      "HomeTeam": "Gillingham",
+      "AwayTeam": "Notts County",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/02/2025",
+      "HomeTeam": "AFC Wimbledon",
+      "AwayTeam": "Bradford",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/02/2025",
+      "HomeTeam": "Bromley",
+      "AwayTeam": "Grimsby",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/02/2025",
+      "HomeTeam": "Carlisle",
+      "AwayTeam": "Swindon",
+      "FTHG": 1,
+      "FTAG": 5,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/02/2025",
+      "HomeTeam": "Doncaster",
+      "AwayTeam": "Milton Keynes Dons",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/02/2025",
+      "HomeTeam": "Harrogate",
+      "AwayTeam": "Crewe",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "01/02/2025",
+      "HomeTeam": "Morecambe",
+      "AwayTeam": "Fleetwood Town",
+      "FTHG": 4,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/02/2025",
+      "HomeTeam": "Newport County",
+      "AwayTeam": "Barrow",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/02/2025",
+      "HomeTeam": "Port Vale",
+      "AwayTeam": "Accrington",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/02/2025",
+      "HomeTeam": "Tranmere",
+      "AwayTeam": "Colchester",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/02/2025",
+      "HomeTeam": "Walsall",
+      "AwayTeam": "Salford",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "04/02/2025",
+      "HomeTeam": "Newport County",
+      "AwayTeam": "Morecambe",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/02/2025",
+      "HomeTeam": "Salford",
+      "AwayTeam": "Bromley",
+      "FTHG": 3,
+      "FTAG": 3,
+      "FTR": "D"
+    },
+    {
+      "Date": "06/02/2025",
+      "HomeTeam": "Chesterfield",
+      "AwayTeam": "Doncaster",
+      "FTHG": 5,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/02/2025",
+      "HomeTeam": "Bradford",
+      "AwayTeam": "Harrogate",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/02/2025",
+      "HomeTeam": "Swindon",
+      "AwayTeam": "Port Vale",
+      "FTHG": 3,
+      "FTAG": 3,
+      "FTR": "D"
+    },
+    {
+      "Date": "08/02/2025",
+      "HomeTeam": "Accrington",
+      "AwayTeam": "AFC Wimbledon",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "08/02/2025",
+      "HomeTeam": "Barrow",
+      "AwayTeam": "Gillingham",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/02/2025",
+      "HomeTeam": "Colchester",
+      "AwayTeam": "Walsall",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/02/2025",
+      "HomeTeam": "Crewe",
+      "AwayTeam": "Newport County",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "08/02/2025",
+      "HomeTeam": "Fleetwood Town",
+      "AwayTeam": "Cheltenham",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/02/2025",
+      "HomeTeam": "Grimsby",
+      "AwayTeam": "Carlisle",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/02/2025",
+      "HomeTeam": "Milton Keynes Dons",
+      "AwayTeam": "Bromley",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "08/02/2025",
+      "HomeTeam": "Notts County",
+      "AwayTeam": "Morecambe",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/02/2025",
+      "HomeTeam": "Salford",
+      "AwayTeam": "Tranmere",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/02/2025",
+      "HomeTeam": "AFC Wimbledon",
+      "AwayTeam": "Crewe",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/02/2025",
+      "HomeTeam": "Barrow",
+      "AwayTeam": "Milton Keynes Dons",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/02/2025",
+      "HomeTeam": "Bradford",
+      "AwayTeam": "Accrington",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/02/2025",
+      "HomeTeam": "Newport County",
+      "AwayTeam": "Carlisle",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/02/2025",
+      "HomeTeam": "Tranmere",
+      "AwayTeam": "Fleetwood Town",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "11/02/2025",
+      "HomeTeam": "Walsall",
+      "AwayTeam": "Gillingham",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "13/02/2025",
+      "HomeTeam": "Port Vale",
+      "AwayTeam": "Notts County",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/02/2025",
+      "HomeTeam": "AFC Wimbledon",
+      "AwayTeam": "Salford",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/02/2025",
+      "HomeTeam": "Doncaster",
+      "AwayTeam": "Grimsby",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "15/02/2025",
+      "HomeTeam": "Bromley",
+      "AwayTeam": "Fleetwood Town",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/02/2025",
+      "HomeTeam": "Carlisle",
+      "AwayTeam": "Colchester",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "15/02/2025",
+      "HomeTeam": "Cheltenham",
+      "AwayTeam": "Barrow",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/02/2025",
+      "HomeTeam": "Gillingham",
+      "AwayTeam": "Crewe",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "15/02/2025",
+      "HomeTeam": "Harrogate",
+      "AwayTeam": "Swindon",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/02/2025",
+      "HomeTeam": "Morecambe",
+      "AwayTeam": "Accrington",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/02/2025",
+      "HomeTeam": "Newport County",
+      "AwayTeam": "Bradford",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "15/02/2025",
+      "HomeTeam": "Tranmere",
+      "AwayTeam": "Milton Keynes Dons",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "15/02/2025",
+      "HomeTeam": "Walsall",
+      "AwayTeam": "Chesterfield",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "18/02/2025",
+      "HomeTeam": "Fleetwood Town",
+      "AwayTeam": "AFC Wimbledon",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "18/02/2025",
+      "HomeTeam": "Morecambe",
+      "AwayTeam": "Doncaster",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "18/02/2025",
+      "HomeTeam": "Notts County",
+      "AwayTeam": "Colchester",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "22/02/2025",
+      "HomeTeam": "Crewe",
+      "AwayTeam": "Barrow",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/02/2025",
+      "HomeTeam": "Morecambe",
+      "AwayTeam": "Walsall",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "22/02/2025",
+      "HomeTeam": "Accrington",
+      "AwayTeam": "Doncaster",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "22/02/2025",
+      "HomeTeam": "Bradford",
+      "AwayTeam": "Milton Keynes Dons",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/02/2025",
+      "HomeTeam": "Bromley",
+      "AwayTeam": "Harrogate",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/02/2025",
+      "HomeTeam": "Carlisle",
+      "AwayTeam": "Gillingham",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "22/02/2025",
+      "HomeTeam": "Colchester",
+      "AwayTeam": "AFC Wimbledon",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "22/02/2025",
+      "HomeTeam": "Grimsby",
+      "AwayTeam": "Fleetwood Town",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/02/2025",
+      "HomeTeam": "Newport County",
+      "AwayTeam": "Cheltenham",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "22/02/2025",
+      "HomeTeam": "Notts County",
+      "AwayTeam": "Tranmere",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/02/2025",
+      "HomeTeam": "Port Vale",
+      "AwayTeam": "Salford",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/02/2025",
+      "HomeTeam": "Swindon",
+      "AwayTeam": "Chesterfield",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/02/2025",
+      "HomeTeam": "Bromley",
+      "AwayTeam": "Bradford",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "25/02/2025",
+      "HomeTeam": "Cheltenham",
+      "AwayTeam": "Walsall",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "25/02/2025",
+      "HomeTeam": "Gillingham",
+      "AwayTeam": "Fleetwood Town",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "25/02/2025",
+      "HomeTeam": "Tranmere",
+      "AwayTeam": "Accrington",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "27/02/2025",
+      "HomeTeam": "Barrow",
+      "AwayTeam": "Carlisle",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/03/2025",
+      "HomeTeam": "Salford",
+      "AwayTeam": "Bradford",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/03/2025",
+      "HomeTeam": "Tranmere",
+      "AwayTeam": "Port Vale",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "01/03/2025",
+      "HomeTeam": "AFC Wimbledon",
+      "AwayTeam": "Bromley",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/03/2025",
+      "HomeTeam": "Cheltenham",
+      "AwayTeam": "Grimsby",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "01/03/2025",
+      "HomeTeam": "Chesterfield",
+      "AwayTeam": "Crewe",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/03/2025",
+      "HomeTeam": "Doncaster",
+      "AwayTeam": "Newport County",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/03/2025",
+      "HomeTeam": "Fleetwood Town",
+      "AwayTeam": "Notts County",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "01/03/2025",
+      "HomeTeam": "Gillingham",
+      "AwayTeam": "Morecambe",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/03/2025",
+      "HomeTeam": "Harrogate",
+      "AwayTeam": "Accrington",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/03/2025",
+      "HomeTeam": "Milton Keynes Dons",
+      "AwayTeam": "Colchester",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/03/2025",
+      "HomeTeam": "Walsall",
+      "AwayTeam": "Swindon",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "04/03/2025",
+      "HomeTeam": "Accrington",
+      "AwayTeam": "Milton Keynes Dons",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/03/2025",
+      "HomeTeam": "Bradford",
+      "AwayTeam": "Cheltenham",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/03/2025",
+      "HomeTeam": "Bromley",
+      "AwayTeam": "Doncaster",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/03/2025",
+      "HomeTeam": "Carlisle",
+      "AwayTeam": "Walsall",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "04/03/2025",
+      "HomeTeam": "Colchester",
+      "AwayTeam": "Chesterfield",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/03/2025",
+      "HomeTeam": "Crewe",
+      "AwayTeam": "Fleetwood Town",
+      "FTHG": 1,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "04/03/2025",
+      "HomeTeam": "Grimsby",
+      "AwayTeam": "Tranmere",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "04/03/2025",
+      "HomeTeam": "Morecambe",
+      "AwayTeam": "AFC Wimbledon",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/03/2025",
+      "HomeTeam": "Newport County",
+      "AwayTeam": "Gillingham",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/03/2025",
+      "HomeTeam": "Notts County",
+      "AwayTeam": "Barrow",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "04/03/2025",
+      "HomeTeam": "Port Vale",
+      "AwayTeam": "Harrogate",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "04/03/2025",
+      "HomeTeam": "Swindon",
+      "AwayTeam": "Salford",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "08/03/2025",
+      "HomeTeam": "AFC Wimbledon",
+      "AwayTeam": "Notts County",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/03/2025",
+      "HomeTeam": "Walsall",
+      "AwayTeam": "Grimsby",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "08/03/2025",
+      "HomeTeam": "Barrow",
+      "AwayTeam": "Accrington",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/03/2025",
+      "HomeTeam": "Cheltenham",
+      "AwayTeam": "Colchester",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "08/03/2025",
+      "HomeTeam": "Chesterfield",
+      "AwayTeam": "Newport County",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/03/2025",
+      "HomeTeam": "Doncaster",
+      "AwayTeam": "Swindon",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "08/03/2025",
+      "HomeTeam": "Fleetwood Town",
+      "AwayTeam": "Port Vale",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "08/03/2025",
+      "HomeTeam": "Gillingham",
+      "AwayTeam": "Bradford",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/03/2025",
+      "HomeTeam": "Harrogate",
+      "AwayTeam": "Carlisle",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/03/2025",
+      "HomeTeam": "Milton Keynes Dons",
+      "AwayTeam": "Morecambe",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/03/2025",
+      "HomeTeam": "Salford",
+      "AwayTeam": "Crewe",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "08/03/2025",
+      "HomeTeam": "Tranmere",
+      "AwayTeam": "Bromley",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/03/2025",
+      "HomeTeam": "Accrington",
+      "AwayTeam": "Newport County",
+      "FTHG": 5,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/03/2025",
+      "HomeTeam": "AFC Wimbledon",
+      "AwayTeam": "Cheltenham",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "11/03/2025",
+      "HomeTeam": "Colchester",
+      "AwayTeam": "Port Vale",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/03/2025",
+      "HomeTeam": "Grimsby",
+      "AwayTeam": "Notts County",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "11/03/2025",
+      "HomeTeam": "Salford",
+      "AwayTeam": "Chesterfield",
+      "FTHG": 0,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "13/03/2025",
+      "HomeTeam": "Bromley",
+      "AwayTeam": "Walsall",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "15/03/2025",
+      "HomeTeam": "Crewe",
+      "AwayTeam": "Doncaster",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "15/03/2025",
+      "HomeTeam": "Swindon",
+      "AwayTeam": "Cheltenham",
+      "FTHG": 3,
+      "FTAG": 3,
+      "FTR": "D"
+    },
+    {
+      "Date": "15/03/2025",
+      "HomeTeam": "Accrington",
+      "AwayTeam": "Gillingham",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "15/03/2025",
+      "HomeTeam": "Bradford",
+      "AwayTeam": "Tranmere",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "15/03/2025",
+      "HomeTeam": "Carlisle",
+      "AwayTeam": "AFC Wimbledon",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "15/03/2025",
+      "HomeTeam": "Colchester",
+      "AwayTeam": "Fleetwood Town",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/03/2025",
+      "HomeTeam": "Grimsby",
+      "AwayTeam": "Salford",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "15/03/2025",
+      "HomeTeam": "Morecambe",
+      "AwayTeam": "Barrow",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "15/03/2025",
+      "HomeTeam": "Newport County",
+      "AwayTeam": "Harrogate",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/03/2025",
+      "HomeTeam": "Notts County",
+      "AwayTeam": "Chesterfield",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "15/03/2025",
+      "HomeTeam": "Port Vale",
+      "AwayTeam": "Milton Keynes Dons",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/03/2025",
+      "HomeTeam": "Notts County",
+      "AwayTeam": "Crewe",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "22/03/2025",
+      "HomeTeam": "AFC Wimbledon",
+      "AwayTeam": "Barrow",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "22/03/2025",
+      "HomeTeam": "Bradford",
+      "AwayTeam": "Colchester",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/03/2025",
+      "HomeTeam": "Carlisle",
+      "AwayTeam": "Bromley",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/03/2025",
+      "HomeTeam": "Cheltenham",
+      "AwayTeam": "Milton Keynes Dons",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "22/03/2025",
+      "HomeTeam": "Chesterfield",
+      "AwayTeam": "Harrogate",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "22/03/2025",
+      "HomeTeam": "Fleetwood Town",
+      "AwayTeam": "Tranmere",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "22/03/2025",
+      "HomeTeam": "Gillingham",
+      "AwayTeam": "Walsall",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "22/03/2025",
+      "HomeTeam": "Grimsby",
+      "AwayTeam": "Newport County",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/03/2025",
+      "HomeTeam": "Port Vale",
+      "AwayTeam": "Morecambe",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/03/2025",
+      "HomeTeam": "Swindon",
+      "AwayTeam": "Accrington",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "25/03/2025",
+      "HomeTeam": "Port Vale",
+      "AwayTeam": "Barrow",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "25/03/2025",
+      "HomeTeam": "Carlisle",
+      "AwayTeam": "Milton Keynes Dons",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "28/03/2025",
+      "HomeTeam": "Colchester",
+      "AwayTeam": "Grimsby",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "28/03/2025",
+      "HomeTeam": "Tranmere",
+      "AwayTeam": "Cheltenham",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/03/2025",
+      "HomeTeam": "Accrington",
+      "AwayTeam": "Bradford",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "29/03/2025",
+      "HomeTeam": "Crewe",
+      "AwayTeam": "Port Vale",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "29/03/2025",
+      "HomeTeam": "Barrow",
+      "AwayTeam": "Chesterfield",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "29/03/2025",
+      "HomeTeam": "Bromley",
+      "AwayTeam": "Salford",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "29/03/2025",
+      "HomeTeam": "Doncaster",
+      "AwayTeam": "Carlisle",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/03/2025",
+      "HomeTeam": "Harrogate",
+      "AwayTeam": "Gillingham",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "29/03/2025",
+      "HomeTeam": "Milton Keynes Dons",
+      "AwayTeam": "Fleetwood Town",
+      "FTHG": 2,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "29/03/2025",
+      "HomeTeam": "Morecambe",
+      "AwayTeam": "Swindon",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/03/2025",
+      "HomeTeam": "Newport County",
+      "AwayTeam": "Notts County",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "29/03/2025",
+      "HomeTeam": "Walsall",
+      "AwayTeam": "AFC Wimbledon",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "01/04/2025",
+      "HomeTeam": "Accrington",
+      "AwayTeam": "Fleetwood Town",
+      "FTHG": 1,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/04/2025",
+      "HomeTeam": "Barrow",
+      "AwayTeam": "Salford",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "01/04/2025",
+      "HomeTeam": "Chesterfield",
+      "AwayTeam": "Carlisle",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/04/2025",
+      "HomeTeam": "Crewe",
+      "AwayTeam": "Grimsby",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/04/2025",
+      "HomeTeam": "Doncaster",
+      "AwayTeam": "Walsall",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "01/04/2025",
+      "HomeTeam": "Gillingham",
+      "AwayTeam": "Colchester",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "01/04/2025",
+      "HomeTeam": "Harrogate",
+      "AwayTeam": "Tranmere",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/04/2025",
+      "HomeTeam": "Morecambe",
+      "AwayTeam": "Cheltenham",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/04/2025",
+      "HomeTeam": "Newport County",
+      "AwayTeam": "Bromley",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "01/04/2025",
+      "HomeTeam": "Port Vale",
+      "AwayTeam": "Bradford",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/04/2025",
+      "HomeTeam": "Swindon",
+      "AwayTeam": "AFC Wimbledon",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/04/2025",
+      "HomeTeam": "Notts County",
+      "AwayTeam": "Milton Keynes Dons",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/04/2025",
+      "HomeTeam": "Cheltenham",
+      "AwayTeam": "Doncaster",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "05/04/2025",
+      "HomeTeam": "Walsall",
+      "AwayTeam": "Port Vale",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "05/04/2025",
+      "HomeTeam": "Tranmere",
+      "AwayTeam": "Chesterfield",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/04/2025",
+      "HomeTeam": "AFC Wimbledon",
+      "AwayTeam": "Harrogate",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/04/2025",
+      "HomeTeam": "Bradford",
+      "AwayTeam": "Crewe",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/04/2025",
+      "HomeTeam": "Bromley",
+      "AwayTeam": "Accrington",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/04/2025",
+      "HomeTeam": "Carlisle",
+      "AwayTeam": "Newport County",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/04/2025",
+      "HomeTeam": "Colchester",
+      "AwayTeam": "Notts County",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/04/2025",
+      "HomeTeam": "Fleetwood Town",
+      "AwayTeam": "Swindon",
+      "FTHG": 0,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "05/04/2025",
+      "HomeTeam": "Grimsby",
+      "AwayTeam": "Morecambe",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/04/2025",
+      "HomeTeam": "Milton Keynes Dons",
+      "AwayTeam": "Barrow",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "05/04/2025",
+      "HomeTeam": "Salford",
+      "AwayTeam": "Gillingham",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "08/04/2025",
+      "HomeTeam": "Chesterfield",
+      "AwayTeam": "Gillingham",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "10/04/2025",
+      "HomeTeam": "Crewe",
+      "AwayTeam": "Cheltenham",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "11/04/2025",
+      "HomeTeam": "Notts County",
+      "AwayTeam": "Salford",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/04/2025",
+      "HomeTeam": "Doncaster",
+      "AwayTeam": "AFC Wimbledon",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "12/04/2025",
+      "HomeTeam": "Swindon",
+      "AwayTeam": "Bradford",
+      "FTHG": 5,
+      "FTAG": 4,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/04/2025",
+      "HomeTeam": "Accrington",
+      "AwayTeam": "Tranmere",
+      "FTHG": 3,
+      "FTAG": 3,
+      "FTR": "D"
+    },
+    {
+      "Date": "12/04/2025",
+      "HomeTeam": "Barrow",
+      "AwayTeam": "Walsall",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/04/2025",
+      "HomeTeam": "Chesterfield",
+      "AwayTeam": "Fleetwood Town",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/04/2025",
+      "HomeTeam": "Gillingham",
+      "AwayTeam": "Milton Keynes Dons",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/04/2025",
+      "HomeTeam": "Harrogate",
+      "AwayTeam": "Grimsby",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "12/04/2025",
+      "HomeTeam": "Morecambe",
+      "AwayTeam": "Carlisle",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/04/2025",
+      "HomeTeam": "Newport County",
+      "AwayTeam": "Colchester",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/04/2025",
+      "HomeTeam": "Port Vale",
+      "AwayTeam": "Bromley",
+      "FTHG": 5,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/04/2025",
+      "HomeTeam": "Salford",
+      "AwayTeam": "Doncaster",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "17/04/2025",
+      "HomeTeam": "Bradford",
+      "AwayTeam": "Notts County",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "18/04/2025",
+      "HomeTeam": "AFC Wimbledon",
+      "AwayTeam": "Chesterfield",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "18/04/2025",
+      "HomeTeam": "Bromley",
+      "AwayTeam": "Morecambe",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "18/04/2025",
+      "HomeTeam": "Carlisle",
+      "AwayTeam": "Port Vale",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "18/04/2025",
+      "HomeTeam": "Cheltenham",
+      "AwayTeam": "Gillingham",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "18/04/2025",
+      "HomeTeam": "Colchester",
+      "AwayTeam": "Crewe",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "18/04/2025",
+      "HomeTeam": "Fleetwood Town",
+      "AwayTeam": "Barrow",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "18/04/2025",
+      "HomeTeam": "Grimsby",
+      "AwayTeam": "Swindon",
+      "FTHG": 0,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "18/04/2025",
+      "HomeTeam": "Milton Keynes Dons",
+      "AwayTeam": "Newport County",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "18/04/2025",
+      "HomeTeam": "Salford",
+      "AwayTeam": "Accrington",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "18/04/2025",
+      "HomeTeam": "Tranmere",
+      "AwayTeam": "Doncaster",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "18/04/2025",
+      "HomeTeam": "Walsall",
+      "AwayTeam": "Harrogate",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "21/04/2025",
+      "HomeTeam": "Newport County",
+      "AwayTeam": "Walsall",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "21/04/2025",
+      "HomeTeam": "Accrington",
+      "AwayTeam": "Carlisle",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "21/04/2025",
+      "HomeTeam": "Barrow",
+      "AwayTeam": "Tranmere",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "21/04/2025",
+      "HomeTeam": "Chesterfield",
+      "AwayTeam": "Bradford",
+      "FTHG": 3,
+      "FTAG": 3,
+      "FTR": "D"
+    },
+    {
+      "Date": "21/04/2025",
+      "HomeTeam": "Crewe",
+      "AwayTeam": "Milton Keynes Dons",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/04/2025",
+      "HomeTeam": "Doncaster",
+      "AwayTeam": "Colchester",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/04/2025",
+      "HomeTeam": "Gillingham",
+      "AwayTeam": "AFC Wimbledon",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/04/2025",
+      "HomeTeam": "Harrogate",
+      "AwayTeam": "Fleetwood Town",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/04/2025",
+      "HomeTeam": "Morecambe",
+      "AwayTeam": "Salford",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/04/2025",
+      "HomeTeam": "Notts County",
+      "AwayTeam": "Cheltenham",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/04/2025",
+      "HomeTeam": "Port Vale",
+      "AwayTeam": "Grimsby",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "21/04/2025",
+      "HomeTeam": "Swindon",
+      "AwayTeam": "Bromley",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/04/2025",
+      "HomeTeam": "AFC Wimbledon",
+      "AwayTeam": "Port Vale",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/04/2025",
+      "HomeTeam": "Doncaster",
+      "AwayTeam": "Bradford",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/04/2025",
+      "HomeTeam": "Harrogate",
+      "AwayTeam": "Notts County",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/04/2025",
+      "HomeTeam": "Barrow",
+      "AwayTeam": "Bromley",
+      "FTHG": 3,
+      "FTAG": 3,
+      "FTR": "D"
+    },
+    {
+      "Date": "26/04/2025",
+      "HomeTeam": "Cheltenham",
+      "AwayTeam": "Carlisle",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/04/2025",
+      "HomeTeam": "Chesterfield",
+      "AwayTeam": "Morecambe",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/04/2025",
+      "HomeTeam": "Fleetwood Town",
+      "AwayTeam": "Newport County",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/04/2025",
+      "HomeTeam": "Gillingham",
+      "AwayTeam": "Swindon",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "26/04/2025",
+      "HomeTeam": "Milton Keynes Dons",
+      "AwayTeam": "Grimsby",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "26/04/2025",
+      "HomeTeam": "Salford",
+      "AwayTeam": "Colchester",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/04/2025",
+      "HomeTeam": "Tranmere",
+      "AwayTeam": "Crewe",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/04/2025",
+      "HomeTeam": "Walsall",
+      "AwayTeam": "Accrington",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/05/2025",
+      "HomeTeam": "Accrington",
+      "AwayTeam": "Chesterfield",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/05/2025",
+      "HomeTeam": "Bradford",
+      "AwayTeam": "Fleetwood Town",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/05/2025",
+      "HomeTeam": "Bromley",
+      "AwayTeam": "Cheltenham",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/05/2025",
+      "HomeTeam": "Carlisle",
+      "AwayTeam": "Salford",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "03/05/2025",
+      "HomeTeam": "Colchester",
+      "AwayTeam": "Barrow",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "03/05/2025",
+      "HomeTeam": "Crewe",
+      "AwayTeam": "Walsall",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/05/2025",
+      "HomeTeam": "Grimsby",
+      "AwayTeam": "AFC Wimbledon",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/05/2025",
+      "HomeTeam": "Morecambe",
+      "AwayTeam": "Harrogate",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/05/2025",
+      "HomeTeam": "Newport County",
+      "AwayTeam": "Tranmere",
+      "FTHG": 1,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/05/2025",
+      "HomeTeam": "Notts County",
+      "AwayTeam": "Doncaster",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/05/2025",
+      "HomeTeam": "Port Vale",
+      "AwayTeam": "Gillingham",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/05/2025",
+      "HomeTeam": "Swindon",
+      "AwayTeam": "Milton Keynes Dons",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    }
+  ]
+}

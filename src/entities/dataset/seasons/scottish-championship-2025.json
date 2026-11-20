@@ -1,0 +1,1105 @@
+{
+  "matchweekDates": [
+    "02/08/2025",
+    "09/08/2025",
+    "23/08/2025",
+    "30/08/2025",
+    "13/09/2025",
+    "20/09/2025",
+    "27/09/2025",
+    "04/10/2025",
+    "11/10/2025",
+    "18/10/2025",
+    "21/10/2025",
+    "25/10/2025",
+    "01/11/2025",
+    "08/11/2025",
+    "22/11/2025",
+    "05/12/2025",
+    "12/12/2025",
+    "20/12/2025",
+    "27/12/2025",
+    "03/01/2026",
+    "10/01/2026",
+    "24/01/2026",
+    "31/01/2026",
+    "17/02/2026",
+    "21/02/2026",
+    "28/02/2026",
+    "03/03/2026"
+  ],
+  "matches": [
+    {
+      "Date": "01/08/2025",
+      "HomeTeam": "Arbroath",
+      "AwayTeam": "Ayr",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "02/08/2025",
+      "HomeTeam": "Airdrie Utd",
+      "AwayTeam": "Ross County",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "02/08/2025",
+      "HomeTeam": "Morton",
+      "AwayTeam": "Dunfermline",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "02/08/2025",
+      "HomeTeam": "Raith Rvs",
+      "AwayTeam": "Queens Park",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "02/08/2025",
+      "HomeTeam": "St Johnstone",
+      "AwayTeam": "Partick",
+      "FTHG": 5,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/08/2025",
+      "HomeTeam": "Ross County",
+      "AwayTeam": "St Johnstone",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "09/08/2025",
+      "HomeTeam": "Ayr",
+      "AwayTeam": "Raith Rvs",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "09/08/2025",
+      "HomeTeam": "Dunfermline",
+      "AwayTeam": "Airdrie Utd",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/08/2025",
+      "HomeTeam": "Partick",
+      "AwayTeam": "Morton",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "09/08/2025",
+      "HomeTeam": "Queens Park",
+      "AwayTeam": "Arbroath",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "22/08/2025",
+      "HomeTeam": "Raith Rvs",
+      "AwayTeam": "Dunfermline",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/08/2025",
+      "HomeTeam": "Airdrie Utd",
+      "AwayTeam": "Queens Park",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "23/08/2025",
+      "HomeTeam": "Morton",
+      "AwayTeam": "Ayr",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "23/08/2025",
+      "HomeTeam": "Ross County",
+      "AwayTeam": "Partick",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "23/08/2025",
+      "HomeTeam": "St Johnstone",
+      "AwayTeam": "Arbroath",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/08/2025",
+      "HomeTeam": "Arbroath",
+      "AwayTeam": "Airdrie Utd",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/08/2025",
+      "HomeTeam": "Ayr",
+      "AwayTeam": "Queens Park",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "30/08/2025",
+      "HomeTeam": "Dunfermline",
+      "AwayTeam": "Ross County",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "30/08/2025",
+      "HomeTeam": "Partick",
+      "AwayTeam": "Raith Rvs",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/08/2025",
+      "HomeTeam": "St Johnstone",
+      "AwayTeam": "Morton",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "06/09/2025",
+      "HomeTeam": "Morton",
+      "AwayTeam": "Raith Rvs",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "06/09/2025",
+      "HomeTeam": "Ross County",
+      "AwayTeam": "Arbroath",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/09/2025",
+      "HomeTeam": "Partick",
+      "AwayTeam": "Airdrie Utd",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/09/2025",
+      "HomeTeam": "Arbroath",
+      "AwayTeam": "Dunfermline",
+      "FTHG": 0,
+      "FTAG": 5,
+      "FTR": "A"
+    },
+    {
+      "Date": "13/09/2025",
+      "HomeTeam": "Ayr",
+      "AwayTeam": "Ross County",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "13/09/2025",
+      "HomeTeam": "Queens Park",
+      "AwayTeam": "Morton",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "13/09/2025",
+      "HomeTeam": "Raith Rvs",
+      "AwayTeam": "St Johnstone",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/09/2025",
+      "HomeTeam": "St Johnstone",
+      "AwayTeam": "Dunfermline",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/09/2025",
+      "HomeTeam": "Airdrie Utd",
+      "AwayTeam": "Raith Rvs",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "20/09/2025",
+      "HomeTeam": "Arbroath",
+      "AwayTeam": "Morton",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "20/09/2025",
+      "HomeTeam": "Ross County",
+      "AwayTeam": "Queens Park",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "23/09/2025",
+      "HomeTeam": "Airdrie Utd",
+      "AwayTeam": "St Johnstone",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "23/09/2025",
+      "HomeTeam": "Dunfermline",
+      "AwayTeam": "Ayr",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "27/09/2025",
+      "HomeTeam": "Ayr",
+      "AwayTeam": "Airdrie Utd",
+      "FTHG": 4,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/09/2025",
+      "HomeTeam": "Dunfermline",
+      "AwayTeam": "Partick",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "27/09/2025",
+      "HomeTeam": "Morton",
+      "AwayTeam": "Ross County",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "27/09/2025",
+      "HomeTeam": "Queens Park",
+      "AwayTeam": "St Johnstone",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "27/09/2025",
+      "HomeTeam": "Raith Rvs",
+      "AwayTeam": "Arbroath",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/09/2025",
+      "HomeTeam": "Queens Park",
+      "AwayTeam": "Partick",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "04/10/2025",
+      "HomeTeam": "Airdrie Utd",
+      "AwayTeam": "Morton",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "04/10/2025",
+      "HomeTeam": "Dunfermline",
+      "AwayTeam": "Queens Park",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "04/10/2025",
+      "HomeTeam": "Partick",
+      "AwayTeam": "Arbroath",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "04/10/2025",
+      "HomeTeam": "Ross County",
+      "AwayTeam": "Raith Rvs",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/10/2025",
+      "HomeTeam": "St Johnstone",
+      "AwayTeam": "Ayr",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "11/10/2025",
+      "HomeTeam": "Arbroath",
+      "AwayTeam": "Queens Park",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/10/2025",
+      "HomeTeam": "Morton",
+      "AwayTeam": "Partick",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "11/10/2025",
+      "HomeTeam": "Raith Rvs",
+      "AwayTeam": "Ayr",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "11/10/2025",
+      "HomeTeam": "St Johnstone",
+      "AwayTeam": "Ross County",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "17/10/2025",
+      "HomeTeam": "Dunfermline",
+      "AwayTeam": "Raith Rvs",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "18/10/2025",
+      "HomeTeam": "Arbroath",
+      "AwayTeam": "St Johnstone",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "18/10/2025",
+      "HomeTeam": "Ayr",
+      "AwayTeam": "Morton",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "18/10/2025",
+      "HomeTeam": "Partick",
+      "AwayTeam": "Ross County",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "18/10/2025",
+      "HomeTeam": "Queens Park",
+      "AwayTeam": "Airdrie Utd",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "21/10/2025",
+      "HomeTeam": "Airdrie Utd",
+      "AwayTeam": "Dunfermline",
+      "FTHG": 0,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/10/2025",
+      "HomeTeam": "Partick",
+      "AwayTeam": "Ayr",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/10/2025",
+      "HomeTeam": "Airdrie Utd",
+      "AwayTeam": "Arbroath",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/10/2025",
+      "HomeTeam": "Morton",
+      "AwayTeam": "St Johnstone",
+      "FTHG": 0,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "25/10/2025",
+      "HomeTeam": "Queens Park",
+      "AwayTeam": "Ayr",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "25/10/2025",
+      "HomeTeam": "Raith Rvs",
+      "AwayTeam": "Partick",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/10/2025",
+      "HomeTeam": "Ross County",
+      "AwayTeam": "Dunfermline",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "31/10/2025",
+      "HomeTeam": "Ayr",
+      "AwayTeam": "Dunfermline",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/11/2025",
+      "HomeTeam": "Arbroath",
+      "AwayTeam": "Ross County",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/11/2025",
+      "HomeTeam": "Partick",
+      "AwayTeam": "Queens Park",
+      "FTHG": 5,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/11/2025",
+      "HomeTeam": "Raith Rvs",
+      "AwayTeam": "Morton",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "01/11/2025",
+      "HomeTeam": "St Johnstone",
+      "AwayTeam": "Airdrie Utd",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/11/2025",
+      "HomeTeam": "Airdrie Utd",
+      "AwayTeam": "Partick",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "08/11/2025",
+      "HomeTeam": "Dunfermline",
+      "AwayTeam": "St Johnstone",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "08/11/2025",
+      "HomeTeam": "Morton",
+      "AwayTeam": "Arbroath",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/11/2025",
+      "HomeTeam": "Queens Park",
+      "AwayTeam": "Raith Rvs",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/11/2025",
+      "HomeTeam": "Ross County",
+      "AwayTeam": "Ayr",
+      "FTHG": 3,
+      "FTAG": 3,
+      "FTR": "D"
+    },
+    {
+      "Date": "15/11/2025",
+      "HomeTeam": "Ayr",
+      "AwayTeam": "Arbroath",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "15/11/2025",
+      "HomeTeam": "Raith Rvs",
+      "AwayTeam": "Airdrie Utd",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "15/11/2025",
+      "HomeTeam": "Ross County",
+      "AwayTeam": "Morton",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "15/11/2025",
+      "HomeTeam": "St Johnstone",
+      "AwayTeam": "Queens Park",
+      "FTHG": 4,
+      "FTAG": 3,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/11/2025",
+      "HomeTeam": "Airdrie Utd",
+      "AwayTeam": "Ayr",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "22/11/2025",
+      "HomeTeam": "Arbroath",
+      "AwayTeam": "Raith Rvs",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "22/11/2025",
+      "HomeTeam": "Dunfermline",
+      "AwayTeam": "Morton",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/11/2025",
+      "HomeTeam": "Partick",
+      "AwayTeam": "St Johnstone",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/11/2025",
+      "HomeTeam": "Partick",
+      "AwayTeam": "Dunfermline",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/12/2025",
+      "HomeTeam": "Morton",
+      "AwayTeam": "Queens Park",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/12/2025",
+      "HomeTeam": "Ayr",
+      "AwayTeam": "Partick",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "06/12/2025",
+      "HomeTeam": "Dunfermline",
+      "AwayTeam": "Arbroath",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "06/12/2025",
+      "HomeTeam": "Ross County",
+      "AwayTeam": "Airdrie Utd",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "06/12/2025",
+      "HomeTeam": "St Johnstone",
+      "AwayTeam": "Raith Rvs",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "12/12/2025",
+      "HomeTeam": "Ayr",
+      "AwayTeam": "St Johnstone",
+      "FTHG": 2,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "13/12/2025",
+      "HomeTeam": "Arbroath",
+      "AwayTeam": "Partick",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/12/2025",
+      "HomeTeam": "Morton",
+      "AwayTeam": "Airdrie Utd",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "13/12/2025",
+      "HomeTeam": "Queens Park",
+      "AwayTeam": "Dunfermline",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "13/12/2025",
+      "HomeTeam": "Raith Rvs",
+      "AwayTeam": "Ross County",
+      "FTHG": 6,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/12/2025",
+      "HomeTeam": "Airdrie Utd",
+      "AwayTeam": "Queens Park",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/12/2025",
+      "HomeTeam": "Dunfermline",
+      "AwayTeam": "Ayr",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/12/2025",
+      "HomeTeam": "Partick",
+      "AwayTeam": "Raith Rvs",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "20/12/2025",
+      "HomeTeam": "Ross County",
+      "AwayTeam": "Arbroath",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/12/2025",
+      "HomeTeam": "St Johnstone",
+      "AwayTeam": "Morton",
+      "FTHG": 5,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/12/2025",
+      "HomeTeam": "Arbroath",
+      "AwayTeam": "Airdrie Utd",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "27/12/2025",
+      "HomeTeam": "Morton",
+      "AwayTeam": "Ayr",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "27/12/2025",
+      "HomeTeam": "Queens Park",
+      "AwayTeam": "Partick",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "27/12/2025",
+      "HomeTeam": "Raith Rvs",
+      "AwayTeam": "Dunfermline",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "27/12/2025",
+      "HomeTeam": "Ross County",
+      "AwayTeam": "St Johnstone",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "03/01/2026",
+      "HomeTeam": "Airdrie Utd",
+      "AwayTeam": "Raith Rvs",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "03/01/2026",
+      "HomeTeam": "Partick",
+      "AwayTeam": "Morton",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/01/2026",
+      "HomeTeam": "St Johnstone",
+      "AwayTeam": "Arbroath",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/01/2026",
+      "HomeTeam": "Ross County",
+      "AwayTeam": "Partick",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/01/2026",
+      "HomeTeam": "Ayr",
+      "AwayTeam": "Airdrie Utd",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "10/01/2026",
+      "HomeTeam": "Raith Rvs",
+      "AwayTeam": "Arbroath",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "23/01/2026",
+      "HomeTeam": "Arbroath",
+      "AwayTeam": "Morton",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "24/01/2026",
+      "HomeTeam": "Airdrie Utd",
+      "AwayTeam": "Ross County",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "24/01/2026",
+      "HomeTeam": "Partick",
+      "AwayTeam": "Ayr",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/01/2026",
+      "HomeTeam": "Raith Rvs",
+      "AwayTeam": "Queens Park",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/01/2026",
+      "HomeTeam": "St Johnstone",
+      "AwayTeam": "Dunfermline",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "30/01/2026",
+      "HomeTeam": "St Johnstone",
+      "AwayTeam": "Partick",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "31/01/2026",
+      "HomeTeam": "Ayr",
+      "AwayTeam": "Raith Rvs",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "31/01/2026",
+      "HomeTeam": "Dunfermline",
+      "AwayTeam": "Airdrie Utd",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "31/01/2026",
+      "HomeTeam": "Morton",
+      "AwayTeam": "Ross County",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "31/01/2026",
+      "HomeTeam": "Queens Park",
+      "AwayTeam": "Arbroath",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/02/2026",
+      "HomeTeam": "Queens Park",
+      "AwayTeam": "Ross County",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "13/02/2026",
+      "HomeTeam": "Airdrie Utd",
+      "AwayTeam": "St Johnstone",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "14/02/2026",
+      "HomeTeam": "Morton",
+      "AwayTeam": "Raith Rvs",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "14/02/2026",
+      "HomeTeam": "Ross County",
+      "AwayTeam": "Queens Park",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "17/02/2026",
+      "HomeTeam": "Morton",
+      "AwayTeam": "Dunfermline",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/02/2026",
+      "HomeTeam": "Raith Rvs",
+      "AwayTeam": "St Johnstone",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "21/02/2026",
+      "HomeTeam": "Arbroath",
+      "AwayTeam": "Dunfermline",
+      "FTHG": 4,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/02/2026",
+      "HomeTeam": "Ayr",
+      "AwayTeam": "Ross County",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "21/02/2026",
+      "HomeTeam": "Partick",
+      "AwayTeam": "Airdrie Utd",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/02/2026",
+      "HomeTeam": "Queens Park",
+      "AwayTeam": "Morton",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/02/2026",
+      "HomeTeam": "Dunfermline",
+      "AwayTeam": "Partick",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "24/02/2026",
+      "HomeTeam": "Queens Park",
+      "AwayTeam": "St Johnstone",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "28/02/2026",
+      "HomeTeam": "Airdrie Utd",
+      "AwayTeam": "Morton",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/02/2026",
+      "HomeTeam": "Dunfermline",
+      "AwayTeam": "Queens Park",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/02/2026",
+      "HomeTeam": "Partick",
+      "AwayTeam": "Arbroath",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "28/02/2026",
+      "HomeTeam": "Ross County",
+      "AwayTeam": "Raith Rvs",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/02/2026",
+      "HomeTeam": "St Johnstone",
+      "AwayTeam": "Ayr",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/03/2026",
+      "HomeTeam": "Arbroath",
+      "AwayTeam": "Ayr",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "03/03/2026",
+      "HomeTeam": "Dunfermline",
+      "AwayTeam": "Ross County",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    }
+  ]
+}

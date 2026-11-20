@@ -1,0 +1,4468 @@
+{
+  "matchweekDates": [
+    "07/08/2021",
+    "14/08/2021",
+    "17/08/2021",
+    "21/08/2021",
+    "28/08/2021",
+    "11/09/2021",
+    "18/09/2021",
+    "25/09/2021",
+    "28/09/2021",
+    "02/10/2021",
+    "09/10/2021",
+    "16/10/2021",
+    "19/10/2021",
+    "23/10/2021",
+    "30/10/2021",
+    "13/11/2021",
+    "20/11/2021",
+    "23/11/2021",
+    "27/11/2021",
+    "07/12/2021",
+    "11/12/2021",
+    "26/12/2021",
+    "01/01/2022",
+    "11/01/2022",
+    "15/01/2022",
+    "22/01/2022",
+    "29/01/2022",
+    "01/02/2022",
+    "05/02/2022",
+    "08/02/2022",
+    "12/02/2022",
+    "19/02/2022",
+    "22/02/2022",
+    "26/02/2022",
+    "05/03/2022",
+    "12/03/2022",
+    "15/03/2022",
+    "19/03/2022",
+    "26/03/2022",
+    "02/04/2022",
+    "09/04/2022",
+    "15/04/2022",
+    "18/04/2022",
+    "23/04/2022",
+    "26/04/2022",
+    "30/04/2022"
+  ],
+  "matches": [
+    {
+      "Date": "07/08/2021",
+      "HomeTeam": "Bolton",
+      "AwayTeam": "Milton Keynes Dons",
+      "FTHG": 3,
+      "FTAG": 3,
+      "FTR": "D"
+    },
+    {
+      "Date": "07/08/2021",
+      "HomeTeam": "Cambridge",
+      "AwayTeam": "Oxford",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "07/08/2021",
+      "HomeTeam": "Crewe",
+      "AwayTeam": "Cheltenham",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "07/08/2021",
+      "HomeTeam": "Doncaster",
+      "AwayTeam": "AFC Wimbledon",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "07/08/2021",
+      "HomeTeam": "Fleetwood Town",
+      "AwayTeam": "Portsmouth",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "07/08/2021",
+      "HomeTeam": "Gillingham",
+      "AwayTeam": "Lincoln",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "07/08/2021",
+      "HomeTeam": "Ipswich",
+      "AwayTeam": "Morecambe",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "07/08/2021",
+      "HomeTeam": "Rotherham",
+      "AwayTeam": "Plymouth",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/08/2021",
+      "HomeTeam": "Shrewsbury",
+      "AwayTeam": "Burton",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "07/08/2021",
+      "HomeTeam": "Sunderland",
+      "AwayTeam": "Wigan",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/08/2021",
+      "HomeTeam": "Wycombe",
+      "AwayTeam": "Accrington",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/08/2021",
+      "HomeTeam": "Charlton",
+      "AwayTeam": "Sheffield Weds",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "14/08/2021",
+      "HomeTeam": "Accrington",
+      "AwayTeam": "Cambridge",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/08/2021",
+      "HomeTeam": "AFC Wimbledon",
+      "AwayTeam": "Bolton",
+      "FTHG": 3,
+      "FTAG": 3,
+      "FTR": "D"
+    },
+    {
+      "Date": "14/08/2021",
+      "HomeTeam": "Burton",
+      "AwayTeam": "Ipswich",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/08/2021",
+      "HomeTeam": "Cheltenham",
+      "AwayTeam": "Wycombe",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "14/08/2021",
+      "HomeTeam": "Lincoln",
+      "AwayTeam": "Fleetwood Town",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/08/2021",
+      "HomeTeam": "Milton Keynes Dons",
+      "AwayTeam": "Sunderland",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "14/08/2021",
+      "HomeTeam": "Morecambe",
+      "AwayTeam": "Shrewsbury",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/08/2021",
+      "HomeTeam": "Oxford",
+      "AwayTeam": "Charlton",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/08/2021",
+      "HomeTeam": "Plymouth",
+      "AwayTeam": "Gillingham",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/08/2021",
+      "HomeTeam": "Portsmouth",
+      "AwayTeam": "Crewe",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/08/2021",
+      "HomeTeam": "Sheffield Weds",
+      "AwayTeam": "Doncaster",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/08/2021",
+      "HomeTeam": "Wigan",
+      "AwayTeam": "Rotherham",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/08/2021",
+      "HomeTeam": "Accrington",
+      "AwayTeam": "Doncaster",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/08/2021",
+      "HomeTeam": "AFC Wimbledon",
+      "AwayTeam": "Gillingham",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "17/08/2021",
+      "HomeTeam": "Burton",
+      "AwayTeam": "Sunderland",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/08/2021",
+      "HomeTeam": "Cheltenham",
+      "AwayTeam": "Ipswich",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/08/2021",
+      "HomeTeam": "Lincoln",
+      "AwayTeam": "Bolton",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "17/08/2021",
+      "HomeTeam": "Milton Keynes Dons",
+      "AwayTeam": "Charlton",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/08/2021",
+      "HomeTeam": "Morecambe",
+      "AwayTeam": "Rotherham",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "17/08/2021",
+      "HomeTeam": "Oxford",
+      "AwayTeam": "Crewe",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/08/2021",
+      "HomeTeam": "Plymouth",
+      "AwayTeam": "Cambridge",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "17/08/2021",
+      "HomeTeam": "Portsmouth",
+      "AwayTeam": "Shrewsbury",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/08/2021",
+      "HomeTeam": "Sheffield Weds",
+      "AwayTeam": "Fleetwood Town",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/08/2021",
+      "HomeTeam": "Wigan",
+      "AwayTeam": "Wycombe",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "21/08/2021",
+      "HomeTeam": "Rotherham",
+      "AwayTeam": "Sheffield Weds",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/08/2021",
+      "HomeTeam": "Bolton",
+      "AwayTeam": "Oxford",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/08/2021",
+      "HomeTeam": "Cambridge",
+      "AwayTeam": "Burton",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/08/2021",
+      "HomeTeam": "Charlton",
+      "AwayTeam": "Wigan",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/08/2021",
+      "HomeTeam": "Crewe",
+      "AwayTeam": "Accrington",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/08/2021",
+      "HomeTeam": "Doncaster",
+      "AwayTeam": "Portsmouth",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "21/08/2021",
+      "HomeTeam": "Fleetwood Town",
+      "AwayTeam": "Cheltenham",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/08/2021",
+      "HomeTeam": "Gillingham",
+      "AwayTeam": "Morecambe",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/08/2021",
+      "HomeTeam": "Ipswich",
+      "AwayTeam": "Milton Keynes Dons",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "21/08/2021",
+      "HomeTeam": "Shrewsbury",
+      "AwayTeam": "Plymouth",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/08/2021",
+      "HomeTeam": "Sunderland",
+      "AwayTeam": "AFC Wimbledon",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/08/2021",
+      "HomeTeam": "Wycombe",
+      "AwayTeam": "Lincoln",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/08/2021",
+      "HomeTeam": "Burton",
+      "AwayTeam": "Cheltenham",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "28/08/2021",
+      "HomeTeam": "Rotherham",
+      "AwayTeam": "Doncaster",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/08/2021",
+      "HomeTeam": "Cambridge",
+      "AwayTeam": "Bolton",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/08/2021",
+      "HomeTeam": "Charlton",
+      "AwayTeam": "Crewe",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/08/2021",
+      "HomeTeam": "Ipswich",
+      "AwayTeam": "AFC Wimbledon",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "28/08/2021",
+      "HomeTeam": "Milton Keynes Dons",
+      "AwayTeam": "Accrington",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/08/2021",
+      "HomeTeam": "Morecambe",
+      "AwayTeam": "Sheffield Weds",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/08/2021",
+      "HomeTeam": "Oxford",
+      "AwayTeam": "Lincoln",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/08/2021",
+      "HomeTeam": "Plymouth",
+      "AwayTeam": "Fleetwood Town",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "28/08/2021",
+      "HomeTeam": "Shrewsbury",
+      "AwayTeam": "Gillingham",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/08/2021",
+      "HomeTeam": "Sunderland",
+      "AwayTeam": "Wycombe",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/08/2021",
+      "HomeTeam": "Wigan",
+      "AwayTeam": "Portsmouth",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/09/2021",
+      "HomeTeam": "Accrington",
+      "AwayTeam": "Shrewsbury",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/09/2021",
+      "HomeTeam": "AFC Wimbledon",
+      "AwayTeam": "Oxford",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/09/2021",
+      "HomeTeam": "Cheltenham",
+      "AwayTeam": "Milton Keynes Dons",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "06/09/2021",
+      "HomeTeam": "Bolton",
+      "AwayTeam": "Burton",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "11/09/2021",
+      "HomeTeam": "Burton",
+      "AwayTeam": "Gillingham",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "11/09/2021",
+      "HomeTeam": "Cambridge",
+      "AwayTeam": "Lincoln",
+      "FTHG": 1,
+      "FTAG": 5,
+      "FTR": "A"
+    },
+    {
+      "Date": "11/09/2021",
+      "HomeTeam": "Charlton",
+      "AwayTeam": "Cheltenham",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "11/09/2021",
+      "HomeTeam": "Ipswich",
+      "AwayTeam": "Bolton",
+      "FTHG": 2,
+      "FTAG": 5,
+      "FTR": "A"
+    },
+    {
+      "Date": "11/09/2021",
+      "HomeTeam": "Milton Keynes Dons",
+      "AwayTeam": "Portsmouth",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/09/2021",
+      "HomeTeam": "Morecambe",
+      "AwayTeam": "AFC Wimbledon",
+      "FTHG": 3,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "11/09/2021",
+      "HomeTeam": "Oxford",
+      "AwayTeam": "Wycombe",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "11/09/2021",
+      "HomeTeam": "Plymouth",
+      "AwayTeam": "Sheffield Weds",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/09/2021",
+      "HomeTeam": "Rotherham",
+      "AwayTeam": "Fleetwood Town",
+      "FTHG": 2,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "11/09/2021",
+      "HomeTeam": "Shrewsbury",
+      "AwayTeam": "Crewe",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "11/09/2021",
+      "HomeTeam": "Sunderland",
+      "AwayTeam": "Accrington",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/09/2021",
+      "HomeTeam": "Wigan",
+      "AwayTeam": "Doncaster",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/09/2021",
+      "HomeTeam": "Lincoln",
+      "AwayTeam": "Rotherham",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "18/09/2021",
+      "HomeTeam": "Accrington",
+      "AwayTeam": "Wigan",
+      "FTHG": 1,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "18/09/2021",
+      "HomeTeam": "AFC Wimbledon",
+      "AwayTeam": "Plymouth",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "18/09/2021",
+      "HomeTeam": "Bolton",
+      "AwayTeam": "Rotherham",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "18/09/2021",
+      "HomeTeam": "Cheltenham",
+      "AwayTeam": "Oxford",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "18/09/2021",
+      "HomeTeam": "Crewe",
+      "AwayTeam": "Burton",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "18/09/2021",
+      "HomeTeam": "Doncaster",
+      "AwayTeam": "Morecambe",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "18/09/2021",
+      "HomeTeam": "Fleetwood Town",
+      "AwayTeam": "Sunderland",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "18/09/2021",
+      "HomeTeam": "Gillingham",
+      "AwayTeam": "Milton Keynes Dons",
+      "FTHG": 1,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "18/09/2021",
+      "HomeTeam": "Lincoln",
+      "AwayTeam": "Ipswich",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "18/09/2021",
+      "HomeTeam": "Portsmouth",
+      "AwayTeam": "Cambridge",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "18/09/2021",
+      "HomeTeam": "Sheffield Weds",
+      "AwayTeam": "Shrewsbury",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "18/09/2021",
+      "HomeTeam": "Wycombe",
+      "AwayTeam": "Charlton",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/09/2021",
+      "HomeTeam": "Crewe",
+      "AwayTeam": "Morecambe",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/09/2021",
+      "HomeTeam": "Gillingham",
+      "AwayTeam": "Charlton",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "21/09/2021",
+      "HomeTeam": "Portsmouth",
+      "AwayTeam": "Plymouth",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "25/09/2021",
+      "HomeTeam": "Burton",
+      "AwayTeam": "Lincoln",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "25/09/2021",
+      "HomeTeam": "Cambridge",
+      "AwayTeam": "Fleetwood Town",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "25/09/2021",
+      "HomeTeam": "Charlton",
+      "AwayTeam": "Portsmouth",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "25/09/2021",
+      "HomeTeam": "Ipswich",
+      "AwayTeam": "Sheffield Weds",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "25/09/2021",
+      "HomeTeam": "Milton Keynes Dons",
+      "AwayTeam": "Wycombe",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/09/2021",
+      "HomeTeam": "Morecambe",
+      "AwayTeam": "Accrington",
+      "FTHG": 3,
+      "FTAG": 3,
+      "FTR": "D"
+    },
+    {
+      "Date": "25/09/2021",
+      "HomeTeam": "Oxford",
+      "AwayTeam": "Gillingham",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "25/09/2021",
+      "HomeTeam": "Plymouth",
+      "AwayTeam": "Doncaster",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/09/2021",
+      "HomeTeam": "Rotherham",
+      "AwayTeam": "Crewe",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "25/09/2021",
+      "HomeTeam": "Shrewsbury",
+      "AwayTeam": "AFC Wimbledon",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/09/2021",
+      "HomeTeam": "Sunderland",
+      "AwayTeam": "Bolton",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/09/2021",
+      "HomeTeam": "Wigan",
+      "AwayTeam": "Cheltenham",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/09/2021",
+      "HomeTeam": "Burton",
+      "AwayTeam": "Portsmouth",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/09/2021",
+      "HomeTeam": "Cambridge",
+      "AwayTeam": "Gillingham",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "28/09/2021",
+      "HomeTeam": "Charlton",
+      "AwayTeam": "Bolton",
+      "FTHG": 1,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "28/09/2021",
+      "HomeTeam": "Ipswich",
+      "AwayTeam": "Doncaster",
+      "FTHG": 6,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/09/2021",
+      "HomeTeam": "Milton Keynes Dons",
+      "AwayTeam": "Fleetwood Town",
+      "FTHG": 3,
+      "FTAG": 3,
+      "FTR": "D"
+    },
+    {
+      "Date": "28/09/2021",
+      "HomeTeam": "Morecambe",
+      "AwayTeam": "Lincoln",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/09/2021",
+      "HomeTeam": "Oxford",
+      "AwayTeam": "Accrington",
+      "FTHG": 5,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/09/2021",
+      "HomeTeam": "Plymouth",
+      "AwayTeam": "Crewe",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "28/09/2021",
+      "HomeTeam": "Rotherham",
+      "AwayTeam": "AFC Wimbledon",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/09/2021",
+      "HomeTeam": "Shrewsbury",
+      "AwayTeam": "Wycombe",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "28/09/2021",
+      "HomeTeam": "Sunderland",
+      "AwayTeam": "Cheltenham",
+      "FTHG": 5,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/09/2021",
+      "HomeTeam": "Wigan",
+      "AwayTeam": "Sheffield Weds",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "02/10/2021",
+      "HomeTeam": "Accrington",
+      "AwayTeam": "Ipswich",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/10/2021",
+      "HomeTeam": "AFC Wimbledon",
+      "AwayTeam": "Burton",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "02/10/2021",
+      "HomeTeam": "Bolton",
+      "AwayTeam": "Shrewsbury",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/10/2021",
+      "HomeTeam": "Cheltenham",
+      "AwayTeam": "Rotherham",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "02/10/2021",
+      "HomeTeam": "Crewe",
+      "AwayTeam": "Cambridge",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "02/10/2021",
+      "HomeTeam": "Doncaster",
+      "AwayTeam": "Milton Keynes Dons",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/10/2021",
+      "HomeTeam": "Fleetwood Town",
+      "AwayTeam": "Charlton",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "02/10/2021",
+      "HomeTeam": "Gillingham",
+      "AwayTeam": "Wigan",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "02/10/2021",
+      "HomeTeam": "Lincoln",
+      "AwayTeam": "Plymouth",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "02/10/2021",
+      "HomeTeam": "Portsmouth",
+      "AwayTeam": "Sunderland",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/10/2021",
+      "HomeTeam": "Sheffield Weds",
+      "AwayTeam": "Oxford",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "02/10/2021",
+      "HomeTeam": "Wycombe",
+      "AwayTeam": "Morecambe",
+      "FTHG": 4,
+      "FTAG": 3,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/10/2021",
+      "HomeTeam": "Ipswich",
+      "AwayTeam": "Shrewsbury",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/10/2021",
+      "HomeTeam": "Plymouth",
+      "AwayTeam": "Burton",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/10/2021",
+      "HomeTeam": "Sheffield Weds",
+      "AwayTeam": "Bolton",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/10/2021",
+      "HomeTeam": "Wycombe",
+      "AwayTeam": "Gillingham",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/10/2021",
+      "HomeTeam": "Burton",
+      "AwayTeam": "Morecambe",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/10/2021",
+      "HomeTeam": "AFC Wimbledon",
+      "AwayTeam": "Sheffield Weds",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "16/10/2021",
+      "HomeTeam": "Bolton",
+      "AwayTeam": "Wigan",
+      "FTHG": 0,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "16/10/2021",
+      "HomeTeam": "Cambridge",
+      "AwayTeam": "Ipswich",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "16/10/2021",
+      "HomeTeam": "Cheltenham",
+      "AwayTeam": "Accrington",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/10/2021",
+      "HomeTeam": "Doncaster",
+      "AwayTeam": "Wycombe",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "16/10/2021",
+      "HomeTeam": "Fleetwood Town",
+      "AwayTeam": "Crewe",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/10/2021",
+      "HomeTeam": "Gillingham",
+      "AwayTeam": "Sunderland",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "16/10/2021",
+      "HomeTeam": "Lincoln",
+      "AwayTeam": "Charlton",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/10/2021",
+      "HomeTeam": "Oxford",
+      "AwayTeam": "Plymouth",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "16/10/2021",
+      "HomeTeam": "Rotherham",
+      "AwayTeam": "Portsmouth",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/10/2021",
+      "HomeTeam": "Shrewsbury",
+      "AwayTeam": "Milton Keynes Dons",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/10/2021",
+      "HomeTeam": "Cambridge",
+      "AwayTeam": "Sheffield Weds",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/10/2021",
+      "HomeTeam": "Charlton",
+      "AwayTeam": "Accrington",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/10/2021",
+      "HomeTeam": "Cheltenham",
+      "AwayTeam": "Morecambe",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/10/2021",
+      "HomeTeam": "Crewe",
+      "AwayTeam": "Sunderland",
+      "FTHG": 0,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/10/2021",
+      "HomeTeam": "Fleetwood Town",
+      "AwayTeam": "Burton",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/10/2021",
+      "HomeTeam": "Gillingham",
+      "AwayTeam": "Doncaster",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/10/2021",
+      "HomeTeam": "Lincoln",
+      "AwayTeam": "AFC Wimbledon",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/10/2021",
+      "HomeTeam": "Oxford",
+      "AwayTeam": "Shrewsbury",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/10/2021",
+      "HomeTeam": "Plymouth",
+      "AwayTeam": "Bolton",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/10/2021",
+      "HomeTeam": "Portsmouth",
+      "AwayTeam": "Ipswich",
+      "FTHG": 0,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/10/2021",
+      "HomeTeam": "Rotherham",
+      "AwayTeam": "Wycombe",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/10/2021",
+      "HomeTeam": "Wigan",
+      "AwayTeam": "Milton Keynes Dons",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "23/10/2021",
+      "HomeTeam": "Accrington",
+      "AwayTeam": "Portsmouth",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "23/10/2021",
+      "HomeTeam": "AFC Wimbledon",
+      "AwayTeam": "Wigan",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "23/10/2021",
+      "HomeTeam": "Bolton",
+      "AwayTeam": "Gillingham",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "23/10/2021",
+      "HomeTeam": "Burton",
+      "AwayTeam": "Oxford",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "23/10/2021",
+      "HomeTeam": "Doncaster",
+      "AwayTeam": "Cheltenham",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/10/2021",
+      "HomeTeam": "Ipswich",
+      "AwayTeam": "Fleetwood Town",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/10/2021",
+      "HomeTeam": "Milton Keynes Dons",
+      "AwayTeam": "Rotherham",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "23/10/2021",
+      "HomeTeam": "Morecambe",
+      "AwayTeam": "Plymouth",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "23/10/2021",
+      "HomeTeam": "Sheffield Weds",
+      "AwayTeam": "Lincoln",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "23/10/2021",
+      "HomeTeam": "Shrewsbury",
+      "AwayTeam": "Cambridge",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/10/2021",
+      "HomeTeam": "Sunderland",
+      "AwayTeam": "Charlton",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "23/10/2021",
+      "HomeTeam": "Wycombe",
+      "AwayTeam": "Crewe",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/10/2021",
+      "HomeTeam": "Doncaster",
+      "AwayTeam": "Cambridge",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "26/10/2021",
+      "HomeTeam": "Wigan",
+      "AwayTeam": "Lincoln",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "30/10/2021",
+      "HomeTeam": "Cambridge",
+      "AwayTeam": "AFC Wimbledon",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/10/2021",
+      "HomeTeam": "Charlton",
+      "AwayTeam": "Doncaster",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/10/2021",
+      "HomeTeam": "Cheltenham",
+      "AwayTeam": "Sheffield Weds",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "30/10/2021",
+      "HomeTeam": "Crewe",
+      "AwayTeam": "Milton Keynes Dons",
+      "FTHG": 1,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "30/10/2021",
+      "HomeTeam": "Fleetwood Town",
+      "AwayTeam": "Wycombe",
+      "FTHG": 3,
+      "FTAG": 3,
+      "FTR": "D"
+    },
+    {
+      "Date": "30/10/2021",
+      "HomeTeam": "Gillingham",
+      "AwayTeam": "Accrington",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "30/10/2021",
+      "HomeTeam": "Lincoln",
+      "AwayTeam": "Shrewsbury",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "30/10/2021",
+      "HomeTeam": "Oxford",
+      "AwayTeam": "Morecambe",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/10/2021",
+      "HomeTeam": "Plymouth",
+      "AwayTeam": "Ipswich",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/10/2021",
+      "HomeTeam": "Portsmouth",
+      "AwayTeam": "Bolton",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/10/2021",
+      "HomeTeam": "Rotherham",
+      "AwayTeam": "Sunderland",
+      "FTHG": 5,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/10/2021",
+      "HomeTeam": "Wigan",
+      "AwayTeam": "Burton",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/11/2021",
+      "HomeTeam": "Charlton",
+      "AwayTeam": "Rotherham",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "02/11/2021",
+      "HomeTeam": "Crewe",
+      "AwayTeam": "Doncaster",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "02/11/2021",
+      "HomeTeam": "Fleetwood Town",
+      "AwayTeam": "Wigan",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "02/11/2021",
+      "HomeTeam": "Morecambe",
+      "AwayTeam": "Cambridge",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "02/11/2021",
+      "HomeTeam": "Portsmouth",
+      "AwayTeam": "Cheltenham",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "02/11/2021",
+      "HomeTeam": "Sheffield Weds",
+      "AwayTeam": "Sunderland",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/11/2021",
+      "HomeTeam": "Wycombe",
+      "AwayTeam": "Ipswich",
+      "FTHG": 1,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/11/2021",
+      "HomeTeam": "Bolton",
+      "AwayTeam": "Crewe",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/11/2021",
+      "HomeTeam": "Accrington",
+      "AwayTeam": "Plymouth",
+      "FTHG": 1,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "13/11/2021",
+      "HomeTeam": "Burton",
+      "AwayTeam": "Charlton",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "13/11/2021",
+      "HomeTeam": "Ipswich",
+      "AwayTeam": "Oxford",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "13/11/2021",
+      "HomeTeam": "Milton Keynes Dons",
+      "AwayTeam": "Cambridge",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/11/2021",
+      "HomeTeam": "Sheffield Weds",
+      "AwayTeam": "Gillingham",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "13/11/2021",
+      "HomeTeam": "Wycombe",
+      "AwayTeam": "Portsmouth",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/11/2021",
+      "HomeTeam": "Accrington",
+      "AwayTeam": "Sheffield Weds",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/11/2021",
+      "HomeTeam": "Charlton",
+      "AwayTeam": "Plymouth",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/11/2021",
+      "HomeTeam": "Cheltenham",
+      "AwayTeam": "Shrewsbury",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/11/2021",
+      "HomeTeam": "Crewe",
+      "AwayTeam": "Gillingham",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/11/2021",
+      "HomeTeam": "Doncaster",
+      "AwayTeam": "Lincoln",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "20/11/2021",
+      "HomeTeam": "Fleetwood Town",
+      "AwayTeam": "Morecambe",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/11/2021",
+      "HomeTeam": "Milton Keynes Dons",
+      "AwayTeam": "Burton",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/11/2021",
+      "HomeTeam": "Portsmouth",
+      "AwayTeam": "AFC Wimbledon",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/11/2021",
+      "HomeTeam": "Rotherham",
+      "AwayTeam": "Cambridge",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/11/2021",
+      "HomeTeam": "Sunderland",
+      "AwayTeam": "Ipswich",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/11/2021",
+      "HomeTeam": "Wycombe",
+      "AwayTeam": "Bolton",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/11/2021",
+      "HomeTeam": "AFC Wimbledon",
+      "AwayTeam": "Crewe",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/11/2021",
+      "HomeTeam": "Burton",
+      "AwayTeam": "Accrington",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/11/2021",
+      "HomeTeam": "Cambridge",
+      "AwayTeam": "Wigan",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "23/11/2021",
+      "HomeTeam": "Gillingham",
+      "AwayTeam": "Cheltenham",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "23/11/2021",
+      "HomeTeam": "Ipswich",
+      "AwayTeam": "Rotherham",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "23/11/2021",
+      "HomeTeam": "Lincoln",
+      "AwayTeam": "Portsmouth",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "23/11/2021",
+      "HomeTeam": "Morecambe",
+      "AwayTeam": "Charlton",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "23/11/2021",
+      "HomeTeam": "Oxford",
+      "AwayTeam": "Fleetwood Town",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/11/2021",
+      "HomeTeam": "Plymouth",
+      "AwayTeam": "Wycombe",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "23/11/2021",
+      "HomeTeam": "Sheffield Weds",
+      "AwayTeam": "Milton Keynes Dons",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/11/2021",
+      "HomeTeam": "Shrewsbury",
+      "AwayTeam": "Sunderland",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "23/11/2021",
+      "HomeTeam": "Bolton",
+      "AwayTeam": "Doncaster",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/11/2021",
+      "HomeTeam": "AFC Wimbledon",
+      "AwayTeam": "Fleetwood Town",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "27/11/2021",
+      "HomeTeam": "Bolton",
+      "AwayTeam": "Cheltenham",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "27/11/2021",
+      "HomeTeam": "Burton",
+      "AwayTeam": "Doncaster",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/11/2021",
+      "HomeTeam": "Cambridge",
+      "AwayTeam": "Sunderland",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "27/11/2021",
+      "HomeTeam": "Gillingham",
+      "AwayTeam": "Portsmouth",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "27/11/2021",
+      "HomeTeam": "Morecambe",
+      "AwayTeam": "Milton Keynes Dons",
+      "FTHG": 0,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "27/11/2021",
+      "HomeTeam": "Oxford",
+      "AwayTeam": "Rotherham",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "27/11/2021",
+      "HomeTeam": "Plymouth",
+      "AwayTeam": "Wigan",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "27/11/2021",
+      "HomeTeam": "Sheffield Weds",
+      "AwayTeam": "Wycombe",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "27/11/2021",
+      "HomeTeam": "Shrewsbury",
+      "AwayTeam": "Charlton",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/11/2021",
+      "HomeTeam": "Lincoln",
+      "AwayTeam": "Accrington",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "28/11/2021",
+      "HomeTeam": "Ipswich",
+      "AwayTeam": "Crewe",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/12/2021",
+      "HomeTeam": "Accrington",
+      "AwayTeam": "Fleetwood Town",
+      "FTHG": 5,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/12/2021",
+      "HomeTeam": "Sunderland",
+      "AwayTeam": "Oxford",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "07/12/2021",
+      "HomeTeam": "Accrington",
+      "AwayTeam": "AFC Wimbledon",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "07/12/2021",
+      "HomeTeam": "Charlton",
+      "AwayTeam": "Ipswich",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/12/2021",
+      "HomeTeam": "Cheltenham",
+      "AwayTeam": "Cambridge",
+      "FTHG": 0,
+      "FTAG": 5,
+      "FTR": "A"
+    },
+    {
+      "Date": "07/12/2021",
+      "HomeTeam": "Crewe",
+      "AwayTeam": "Lincoln",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/12/2021",
+      "HomeTeam": "Doncaster",
+      "AwayTeam": "Oxford",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "07/12/2021",
+      "HomeTeam": "Fleetwood Town",
+      "AwayTeam": "Bolton",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/12/2021",
+      "HomeTeam": "Portsmouth",
+      "AwayTeam": "Sheffield Weds",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "07/12/2021",
+      "HomeTeam": "Rotherham",
+      "AwayTeam": "Gillingham",
+      "FTHG": 5,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/12/2021",
+      "HomeTeam": "Sunderland",
+      "AwayTeam": "Morecambe",
+      "FTHG": 5,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/12/2021",
+      "HomeTeam": "Wycombe",
+      "AwayTeam": "Burton",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/12/2021",
+      "HomeTeam": "Milton Keynes Dons",
+      "AwayTeam": "Plymouth",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "08/12/2021",
+      "HomeTeam": "Wigan",
+      "AwayTeam": "Shrewsbury",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/12/2021",
+      "HomeTeam": "Accrington",
+      "AwayTeam": "Bolton",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/12/2021",
+      "HomeTeam": "Charlton",
+      "AwayTeam": "Cambridge",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/12/2021",
+      "HomeTeam": "Cheltenham",
+      "AwayTeam": "Lincoln",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "11/12/2021",
+      "HomeTeam": "Crewe",
+      "AwayTeam": "Sheffield Weds",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "11/12/2021",
+      "HomeTeam": "Doncaster",
+      "AwayTeam": "Shrewsbury",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/12/2021",
+      "HomeTeam": "Fleetwood Town",
+      "AwayTeam": "Gillingham",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/12/2021",
+      "HomeTeam": "Milton Keynes Dons",
+      "AwayTeam": "Oxford",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "11/12/2021",
+      "HomeTeam": "Portsmouth",
+      "AwayTeam": "Morecambe",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/12/2021",
+      "HomeTeam": "Rotherham",
+      "AwayTeam": "Burton",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/12/2021",
+      "HomeTeam": "Sunderland",
+      "AwayTeam": "Plymouth",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/12/2021",
+      "HomeTeam": "Wigan",
+      "AwayTeam": "Ipswich",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "11/12/2021",
+      "HomeTeam": "Wycombe",
+      "AwayTeam": "AFC Wimbledon",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "18/12/2021",
+      "HomeTeam": "Cambridge",
+      "AwayTeam": "Rotherham",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "18/12/2021",
+      "HomeTeam": "Ipswich",
+      "AwayTeam": "Sunderland",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "18/12/2021",
+      "HomeTeam": "Morecambe",
+      "AwayTeam": "Fleetwood Town",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "18/12/2021",
+      "HomeTeam": "Oxford",
+      "AwayTeam": "Wigan",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "18/12/2021",
+      "HomeTeam": "Plymouth",
+      "AwayTeam": "Charlton",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "18/12/2021",
+      "HomeTeam": "Shrewsbury",
+      "AwayTeam": "Cheltenham",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/12/2021",
+      "HomeTeam": "Accrington",
+      "AwayTeam": "Rotherham",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/12/2021",
+      "HomeTeam": "Cheltenham",
+      "AwayTeam": "Plymouth",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/12/2021",
+      "HomeTeam": "Fleetwood Town",
+      "AwayTeam": "Shrewsbury",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/12/2021",
+      "HomeTeam": "Lincoln",
+      "AwayTeam": "Milton Keynes Dons",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "27/12/2021",
+      "HomeTeam": "Doncaster",
+      "AwayTeam": "Sunderland",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "29/12/2021",
+      "HomeTeam": "Ipswich",
+      "AwayTeam": "Wycombe",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/12/2021",
+      "HomeTeam": "Morecambe",
+      "AwayTeam": "Crewe",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "29/12/2021",
+      "HomeTeam": "Oxford",
+      "AwayTeam": "AFC Wimbledon",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/12/2021",
+      "HomeTeam": "Shrewsbury",
+      "AwayTeam": "Accrington",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "30/12/2021",
+      "HomeTeam": "Sunderland",
+      "AwayTeam": "Sheffield Weds",
+      "FTHG": 5,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/01/2022",
+      "HomeTeam": "Burton",
+      "AwayTeam": "Crewe",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/01/2022",
+      "HomeTeam": "Charlton",
+      "AwayTeam": "Wycombe",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/01/2022",
+      "HomeTeam": "Milton Keynes Dons",
+      "AwayTeam": "Gillingham",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "01/01/2022",
+      "HomeTeam": "Oxford",
+      "AwayTeam": "Cheltenham",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "01/01/2022",
+      "HomeTeam": "Rotherham",
+      "AwayTeam": "Bolton",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/01/2022",
+      "HomeTeam": "Morecambe",
+      "AwayTeam": "Doncaster",
+      "FTHG": 4,
+      "FTAG": 3,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/01/2022",
+      "HomeTeam": "Shrewsbury",
+      "AwayTeam": "Sheffield Weds",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/01/2022",
+      "HomeTeam": "Cambridge",
+      "AwayTeam": "Portsmouth",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "08/01/2022",
+      "HomeTeam": "Wycombe",
+      "AwayTeam": "Sunderland",
+      "FTHG": 3,
+      "FTAG": 3,
+      "FTR": "D"
+    },
+    {
+      "Date": "08/01/2022",
+      "HomeTeam": "Accrington",
+      "AwayTeam": "Milton Keynes Dons",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "08/01/2022",
+      "HomeTeam": "Cheltenham",
+      "AwayTeam": "Burton",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "08/01/2022",
+      "HomeTeam": "Doncaster",
+      "AwayTeam": "Fleetwood Town",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "08/01/2022",
+      "HomeTeam": "Gillingham",
+      "AwayTeam": "Ipswich",
+      "FTHG": 0,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "08/01/2022",
+      "HomeTeam": "Lincoln",
+      "AwayTeam": "Oxford",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/01/2022",
+      "HomeTeam": "Milton Keynes Dons",
+      "AwayTeam": "AFC Wimbledon",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/01/2022",
+      "HomeTeam": "Sunderland",
+      "AwayTeam": "Lincoln",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "11/01/2022",
+      "HomeTeam": "Bolton",
+      "AwayTeam": "Wycombe",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/01/2022",
+      "HomeTeam": "Crewe",
+      "AwayTeam": "Charlton",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/01/2022",
+      "HomeTeam": "Accrington",
+      "AwayTeam": "Sunderland",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "15/01/2022",
+      "HomeTeam": "AFC Wimbledon",
+      "AwayTeam": "Morecambe",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "15/01/2022",
+      "HomeTeam": "Bolton",
+      "AwayTeam": "Ipswich",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/01/2022",
+      "HomeTeam": "Cheltenham",
+      "AwayTeam": "Charlton",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "15/01/2022",
+      "HomeTeam": "Crewe",
+      "AwayTeam": "Shrewsbury",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "15/01/2022",
+      "HomeTeam": "Doncaster",
+      "AwayTeam": "Wigan",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "15/01/2022",
+      "HomeTeam": "Fleetwood Town",
+      "AwayTeam": "Rotherham",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/01/2022",
+      "HomeTeam": "Gillingham",
+      "AwayTeam": "Burton",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "15/01/2022",
+      "HomeTeam": "Lincoln",
+      "AwayTeam": "Cambridge",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "15/01/2022",
+      "HomeTeam": "Portsmouth",
+      "AwayTeam": "Milton Keynes Dons",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "15/01/2022",
+      "HomeTeam": "Sheffield Weds",
+      "AwayTeam": "Plymouth",
+      "FTHG": 4,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/01/2022",
+      "HomeTeam": "Wycombe",
+      "AwayTeam": "Oxford",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "18/01/2022",
+      "HomeTeam": "AFC Wimbledon",
+      "AwayTeam": "Portsmouth",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "18/01/2022",
+      "HomeTeam": "Cambridge",
+      "AwayTeam": "Doncaster",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "18/01/2022",
+      "HomeTeam": "Morecambe",
+      "AwayTeam": "Wigan",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "22/01/2022",
+      "HomeTeam": "Burton",
+      "AwayTeam": "AFC Wimbledon",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "22/01/2022",
+      "HomeTeam": "Cambridge",
+      "AwayTeam": "Crewe",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/01/2022",
+      "HomeTeam": "Charlton",
+      "AwayTeam": "Fleetwood Town",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/01/2022",
+      "HomeTeam": "Ipswich",
+      "AwayTeam": "Accrington",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/01/2022",
+      "HomeTeam": "Milton Keynes Dons",
+      "AwayTeam": "Doncaster",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "22/01/2022",
+      "HomeTeam": "Morecambe",
+      "AwayTeam": "Wycombe",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/01/2022",
+      "HomeTeam": "Oxford",
+      "AwayTeam": "Sheffield Weds",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/01/2022",
+      "HomeTeam": "Plymouth",
+      "AwayTeam": "Lincoln",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "22/01/2022",
+      "HomeTeam": "Rotherham",
+      "AwayTeam": "Cheltenham",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/01/2022",
+      "HomeTeam": "Shrewsbury",
+      "AwayTeam": "Bolton",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "22/01/2022",
+      "HomeTeam": "Sunderland",
+      "AwayTeam": "Portsmouth",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/01/2022",
+      "HomeTeam": "Wigan",
+      "AwayTeam": "Gillingham",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/01/2022",
+      "HomeTeam": "AFC Wimbledon",
+      "AwayTeam": "Ipswich",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "25/01/2022",
+      "HomeTeam": "Burton",
+      "AwayTeam": "Milton Keynes Dons",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "25/01/2022",
+      "HomeTeam": "Fleetwood Town",
+      "AwayTeam": "Plymouth",
+      "FTHG": 3,
+      "FTAG": 3,
+      "FTR": "D"
+    },
+    {
+      "Date": "25/01/2022",
+      "HomeTeam": "Gillingham",
+      "AwayTeam": "Shrewsbury",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "29/01/2022",
+      "HomeTeam": "Accrington",
+      "AwayTeam": "Morecambe",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "29/01/2022",
+      "HomeTeam": "AFC Wimbledon",
+      "AwayTeam": "Shrewsbury",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "29/01/2022",
+      "HomeTeam": "Bolton",
+      "AwayTeam": "Sunderland",
+      "FTHG": 6,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/01/2022",
+      "HomeTeam": "Cheltenham",
+      "AwayTeam": "Wigan",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "29/01/2022",
+      "HomeTeam": "Crewe",
+      "AwayTeam": "Rotherham",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "29/01/2022",
+      "HomeTeam": "Doncaster",
+      "AwayTeam": "Plymouth",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "29/01/2022",
+      "HomeTeam": "Fleetwood Town",
+      "AwayTeam": "Cambridge",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "29/01/2022",
+      "HomeTeam": "Gillingham",
+      "AwayTeam": "Oxford",
+      "FTHG": 2,
+      "FTAG": 7,
+      "FTR": "A"
+    },
+    {
+      "Date": "29/01/2022",
+      "HomeTeam": "Lincoln",
+      "AwayTeam": "Burton",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "29/01/2022",
+      "HomeTeam": "Sheffield Weds",
+      "AwayTeam": "Ipswich",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/01/2022",
+      "HomeTeam": "Wycombe",
+      "AwayTeam": "Milton Keynes Dons",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "31/01/2022",
+      "HomeTeam": "Portsmouth",
+      "AwayTeam": "Charlton",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/02/2022",
+      "HomeTeam": "AFC Wimbledon",
+      "AwayTeam": "Cheltenham",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "01/02/2022",
+      "HomeTeam": "Doncaster",
+      "AwayTeam": "Rotherham",
+      "FTHG": 0,
+      "FTAG": 5,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/02/2022",
+      "HomeTeam": "Gillingham",
+      "AwayTeam": "Crewe",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/02/2022",
+      "HomeTeam": "Sheffield Weds",
+      "AwayTeam": "Morecambe",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/02/2022",
+      "HomeTeam": "Wigan",
+      "AwayTeam": "Oxford",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "01/02/2022",
+      "HomeTeam": "Bolton",
+      "AwayTeam": "Cambridge",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/02/2022",
+      "HomeTeam": "Burton",
+      "AwayTeam": "Sheffield Weds",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "05/02/2022",
+      "HomeTeam": "Charlton",
+      "AwayTeam": "AFC Wimbledon",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/02/2022",
+      "HomeTeam": "Ipswich",
+      "AwayTeam": "Gillingham",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/02/2022",
+      "HomeTeam": "Milton Keynes Dons",
+      "AwayTeam": "Lincoln",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/02/2022",
+      "HomeTeam": "Morecambe",
+      "AwayTeam": "Bolton",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/02/2022",
+      "HomeTeam": "Oxford",
+      "AwayTeam": "Portsmouth",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/02/2022",
+      "HomeTeam": "Rotherham",
+      "AwayTeam": "Accrington",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/02/2022",
+      "HomeTeam": "Shrewsbury",
+      "AwayTeam": "Fleetwood Town",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/02/2022",
+      "HomeTeam": "Sunderland",
+      "AwayTeam": "Doncaster",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "08/02/2022",
+      "HomeTeam": "Accrington",
+      "AwayTeam": "Oxford",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/02/2022",
+      "HomeTeam": "AFC Wimbledon",
+      "AwayTeam": "Rotherham",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "08/02/2022",
+      "HomeTeam": "Cheltenham",
+      "AwayTeam": "Sunderland",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/02/2022",
+      "HomeTeam": "Crewe",
+      "AwayTeam": "Plymouth",
+      "FTHG": 1,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "08/02/2022",
+      "HomeTeam": "Doncaster",
+      "AwayTeam": "Ipswich",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "08/02/2022",
+      "HomeTeam": "Fleetwood Town",
+      "AwayTeam": "Milton Keynes Dons",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "08/02/2022",
+      "HomeTeam": "Gillingham",
+      "AwayTeam": "Cambridge",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/02/2022",
+      "HomeTeam": "Lincoln",
+      "AwayTeam": "Morecambe",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/02/2022",
+      "HomeTeam": "Portsmouth",
+      "AwayTeam": "Burton",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/02/2022",
+      "HomeTeam": "Sheffield Weds",
+      "AwayTeam": "Wigan",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/02/2022",
+      "HomeTeam": "Wycombe",
+      "AwayTeam": "Shrewsbury",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "08/02/2022",
+      "HomeTeam": "Bolton",
+      "AwayTeam": "Charlton",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/02/2022",
+      "HomeTeam": "Accrington",
+      "AwayTeam": "Crewe",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/02/2022",
+      "HomeTeam": "AFC Wimbledon",
+      "AwayTeam": "Sunderland",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "12/02/2022",
+      "HomeTeam": "Burton",
+      "AwayTeam": "Cambridge",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "12/02/2022",
+      "HomeTeam": "Cheltenham",
+      "AwayTeam": "Fleetwood Town",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/02/2022",
+      "HomeTeam": "Lincoln",
+      "AwayTeam": "Wycombe",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "12/02/2022",
+      "HomeTeam": "Milton Keynes Dons",
+      "AwayTeam": "Ipswich",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "12/02/2022",
+      "HomeTeam": "Morecambe",
+      "AwayTeam": "Gillingham",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "12/02/2022",
+      "HomeTeam": "Oxford",
+      "AwayTeam": "Bolton",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/02/2022",
+      "HomeTeam": "Plymouth",
+      "AwayTeam": "Shrewsbury",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/02/2022",
+      "HomeTeam": "Portsmouth",
+      "AwayTeam": "Doncaster",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/02/2022",
+      "HomeTeam": "Wigan",
+      "AwayTeam": "Charlton",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/02/2022",
+      "HomeTeam": "Sheffield Weds",
+      "AwayTeam": "Rotherham",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "15/02/2022",
+      "HomeTeam": "Burton",
+      "AwayTeam": "Bolton",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/02/2022",
+      "HomeTeam": "Lincoln",
+      "AwayTeam": "Doncaster",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "15/02/2022",
+      "HomeTeam": "Wigan",
+      "AwayTeam": "Crewe",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "18/02/2022",
+      "HomeTeam": "Rotherham",
+      "AwayTeam": "Wigan",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/02/2022",
+      "HomeTeam": "Bolton",
+      "AwayTeam": "AFC Wimbledon",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/02/2022",
+      "HomeTeam": "Cambridge",
+      "AwayTeam": "Accrington",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/02/2022",
+      "HomeTeam": "Charlton",
+      "AwayTeam": "Oxford",
+      "FTHG": 0,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/02/2022",
+      "HomeTeam": "Doncaster",
+      "AwayTeam": "Sheffield Weds",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/02/2022",
+      "HomeTeam": "Gillingham",
+      "AwayTeam": "Plymouth",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/02/2022",
+      "HomeTeam": "Ipswich",
+      "AwayTeam": "Burton",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/02/2022",
+      "HomeTeam": "Sunderland",
+      "AwayTeam": "Milton Keynes Dons",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/02/2022",
+      "HomeTeam": "Wycombe",
+      "AwayTeam": "Cheltenham",
+      "FTHG": 5,
+      "FTAG": 5,
+      "FTR": "D"
+    },
+    {
+      "Date": "22/02/2022",
+      "HomeTeam": "Cambridge",
+      "AwayTeam": "Plymouth",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/02/2022",
+      "HomeTeam": "Charlton",
+      "AwayTeam": "Milton Keynes Dons",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "22/02/2022",
+      "HomeTeam": "Crewe",
+      "AwayTeam": "Oxford",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "22/02/2022",
+      "HomeTeam": "Doncaster",
+      "AwayTeam": "Accrington",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/02/2022",
+      "HomeTeam": "Gillingham",
+      "AwayTeam": "AFC Wimbledon",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "22/02/2022",
+      "HomeTeam": "Ipswich",
+      "AwayTeam": "Cheltenham",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "22/02/2022",
+      "HomeTeam": "Rotherham",
+      "AwayTeam": "Morecambe",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/02/2022",
+      "HomeTeam": "Shrewsbury",
+      "AwayTeam": "Portsmouth",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "22/02/2022",
+      "HomeTeam": "Sunderland",
+      "AwayTeam": "Burton",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "22/02/2022",
+      "HomeTeam": "Wycombe",
+      "AwayTeam": "Wigan",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "22/02/2022",
+      "HomeTeam": "Bolton",
+      "AwayTeam": "Lincoln",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/02/2022",
+      "HomeTeam": "Accrington",
+      "AwayTeam": "Wycombe",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/02/2022",
+      "HomeTeam": "AFC Wimbledon",
+      "AwayTeam": "Doncaster",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "26/02/2022",
+      "HomeTeam": "Burton",
+      "AwayTeam": "Shrewsbury",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/02/2022",
+      "HomeTeam": "Cheltenham",
+      "AwayTeam": "Crewe",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/02/2022",
+      "HomeTeam": "Lincoln",
+      "AwayTeam": "Gillingham",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/02/2022",
+      "HomeTeam": "Milton Keynes Dons",
+      "AwayTeam": "Bolton",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/02/2022",
+      "HomeTeam": "Morecambe",
+      "AwayTeam": "Ipswich",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "26/02/2022",
+      "HomeTeam": "Oxford",
+      "AwayTeam": "Cambridge",
+      "FTHG": 4,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/02/2022",
+      "HomeTeam": "Plymouth",
+      "AwayTeam": "Rotherham",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/02/2022",
+      "HomeTeam": "Portsmouth",
+      "AwayTeam": "Fleetwood Town",
+      "FTHG": 3,
+      "FTAG": 3,
+      "FTR": "D"
+    },
+    {
+      "Date": "26/02/2022",
+      "HomeTeam": "Sheffield Weds",
+      "AwayTeam": "Charlton",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/02/2022",
+      "HomeTeam": "Wigan",
+      "AwayTeam": "Sunderland",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/03/2022",
+      "HomeTeam": "Portsmouth",
+      "AwayTeam": "Oxford",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/03/2022",
+      "HomeTeam": "Sheffield Weds",
+      "AwayTeam": "Burton",
+      "FTHG": 5,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/03/2022",
+      "HomeTeam": "Shrewsbury",
+      "AwayTeam": "Rotherham",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "01/03/2022",
+      "HomeTeam": "Wigan",
+      "AwayTeam": "Fleetwood Town",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/03/2022",
+      "HomeTeam": "Wycombe",
+      "AwayTeam": "Cambridge",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/03/2022",
+      "HomeTeam": "Cambridge",
+      "AwayTeam": "Shrewsbury",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/03/2022",
+      "HomeTeam": "Charlton",
+      "AwayTeam": "Sunderland",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/03/2022",
+      "HomeTeam": "Cheltenham",
+      "AwayTeam": "Doncaster",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/03/2022",
+      "HomeTeam": "Crewe",
+      "AwayTeam": "Wycombe",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "05/03/2022",
+      "HomeTeam": "Fleetwood Town",
+      "AwayTeam": "Ipswich",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "05/03/2022",
+      "HomeTeam": "Gillingham",
+      "AwayTeam": "Bolton",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "05/03/2022",
+      "HomeTeam": "Lincoln",
+      "AwayTeam": "Sheffield Weds",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/03/2022",
+      "HomeTeam": "Oxford",
+      "AwayTeam": "Burton",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/03/2022",
+      "HomeTeam": "Plymouth",
+      "AwayTeam": "Morecambe",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/03/2022",
+      "HomeTeam": "Portsmouth",
+      "AwayTeam": "Accrington",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/03/2022",
+      "HomeTeam": "Rotherham",
+      "AwayTeam": "Milton Keynes Dons",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "05/03/2022",
+      "HomeTeam": "Wigan",
+      "AwayTeam": "AFC Wimbledon",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/03/2022",
+      "HomeTeam": "Crewe",
+      "AwayTeam": "Portsmouth",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "08/03/2022",
+      "HomeTeam": "Ipswich",
+      "AwayTeam": "Lincoln",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/03/2022",
+      "HomeTeam": "Milton Keynes Dons",
+      "AwayTeam": "Cheltenham",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/03/2022",
+      "HomeTeam": "Plymouth",
+      "AwayTeam": "AFC Wimbledon",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/03/2022",
+      "HomeTeam": "Sunderland",
+      "AwayTeam": "Fleetwood Town",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/03/2022",
+      "HomeTeam": "Bolton",
+      "AwayTeam": "Morecambe",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "12/03/2022",
+      "HomeTeam": "Accrington",
+      "AwayTeam": "Charlton",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/03/2022",
+      "HomeTeam": "AFC Wimbledon",
+      "AwayTeam": "Lincoln",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/03/2022",
+      "HomeTeam": "Bolton",
+      "AwayTeam": "Plymouth",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/03/2022",
+      "HomeTeam": "Burton",
+      "AwayTeam": "Fleetwood Town",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/03/2022",
+      "HomeTeam": "Doncaster",
+      "AwayTeam": "Gillingham",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/03/2022",
+      "HomeTeam": "Ipswich",
+      "AwayTeam": "Portsmouth",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "12/03/2022",
+      "HomeTeam": "Milton Keynes Dons",
+      "AwayTeam": "Wigan",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "12/03/2022",
+      "HomeTeam": "Morecambe",
+      "AwayTeam": "Cheltenham",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/03/2022",
+      "HomeTeam": "Sheffield Weds",
+      "AwayTeam": "Cambridge",
+      "FTHG": 6,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/03/2022",
+      "HomeTeam": "Shrewsbury",
+      "AwayTeam": "Oxford",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/03/2022",
+      "HomeTeam": "Sunderland",
+      "AwayTeam": "Crewe",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/03/2022",
+      "HomeTeam": "Wycombe",
+      "AwayTeam": "Rotherham",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "15/03/2022",
+      "HomeTeam": "Charlton",
+      "AwayTeam": "Gillingham",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/03/2022",
+      "HomeTeam": "Crewe",
+      "AwayTeam": "Wigan",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "15/03/2022",
+      "HomeTeam": "Plymouth",
+      "AwayTeam": "Portsmouth",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/03/2022",
+      "HomeTeam": "Rotherham",
+      "AwayTeam": "Lincoln",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/03/2022",
+      "HomeTeam": "Sheffield Weds",
+      "AwayTeam": "Accrington",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "15/03/2022",
+      "HomeTeam": "Shrewsbury",
+      "AwayTeam": "Morecambe",
+      "FTHG": 5,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/03/2022",
+      "HomeTeam": "Wycombe",
+      "AwayTeam": "Fleetwood Town",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/03/2022",
+      "HomeTeam": "Cambridge",
+      "AwayTeam": "Milton Keynes Dons",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/03/2022",
+      "HomeTeam": "Charlton",
+      "AwayTeam": "Burton",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/03/2022",
+      "HomeTeam": "Cheltenham",
+      "AwayTeam": "AFC Wimbledon",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/03/2022",
+      "HomeTeam": "Crewe",
+      "AwayTeam": "Bolton",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/03/2022",
+      "HomeTeam": "Fleetwood Town",
+      "AwayTeam": "Doncaster",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/03/2022",
+      "HomeTeam": "Gillingham",
+      "AwayTeam": "Sheffield Weds",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/03/2022",
+      "HomeTeam": "Lincoln",
+      "AwayTeam": "Sunderland",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/03/2022",
+      "HomeTeam": "Oxford",
+      "AwayTeam": "Ipswich",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/03/2022",
+      "HomeTeam": "Plymouth",
+      "AwayTeam": "Accrington",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/03/2022",
+      "HomeTeam": "Portsmouth",
+      "AwayTeam": "Wycombe",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/03/2022",
+      "HomeTeam": "Rotherham",
+      "AwayTeam": "Shrewsbury",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/03/2022",
+      "HomeTeam": "Wigan",
+      "AwayTeam": "Morecambe",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/03/2022",
+      "HomeTeam": "Plymouth",
+      "AwayTeam": "Cheltenham",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/03/2022",
+      "HomeTeam": "Accrington",
+      "AwayTeam": "Gillingham",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/03/2022",
+      "HomeTeam": "AFC Wimbledon",
+      "AwayTeam": "Cambridge",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/03/2022",
+      "HomeTeam": "Doncaster",
+      "AwayTeam": "Charlton",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/03/2022",
+      "HomeTeam": "Ipswich",
+      "AwayTeam": "Plymouth",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/03/2022",
+      "HomeTeam": "Sheffield Weds",
+      "AwayTeam": "Cheltenham",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/03/2022",
+      "HomeTeam": "Shrewsbury",
+      "AwayTeam": "Lincoln",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/04/2022",
+      "HomeTeam": "Wigan",
+      "AwayTeam": "Bolton",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "02/04/2022",
+      "HomeTeam": "Accrington",
+      "AwayTeam": "Cheltenham",
+      "FTHG": 4,
+      "FTAG": 4,
+      "FTR": "D"
+    },
+    {
+      "Date": "02/04/2022",
+      "HomeTeam": "Charlton",
+      "AwayTeam": "Lincoln",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "02/04/2022",
+      "HomeTeam": "Crewe",
+      "AwayTeam": "Fleetwood Town",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "02/04/2022",
+      "HomeTeam": "Ipswich",
+      "AwayTeam": "Cambridge",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "02/04/2022",
+      "HomeTeam": "Milton Keynes Dons",
+      "AwayTeam": "Shrewsbury",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/04/2022",
+      "HomeTeam": "Morecambe",
+      "AwayTeam": "Burton",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/04/2022",
+      "HomeTeam": "Plymouth",
+      "AwayTeam": "Oxford",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/04/2022",
+      "HomeTeam": "Sheffield Weds",
+      "AwayTeam": "AFC Wimbledon",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/04/2022",
+      "HomeTeam": "Sunderland",
+      "AwayTeam": "Gillingham",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/04/2022",
+      "HomeTeam": "Wycombe",
+      "AwayTeam": "Doncaster",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/04/2022",
+      "HomeTeam": "AFC Wimbledon",
+      "AwayTeam": "Charlton",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/04/2022",
+      "HomeTeam": "Cambridge",
+      "AwayTeam": "Wycombe",
+      "FTHG": 1,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "05/04/2022",
+      "HomeTeam": "Fleetwood Town",
+      "AwayTeam": "Lincoln",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/04/2022",
+      "HomeTeam": "Milton Keynes Dons",
+      "AwayTeam": "Crewe",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/04/2022",
+      "HomeTeam": "Morecambe",
+      "AwayTeam": "Oxford",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/04/2022",
+      "HomeTeam": "Wigan",
+      "AwayTeam": "Accrington",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/04/2022",
+      "HomeTeam": "Bolton",
+      "AwayTeam": "Portsmouth",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "09/04/2022",
+      "HomeTeam": "AFC Wimbledon",
+      "AwayTeam": "Milton Keynes Dons",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "09/04/2022",
+      "HomeTeam": "Bolton",
+      "AwayTeam": "Sheffield Weds",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "09/04/2022",
+      "HomeTeam": "Burton",
+      "AwayTeam": "Plymouth",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "09/04/2022",
+      "HomeTeam": "Cambridge",
+      "AwayTeam": "Morecambe",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/04/2022",
+      "HomeTeam": "Cheltenham",
+      "AwayTeam": "Portsmouth",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/04/2022",
+      "HomeTeam": "Doncaster",
+      "AwayTeam": "Crewe",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/04/2022",
+      "HomeTeam": "Fleetwood Town",
+      "AwayTeam": "Accrington",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "09/04/2022",
+      "HomeTeam": "Gillingham",
+      "AwayTeam": "Wycombe",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "09/04/2022",
+      "HomeTeam": "Lincoln",
+      "AwayTeam": "Wigan",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "09/04/2022",
+      "HomeTeam": "Oxford",
+      "AwayTeam": "Sunderland",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "09/04/2022",
+      "HomeTeam": "Rotherham",
+      "AwayTeam": "Charlton",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "09/04/2022",
+      "HomeTeam": "Shrewsbury",
+      "AwayTeam": "Ipswich",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "12/04/2022",
+      "HomeTeam": "Burton",
+      "AwayTeam": "Wigan",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "12/04/2022",
+      "HomeTeam": "Portsmouth",
+      "AwayTeam": "Rotherham",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/04/2022",
+      "HomeTeam": "Accrington",
+      "AwayTeam": "Burton",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "15/04/2022",
+      "HomeTeam": "Charlton",
+      "AwayTeam": "Morecambe",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "15/04/2022",
+      "HomeTeam": "Cheltenham",
+      "AwayTeam": "Gillingham",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "15/04/2022",
+      "HomeTeam": "Crewe",
+      "AwayTeam": "AFC Wimbledon",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/04/2022",
+      "HomeTeam": "Doncaster",
+      "AwayTeam": "Bolton",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "15/04/2022",
+      "HomeTeam": "Fleetwood Town",
+      "AwayTeam": "Oxford",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "15/04/2022",
+      "HomeTeam": "Portsmouth",
+      "AwayTeam": "Lincoln",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/04/2022",
+      "HomeTeam": "Sunderland",
+      "AwayTeam": "Shrewsbury",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/04/2022",
+      "HomeTeam": "Wycombe",
+      "AwayTeam": "Plymouth",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/04/2022",
+      "HomeTeam": "Rotherham",
+      "AwayTeam": "Ipswich",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/04/2022",
+      "HomeTeam": "Wigan",
+      "AwayTeam": "Cambridge",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "16/04/2022",
+      "HomeTeam": "Milton Keynes Dons",
+      "AwayTeam": "Sheffield Weds",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "18/04/2022",
+      "HomeTeam": "AFC Wimbledon",
+      "AwayTeam": "Wycombe",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "18/04/2022",
+      "HomeTeam": "Bolton",
+      "AwayTeam": "Accrington",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "18/04/2022",
+      "HomeTeam": "Gillingham",
+      "AwayTeam": "Fleetwood Town",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "18/04/2022",
+      "HomeTeam": "Lincoln",
+      "AwayTeam": "Cheltenham",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "18/04/2022",
+      "HomeTeam": "Morecambe",
+      "AwayTeam": "Portsmouth",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "18/04/2022",
+      "HomeTeam": "Plymouth",
+      "AwayTeam": "Sunderland",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "18/04/2022",
+      "HomeTeam": "Shrewsbury",
+      "AwayTeam": "Doncaster",
+      "FTHG": 3,
+      "FTAG": 3,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/04/2022",
+      "HomeTeam": "Burton",
+      "AwayTeam": "Rotherham",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/04/2022",
+      "HomeTeam": "Cambridge",
+      "AwayTeam": "Charlton",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/04/2022",
+      "HomeTeam": "Ipswich",
+      "AwayTeam": "Wigan",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/04/2022",
+      "HomeTeam": "Oxford",
+      "AwayTeam": "Milton Keynes Dons",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/04/2022",
+      "HomeTeam": "Sheffield Weds",
+      "AwayTeam": "Crewe",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/04/2022",
+      "HomeTeam": "Accrington",
+      "AwayTeam": "Lincoln",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/04/2022",
+      "HomeTeam": "Charlton",
+      "AwayTeam": "Shrewsbury",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/04/2022",
+      "HomeTeam": "Cheltenham",
+      "AwayTeam": "Bolton",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "23/04/2022",
+      "HomeTeam": "Crewe",
+      "AwayTeam": "Ipswich",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "23/04/2022",
+      "HomeTeam": "Doncaster",
+      "AwayTeam": "Burton",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/04/2022",
+      "HomeTeam": "Fleetwood Town",
+      "AwayTeam": "AFC Wimbledon",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "23/04/2022",
+      "HomeTeam": "Milton Keynes Dons",
+      "AwayTeam": "Morecambe",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/04/2022",
+      "HomeTeam": "Portsmouth",
+      "AwayTeam": "Gillingham",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/04/2022",
+      "HomeTeam": "Rotherham",
+      "AwayTeam": "Oxford",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/04/2022",
+      "HomeTeam": "Sunderland",
+      "AwayTeam": "Cambridge",
+      "FTHG": 5,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/04/2022",
+      "HomeTeam": "Wigan",
+      "AwayTeam": "Plymouth",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "23/04/2022",
+      "HomeTeam": "Wycombe",
+      "AwayTeam": "Sheffield Weds",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/04/2022",
+      "HomeTeam": "Fleetwood Town",
+      "AwayTeam": "Sheffield Weds",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/04/2022",
+      "HomeTeam": "Portsmouth",
+      "AwayTeam": "Wigan",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/04/2022",
+      "HomeTeam": "Sunderland",
+      "AwayTeam": "Rotherham",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "30/04/2022",
+      "HomeTeam": "AFC Wimbledon",
+      "AwayTeam": "Accrington",
+      "FTHG": 3,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "30/04/2022",
+      "HomeTeam": "Bolton",
+      "AwayTeam": "Fleetwood Town",
+      "FTHG": 4,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/04/2022",
+      "HomeTeam": "Burton",
+      "AwayTeam": "Wycombe",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "30/04/2022",
+      "HomeTeam": "Cambridge",
+      "AwayTeam": "Cheltenham",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "30/04/2022",
+      "HomeTeam": "Gillingham",
+      "AwayTeam": "Rotherham",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "30/04/2022",
+      "HomeTeam": "Ipswich",
+      "AwayTeam": "Charlton",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/04/2022",
+      "HomeTeam": "Lincoln",
+      "AwayTeam": "Crewe",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/04/2022",
+      "HomeTeam": "Morecambe",
+      "AwayTeam": "Sunderland",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "30/04/2022",
+      "HomeTeam": "Oxford",
+      "AwayTeam": "Doncaster",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "30/04/2022",
+      "HomeTeam": "Plymouth",
+      "AwayTeam": "Milton Keynes Dons",
+      "FTHG": 0,
+      "FTAG": 5,
+      "FTR": "A"
+    },
+    {
+      "Date": "30/04/2022",
+      "HomeTeam": "Sheffield Weds",
+      "AwayTeam": "Portsmouth",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/04/2022",
+      "HomeTeam": "Shrewsbury",
+      "AwayTeam": "Wigan",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    }
+  ]
+}

@@ -1,0 +1,2488 @@
+{
+  "matchweekDates": [
+    "18/09/2020",
+    "25/09/2020",
+    "02/10/2020",
+    "17/10/2020",
+    "24/10/2020",
+    "31/10/2020",
+    "06/11/2020",
+    "21/11/2020",
+    "27/11/2020",
+    "04/12/2020",
+    "11/12/2020",
+    "18/12/2020",
+    "22/12/2020",
+    "27/12/2020",
+    "10/01/2021",
+    "14/01/2021",
+    "17/01/2021",
+    "24/01/2021",
+    "28/01/2021",
+    "31/01/2021",
+    "13/02/2021",
+    "20/02/2021",
+    "27/02/2021",
+    "06/03/2021",
+    "13/03/2021",
+    "19/03/2021",
+    "03/04/2021",
+    "09/04/2021",
+    "22/04/2021",
+    "25/04/2021",
+    "02/05/2021",
+    "09/05/2021",
+    "13/05/2021",
+    "16/05/2021"
+  ],
+  "matches": [
+    {
+      "Date": "12/09/2020",
+      "HomeTeam": "Heerenveen",
+      "AwayTeam": "Willem II",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/09/2020",
+      "HomeTeam": "Zwolle",
+      "AwayTeam": "Feyenoord",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/09/2020",
+      "HomeTeam": "Twente",
+      "AwayTeam": "For Sittard",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/09/2020",
+      "HomeTeam": "FC Emmen",
+      "AwayTeam": "VVV Venlo",
+      "FTHG": 3,
+      "FTAG": 5,
+      "FTR": "A"
+    },
+    {
+      "Date": "13/09/2020",
+      "HomeTeam": "Heracles",
+      "AwayTeam": "Den Haag",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/09/2020",
+      "HomeTeam": "Sparta Rotterdam",
+      "AwayTeam": "Ajax",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "13/09/2020",
+      "HomeTeam": "Groningen",
+      "AwayTeam": "PSV Eindhoven",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "13/09/2020",
+      "HomeTeam": "Waalwijk",
+      "AwayTeam": "Vitesse",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "18/09/2020",
+      "HomeTeam": "VVV Venlo",
+      "AwayTeam": "Utrecht",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/09/2020",
+      "HomeTeam": "AZ Alkmaar",
+      "AwayTeam": "Zwolle",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/09/2020",
+      "HomeTeam": "Vitesse",
+      "AwayTeam": "Sparta Rotterdam",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/09/2020",
+      "HomeTeam": "PSV Eindhoven",
+      "AwayTeam": "FC Emmen",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/09/2020",
+      "HomeTeam": "For Sittard",
+      "AwayTeam": "Heerenveen",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/09/2020",
+      "HomeTeam": "Den Haag",
+      "AwayTeam": "Groningen",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/09/2020",
+      "HomeTeam": "Feyenoord",
+      "AwayTeam": "Twente",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "20/09/2020",
+      "HomeTeam": "Willem II",
+      "AwayTeam": "Heracles",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/09/2020",
+      "HomeTeam": "Ajax",
+      "AwayTeam": "Waalwijk",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/09/2020",
+      "HomeTeam": "Twente",
+      "AwayTeam": "Groningen",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/09/2020",
+      "HomeTeam": "Zwolle",
+      "AwayTeam": "Sparta Rotterdam",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/09/2020",
+      "HomeTeam": "For Sittard",
+      "AwayTeam": "AZ Alkmaar",
+      "FTHG": 3,
+      "FTAG": 3,
+      "FTR": "D"
+    },
+    {
+      "Date": "26/09/2020",
+      "HomeTeam": "Heerenveen",
+      "AwayTeam": "VVV Venlo",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/09/2020",
+      "HomeTeam": "Ajax",
+      "AwayTeam": "Vitesse",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/09/2020",
+      "HomeTeam": "Feyenoord",
+      "AwayTeam": "Den Haag",
+      "FTHG": 4,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/09/2020",
+      "HomeTeam": "Utrecht",
+      "AwayTeam": "Waalwijk",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/09/2020",
+      "HomeTeam": "FC Emmen",
+      "AwayTeam": "Willem II",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "27/09/2020",
+      "HomeTeam": "Heracles",
+      "AwayTeam": "PSV Eindhoven",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "02/10/2020",
+      "HomeTeam": "Utrecht",
+      "AwayTeam": "Heerenveen",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "03/10/2020",
+      "HomeTeam": "Vitesse",
+      "AwayTeam": "Heracles",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/10/2020",
+      "HomeTeam": "VVV Venlo",
+      "AwayTeam": "Den Haag",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/10/2020",
+      "HomeTeam": "Twente",
+      "AwayTeam": "FC Emmen",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "04/10/2020",
+      "HomeTeam": "Groningen",
+      "AwayTeam": "Ajax",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/10/2020",
+      "HomeTeam": "Sparta Rotterdam",
+      "AwayTeam": "AZ Alkmaar",
+      "FTHG": 4,
+      "FTAG": 4,
+      "FTR": "D"
+    },
+    {
+      "Date": "04/10/2020",
+      "HomeTeam": "Willem II",
+      "AwayTeam": "Feyenoord",
+      "FTHG": 1,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "04/10/2020",
+      "HomeTeam": "PSV Eindhoven",
+      "AwayTeam": "For Sittard",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/10/2020",
+      "HomeTeam": "Heracles",
+      "AwayTeam": "Waalwijk",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "17/10/2020",
+      "HomeTeam": "AZ Alkmaar",
+      "AwayTeam": "VVV Venlo",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "17/10/2020",
+      "HomeTeam": "Willem II",
+      "AwayTeam": "Twente",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "18/10/2020",
+      "HomeTeam": "Feyenoord",
+      "AwayTeam": "Sparta Rotterdam",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "18/10/2020",
+      "HomeTeam": "Ajax",
+      "AwayTeam": "Heerenveen",
+      "FTHG": 5,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "18/10/2020",
+      "HomeTeam": "Den Haag",
+      "AwayTeam": "Vitesse",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "18/10/2020",
+      "HomeTeam": "Groningen",
+      "AwayTeam": "Utrecht",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "18/10/2020",
+      "HomeTeam": "Zwolle",
+      "AwayTeam": "PSV Eindhoven",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "18/10/2020",
+      "HomeTeam": "FC Emmen",
+      "AwayTeam": "For Sittard",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "21/10/2020",
+      "HomeTeam": "Waalwijk",
+      "AwayTeam": "Zwolle",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "24/10/2020",
+      "HomeTeam": "VVV Venlo",
+      "AwayTeam": "Ajax",
+      "FTHG": 0,
+      "FTAG": 13,
+      "FTR": "A"
+    },
+    {
+      "Date": "24/10/2020",
+      "HomeTeam": "Utrecht",
+      "AwayTeam": "Twente",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/10/2020",
+      "HomeTeam": "Zwolle",
+      "AwayTeam": "Willem II",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "24/10/2020",
+      "HomeTeam": "Heerenveen",
+      "AwayTeam": "FC Emmen",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/10/2020",
+      "HomeTeam": "For Sittard",
+      "AwayTeam": "Groningen",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "25/10/2020",
+      "HomeTeam": "Sparta Rotterdam",
+      "AwayTeam": "Heracles",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "25/10/2020",
+      "HomeTeam": "Vitesse",
+      "AwayTeam": "PSV Eindhoven",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/10/2020",
+      "HomeTeam": "Waalwijk",
+      "AwayTeam": "Feyenoord",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "25/10/2020",
+      "HomeTeam": "Den Haag",
+      "AwayTeam": "AZ Alkmaar",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "31/10/2020",
+      "HomeTeam": "Twente",
+      "AwayTeam": "Zwolle",
+      "FTHG": 5,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "31/10/2020",
+      "HomeTeam": "Ajax",
+      "AwayTeam": "For Sittard",
+      "FTHG": 5,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "31/10/2020",
+      "HomeTeam": "Groningen",
+      "AwayTeam": "VVV Venlo",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "31/10/2020",
+      "HomeTeam": "Willem II",
+      "AwayTeam": "Vitesse",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/11/2020",
+      "HomeTeam": "Heracles",
+      "AwayTeam": "Utrecht",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/11/2020",
+      "HomeTeam": "FC Emmen",
+      "AwayTeam": "Feyenoord",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/11/2020",
+      "HomeTeam": "Sparta Rotterdam",
+      "AwayTeam": "Heerenveen",
+      "FTHG": 1,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/11/2020",
+      "HomeTeam": "PSV Eindhoven",
+      "AwayTeam": "Den Haag",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/11/2020",
+      "HomeTeam": "AZ Alkmaar",
+      "AwayTeam": "Waalwijk",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/11/2020",
+      "HomeTeam": "For Sittard",
+      "AwayTeam": "Zwolle",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "07/11/2020",
+      "HomeTeam": "Den Haag",
+      "AwayTeam": "Twente",
+      "FTHG": 2,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "07/11/2020",
+      "HomeTeam": "VVV Venlo",
+      "AwayTeam": "Heracles",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/11/2020",
+      "HomeTeam": "Waalwijk",
+      "AwayTeam": "Sparta Rotterdam",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "08/11/2020",
+      "HomeTeam": "Utrecht",
+      "AwayTeam": "Ajax",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "08/11/2020",
+      "HomeTeam": "Feyenoord",
+      "AwayTeam": "Groningen",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/11/2020",
+      "HomeTeam": "Vitesse",
+      "AwayTeam": "FC Emmen",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/11/2020",
+      "HomeTeam": "Heerenveen",
+      "AwayTeam": "AZ Alkmaar",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "08/11/2020",
+      "HomeTeam": "PSV Eindhoven",
+      "AwayTeam": "Willem II",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/11/2020",
+      "HomeTeam": "Willem II",
+      "AwayTeam": "VVV Venlo",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/11/2020",
+      "HomeTeam": "Groningen",
+      "AwayTeam": "Vitesse",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "21/11/2020",
+      "HomeTeam": "Zwolle",
+      "AwayTeam": "Utrecht",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "22/11/2020",
+      "HomeTeam": "Ajax",
+      "AwayTeam": "Heracles",
+      "FTHG": 5,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/11/2020",
+      "HomeTeam": "For Sittard",
+      "AwayTeam": "Feyenoord",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "22/11/2020",
+      "HomeTeam": "Sparta Rotterdam",
+      "AwayTeam": "Den Haag",
+      "FTHG": 6,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/11/2020",
+      "HomeTeam": "Twente",
+      "AwayTeam": "PSV Eindhoven",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "22/11/2020",
+      "HomeTeam": "Waalwijk",
+      "AwayTeam": "Heerenveen",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "22/11/2020",
+      "HomeTeam": "AZ Alkmaar",
+      "AwayTeam": "FC Emmen",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/11/2020",
+      "HomeTeam": "Twente",
+      "AwayTeam": "Waalwijk",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "28/11/2020",
+      "HomeTeam": "FC Emmen",
+      "AwayTeam": "Ajax",
+      "FTHG": 0,
+      "FTAG": 5,
+      "FTR": "A"
+    },
+    {
+      "Date": "28/11/2020",
+      "HomeTeam": "Den Haag",
+      "AwayTeam": "Heerenveen",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "28/11/2020",
+      "HomeTeam": "VVV Venlo",
+      "AwayTeam": "Zwolle",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "29/11/2020",
+      "HomeTeam": "Vitesse",
+      "AwayTeam": "For Sittard",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/11/2020",
+      "HomeTeam": "Feyenoord",
+      "AwayTeam": "Utrecht",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "29/11/2020",
+      "HomeTeam": "Groningen",
+      "AwayTeam": "Willem II",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/11/2020",
+      "HomeTeam": "Heracles",
+      "AwayTeam": "AZ Alkmaar",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "29/11/2020",
+      "HomeTeam": "PSV Eindhoven",
+      "AwayTeam": "Sparta Rotterdam",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/12/2020",
+      "HomeTeam": "Sparta Rotterdam",
+      "AwayTeam": "FC Emmen",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/12/2020",
+      "HomeTeam": "Waalwijk",
+      "AwayTeam": "VVV Venlo",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/12/2020",
+      "HomeTeam": "For Sittard",
+      "AwayTeam": "Willem II",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/12/2020",
+      "HomeTeam": "Ajax",
+      "AwayTeam": "Twente",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "05/12/2020",
+      "HomeTeam": "Zwolle",
+      "AwayTeam": "Vitesse",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/12/2020",
+      "HomeTeam": "Feyenoord",
+      "AwayTeam": "Heracles",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "06/12/2020",
+      "HomeTeam": "AZ Alkmaar",
+      "AwayTeam": "Groningen",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "06/12/2020",
+      "HomeTeam": "Utrecht",
+      "AwayTeam": "Den Haag",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "06/12/2020",
+      "HomeTeam": "Heerenveen",
+      "AwayTeam": "PSV Eindhoven",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "11/12/2020",
+      "HomeTeam": "Heracles",
+      "AwayTeam": "For Sittard",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/12/2020",
+      "HomeTeam": "Groningen",
+      "AwayTeam": "Waalwijk",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/12/2020",
+      "HomeTeam": "FC Emmen",
+      "AwayTeam": "Den Haag",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "12/12/2020",
+      "HomeTeam": "Ajax",
+      "AwayTeam": "Zwolle",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/12/2020",
+      "HomeTeam": "Vitesse",
+      "AwayTeam": "Heerenveen",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "13/12/2020",
+      "HomeTeam": "VVV Venlo",
+      "AwayTeam": "Feyenoord",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "13/12/2020",
+      "HomeTeam": "Willem II",
+      "AwayTeam": "Sparta Rotterdam",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "13/12/2020",
+      "HomeTeam": "PSV Eindhoven",
+      "AwayTeam": "Utrecht",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/12/2020",
+      "HomeTeam": "Twente",
+      "AwayTeam": "AZ Alkmaar",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "18/12/2020",
+      "HomeTeam": "Zwolle",
+      "AwayTeam": "FC Emmen",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/12/2020",
+      "HomeTeam": "Sparta Rotterdam",
+      "AwayTeam": "Groningen",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/12/2020",
+      "HomeTeam": "VVV Venlo",
+      "AwayTeam": "Twente",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/12/2020",
+      "HomeTeam": "Waalwijk",
+      "AwayTeam": "PSV Eindhoven",
+      "FTHG": 1,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/12/2020",
+      "HomeTeam": "Utrecht",
+      "AwayTeam": "For Sittard",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "20/12/2020",
+      "HomeTeam": "Vitesse",
+      "AwayTeam": "Feyenoord",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/12/2020",
+      "HomeTeam": "Den Haag",
+      "AwayTeam": "Ajax",
+      "FTHG": 2,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/12/2020",
+      "HomeTeam": "Heerenveen",
+      "AwayTeam": "Heracles",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/12/2020",
+      "HomeTeam": "AZ Alkmaar",
+      "AwayTeam": "Willem II",
+      "FTHG": 5,
+      "FTAG": 3,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/12/2020",
+      "HomeTeam": "For Sittard",
+      "AwayTeam": "Waalwijk",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/12/2020",
+      "HomeTeam": "FC Emmen",
+      "AwayTeam": "Utrecht",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "22/12/2020",
+      "HomeTeam": "PSV Eindhoven",
+      "AwayTeam": "VVV Venlo",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/12/2020",
+      "HomeTeam": "Twente",
+      "AwayTeam": "Sparta Rotterdam",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "23/12/2020",
+      "HomeTeam": "AZ Alkmaar",
+      "AwayTeam": "Vitesse",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/12/2020",
+      "HomeTeam": "Willem II",
+      "AwayTeam": "Ajax",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "23/12/2020",
+      "HomeTeam": "Den Haag",
+      "AwayTeam": "Zwolle",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "23/12/2020",
+      "HomeTeam": "Groningen",
+      "AwayTeam": "Heracles",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "23/12/2020",
+      "HomeTeam": "Feyenoord",
+      "AwayTeam": "Heerenveen",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/12/2020",
+      "HomeTeam": "Utrecht",
+      "AwayTeam": "AZ Alkmaar",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "09/01/2021",
+      "HomeTeam": "Waalwijk",
+      "AwayTeam": "Den Haag",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "09/01/2021",
+      "HomeTeam": "FC Emmen",
+      "AwayTeam": "Twente",
+      "FTHG": 1,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "09/01/2021",
+      "HomeTeam": "Heracles",
+      "AwayTeam": "Vitesse",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "09/01/2021",
+      "HomeTeam": "Zwolle",
+      "AwayTeam": "AZ Alkmaar",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "09/01/2021",
+      "HomeTeam": "Utrecht",
+      "AwayTeam": "Groningen",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "10/01/2021",
+      "HomeTeam": "Sparta Rotterdam",
+      "AwayTeam": "Feyenoord",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "10/01/2021",
+      "HomeTeam": "Heerenveen",
+      "AwayTeam": "For Sittard",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "10/01/2021",
+      "HomeTeam": "VVV Venlo",
+      "AwayTeam": "Willem II",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/01/2021",
+      "HomeTeam": "Ajax",
+      "AwayTeam": "PSV Eindhoven",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "12/01/2021",
+      "HomeTeam": "Vitesse",
+      "AwayTeam": "Utrecht",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/01/2021",
+      "HomeTeam": "Heracles",
+      "AwayTeam": "FC Emmen",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/01/2021",
+      "HomeTeam": "PSV Eindhoven",
+      "AwayTeam": "AZ Alkmaar",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "13/01/2021",
+      "HomeTeam": "Den Haag",
+      "AwayTeam": "VVV Venlo",
+      "FTHG": 1,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "13/01/2021",
+      "HomeTeam": "For Sittard",
+      "AwayTeam": "Sparta Rotterdam",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "13/01/2021",
+      "HomeTeam": "Feyenoord",
+      "AwayTeam": "Zwolle",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/01/2021",
+      "HomeTeam": "Heerenveen",
+      "AwayTeam": "Waalwijk",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "14/01/2021",
+      "HomeTeam": "Twente",
+      "AwayTeam": "Ajax",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "14/01/2021",
+      "HomeTeam": "Willem II",
+      "AwayTeam": "Groningen",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "16/01/2021",
+      "HomeTeam": "FC Emmen",
+      "AwayTeam": "Vitesse",
+      "FTHG": 1,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "16/01/2021",
+      "HomeTeam": "Sparta Rotterdam",
+      "AwayTeam": "PSV Eindhoven",
+      "FTHG": 3,
+      "FTAG": 5,
+      "FTR": "A"
+    },
+    {
+      "Date": "16/01/2021",
+      "HomeTeam": "Utrecht",
+      "AwayTeam": "Heracles",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/01/2021",
+      "HomeTeam": "Zwolle",
+      "AwayTeam": "For Sittard",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "16/01/2021",
+      "HomeTeam": "AZ Alkmaar",
+      "AwayTeam": "Den Haag",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/01/2021",
+      "HomeTeam": "Waalwijk",
+      "AwayTeam": "Willem II",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "17/01/2021",
+      "HomeTeam": "Groningen",
+      "AwayTeam": "Twente",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "17/01/2021",
+      "HomeTeam": "VVV Venlo",
+      "AwayTeam": "Heerenveen",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "17/01/2021",
+      "HomeTeam": "Ajax",
+      "AwayTeam": "Feyenoord",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/01/2021",
+      "HomeTeam": "Willem II",
+      "AwayTeam": "Zwolle",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "23/01/2021",
+      "HomeTeam": "Den Haag",
+      "AwayTeam": "FC Emmen",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "23/01/2021",
+      "HomeTeam": "Vitesse",
+      "AwayTeam": "Groningen",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/01/2021",
+      "HomeTeam": "PSV Eindhoven",
+      "AwayTeam": "Waalwijk",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/01/2021",
+      "HomeTeam": "Heracles",
+      "AwayTeam": "Heerenveen",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/01/2021",
+      "HomeTeam": "For Sittard",
+      "AwayTeam": "Ajax",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "24/01/2021",
+      "HomeTeam": "Twente",
+      "AwayTeam": "VVV Venlo",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "24/01/2021",
+      "HomeTeam": "Utrecht",
+      "AwayTeam": "Sparta Rotterdam",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/01/2021",
+      "HomeTeam": "Feyenoord",
+      "AwayTeam": "AZ Alkmaar",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/01/2021",
+      "HomeTeam": "Zwolle",
+      "AwayTeam": "Heracles",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "26/01/2021",
+      "HomeTeam": "FC Emmen",
+      "AwayTeam": "PSV Eindhoven",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/01/2021",
+      "HomeTeam": "Groningen",
+      "AwayTeam": "Den Haag",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/01/2021",
+      "HomeTeam": "AZ Alkmaar",
+      "AwayTeam": "Utrecht",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "27/01/2021",
+      "HomeTeam": "VVV Venlo",
+      "AwayTeam": "Vitesse",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/01/2021",
+      "HomeTeam": "Waalwijk",
+      "AwayTeam": "For Sittard",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "27/01/2021",
+      "HomeTeam": "Heerenveen",
+      "AwayTeam": "Feyenoord",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/01/2021",
+      "HomeTeam": "Ajax",
+      "AwayTeam": "Willem II",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/01/2021",
+      "HomeTeam": "Sparta Rotterdam",
+      "AwayTeam": "Twente",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "30/01/2021",
+      "HomeTeam": "Heracles",
+      "AwayTeam": "Groningen",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/01/2021",
+      "HomeTeam": "Utrecht",
+      "AwayTeam": "Zwolle",
+      "FTHG": 3,
+      "FTAG": 3,
+      "FTR": "D"
+    },
+    {
+      "Date": "30/01/2021",
+      "HomeTeam": "For Sittard",
+      "AwayTeam": "VVV Venlo",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/01/2021",
+      "HomeTeam": "Vitesse",
+      "AwayTeam": "Waalwijk",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "31/01/2021",
+      "HomeTeam": "Twente",
+      "AwayTeam": "Heerenveen",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "31/01/2021",
+      "HomeTeam": "Feyenoord",
+      "AwayTeam": "PSV Eindhoven",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "31/01/2021",
+      "HomeTeam": "Willem II",
+      "AwayTeam": "FC Emmen",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "31/01/2021",
+      "HomeTeam": "AZ Alkmaar",
+      "AwayTeam": "Ajax",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "31/01/2021",
+      "HomeTeam": "Den Haag",
+      "AwayTeam": "Sparta Rotterdam",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/02/2021",
+      "HomeTeam": "For Sittard",
+      "AwayTeam": "Heracles",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "06/02/2021",
+      "HomeTeam": "FC Emmen",
+      "AwayTeam": "AZ Alkmaar",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "06/02/2021",
+      "HomeTeam": "Zwolle",
+      "AwayTeam": "Waalwijk",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "06/02/2021",
+      "HomeTeam": "Heerenveen",
+      "AwayTeam": "Vitesse",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/02/2021",
+      "HomeTeam": "PSV Eindhoven",
+      "AwayTeam": "Twente",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/02/2021",
+      "HomeTeam": "Waalwijk",
+      "AwayTeam": "FC Emmen",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/02/2021",
+      "HomeTeam": "Groningen",
+      "AwayTeam": "Zwolle",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/02/2021",
+      "HomeTeam": "Sparta Rotterdam",
+      "AwayTeam": "For Sittard",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "13/02/2021",
+      "HomeTeam": "Den Haag",
+      "AwayTeam": "PSV Eindhoven",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "13/02/2021",
+      "HomeTeam": "Heracles",
+      "AwayTeam": "Ajax",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "14/02/2021",
+      "HomeTeam": "AZ Alkmaar",
+      "AwayTeam": "Heerenveen",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/02/2021",
+      "HomeTeam": "Feyenoord",
+      "AwayTeam": "Willem II",
+      "FTHG": 5,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/02/2021",
+      "HomeTeam": "Utrecht",
+      "AwayTeam": "VVV Venlo",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/02/2021",
+      "HomeTeam": "Vitesse",
+      "AwayTeam": "Twente",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/02/2021",
+      "HomeTeam": "Willem II",
+      "AwayTeam": "Utrecht",
+      "FTHG": 0,
+      "FTAG": 6,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/02/2021",
+      "HomeTeam": "FC Emmen",
+      "AwayTeam": "Zwolle",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/02/2021",
+      "HomeTeam": "VVV Venlo",
+      "AwayTeam": "AZ Alkmaar",
+      "FTHG": 1,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/02/2021",
+      "HomeTeam": "For Sittard",
+      "AwayTeam": "Den Haag",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/02/2021",
+      "HomeTeam": "Twente",
+      "AwayTeam": "Feyenoord",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "21/02/2021",
+      "HomeTeam": "Heerenveen",
+      "AwayTeam": "Groningen",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "21/02/2021",
+      "HomeTeam": "Waalwijk",
+      "AwayTeam": "Heracles",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/02/2021",
+      "HomeTeam": "PSV Eindhoven",
+      "AwayTeam": "Vitesse",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/02/2021",
+      "HomeTeam": "Ajax",
+      "AwayTeam": "Sparta Rotterdam",
+      "FTHG": 4,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/02/2021",
+      "HomeTeam": "Willem II",
+      "AwayTeam": "Den Haag",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "24/02/2021",
+      "HomeTeam": "Groningen",
+      "AwayTeam": "Feyenoord",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "26/02/2021",
+      "HomeTeam": "Zwolle",
+      "AwayTeam": "Heerenveen",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/02/2021",
+      "HomeTeam": "Utrecht",
+      "AwayTeam": "FC Emmen",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "27/02/2021",
+      "HomeTeam": "Den Haag",
+      "AwayTeam": "Waalwijk",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "27/02/2021",
+      "HomeTeam": "Vitesse",
+      "AwayTeam": "VVV Venlo",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/02/2021",
+      "HomeTeam": "Heracles",
+      "AwayTeam": "Twente",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "28/02/2021",
+      "HomeTeam": "Sparta Rotterdam",
+      "AwayTeam": "Willem II",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "28/02/2021",
+      "HomeTeam": "Groningen",
+      "AwayTeam": "For Sittard",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/02/2021",
+      "HomeTeam": "PSV Eindhoven",
+      "AwayTeam": "Ajax",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "28/02/2021",
+      "HomeTeam": "AZ Alkmaar",
+      "AwayTeam": "Feyenoord",
+      "FTHG": 4,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/03/2021",
+      "HomeTeam": "FC Emmen",
+      "AwayTeam": "Sparta Rotterdam",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "06/03/2021",
+      "HomeTeam": "Feyenoord",
+      "AwayTeam": "VVV Venlo",
+      "FTHG": 6,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/03/2021",
+      "HomeTeam": "Twente",
+      "AwayTeam": "Willem II",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "06/03/2021",
+      "HomeTeam": "Heerenveen",
+      "AwayTeam": "Den Haag",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/03/2021",
+      "HomeTeam": "Waalwijk",
+      "AwayTeam": "Utrecht",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "07/03/2021",
+      "HomeTeam": "Ajax",
+      "AwayTeam": "Groningen",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/03/2021",
+      "HomeTeam": "For Sittard",
+      "AwayTeam": "PSV Eindhoven",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "07/03/2021",
+      "HomeTeam": "Heracles",
+      "AwayTeam": "Zwolle",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/03/2021",
+      "HomeTeam": "Vitesse",
+      "AwayTeam": "AZ Alkmaar",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/03/2021",
+      "HomeTeam": "VVV Venlo",
+      "AwayTeam": "Sparta Rotterdam",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "13/03/2021",
+      "HomeTeam": "Willem II",
+      "AwayTeam": "Heerenveen",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/03/2021",
+      "HomeTeam": "Den Haag",
+      "AwayTeam": "Heracles",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "13/03/2021",
+      "HomeTeam": "AZ Alkmaar",
+      "AwayTeam": "Twente",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/03/2021",
+      "HomeTeam": "Groningen",
+      "AwayTeam": "FC Emmen",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "13/03/2021",
+      "HomeTeam": "Sparta Rotterdam",
+      "AwayTeam": "Waalwijk",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/03/2021",
+      "HomeTeam": "VVV Venlo",
+      "AwayTeam": "For Sittard",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "14/03/2021",
+      "HomeTeam": "PSV Eindhoven",
+      "AwayTeam": "Feyenoord",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "14/03/2021",
+      "HomeTeam": "Utrecht",
+      "AwayTeam": "Vitesse",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "14/03/2021",
+      "HomeTeam": "Zwolle",
+      "AwayTeam": "Ajax",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/03/2021",
+      "HomeTeam": "Heerenveen",
+      "AwayTeam": "Twente",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "20/03/2021",
+      "HomeTeam": "For Sittard",
+      "AwayTeam": "Utrecht",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/03/2021",
+      "HomeTeam": "Feyenoord",
+      "AwayTeam": "FC Emmen",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "20/03/2021",
+      "HomeTeam": "Waalwijk",
+      "AwayTeam": "Groningen",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/03/2021",
+      "HomeTeam": "Zwolle",
+      "AwayTeam": "VVV Venlo",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/03/2021",
+      "HomeTeam": "AZ Alkmaar",
+      "AwayTeam": "PSV Eindhoven",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/03/2021",
+      "HomeTeam": "Vitesse",
+      "AwayTeam": "Willem II",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "21/03/2021",
+      "HomeTeam": "Heracles",
+      "AwayTeam": "Sparta Rotterdam",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "21/03/2021",
+      "HomeTeam": "Ajax",
+      "AwayTeam": "Den Haag",
+      "FTHG": 5,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/04/2021",
+      "HomeTeam": "VVV Venlo",
+      "AwayTeam": "Groningen",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/04/2021",
+      "HomeTeam": "Twente",
+      "AwayTeam": "Vitesse",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/04/2021",
+      "HomeTeam": "Willem II",
+      "AwayTeam": "AZ Alkmaar",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/04/2021",
+      "HomeTeam": "Sparta Rotterdam",
+      "AwayTeam": "Zwolle",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/04/2021",
+      "HomeTeam": "Feyenoord",
+      "AwayTeam": "For Sittard",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/04/2021",
+      "HomeTeam": "Den Haag",
+      "AwayTeam": "Utrecht",
+      "FTHG": 1,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "04/04/2021",
+      "HomeTeam": "PSV Eindhoven",
+      "AwayTeam": "Heracles",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/04/2021",
+      "HomeTeam": "FC Emmen",
+      "AwayTeam": "Waalwijk",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/04/2021",
+      "HomeTeam": "Heerenveen",
+      "AwayTeam": "Ajax",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "09/04/2021",
+      "HomeTeam": "Vitesse",
+      "AwayTeam": "Den Haag",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "10/04/2021",
+      "HomeTeam": "Heracles",
+      "AwayTeam": "Willem II",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/04/2021",
+      "HomeTeam": "AZ Alkmaar",
+      "AwayTeam": "Sparta Rotterdam",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/04/2021",
+      "HomeTeam": "For Sittard",
+      "AwayTeam": "FC Emmen",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "10/04/2021",
+      "HomeTeam": "Zwolle",
+      "AwayTeam": "Twente",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/04/2021",
+      "HomeTeam": "Utrecht",
+      "AwayTeam": "Feyenoord",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "11/04/2021",
+      "HomeTeam": "Groningen",
+      "AwayTeam": "Heerenveen",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "11/04/2021",
+      "HomeTeam": "VVV Venlo",
+      "AwayTeam": "PSV Eindhoven",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "11/04/2021",
+      "HomeTeam": "Waalwijk",
+      "AwayTeam": "Ajax",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "22/04/2021",
+      "HomeTeam": "Ajax",
+      "AwayTeam": "Utrecht",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "23/04/2021",
+      "HomeTeam": "Willem II",
+      "AwayTeam": "Waalwijk",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/04/2021",
+      "HomeTeam": "Heerenveen",
+      "AwayTeam": "Zwolle",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "24/04/2021",
+      "HomeTeam": "PSV Eindhoven",
+      "AwayTeam": "Groningen",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/04/2021",
+      "HomeTeam": "Sparta Rotterdam",
+      "AwayTeam": "VVV Venlo",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/04/2021",
+      "HomeTeam": "FC Emmen",
+      "AwayTeam": "Heracles",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/04/2021",
+      "HomeTeam": "Ajax",
+      "AwayTeam": "AZ Alkmaar",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/04/2021",
+      "HomeTeam": "Den Haag",
+      "AwayTeam": "For Sittard",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "25/04/2021",
+      "HomeTeam": "Feyenoord",
+      "AwayTeam": "Vitesse",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "25/04/2021",
+      "HomeTeam": "Twente",
+      "AwayTeam": "Utrecht",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/05/2021",
+      "HomeTeam": "Heracles",
+      "AwayTeam": "VVV Venlo",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/05/2021",
+      "HomeTeam": "For Sittard",
+      "AwayTeam": "Twente",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/05/2021",
+      "HomeTeam": "Vitesse",
+      "AwayTeam": "Zwolle",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/05/2021",
+      "HomeTeam": "Waalwijk",
+      "AwayTeam": "AZ Alkmaar",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/05/2021",
+      "HomeTeam": "Utrecht",
+      "AwayTeam": "Willem II",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/05/2021",
+      "HomeTeam": "Den Haag",
+      "AwayTeam": "Feyenoord",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/05/2021",
+      "HomeTeam": "Ajax",
+      "AwayTeam": "FC Emmen",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/05/2021",
+      "HomeTeam": "Groningen",
+      "AwayTeam": "Sparta Rotterdam",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "02/05/2021",
+      "HomeTeam": "PSV Eindhoven",
+      "AwayTeam": "Heerenveen",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "07/05/2021",
+      "HomeTeam": "Sparta Rotterdam",
+      "AwayTeam": "Vitesse",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/05/2021",
+      "HomeTeam": "Twente",
+      "AwayTeam": "Heracles",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "08/05/2021",
+      "HomeTeam": "Heerenveen",
+      "AwayTeam": "Utrecht",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "08/05/2021",
+      "HomeTeam": "AZ Alkmaar",
+      "AwayTeam": "For Sittard",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/05/2021",
+      "HomeTeam": "VVV Venlo",
+      "AwayTeam": "Waalwijk",
+      "FTHG": 3,
+      "FTAG": 3,
+      "FTR": "D"
+    },
+    {
+      "Date": "09/05/2021",
+      "HomeTeam": "FC Emmen",
+      "AwayTeam": "Groningen",
+      "FTHG": 0,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "09/05/2021",
+      "HomeTeam": "Feyenoord",
+      "AwayTeam": "Ajax",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "09/05/2021",
+      "HomeTeam": "Zwolle",
+      "AwayTeam": "Den Haag",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "09/05/2021",
+      "HomeTeam": "Willem II",
+      "AwayTeam": "PSV Eindhoven",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "13/05/2021",
+      "HomeTeam": "Ajax",
+      "AwayTeam": "VVV Venlo",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/05/2021",
+      "HomeTeam": "Den Haag",
+      "AwayTeam": "Willem II",
+      "FTHG": 1,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "13/05/2021",
+      "HomeTeam": "FC Emmen",
+      "AwayTeam": "Heerenveen",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/05/2021",
+      "HomeTeam": "For Sittard",
+      "AwayTeam": "Vitesse",
+      "FTHG": 3,
+      "FTAG": 3,
+      "FTR": "D"
+    },
+    {
+      "Date": "13/05/2021",
+      "HomeTeam": "Groningen",
+      "AwayTeam": "AZ Alkmaar",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "13/05/2021",
+      "HomeTeam": "Heracles",
+      "AwayTeam": "Feyenoord",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "13/05/2021",
+      "HomeTeam": "PSV Eindhoven",
+      "AwayTeam": "Zwolle",
+      "FTHG": 4,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/05/2021",
+      "HomeTeam": "Sparta Rotterdam",
+      "AwayTeam": "Utrecht",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "13/05/2021",
+      "HomeTeam": "Waalwijk",
+      "AwayTeam": "Twente",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/05/2021",
+      "HomeTeam": "AZ Alkmaar",
+      "AwayTeam": "Heracles",
+      "FTHG": 5,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/05/2021",
+      "HomeTeam": "Feyenoord",
+      "AwayTeam": "Waalwijk",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/05/2021",
+      "HomeTeam": "Heerenveen",
+      "AwayTeam": "Sparta Rotterdam",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "16/05/2021",
+      "HomeTeam": "Twente",
+      "AwayTeam": "Den Haag",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/05/2021",
+      "HomeTeam": "Utrecht",
+      "AwayTeam": "PSV Eindhoven",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "16/05/2021",
+      "HomeTeam": "Vitesse",
+      "AwayTeam": "Ajax",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "16/05/2021",
+      "HomeTeam": "VVV Venlo",
+      "AwayTeam": "FC Emmen",
+      "FTHG": 0,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "16/05/2021",
+      "HomeTeam": "Willem II",
+      "AwayTeam": "For Sittard",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/05/2021",
+      "HomeTeam": "Zwolle",
+      "AwayTeam": "Groningen",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    }
+  ]
+}

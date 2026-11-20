@@ -1,0 +1,2488 @@
+{
+  "matchweekDates": [
+    "09/08/2021",
+    "16/08/2021",
+    "23/08/2021",
+    "29/08/2021",
+    "13/09/2021",
+    "20/09/2021",
+    "27/09/2021",
+    "03/10/2021",
+    "25/10/2021",
+    "01/11/2021",
+    "07/11/2021",
+    "30/11/2021",
+    "11/12/2021",
+    "17/12/2021",
+    "28/12/2021",
+    "07/01/2022",
+    "13/01/2022",
+    "21/01/2022",
+    "27/01/2022",
+    "02/02/2022",
+    "07/02/2022",
+    "14/02/2022",
+    "21/02/2022",
+    "28/02/2022",
+    "07/03/2022",
+    "14/03/2022",
+    "20/03/2022",
+    "04/04/2022",
+    "10/04/2022",
+    "18/04/2022",
+    "25/04/2022",
+    "02/05/2022",
+    "09/05/2022",
+    "15/05/2022"
+  ],
+  "matches": [
+    {
+      "Date": "06/08/2021",
+      "HomeTeam": "Sp Lisbon",
+      "AwayTeam": "Vizela",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/08/2021",
+      "HomeTeam": "Arouca",
+      "AwayTeam": "Estoril",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "07/08/2021",
+      "HomeTeam": "Moreirense",
+      "AwayTeam": "Benfica",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "07/08/2021",
+      "HomeTeam": "Maritimo",
+      "AwayTeam": "Sp Braga",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "08/08/2021",
+      "HomeTeam": "Guimaraes",
+      "AwayTeam": "Portimonense",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "08/08/2021",
+      "HomeTeam": "Tondela",
+      "AwayTeam": "Santa Clara",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/08/2021",
+      "HomeTeam": "Porto",
+      "AwayTeam": "Belenenses",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/08/2021",
+      "HomeTeam": "Pacos Ferreira",
+      "AwayTeam": "Famalicao",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/08/2021",
+      "HomeTeam": "Gil Vicente",
+      "AwayTeam": "Boavista",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/08/2021",
+      "HomeTeam": "Estoril",
+      "AwayTeam": "Guimaraes",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "14/08/2021",
+      "HomeTeam": "Vizela",
+      "AwayTeam": "Tondela",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/08/2021",
+      "HomeTeam": "Benfica",
+      "AwayTeam": "Arouca",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/08/2021",
+      "HomeTeam": "Sp Braga",
+      "AwayTeam": "Sp Lisbon",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "15/08/2021",
+      "HomeTeam": "Portimonense",
+      "AwayTeam": "Gil Vicente",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "15/08/2021",
+      "HomeTeam": "Famalicao",
+      "AwayTeam": "Porto",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "15/08/2021",
+      "HomeTeam": "Santa Clara",
+      "AwayTeam": "Moreirense",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "16/08/2021",
+      "HomeTeam": "Boavista",
+      "AwayTeam": "Pacos Ferreira",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/08/2021",
+      "HomeTeam": "Belenenses",
+      "AwayTeam": "Maritimo",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/08/2021",
+      "HomeTeam": "Arouca",
+      "AwayTeam": "Famalicao",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/08/2021",
+      "HomeTeam": "Moreirense",
+      "AwayTeam": "Sp Braga",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/08/2021",
+      "HomeTeam": "Gil Vicente",
+      "AwayTeam": "Benfica",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/08/2021",
+      "HomeTeam": "Sp Lisbon",
+      "AwayTeam": "Belenenses",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/08/2021",
+      "HomeTeam": "Tondela",
+      "AwayTeam": "Portimonense",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "22/08/2021",
+      "HomeTeam": "Maritimo",
+      "AwayTeam": "Porto",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "22/08/2021",
+      "HomeTeam": "Guimaraes",
+      "AwayTeam": "Vizela",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/08/2021",
+      "HomeTeam": "Pacos Ferreira",
+      "AwayTeam": "Estoril",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "23/08/2021",
+      "HomeTeam": "Boavista",
+      "AwayTeam": "Santa Clara",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/08/2021",
+      "HomeTeam": "Belenenses",
+      "AwayTeam": "Moreirense",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "27/08/2021",
+      "HomeTeam": "Estoril",
+      "AwayTeam": "Maritimo",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/08/2021",
+      "HomeTeam": "Vizela",
+      "AwayTeam": "Boavista",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "28/08/2021",
+      "HomeTeam": "Porto",
+      "AwayTeam": "Arouca",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/08/2021",
+      "HomeTeam": "Famalicao",
+      "AwayTeam": "Sp Lisbon",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "29/08/2021",
+      "HomeTeam": "Benfica",
+      "AwayTeam": "Tondela",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/08/2021",
+      "HomeTeam": "Sp Braga",
+      "AwayTeam": "Guimaraes",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "29/08/2021",
+      "HomeTeam": "Portimonense",
+      "AwayTeam": "Pacos Ferreira",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "29/08/2021",
+      "HomeTeam": "Santa Clara",
+      "AwayTeam": "Gil Vicente",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/09/2021",
+      "HomeTeam": "Pacos Ferreira",
+      "AwayTeam": "Sp Braga",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "11/09/2021",
+      "HomeTeam": "Santa Clara",
+      "AwayTeam": "Benfica",
+      "FTHG": 0,
+      "FTAG": 5,
+      "FTR": "A"
+    },
+    {
+      "Date": "11/09/2021",
+      "HomeTeam": "Sp Lisbon",
+      "AwayTeam": "Porto",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "12/09/2021",
+      "HomeTeam": "Moreirense",
+      "AwayTeam": "Famalicao",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "12/09/2021",
+      "HomeTeam": "Boavista",
+      "AwayTeam": "Portimonense",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "12/09/2021",
+      "HomeTeam": "Gil Vicente",
+      "AwayTeam": "Vizela",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "12/09/2021",
+      "HomeTeam": "Guimaraes",
+      "AwayTeam": "Belenenses",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "13/09/2021",
+      "HomeTeam": "Maritimo",
+      "AwayTeam": "Arouca",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "13/09/2021",
+      "HomeTeam": "Tondela",
+      "AwayTeam": "Estoril",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "17/09/2021",
+      "HomeTeam": "Portimonense",
+      "AwayTeam": "Santa Clara",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "18/09/2021",
+      "HomeTeam": "Famalicao",
+      "AwayTeam": "Maritimo",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "18/09/2021",
+      "HomeTeam": "Belenenses",
+      "AwayTeam": "Gil Vicente",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "18/09/2021",
+      "HomeTeam": "Arouca",
+      "AwayTeam": "Guimaraes",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/09/2021",
+      "HomeTeam": "Vizela",
+      "AwayTeam": "Pacos Ferreira",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/09/2021",
+      "HomeTeam": "Porto",
+      "AwayTeam": "Moreirense",
+      "FTHG": 5,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/09/2021",
+      "HomeTeam": "Estoril",
+      "AwayTeam": "Sp Lisbon",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/09/2021",
+      "HomeTeam": "Benfica",
+      "AwayTeam": "Boavista",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/09/2021",
+      "HomeTeam": "Sp Braga",
+      "AwayTeam": "Tondela",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/09/2021",
+      "HomeTeam": "Sp Lisbon",
+      "AwayTeam": "Maritimo",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/09/2021",
+      "HomeTeam": "Gil Vicente",
+      "AwayTeam": "Porto",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "25/09/2021",
+      "HomeTeam": "Moreirense",
+      "AwayTeam": "Arouca",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/09/2021",
+      "HomeTeam": "Guimaraes",
+      "AwayTeam": "Benfica",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "25/09/2021",
+      "HomeTeam": "Tondela",
+      "AwayTeam": "Famalicao",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/09/2021",
+      "HomeTeam": "Santa Clara",
+      "AwayTeam": "Sp Braga",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "26/09/2021",
+      "HomeTeam": "Portimonense",
+      "AwayTeam": "Vizela",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "27/09/2021",
+      "HomeTeam": "Pacos Ferreira",
+      "AwayTeam": "Belenenses",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "27/09/2021",
+      "HomeTeam": "Boavista",
+      "AwayTeam": "Estoril",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "01/10/2021",
+      "HomeTeam": "Maritimo",
+      "AwayTeam": "Moreirense",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "01/10/2021",
+      "HomeTeam": "Famalicao",
+      "AwayTeam": "Guimaraes",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "02/10/2021",
+      "HomeTeam": "Vizela",
+      "AwayTeam": "Santa Clara",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "02/10/2021",
+      "HomeTeam": "Porto",
+      "AwayTeam": "Pacos Ferreira",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/10/2021",
+      "HomeTeam": "Arouca",
+      "AwayTeam": "Sp Lisbon",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/10/2021",
+      "HomeTeam": "Belenenses",
+      "AwayTeam": "Tondela",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/10/2021",
+      "HomeTeam": "Benfica",
+      "AwayTeam": "Portimonense",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/10/2021",
+      "HomeTeam": "Estoril",
+      "AwayTeam": "Gil Vicente",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "03/10/2021",
+      "HomeTeam": "Sp Braga",
+      "AwayTeam": "Boavista",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "22/10/2021",
+      "HomeTeam": "Guimaraes",
+      "AwayTeam": "Maritimo",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/10/2021",
+      "HomeTeam": "Santa Clara",
+      "AwayTeam": "Famalicao",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "23/10/2021",
+      "HomeTeam": "Tondela",
+      "AwayTeam": "Porto",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "23/10/2021",
+      "HomeTeam": "Sp Lisbon",
+      "AwayTeam": "Moreirense",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/10/2021",
+      "HomeTeam": "Pacos Ferreira",
+      "AwayTeam": "Arouca",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "24/10/2021",
+      "HomeTeam": "Vizela",
+      "AwayTeam": "Benfica",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "24/10/2021",
+      "HomeTeam": "Portimonense",
+      "AwayTeam": "Estoril",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "25/10/2021",
+      "HomeTeam": "Gil Vicente",
+      "AwayTeam": "Sp Braga",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "25/10/2021",
+      "HomeTeam": "Boavista",
+      "AwayTeam": "Belenenses",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "29/10/2021",
+      "HomeTeam": "Arouca",
+      "AwayTeam": "Tondela",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/10/2021",
+      "HomeTeam": "Porto",
+      "AwayTeam": "Boavista",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/10/2021",
+      "HomeTeam": "Estoril",
+      "AwayTeam": "Benfica",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "30/10/2021",
+      "HomeTeam": "Sp Lisbon",
+      "AwayTeam": "Guimaraes",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "31/10/2021",
+      "HomeTeam": "Maritimo",
+      "AwayTeam": "Gil Vicente",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "31/10/2021",
+      "HomeTeam": "Belenenses",
+      "AwayTeam": "Santa Clara",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "31/10/2021",
+      "HomeTeam": "Famalicao",
+      "AwayTeam": "Vizela",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "01/11/2021",
+      "HomeTeam": "Sp Braga",
+      "AwayTeam": "Portimonense",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/11/2021",
+      "HomeTeam": "Moreirense",
+      "AwayTeam": "Pacos Ferreira",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/11/2021",
+      "HomeTeam": "Gil Vicente",
+      "AwayTeam": "Arouca",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/11/2021",
+      "HomeTeam": "Boavista",
+      "AwayTeam": "Famalicao",
+      "FTHG": 2,
+      "FTAG": 5,
+      "FTR": "A"
+    },
+    {
+      "Date": "06/11/2021",
+      "HomeTeam": "Vizela",
+      "AwayTeam": "Estoril",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "06/11/2021",
+      "HomeTeam": "Portimonense",
+      "AwayTeam": "Belenenses",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/11/2021",
+      "HomeTeam": "Guimaraes",
+      "AwayTeam": "Moreirense",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/11/2021",
+      "HomeTeam": "Tondela",
+      "AwayTeam": "Maritimo",
+      "FTHG": 4,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/11/2021",
+      "HomeTeam": "Santa Clara",
+      "AwayTeam": "Porto",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "07/11/2021",
+      "HomeTeam": "Pacos Ferreira",
+      "AwayTeam": "Sp Lisbon",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "07/11/2021",
+      "HomeTeam": "Benfica",
+      "AwayTeam": "Sp Braga",
+      "FTHG": 6,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/11/2021",
+      "HomeTeam": "Moreirense",
+      "AwayTeam": "Gil Vicente",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "27/11/2021",
+      "HomeTeam": "Famalicao",
+      "AwayTeam": "Portimonense",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "27/11/2021",
+      "HomeTeam": "Arouca",
+      "AwayTeam": "Boavista",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/11/2021",
+      "HomeTeam": "Belenenses",
+      "AwayTeam": "Benfica",
+      "FTHG": 0,
+      "FTAG": 7,
+      "FTR": "A"
+    },
+    {
+      "Date": "28/11/2021",
+      "HomeTeam": "Maritimo",
+      "AwayTeam": "Pacos Ferreira",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/11/2021",
+      "HomeTeam": "Sp Lisbon",
+      "AwayTeam": "Tondela",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/11/2021",
+      "HomeTeam": "Porto",
+      "AwayTeam": "Guimaraes",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/11/2021",
+      "HomeTeam": "Estoril",
+      "AwayTeam": "Santa Clara",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "30/11/2021",
+      "HomeTeam": "Sp Braga",
+      "AwayTeam": "Vizela",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/12/2021",
+      "HomeTeam": "Portimonense",
+      "AwayTeam": "Porto",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/12/2021",
+      "HomeTeam": "Benfica",
+      "AwayTeam": "Sp Lisbon",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "04/12/2021",
+      "HomeTeam": "Boavista",
+      "AwayTeam": "Maritimo",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "04/12/2021",
+      "HomeTeam": "Pacos Ferreira",
+      "AwayTeam": "Guimaraes",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "05/12/2021",
+      "HomeTeam": "Santa Clara",
+      "AwayTeam": "Arouca",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/12/2021",
+      "HomeTeam": "Gil Vicente",
+      "AwayTeam": "Famalicao",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/12/2021",
+      "HomeTeam": "Sp Braga",
+      "AwayTeam": "Estoril",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/12/2021",
+      "HomeTeam": "Pacos Ferreira",
+      "AwayTeam": "Gil Vicente",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "11/12/2021",
+      "HomeTeam": "Maritimo",
+      "AwayTeam": "Santa Clara",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/12/2021",
+      "HomeTeam": "Guimaraes",
+      "AwayTeam": "Tondela",
+      "FTHG": 5,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/12/2021",
+      "HomeTeam": "Sp Lisbon",
+      "AwayTeam": "Boavista",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/12/2021",
+      "HomeTeam": "Belenenses",
+      "AwayTeam": "Estoril",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/12/2021",
+      "HomeTeam": "Moreirense",
+      "AwayTeam": "Portimonense",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/12/2021",
+      "HomeTeam": "Famalicao",
+      "AwayTeam": "Benfica",
+      "FTHG": 1,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/12/2021",
+      "HomeTeam": "Porto",
+      "AwayTeam": "Sp Braga",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/12/2021",
+      "HomeTeam": "Arouca",
+      "AwayTeam": "Vizela",
+      "FTHG": 1,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "17/12/2021",
+      "HomeTeam": "Santa Clara",
+      "AwayTeam": "Guimaraes",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/12/2021",
+      "HomeTeam": "Estoril",
+      "AwayTeam": "Famalicao",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "18/12/2021",
+      "HomeTeam": "Portimonense",
+      "AwayTeam": "Arouca",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "18/12/2021",
+      "HomeTeam": "Tondela",
+      "AwayTeam": "Pacos Ferreira",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "18/12/2021",
+      "HomeTeam": "Gil Vicente",
+      "AwayTeam": "Sp Lisbon",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/12/2021",
+      "HomeTeam": "Benfica",
+      "AwayTeam": "Maritimo",
+      "FTHG": 7,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/12/2021",
+      "HomeTeam": "Boavista",
+      "AwayTeam": "Moreirense",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/12/2021",
+      "HomeTeam": "Vizela",
+      "AwayTeam": "Porto",
+      "FTHG": 0,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/12/2021",
+      "HomeTeam": "Sp Braga",
+      "AwayTeam": "Belenenses",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/12/2021",
+      "HomeTeam": "Tondela",
+      "AwayTeam": "Gil Vicente",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "28/12/2021",
+      "HomeTeam": "Maritimo",
+      "AwayTeam": "Vizela",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/12/2021",
+      "HomeTeam": "Moreirense",
+      "AwayTeam": "Estoril",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/12/2021",
+      "HomeTeam": "Guimaraes",
+      "AwayTeam": "Boavista",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "29/12/2021",
+      "HomeTeam": "Sp Lisbon",
+      "AwayTeam": "Portimonense",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/12/2021",
+      "HomeTeam": "Pacos Ferreira",
+      "AwayTeam": "Santa Clara",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/12/2021",
+      "HomeTeam": "Arouca",
+      "AwayTeam": "Sp Braga",
+      "FTHG": 0,
+      "FTAG": 6,
+      "FTR": "A"
+    },
+    {
+      "Date": "30/12/2021",
+      "HomeTeam": "Porto",
+      "AwayTeam": "Benfica",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/01/2022",
+      "HomeTeam": "Vizela",
+      "AwayTeam": "Belenenses",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/01/2022",
+      "HomeTeam": "Tondela",
+      "AwayTeam": "Moreirense",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/01/2022",
+      "HomeTeam": "Santa Clara",
+      "AwayTeam": "Sp Lisbon",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/01/2022",
+      "HomeTeam": "Vizela",
+      "AwayTeam": "Moreirense",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "08/01/2022",
+      "HomeTeam": "Estoril",
+      "AwayTeam": "Porto",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "08/01/2022",
+      "HomeTeam": "Boavista",
+      "AwayTeam": "Tondela",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "09/01/2022",
+      "HomeTeam": "Portimonense",
+      "AwayTeam": "Maritimo",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "09/01/2022",
+      "HomeTeam": "Benfica",
+      "AwayTeam": "Pacos Ferreira",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/01/2022",
+      "HomeTeam": "Sp Braga",
+      "AwayTeam": "Famalicao",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "09/01/2022",
+      "HomeTeam": "Belenenses",
+      "AwayTeam": "Arouca",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/01/2022",
+      "HomeTeam": "Gil Vicente",
+      "AwayTeam": "Guimaraes",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/01/2022",
+      "HomeTeam": "Famalicao",
+      "AwayTeam": "Belenenses",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/01/2022",
+      "HomeTeam": "Boavista",
+      "AwayTeam": "Gil Vicente",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "15/01/2022",
+      "HomeTeam": "Benfica",
+      "AwayTeam": "Moreirense",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "15/01/2022",
+      "HomeTeam": "Sp Braga",
+      "AwayTeam": "Maritimo",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "16/01/2022",
+      "HomeTeam": "Santa Clara",
+      "AwayTeam": "Tondela",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "16/01/2022",
+      "HomeTeam": "Vizela",
+      "AwayTeam": "Sp Lisbon",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "16/01/2022",
+      "HomeTeam": "Famalicao",
+      "AwayTeam": "Pacos Ferreira",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "16/01/2022",
+      "HomeTeam": "Belenenses",
+      "AwayTeam": "Porto",
+      "FTHG": 1,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "17/01/2022",
+      "HomeTeam": "Portimonense",
+      "AwayTeam": "Guimaraes",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "21/01/2022",
+      "HomeTeam": "Arouca",
+      "AwayTeam": "Benfica",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/01/2022",
+      "HomeTeam": "Pacos Ferreira",
+      "AwayTeam": "Boavista",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "22/01/2022",
+      "HomeTeam": "Moreirense",
+      "AwayTeam": "Santa Clara",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "22/01/2022",
+      "HomeTeam": "Tondela",
+      "AwayTeam": "Vizela",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "22/01/2022",
+      "HomeTeam": "Sp Lisbon",
+      "AwayTeam": "Sp Braga",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "23/01/2022",
+      "HomeTeam": "Guimaraes",
+      "AwayTeam": "Estoril",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/01/2022",
+      "HomeTeam": "Maritimo",
+      "AwayTeam": "Belenenses",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "23/01/2022",
+      "HomeTeam": "Gil Vicente",
+      "AwayTeam": "Portimonense",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/01/2022",
+      "HomeTeam": "Porto",
+      "AwayTeam": "Famalicao",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/01/2022",
+      "HomeTeam": "Estoril",
+      "AwayTeam": "Arouca",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "30/01/2022",
+      "HomeTeam": "Portimonense",
+      "AwayTeam": "Tondela",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "30/01/2022",
+      "HomeTeam": "Vizela",
+      "AwayTeam": "Guimaraes",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/01/2022",
+      "HomeTeam": "Sp Braga",
+      "AwayTeam": "Moreirense",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/01/2022",
+      "HomeTeam": "Porto",
+      "AwayTeam": "Maritimo",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "31/01/2022",
+      "HomeTeam": "Estoril",
+      "AwayTeam": "Pacos Ferreira",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "31/01/2022",
+      "HomeTeam": "Famalicao",
+      "AwayTeam": "Arouca",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "01/02/2022",
+      "HomeTeam": "Santa Clara",
+      "AwayTeam": "Boavista",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/02/2022",
+      "HomeTeam": "Benfica",
+      "AwayTeam": "Gil Vicente",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "02/02/2022",
+      "HomeTeam": "Belenenses",
+      "AwayTeam": "Sp Lisbon",
+      "FTHG": 1,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "05/02/2022",
+      "HomeTeam": "Maritimo",
+      "AwayTeam": "Estoril",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/02/2022",
+      "HomeTeam": "Pacos Ferreira",
+      "AwayTeam": "Portimonense",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/02/2022",
+      "HomeTeam": "Guimaraes",
+      "AwayTeam": "Sp Braga",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/02/2022",
+      "HomeTeam": "Boavista",
+      "AwayTeam": "Vizela",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "06/02/2022",
+      "HomeTeam": "Gil Vicente",
+      "AwayTeam": "Santa Clara",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "06/02/2022",
+      "HomeTeam": "Arouca",
+      "AwayTeam": "Porto",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "06/02/2022",
+      "HomeTeam": "Sp Lisbon",
+      "AwayTeam": "Famalicao",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/02/2022",
+      "HomeTeam": "Tondela",
+      "AwayTeam": "Benfica",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "07/02/2022",
+      "HomeTeam": "Moreirense",
+      "AwayTeam": "Belenenses",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/02/2022",
+      "HomeTeam": "Porto",
+      "AwayTeam": "Sp Lisbon",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "12/02/2022",
+      "HomeTeam": "Sp Braga",
+      "AwayTeam": "Pacos Ferreira",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/02/2022",
+      "HomeTeam": "Benfica",
+      "AwayTeam": "Santa Clara",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/02/2022",
+      "HomeTeam": "Portimonense",
+      "AwayTeam": "Boavista",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "12/02/2022",
+      "HomeTeam": "Estoril",
+      "AwayTeam": "Tondela",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/02/2022",
+      "HomeTeam": "Famalicao",
+      "AwayTeam": "Moreirense",
+      "FTHG": 5,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/02/2022",
+      "HomeTeam": "Belenenses",
+      "AwayTeam": "Guimaraes",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/02/2022",
+      "HomeTeam": "Vizela",
+      "AwayTeam": "Gil Vicente",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "14/02/2022",
+      "HomeTeam": "Arouca",
+      "AwayTeam": "Maritimo",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "18/02/2022",
+      "HomeTeam": "Boavista",
+      "AwayTeam": "Benfica",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/02/2022",
+      "HomeTeam": "Gil Vicente",
+      "AwayTeam": "Belenenses",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/02/2022",
+      "HomeTeam": "Pacos Ferreira",
+      "AwayTeam": "Vizela",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/02/2022",
+      "HomeTeam": "Guimaraes",
+      "AwayTeam": "Arouca",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/02/2022",
+      "HomeTeam": "Maritimo",
+      "AwayTeam": "Famalicao",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/02/2022",
+      "HomeTeam": "Sp Lisbon",
+      "AwayTeam": "Estoril",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/02/2022",
+      "HomeTeam": "Moreirense",
+      "AwayTeam": "Porto",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/02/2022",
+      "HomeTeam": "Tondela",
+      "AwayTeam": "Sp Braga",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/02/2022",
+      "HomeTeam": "Santa Clara",
+      "AwayTeam": "Portimonense",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "25/02/2022",
+      "HomeTeam": "Belenenses",
+      "AwayTeam": "Pacos Ferreira",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/02/2022",
+      "HomeTeam": "Famalicao",
+      "AwayTeam": "Tondela",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/02/2022",
+      "HomeTeam": "Maritimo",
+      "AwayTeam": "Sp Lisbon",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "26/02/2022",
+      "HomeTeam": "Arouca",
+      "AwayTeam": "Moreirense",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "27/02/2022",
+      "HomeTeam": "Vizela",
+      "AwayTeam": "Portimonense",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "27/02/2022",
+      "HomeTeam": "Benfica",
+      "AwayTeam": "Guimaraes",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/02/2022",
+      "HomeTeam": "Estoril",
+      "AwayTeam": "Boavista",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "27/02/2022",
+      "HomeTeam": "Porto",
+      "AwayTeam": "Gil Vicente",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "28/02/2022",
+      "HomeTeam": "Sp Braga",
+      "AwayTeam": "Santa Clara",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "04/03/2022",
+      "HomeTeam": "Gil Vicente",
+      "AwayTeam": "Estoril",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/03/2022",
+      "HomeTeam": "Boavista",
+      "AwayTeam": "Sp Braga",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/03/2022",
+      "HomeTeam": "Portimonense",
+      "AwayTeam": "Benfica",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "05/03/2022",
+      "HomeTeam": "Sp Lisbon",
+      "AwayTeam": "Arouca",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/03/2022",
+      "HomeTeam": "Moreirense",
+      "AwayTeam": "Maritimo",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "06/03/2022",
+      "HomeTeam": "Pacos Ferreira",
+      "AwayTeam": "Porto",
+      "FTHG": 2,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "06/03/2022",
+      "HomeTeam": "Guimaraes",
+      "AwayTeam": "Famalicao",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/03/2022",
+      "HomeTeam": "Santa Clara",
+      "AwayTeam": "Vizela",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/03/2022",
+      "HomeTeam": "Tondela",
+      "AwayTeam": "Belenenses",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "11/03/2022",
+      "HomeTeam": "Benfica",
+      "AwayTeam": "Vizela",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "12/03/2022",
+      "HomeTeam": "Estoril",
+      "AwayTeam": "Portimonense",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/03/2022",
+      "HomeTeam": "Famalicao",
+      "AwayTeam": "Santa Clara",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "12/03/2022",
+      "HomeTeam": "Arouca",
+      "AwayTeam": "Pacos Ferreira",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/03/2022",
+      "HomeTeam": "Belenenses",
+      "AwayTeam": "Boavista",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "13/03/2022",
+      "HomeTeam": "Maritimo",
+      "AwayTeam": "Guimaraes",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "13/03/2022",
+      "HomeTeam": "Porto",
+      "AwayTeam": "Tondela",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/03/2022",
+      "HomeTeam": "Sp Braga",
+      "AwayTeam": "Gil Vicente",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "14/03/2022",
+      "HomeTeam": "Moreirense",
+      "AwayTeam": "Sp Lisbon",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "18/03/2022",
+      "HomeTeam": "Vizela",
+      "AwayTeam": "Famalicao",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/03/2022",
+      "HomeTeam": "Tondela",
+      "AwayTeam": "Arouca",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/03/2022",
+      "HomeTeam": "Santa Clara",
+      "AwayTeam": "Belenenses",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/03/2022",
+      "HomeTeam": "Guimaraes",
+      "AwayTeam": "Sp Lisbon",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/03/2022",
+      "HomeTeam": "Gil Vicente",
+      "AwayTeam": "Maritimo",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "20/03/2022",
+      "HomeTeam": "Pacos Ferreira",
+      "AwayTeam": "Moreirense",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/03/2022",
+      "HomeTeam": "Benfica",
+      "AwayTeam": "Estoril",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/03/2022",
+      "HomeTeam": "Portimonense",
+      "AwayTeam": "Sp Braga",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/03/2022",
+      "HomeTeam": "Boavista",
+      "AwayTeam": "Porto",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/04/2022",
+      "HomeTeam": "Sp Braga",
+      "AwayTeam": "Benfica",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/04/2022",
+      "HomeTeam": "Belenenses",
+      "AwayTeam": "Portimonense",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/04/2022",
+      "HomeTeam": "Arouca",
+      "AwayTeam": "Gil Vicente",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/04/2022",
+      "HomeTeam": "Estoril",
+      "AwayTeam": "Vizela",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "02/04/2022",
+      "HomeTeam": "Famalicao",
+      "AwayTeam": "Boavista",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/04/2022",
+      "HomeTeam": "Maritimo",
+      "AwayTeam": "Tondela",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/04/2022",
+      "HomeTeam": "Moreirense",
+      "AwayTeam": "Guimaraes",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/04/2022",
+      "HomeTeam": "Sp Lisbon",
+      "AwayTeam": "Pacos Ferreira",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/04/2022",
+      "HomeTeam": "Porto",
+      "AwayTeam": "Santa Clara",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/04/2022",
+      "HomeTeam": "Gil Vicente",
+      "AwayTeam": "Moreirense",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "09/04/2022",
+      "HomeTeam": "Pacos Ferreira",
+      "AwayTeam": "Maritimo",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/04/2022",
+      "HomeTeam": "Benfica",
+      "AwayTeam": "Belenenses",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/04/2022",
+      "HomeTeam": "Boavista",
+      "AwayTeam": "Arouca",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/04/2022",
+      "HomeTeam": "Tondela",
+      "AwayTeam": "Sp Lisbon",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "10/04/2022",
+      "HomeTeam": "Portimonense",
+      "AwayTeam": "Famalicao",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/04/2022",
+      "HomeTeam": "Santa Clara",
+      "AwayTeam": "Estoril",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/04/2022",
+      "HomeTeam": "Guimaraes",
+      "AwayTeam": "Porto",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "10/04/2022",
+      "HomeTeam": "Vizela",
+      "AwayTeam": "Sp Braga",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "15/04/2022",
+      "HomeTeam": "Arouca",
+      "AwayTeam": "Santa Clara",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "15/04/2022",
+      "HomeTeam": "Famalicao",
+      "AwayTeam": "Gil Vicente",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "15/04/2022",
+      "HomeTeam": "Guimaraes",
+      "AwayTeam": "Pacos Ferreira",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/04/2022",
+      "HomeTeam": "Moreirense",
+      "AwayTeam": "Tondela",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/04/2022",
+      "HomeTeam": "Belenenses",
+      "AwayTeam": "Vizela",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/04/2022",
+      "HomeTeam": "Maritimo",
+      "AwayTeam": "Boavista",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/04/2022",
+      "HomeTeam": "Porto",
+      "AwayTeam": "Portimonense",
+      "FTHG": 7,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/04/2022",
+      "HomeTeam": "Sp Lisbon",
+      "AwayTeam": "Benfica",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "18/04/2022",
+      "HomeTeam": "Estoril",
+      "AwayTeam": "Sp Braga",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "22/04/2022",
+      "HomeTeam": "Vizela",
+      "AwayTeam": "Arouca",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/04/2022",
+      "HomeTeam": "Portimonense",
+      "AwayTeam": "Moreirense",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/04/2022",
+      "HomeTeam": "Benfica",
+      "AwayTeam": "Famalicao",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "23/04/2022",
+      "HomeTeam": "Santa Clara",
+      "AwayTeam": "Maritimo",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "23/04/2022",
+      "HomeTeam": "Gil Vicente",
+      "AwayTeam": "Pacos Ferreira",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "24/04/2022",
+      "HomeTeam": "Estoril",
+      "AwayTeam": "Belenenses",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "24/04/2022",
+      "HomeTeam": "Tondela",
+      "AwayTeam": "Guimaraes",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "25/04/2022",
+      "HomeTeam": "Sp Braga",
+      "AwayTeam": "Porto",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/04/2022",
+      "HomeTeam": "Boavista",
+      "AwayTeam": "Sp Lisbon",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "29/04/2022",
+      "HomeTeam": "Famalicao",
+      "AwayTeam": "Estoril",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/04/2022",
+      "HomeTeam": "Arouca",
+      "AwayTeam": "Portimonense",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/04/2022",
+      "HomeTeam": "Maritimo",
+      "AwayTeam": "Benfica",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "30/04/2022",
+      "HomeTeam": "Porto",
+      "AwayTeam": "Vizela",
+      "FTHG": 4,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/04/2022",
+      "HomeTeam": "Belenenses",
+      "AwayTeam": "Sp Braga",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/05/2022",
+      "HomeTeam": "Guimaraes",
+      "AwayTeam": "Santa Clara",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "01/05/2022",
+      "HomeTeam": "Moreirense",
+      "AwayTeam": "Boavista",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/05/2022",
+      "HomeTeam": "Sp Lisbon",
+      "AwayTeam": "Gil Vicente",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/05/2022",
+      "HomeTeam": "Pacos Ferreira",
+      "AwayTeam": "Tondela",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "06/05/2022",
+      "HomeTeam": "Boavista",
+      "AwayTeam": "Guimaraes",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "07/05/2022",
+      "HomeTeam": "Estoril",
+      "AwayTeam": "Moreirense",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/05/2022",
+      "HomeTeam": "Benfica",
+      "AwayTeam": "Porto",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "07/05/2022",
+      "HomeTeam": "Portimonense",
+      "AwayTeam": "Sp Lisbon",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "08/05/2022",
+      "HomeTeam": "Gil Vicente",
+      "AwayTeam": "Tondela",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/05/2022",
+      "HomeTeam": "Vizela",
+      "AwayTeam": "Maritimo",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "08/05/2022",
+      "HomeTeam": "Sp Braga",
+      "AwayTeam": "Arouca",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/05/2022",
+      "HomeTeam": "Santa Clara",
+      "AwayTeam": "Pacos Ferreira",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/05/2022",
+      "HomeTeam": "Belenenses",
+      "AwayTeam": "Famalicao",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "13/05/2022",
+      "HomeTeam": "Pacos Ferreira",
+      "AwayTeam": "Benfica",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "14/05/2022",
+      "HomeTeam": "Arouca",
+      "AwayTeam": "Belenenses",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "14/05/2022",
+      "HomeTeam": "Moreirense",
+      "AwayTeam": "Vizela",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/05/2022",
+      "HomeTeam": "Tondela",
+      "AwayTeam": "Boavista",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "14/05/2022",
+      "HomeTeam": "Maritimo",
+      "AwayTeam": "Portimonense",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "14/05/2022",
+      "HomeTeam": "Porto",
+      "AwayTeam": "Estoril",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/05/2022",
+      "HomeTeam": "Sp Lisbon",
+      "AwayTeam": "Santa Clara",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/05/2022",
+      "HomeTeam": "Famalicao",
+      "AwayTeam": "Sp Braga",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/05/2022",
+      "HomeTeam": "Guimaraes",
+      "AwayTeam": "Gil Vicente",
+      "FTHG": 5,
+      "FTAG": 0,
+      "FTR": "H"
+    }
+  ]
+}

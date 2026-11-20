@@ -1,0 +1,4468 @@
+{
+  "matchweekDates": [
+    "05/08/2023",
+    "12/08/2023",
+    "16/08/2023",
+    "19/08/2023",
+    "26/08/2023",
+    "28/08/2023",
+    "02/09/2023",
+    "09/09/2023",
+    "16/09/2023",
+    "19/09/2023",
+    "23/09/2023",
+    "26/09/2023",
+    "30/09/2023",
+    "04/10/2023",
+    "07/10/2023",
+    "24/10/2023",
+    "28/10/2023",
+    "11/11/2023",
+    "18/11/2023",
+    "21/11/2023",
+    "25/11/2023",
+    "02/12/2023",
+    "16/12/2023",
+    "23/12/2023",
+    "26/12/2023",
+    "06/01/2024",
+    "13/01/2024",
+    "23/01/2024",
+    "27/01/2024",
+    "03/02/2024",
+    "10/02/2024",
+    "17/02/2024",
+    "20/02/2024",
+    "24/02/2024",
+    "27/02/2024",
+    "05/03/2024",
+    "09/03/2024",
+    "16/03/2024",
+    "20/03/2024",
+    "23/03/2024",
+    "29/03/2024",
+    "01/04/2024",
+    "09/04/2024",
+    "13/04/2024",
+    "18/04/2024",
+    "20/04/2024"
+  ],
+  "matches": [
+    {
+      "Date": "05/08/2023",
+      "HomeTeam": "Aldershot",
+      "AwayTeam": "Oxford City",
+      "FTHG": 5,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/08/2023",
+      "HomeTeam": "Altrincham",
+      "AwayTeam": "Dag and Red",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/08/2023",
+      "HomeTeam": "Barnet",
+      "AwayTeam": "Hartlepool",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/08/2023",
+      "HomeTeam": "Chesterfield",
+      "AwayTeam": "Dorking",
+      "FTHG": 4,
+      "FTAG": 3,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/08/2023",
+      "HomeTeam": "Gateshead",
+      "AwayTeam": "Boreham Wood",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/08/2023",
+      "HomeTeam": "Halifax",
+      "AwayTeam": "Bromley",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/08/2023",
+      "HomeTeam": "Kidderminster",
+      "AwayTeam": "Woking",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/08/2023",
+      "HomeTeam": "Maidenhead",
+      "AwayTeam": "Fylde",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/08/2023",
+      "HomeTeam": "Solihull",
+      "AwayTeam": "Eastleigh",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/08/2023",
+      "HomeTeam": "Southend",
+      "AwayTeam": "Oldham",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/08/2023",
+      "HomeTeam": "Wealdstone",
+      "AwayTeam": "York",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/08/2023",
+      "HomeTeam": "Rochdale",
+      "AwayTeam": "Ebbsfleet",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/08/2023",
+      "HomeTeam": "Boreham Wood",
+      "AwayTeam": "Halifax",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/08/2023",
+      "HomeTeam": "Dag and Red",
+      "AwayTeam": "Southend",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/08/2023",
+      "HomeTeam": "Dorking",
+      "AwayTeam": "Maidenhead",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/08/2023",
+      "HomeTeam": "Eastleigh",
+      "AwayTeam": "Wealdstone",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "12/08/2023",
+      "HomeTeam": "Ebbsfleet",
+      "AwayTeam": "Solihull",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/08/2023",
+      "HomeTeam": "Fylde",
+      "AwayTeam": "Chesterfield",
+      "FTHG": 2,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/08/2023",
+      "HomeTeam": "Hartlepool",
+      "AwayTeam": "Gateshead",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/08/2023",
+      "HomeTeam": "Oldham",
+      "AwayTeam": "Aldershot",
+      "FTHG": 5,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/08/2023",
+      "HomeTeam": "Oxford City",
+      "AwayTeam": "Rochdale",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/08/2023",
+      "HomeTeam": "Woking",
+      "AwayTeam": "Altrincham",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/08/2023",
+      "HomeTeam": "York",
+      "AwayTeam": "Kidderminster",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/08/2023",
+      "HomeTeam": "Bromley",
+      "AwayTeam": "Barnet",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "15/08/2023",
+      "HomeTeam": "Bromley",
+      "AwayTeam": "Wealdstone",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "15/08/2023",
+      "HomeTeam": "Dag and Red",
+      "AwayTeam": "Gateshead",
+      "FTHG": 2,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "15/08/2023",
+      "HomeTeam": "Dorking",
+      "AwayTeam": "Southend",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/08/2023",
+      "HomeTeam": "Eastleigh",
+      "AwayTeam": "Barnet",
+      "FTHG": 3,
+      "FTAG": 3,
+      "FTR": "D"
+    },
+    {
+      "Date": "15/08/2023",
+      "HomeTeam": "Ebbsfleet",
+      "AwayTeam": "Aldershot",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/08/2023",
+      "HomeTeam": "Fylde",
+      "AwayTeam": "Kidderminster",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/08/2023",
+      "HomeTeam": "Hartlepool",
+      "AwayTeam": "Maidenhead",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/08/2023",
+      "HomeTeam": "Oldham",
+      "AwayTeam": "Halifax",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "15/08/2023",
+      "HomeTeam": "Oxford City",
+      "AwayTeam": "Chesterfield",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "15/08/2023",
+      "HomeTeam": "Woking",
+      "AwayTeam": "Rochdale",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/08/2023",
+      "HomeTeam": "York",
+      "AwayTeam": "Altrincham",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "16/08/2023",
+      "HomeTeam": "Boreham Wood",
+      "AwayTeam": "Solihull",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/08/2023",
+      "HomeTeam": "Chesterfield",
+      "AwayTeam": "Oldham",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/08/2023",
+      "HomeTeam": "Aldershot",
+      "AwayTeam": "York",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/08/2023",
+      "HomeTeam": "Altrincham",
+      "AwayTeam": "Boreham Wood",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/08/2023",
+      "HomeTeam": "Barnet",
+      "AwayTeam": "Woking",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/08/2023",
+      "HomeTeam": "Gateshead",
+      "AwayTeam": "Ebbsfleet",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/08/2023",
+      "HomeTeam": "Halifax",
+      "AwayTeam": "Oxford City",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/08/2023",
+      "HomeTeam": "Kidderminster",
+      "AwayTeam": "Bromley",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/08/2023",
+      "HomeTeam": "Maidenhead",
+      "AwayTeam": "Dag and Red",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/08/2023",
+      "HomeTeam": "Rochdale",
+      "AwayTeam": "Eastleigh",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/08/2023",
+      "HomeTeam": "Solihull",
+      "AwayTeam": "Dorking",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/08/2023",
+      "HomeTeam": "Southend",
+      "AwayTeam": "Hartlepool",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/08/2023",
+      "HomeTeam": "Wealdstone",
+      "AwayTeam": "Fylde",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/08/2023",
+      "HomeTeam": "Rochdale",
+      "AwayTeam": "Bromley",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "25/08/2023",
+      "HomeTeam": "Solihull",
+      "AwayTeam": "Halifax",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "25/08/2023",
+      "HomeTeam": "Southend",
+      "AwayTeam": "Eastleigh",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/08/2023",
+      "HomeTeam": "Aldershot",
+      "AwayTeam": "Wealdstone",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/08/2023",
+      "HomeTeam": "Altrincham",
+      "AwayTeam": "Chesterfield",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/08/2023",
+      "HomeTeam": "Boreham Wood",
+      "AwayTeam": "Oldham",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "26/08/2023",
+      "HomeTeam": "Dag and Red",
+      "AwayTeam": "Barnet",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/08/2023",
+      "HomeTeam": "Dorking",
+      "AwayTeam": "York",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "26/08/2023",
+      "HomeTeam": "Ebbsfleet",
+      "AwayTeam": "Kidderminster",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/08/2023",
+      "HomeTeam": "Gateshead",
+      "AwayTeam": "Woking",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/08/2023",
+      "HomeTeam": "Maidenhead",
+      "AwayTeam": "Oxford City",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "26/08/2023",
+      "HomeTeam": "Hartlepool",
+      "AwayTeam": "Fylde",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/08/2023",
+      "HomeTeam": "Barnet",
+      "AwayTeam": "Ebbsfleet",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/08/2023",
+      "HomeTeam": "Bromley",
+      "AwayTeam": "Southend",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/08/2023",
+      "HomeTeam": "Chesterfield",
+      "AwayTeam": "Hartlepool",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/08/2023",
+      "HomeTeam": "Eastleigh",
+      "AwayTeam": "Aldershot",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/08/2023",
+      "HomeTeam": "Fylde",
+      "AwayTeam": "Altrincham",
+      "FTHG": 3,
+      "FTAG": 3,
+      "FTR": "D"
+    },
+    {
+      "Date": "28/08/2023",
+      "HomeTeam": "Halifax",
+      "AwayTeam": "Gateshead",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "28/08/2023",
+      "HomeTeam": "Kidderminster",
+      "AwayTeam": "Maidenhead",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "28/08/2023",
+      "HomeTeam": "Oldham",
+      "AwayTeam": "Solihull",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "28/08/2023",
+      "HomeTeam": "Oxford City",
+      "AwayTeam": "Boreham Wood",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/08/2023",
+      "HomeTeam": "Wealdstone",
+      "AwayTeam": "Dag and Red",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "28/08/2023",
+      "HomeTeam": "Woking",
+      "AwayTeam": "Dorking",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/08/2023",
+      "HomeTeam": "York",
+      "AwayTeam": "Rochdale",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "02/09/2023",
+      "HomeTeam": "Aldershot",
+      "AwayTeam": "Chesterfield",
+      "FTHG": 3,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "02/09/2023",
+      "HomeTeam": "Altrincham",
+      "AwayTeam": "Bromley",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "02/09/2023",
+      "HomeTeam": "Boreham Wood",
+      "AwayTeam": "Barnet",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "02/09/2023",
+      "HomeTeam": "Dag and Red",
+      "AwayTeam": "Fylde",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/09/2023",
+      "HomeTeam": "Dorking",
+      "AwayTeam": "Eastleigh",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "02/09/2023",
+      "HomeTeam": "Ebbsfleet",
+      "AwayTeam": "York",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/09/2023",
+      "HomeTeam": "Hartlepool",
+      "AwayTeam": "Wealdstone",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/09/2023",
+      "HomeTeam": "Maidenhead",
+      "AwayTeam": "Woking",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "02/09/2023",
+      "HomeTeam": "Rochdale",
+      "AwayTeam": "Halifax",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "02/09/2023",
+      "HomeTeam": "Solihull",
+      "AwayTeam": "Oxford City",
+      "FTHG": 3,
+      "FTAG": 3,
+      "FTR": "D"
+    },
+    {
+      "Date": "02/09/2023",
+      "HomeTeam": "Southend",
+      "AwayTeam": "Kidderminster",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/09/2023",
+      "HomeTeam": "Gateshead",
+      "AwayTeam": "Oldham",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "09/09/2023",
+      "HomeTeam": "Halifax",
+      "AwayTeam": "Southend",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "09/09/2023",
+      "HomeTeam": "Barnet",
+      "AwayTeam": "Altrincham",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/09/2023",
+      "HomeTeam": "Bromley",
+      "AwayTeam": "Maidenhead",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/09/2023",
+      "HomeTeam": "Chesterfield",
+      "AwayTeam": "Dag and Red",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/09/2023",
+      "HomeTeam": "Eastleigh",
+      "AwayTeam": "Gateshead",
+      "FTHG": 0,
+      "FTAG": 6,
+      "FTR": "A"
+    },
+    {
+      "Date": "09/09/2023",
+      "HomeTeam": "Fylde",
+      "AwayTeam": "Aldershot",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "09/09/2023",
+      "HomeTeam": "Kidderminster",
+      "AwayTeam": "Rochdale",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "09/09/2023",
+      "HomeTeam": "Oldham",
+      "AwayTeam": "Dorking",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "09/09/2023",
+      "HomeTeam": "Oxford City",
+      "AwayTeam": "Hartlepool",
+      "FTHG": 5,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/09/2023",
+      "HomeTeam": "Wealdstone",
+      "AwayTeam": "Ebbsfleet",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/09/2023",
+      "HomeTeam": "Woking",
+      "AwayTeam": "Solihull",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "09/09/2023",
+      "HomeTeam": "York",
+      "AwayTeam": "Boreham Wood",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "16/09/2023",
+      "HomeTeam": "Aldershot",
+      "AwayTeam": "Gateshead",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "16/09/2023",
+      "HomeTeam": "Bromley",
+      "AwayTeam": "Oldham",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/09/2023",
+      "HomeTeam": "Ebbsfleet",
+      "AwayTeam": "Chesterfield",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "16/09/2023",
+      "HomeTeam": "Fylde",
+      "AwayTeam": "Eastleigh",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "16/09/2023",
+      "HomeTeam": "Halifax",
+      "AwayTeam": "Dorking",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "16/09/2023",
+      "HomeTeam": "Hartlepool",
+      "AwayTeam": "Woking",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "16/09/2023",
+      "HomeTeam": "Maidenhead",
+      "AwayTeam": "Boreham Wood",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "16/09/2023",
+      "HomeTeam": "Oxford City",
+      "AwayTeam": "Dag and Red",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "16/09/2023",
+      "HomeTeam": "Rochdale",
+      "AwayTeam": "Barnet",
+      "FTHG": 4,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/09/2023",
+      "HomeTeam": "Wealdstone",
+      "AwayTeam": "Altrincham",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "16/09/2023",
+      "HomeTeam": "York",
+      "AwayTeam": "Southend",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/09/2023",
+      "HomeTeam": "Kidderminster",
+      "AwayTeam": "Solihull",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/09/2023",
+      "HomeTeam": "Altrincham",
+      "AwayTeam": "Hartlepool",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/09/2023",
+      "HomeTeam": "Barnet",
+      "AwayTeam": "Aldershot",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/09/2023",
+      "HomeTeam": "Boreham Wood",
+      "AwayTeam": "Rochdale",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/09/2023",
+      "HomeTeam": "Chesterfield",
+      "AwayTeam": "Halifax",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/09/2023",
+      "HomeTeam": "Dag and Red",
+      "AwayTeam": "Bromley",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/09/2023",
+      "HomeTeam": "Dorking",
+      "AwayTeam": "Wealdstone",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/09/2023",
+      "HomeTeam": "Eastleigh",
+      "AwayTeam": "Oxford City",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/09/2023",
+      "HomeTeam": "Gateshead",
+      "AwayTeam": "Kidderminster",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/09/2023",
+      "HomeTeam": "Oldham",
+      "AwayTeam": "York",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/09/2023",
+      "HomeTeam": "Solihull",
+      "AwayTeam": "Fylde",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/09/2023",
+      "HomeTeam": "Southend",
+      "AwayTeam": "Maidenhead",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/09/2023",
+      "HomeTeam": "Woking",
+      "AwayTeam": "Ebbsfleet",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "23/09/2023",
+      "HomeTeam": "Woking",
+      "AwayTeam": "York",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "23/09/2023",
+      "HomeTeam": "Altrincham",
+      "AwayTeam": "Ebbsfleet",
+      "FTHG": 6,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/09/2023",
+      "HomeTeam": "Barnet",
+      "AwayTeam": "Halifax",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "23/09/2023",
+      "HomeTeam": "Boreham Wood",
+      "AwayTeam": "Aldershot",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "23/09/2023",
+      "HomeTeam": "Chesterfield",
+      "AwayTeam": "Wealdstone",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/09/2023",
+      "HomeTeam": "Dag and Red",
+      "AwayTeam": "Hartlepool",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "23/09/2023",
+      "HomeTeam": "Dorking",
+      "AwayTeam": "Rochdale",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "23/09/2023",
+      "HomeTeam": "Eastleigh",
+      "AwayTeam": "Kidderminster",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/09/2023",
+      "HomeTeam": "Gateshead",
+      "AwayTeam": "Maidenhead",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/09/2023",
+      "HomeTeam": "Oldham",
+      "AwayTeam": "Oxford City",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/09/2023",
+      "HomeTeam": "Solihull",
+      "AwayTeam": "Bromley",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "23/09/2023",
+      "HomeTeam": "Southend",
+      "AwayTeam": "Fylde",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/09/2023",
+      "HomeTeam": "Aldershot",
+      "AwayTeam": "Southend",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "26/09/2023",
+      "HomeTeam": "Bromley",
+      "AwayTeam": "Eastleigh",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/09/2023",
+      "HomeTeam": "Ebbsfleet",
+      "AwayTeam": "Dorking",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/09/2023",
+      "HomeTeam": "Fylde",
+      "AwayTeam": "Boreham Wood",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "26/09/2023",
+      "HomeTeam": "Halifax",
+      "AwayTeam": "Dag and Red",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "26/09/2023",
+      "HomeTeam": "Hartlepool",
+      "AwayTeam": "Solihull",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/09/2023",
+      "HomeTeam": "Kidderminster",
+      "AwayTeam": "Oldham",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/09/2023",
+      "HomeTeam": "Maidenhead",
+      "AwayTeam": "Altrincham",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/09/2023",
+      "HomeTeam": "Oxford City",
+      "AwayTeam": "Gateshead",
+      "FTHG": 0,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/09/2023",
+      "HomeTeam": "Wealdstone",
+      "AwayTeam": "Woking",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/09/2023",
+      "HomeTeam": "York",
+      "AwayTeam": "Barnet",
+      "FTHG": 2,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/09/2023",
+      "HomeTeam": "Rochdale",
+      "AwayTeam": "Chesterfield",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "30/09/2023",
+      "HomeTeam": "Aldershot",
+      "AwayTeam": "Dag and Red",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/09/2023",
+      "HomeTeam": "Bromley",
+      "AwayTeam": "Gateshead",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/09/2023",
+      "HomeTeam": "Ebbsfleet",
+      "AwayTeam": "Boreham Wood",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/09/2023",
+      "HomeTeam": "Fylde",
+      "AwayTeam": "Woking",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "30/09/2023",
+      "HomeTeam": "Halifax",
+      "AwayTeam": "Eastleigh",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "30/09/2023",
+      "HomeTeam": "Hartlepool",
+      "AwayTeam": "Dorking",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "30/09/2023",
+      "HomeTeam": "Kidderminster",
+      "AwayTeam": "Barnet",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "30/09/2023",
+      "HomeTeam": "Maidenhead",
+      "AwayTeam": "Chesterfield",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "30/09/2023",
+      "HomeTeam": "Rochdale",
+      "AwayTeam": "Southend",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "30/09/2023",
+      "HomeTeam": "Wealdstone",
+      "AwayTeam": "Oldham",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "30/09/2023",
+      "HomeTeam": "York",
+      "AwayTeam": "Solihull",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "30/09/2023",
+      "HomeTeam": "Oxford City",
+      "AwayTeam": "Altrincham",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/10/2023",
+      "HomeTeam": "Altrincham",
+      "AwayTeam": "Aldershot",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/10/2023",
+      "HomeTeam": "Barnet",
+      "AwayTeam": "Fylde",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/10/2023",
+      "HomeTeam": "Chesterfield",
+      "AwayTeam": "Bromley",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/10/2023",
+      "HomeTeam": "Dag and Red",
+      "AwayTeam": "York",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/10/2023",
+      "HomeTeam": "Dorking",
+      "AwayTeam": "Kidderminster",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/10/2023",
+      "HomeTeam": "Eastleigh",
+      "AwayTeam": "Ebbsfleet",
+      "FTHG": 5,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/10/2023",
+      "HomeTeam": "Gateshead",
+      "AwayTeam": "Wealdstone",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/10/2023",
+      "HomeTeam": "Oldham",
+      "AwayTeam": "Maidenhead",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "03/10/2023",
+      "HomeTeam": "Solihull",
+      "AwayTeam": "Rochdale",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/10/2023",
+      "HomeTeam": "Southend",
+      "AwayTeam": "Oxford City",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/10/2023",
+      "HomeTeam": "Woking",
+      "AwayTeam": "Halifax",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "04/10/2023",
+      "HomeTeam": "Boreham Wood",
+      "AwayTeam": "Hartlepool",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/10/2023",
+      "HomeTeam": "Boreham Wood",
+      "AwayTeam": "Chesterfield",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "07/10/2023",
+      "HomeTeam": "Ebbsfleet",
+      "AwayTeam": "Halifax",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "07/10/2023",
+      "HomeTeam": "Gateshead",
+      "AwayTeam": "Altrincham",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "07/10/2023",
+      "HomeTeam": "Hartlepool",
+      "AwayTeam": "Eastleigh",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/10/2023",
+      "HomeTeam": "Kidderminster",
+      "AwayTeam": "Wealdstone",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/10/2023",
+      "HomeTeam": "Maidenhead",
+      "AwayTeam": "Rochdale",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "07/10/2023",
+      "HomeTeam": "Oldham",
+      "AwayTeam": "Dag and Red",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "07/10/2023",
+      "HomeTeam": "Oxford City",
+      "AwayTeam": "Fylde",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/10/2023",
+      "HomeTeam": "Solihull",
+      "AwayTeam": "Aldershot",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "07/10/2023",
+      "HomeTeam": "Woking",
+      "AwayTeam": "Southend",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "07/10/2023",
+      "HomeTeam": "York",
+      "AwayTeam": "Bromley",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "07/10/2023",
+      "HomeTeam": "Dorking",
+      "AwayTeam": "Barnet",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/10/2023",
+      "HomeTeam": "Aldershot",
+      "AwayTeam": "Hartlepool",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/10/2023",
+      "HomeTeam": "Barnet",
+      "AwayTeam": "Maidenhead",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/10/2023",
+      "HomeTeam": "Bromley",
+      "AwayTeam": "Oxford City",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/10/2023",
+      "HomeTeam": "Dag and Red",
+      "AwayTeam": "Woking",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/10/2023",
+      "HomeTeam": "Eastleigh",
+      "AwayTeam": "York",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/10/2023",
+      "HomeTeam": "Fylde",
+      "AwayTeam": "Ebbsfleet",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "21/10/2023",
+      "HomeTeam": "Halifax",
+      "AwayTeam": "Kidderminster",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/10/2023",
+      "HomeTeam": "Rochdale",
+      "AwayTeam": "Oldham",
+      "FTHG": 3,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/10/2023",
+      "HomeTeam": "Southend",
+      "AwayTeam": "Solihull",
+      "FTHG": 5,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/10/2023",
+      "HomeTeam": "Wealdstone",
+      "AwayTeam": "Boreham Wood",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "24/10/2023",
+      "HomeTeam": "Aldershot",
+      "AwayTeam": "Maidenhead",
+      "FTHG": 4,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/10/2023",
+      "HomeTeam": "Altrincham",
+      "AwayTeam": "Kidderminster",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "24/10/2023",
+      "HomeTeam": "Barnet",
+      "AwayTeam": "Solihull",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "24/10/2023",
+      "HomeTeam": "Bromley",
+      "AwayTeam": "Dorking",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/10/2023",
+      "HomeTeam": "Chesterfield",
+      "AwayTeam": "York",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/10/2023",
+      "HomeTeam": "Dag and Red",
+      "AwayTeam": "Boreham Wood",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "24/10/2023",
+      "HomeTeam": "Eastleigh",
+      "AwayTeam": "Woking",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "24/10/2023",
+      "HomeTeam": "Fylde",
+      "AwayTeam": "Oldham",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/10/2023",
+      "HomeTeam": "Halifax",
+      "AwayTeam": "Hartlepool",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/10/2023",
+      "HomeTeam": "Rochdale",
+      "AwayTeam": "Gateshead",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "24/10/2023",
+      "HomeTeam": "Southend",
+      "AwayTeam": "Ebbsfleet",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/10/2023",
+      "HomeTeam": "Wealdstone",
+      "AwayTeam": "Oxford City",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/10/2023",
+      "HomeTeam": "Boreham Wood",
+      "AwayTeam": "Southend",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "28/10/2023",
+      "HomeTeam": "Dorking",
+      "AwayTeam": "Aldershot",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/10/2023",
+      "HomeTeam": "Ebbsfleet",
+      "AwayTeam": "Dag and Red",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "28/10/2023",
+      "HomeTeam": "Gateshead",
+      "AwayTeam": "Fylde",
+      "FTHG": 0,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "28/10/2023",
+      "HomeTeam": "Hartlepool",
+      "AwayTeam": "Rochdale",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "28/10/2023",
+      "HomeTeam": "Kidderminster",
+      "AwayTeam": "Chesterfield",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "28/10/2023",
+      "HomeTeam": "Maidenhead",
+      "AwayTeam": "Eastleigh",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/10/2023",
+      "HomeTeam": "Oldham",
+      "AwayTeam": "Altrincham",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "28/10/2023",
+      "HomeTeam": "Oxford City",
+      "AwayTeam": "Barnet",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "28/10/2023",
+      "HomeTeam": "Solihull",
+      "AwayTeam": "Wealdstone",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/10/2023",
+      "HomeTeam": "Woking",
+      "AwayTeam": "Bromley",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "28/10/2023",
+      "HomeTeam": "York",
+      "AwayTeam": "Halifax",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "04/11/2023",
+      "HomeTeam": "Dorking",
+      "AwayTeam": "Dag and Red",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "11/11/2023",
+      "HomeTeam": "Aldershot",
+      "AwayTeam": "Kidderminster",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/11/2023",
+      "HomeTeam": "Altrincham",
+      "AwayTeam": "Southend",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/11/2023",
+      "HomeTeam": "Boreham Wood",
+      "AwayTeam": "Bromley",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "11/11/2023",
+      "HomeTeam": "Chesterfield",
+      "AwayTeam": "Barnet",
+      "FTHG": 4,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/11/2023",
+      "HomeTeam": "Fylde",
+      "AwayTeam": "York",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "11/11/2023",
+      "HomeTeam": "Gateshead",
+      "AwayTeam": "Dorking",
+      "FTHG": 6,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/11/2023",
+      "HomeTeam": "Hartlepool",
+      "AwayTeam": "Ebbsfleet",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "11/11/2023",
+      "HomeTeam": "Maidenhead",
+      "AwayTeam": "Halifax",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/11/2023",
+      "HomeTeam": "Oldham",
+      "AwayTeam": "Eastleigh",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "11/11/2023",
+      "HomeTeam": "Oxford City",
+      "AwayTeam": "Woking",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/11/2023",
+      "HomeTeam": "Wealdstone",
+      "AwayTeam": "Rochdale",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/11/2023",
+      "HomeTeam": "Dag and Red",
+      "AwayTeam": "Solihull",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "18/11/2023",
+      "HomeTeam": "Barnet",
+      "AwayTeam": "Gateshead",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "18/11/2023",
+      "HomeTeam": "Bromley",
+      "AwayTeam": "Fylde",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "18/11/2023",
+      "HomeTeam": "Dorking",
+      "AwayTeam": "Boreham Wood",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "18/11/2023",
+      "HomeTeam": "Eastleigh",
+      "AwayTeam": "Altrincham",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "18/11/2023",
+      "HomeTeam": "Ebbsfleet",
+      "AwayTeam": "Oxford City",
+      "FTHG": 0,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "18/11/2023",
+      "HomeTeam": "Halifax",
+      "AwayTeam": "Wealdstone",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "18/11/2023",
+      "HomeTeam": "Kidderminster",
+      "AwayTeam": "Dag and Red",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "18/11/2023",
+      "HomeTeam": "Rochdale",
+      "AwayTeam": "Aldershot",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "18/11/2023",
+      "HomeTeam": "Solihull",
+      "AwayTeam": "Maidenhead",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "18/11/2023",
+      "HomeTeam": "Southend",
+      "AwayTeam": "Chesterfield",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "18/11/2023",
+      "HomeTeam": "Woking",
+      "AwayTeam": "Oldham",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "18/11/2023",
+      "HomeTeam": "York",
+      "AwayTeam": "Hartlepool",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/11/2023",
+      "HomeTeam": "Bromley",
+      "AwayTeam": "Aldershot",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/11/2023",
+      "HomeTeam": "Eastleigh",
+      "AwayTeam": "Boreham Wood",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/11/2023",
+      "HomeTeam": "Ebbsfleet",
+      "AwayTeam": "Maidenhead",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "21/11/2023",
+      "HomeTeam": "Halifax",
+      "AwayTeam": "Fylde",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "21/11/2023",
+      "HomeTeam": "Kidderminster",
+      "AwayTeam": "Hartlepool",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "21/11/2023",
+      "HomeTeam": "Rochdale",
+      "AwayTeam": "Altrincham",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/11/2023",
+      "HomeTeam": "Solihull",
+      "AwayTeam": "Gateshead",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/11/2023",
+      "HomeTeam": "Woking",
+      "AwayTeam": "Chesterfield",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/11/2023",
+      "HomeTeam": "York",
+      "AwayTeam": "Oxford City",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/11/2023",
+      "HomeTeam": "Barnet",
+      "AwayTeam": "Oldham",
+      "FTHG": 1,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "25/11/2023",
+      "HomeTeam": "Fylde",
+      "AwayTeam": "Dorking",
+      "FTHG": 3,
+      "FTAG": 3,
+      "FTR": "D"
+    },
+    {
+      "Date": "25/11/2023",
+      "HomeTeam": "Aldershot",
+      "AwayTeam": "Halifax",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/11/2023",
+      "HomeTeam": "Altrincham",
+      "AwayTeam": "Solihull",
+      "FTHG": 6,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/11/2023",
+      "HomeTeam": "Boreham Wood",
+      "AwayTeam": "Woking",
+      "FTHG": 4,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/11/2023",
+      "HomeTeam": "Chesterfield",
+      "AwayTeam": "Eastleigh",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/11/2023",
+      "HomeTeam": "Dag and Red",
+      "AwayTeam": "Rochdale",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "25/11/2023",
+      "HomeTeam": "Gateshead",
+      "AwayTeam": "Southend",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "25/11/2023",
+      "HomeTeam": "Hartlepool",
+      "AwayTeam": "Bromley",
+      "FTHG": 1,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "25/11/2023",
+      "HomeTeam": "Maidenhead",
+      "AwayTeam": "York",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "25/11/2023",
+      "HomeTeam": "Oldham",
+      "AwayTeam": "Ebbsfleet",
+      "FTHG": 1,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "25/11/2023",
+      "HomeTeam": "Oxford City",
+      "AwayTeam": "Kidderminster",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "25/11/2023",
+      "HomeTeam": "Wealdstone",
+      "AwayTeam": "Barnet",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/12/2023",
+      "HomeTeam": "Bromley",
+      "AwayTeam": "Rochdale",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/12/2023",
+      "HomeTeam": "Kidderminster",
+      "AwayTeam": "Ebbsfleet",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/12/2023",
+      "HomeTeam": "Oxford City",
+      "AwayTeam": "Maidenhead",
+      "FTHG": 1,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "16/12/2023",
+      "HomeTeam": "Gateshead",
+      "AwayTeam": "Halifax",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "16/12/2023",
+      "HomeTeam": "Aldershot",
+      "AwayTeam": "Eastleigh",
+      "FTHG": 3,
+      "FTAG": 5,
+      "FTR": "A"
+    },
+    {
+      "Date": "16/12/2023",
+      "HomeTeam": "Altrincham",
+      "AwayTeam": "Fylde",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/12/2023",
+      "HomeTeam": "Boreham Wood",
+      "AwayTeam": "Oxford City",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/12/2023",
+      "HomeTeam": "Dag and Red",
+      "AwayTeam": "Wealdstone",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "16/12/2023",
+      "HomeTeam": "Dorking",
+      "AwayTeam": "Woking",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "16/12/2023",
+      "HomeTeam": "Ebbsfleet",
+      "AwayTeam": "Barnet",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "16/12/2023",
+      "HomeTeam": "Hartlepool",
+      "AwayTeam": "Chesterfield",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "16/12/2023",
+      "HomeTeam": "Maidenhead",
+      "AwayTeam": "Kidderminster",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/12/2023",
+      "HomeTeam": "Rochdale",
+      "AwayTeam": "York",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "16/12/2023",
+      "HomeTeam": "Solihull",
+      "AwayTeam": "Oldham",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "16/12/2023",
+      "HomeTeam": "Southend",
+      "AwayTeam": "Bromley",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "23/12/2023",
+      "HomeTeam": "Barnet",
+      "AwayTeam": "Boreham Wood",
+      "FTHG": 6,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/12/2023",
+      "HomeTeam": "Chesterfield",
+      "AwayTeam": "Aldershot",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/12/2023",
+      "HomeTeam": "Eastleigh",
+      "AwayTeam": "Dorking",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/12/2023",
+      "HomeTeam": "Fylde",
+      "AwayTeam": "Dag and Red",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "23/12/2023",
+      "HomeTeam": "Halifax",
+      "AwayTeam": "Rochdale",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "23/12/2023",
+      "HomeTeam": "Kidderminster",
+      "AwayTeam": "Southend",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "23/12/2023",
+      "HomeTeam": "Oldham",
+      "AwayTeam": "Gateshead",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "23/12/2023",
+      "HomeTeam": "Oxford City",
+      "AwayTeam": "Solihull",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "23/12/2023",
+      "HomeTeam": "Wealdstone",
+      "AwayTeam": "Hartlepool",
+      "FTHG": 4,
+      "FTAG": 4,
+      "FTR": "D"
+    },
+    {
+      "Date": "23/12/2023",
+      "HomeTeam": "Woking",
+      "AwayTeam": "Maidenhead",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "23/12/2023",
+      "HomeTeam": "York",
+      "AwayTeam": "Ebbsfleet",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "23/12/2023",
+      "HomeTeam": "Bromley",
+      "AwayTeam": "Altrincham",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "26/12/2023",
+      "HomeTeam": "Aldershot",
+      "AwayTeam": "Woking",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "26/12/2023",
+      "HomeTeam": "Altrincham",
+      "AwayTeam": "Halifax",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/12/2023",
+      "HomeTeam": "Boreham Wood",
+      "AwayTeam": "Kidderminster",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "26/12/2023",
+      "HomeTeam": "Dag and Red",
+      "AwayTeam": "Eastleigh",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/12/2023",
+      "HomeTeam": "Dorking",
+      "AwayTeam": "Oxford City",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/12/2023",
+      "HomeTeam": "Ebbsfleet",
+      "AwayTeam": "Bromley",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/12/2023",
+      "HomeTeam": "Gateshead",
+      "AwayTeam": "York",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "26/12/2023",
+      "HomeTeam": "Hartlepool",
+      "AwayTeam": "Oldham",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/12/2023",
+      "HomeTeam": "Maidenhead",
+      "AwayTeam": "Wealdstone",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/12/2023",
+      "HomeTeam": "Rochdale",
+      "AwayTeam": "Fylde",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/12/2023",
+      "HomeTeam": "Solihull",
+      "AwayTeam": "Chesterfield",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/12/2023",
+      "HomeTeam": "Southend",
+      "AwayTeam": "Barnet",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "30/12/2023",
+      "HomeTeam": "Barnet",
+      "AwayTeam": "Southend",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/12/2023",
+      "HomeTeam": "Bromley",
+      "AwayTeam": "Ebbsfleet",
+      "FTHG": 5,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/12/2023",
+      "HomeTeam": "Kidderminster",
+      "AwayTeam": "Boreham Wood",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "30/12/2023",
+      "HomeTeam": "Oldham",
+      "AwayTeam": "Hartlepool",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/01/2024",
+      "HomeTeam": "Chesterfield",
+      "AwayTeam": "Solihull",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/01/2024",
+      "HomeTeam": "Eastleigh",
+      "AwayTeam": "Dag and Red",
+      "FTHG": 4,
+      "FTAG": 4,
+      "FTR": "D"
+    },
+    {
+      "Date": "01/01/2024",
+      "HomeTeam": "Fylde",
+      "AwayTeam": "Rochdale",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/01/2024",
+      "HomeTeam": "Halifax",
+      "AwayTeam": "Altrincham",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "01/01/2024",
+      "HomeTeam": "Oxford City",
+      "AwayTeam": "Dorking",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/01/2024",
+      "HomeTeam": "Woking",
+      "AwayTeam": "Aldershot",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/01/2024",
+      "HomeTeam": "York",
+      "AwayTeam": "Gateshead",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/01/2024",
+      "HomeTeam": "Altrincham",
+      "AwayTeam": "Barnet",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/01/2024",
+      "HomeTeam": "Dorking",
+      "AwayTeam": "Oldham",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "06/01/2024",
+      "HomeTeam": "Ebbsfleet",
+      "AwayTeam": "Wealdstone",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/01/2024",
+      "HomeTeam": "Hartlepool",
+      "AwayTeam": "Oxford City",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/01/2024",
+      "HomeTeam": "Maidenhead",
+      "AwayTeam": "Bromley",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "06/01/2024",
+      "HomeTeam": "Rochdale",
+      "AwayTeam": "Kidderminster",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/01/2024",
+      "HomeTeam": "Solihull",
+      "AwayTeam": "Woking",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/01/2024",
+      "HomeTeam": "Southend",
+      "AwayTeam": "Halifax",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/01/2024",
+      "HomeTeam": "Boreham Wood",
+      "AwayTeam": "York",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "09/01/2024",
+      "HomeTeam": "Barnet",
+      "AwayTeam": "Dag and Red",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/01/2024",
+      "HomeTeam": "Fylde",
+      "AwayTeam": "Hartlepool",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/01/2024",
+      "HomeTeam": "Chesterfield",
+      "AwayTeam": "Gateshead",
+      "FTHG": 5,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/01/2024",
+      "HomeTeam": "Eastleigh",
+      "AwayTeam": "Southend",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "16/01/2024",
+      "HomeTeam": "Chesterfield",
+      "AwayTeam": "Altrincham",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/01/2024",
+      "HomeTeam": "Bromley",
+      "AwayTeam": "Boreham Wood",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "20/01/2024",
+      "HomeTeam": "Dorking",
+      "AwayTeam": "Gateshead",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/01/2024",
+      "HomeTeam": "Ebbsfleet",
+      "AwayTeam": "Hartlepool",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/01/2024",
+      "HomeTeam": "Kidderminster",
+      "AwayTeam": "Aldershot",
+      "FTHG": 4,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/01/2024",
+      "HomeTeam": "Aldershot",
+      "AwayTeam": "Bromley",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "23/01/2024",
+      "HomeTeam": "Chesterfield",
+      "AwayTeam": "Woking",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/01/2024",
+      "HomeTeam": "Dag and Red",
+      "AwayTeam": "Dorking",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/01/2024",
+      "HomeTeam": "Fylde",
+      "AwayTeam": "Halifax",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "23/01/2024",
+      "HomeTeam": "Hartlepool",
+      "AwayTeam": "Kidderminster",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "23/01/2024",
+      "HomeTeam": "Maidenhead",
+      "AwayTeam": "Ebbsfleet",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "23/01/2024",
+      "HomeTeam": "Oldham",
+      "AwayTeam": "Barnet",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/01/2024",
+      "HomeTeam": "Oxford City",
+      "AwayTeam": "York",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "24/01/2024",
+      "HomeTeam": "Boreham Wood",
+      "AwayTeam": "Eastleigh",
+      "FTHG": 4,
+      "FTAG": 4,
+      "FTR": "D"
+    },
+    {
+      "Date": "27/01/2024",
+      "HomeTeam": "Aldershot",
+      "AwayTeam": "Rochdale",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/01/2024",
+      "HomeTeam": "Altrincham",
+      "AwayTeam": "Eastleigh",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/01/2024",
+      "HomeTeam": "Boreham Wood",
+      "AwayTeam": "Dorking",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "27/01/2024",
+      "HomeTeam": "Chesterfield",
+      "AwayTeam": "Southend",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/01/2024",
+      "HomeTeam": "Dag and Red",
+      "AwayTeam": "Kidderminster",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "27/01/2024",
+      "HomeTeam": "Fylde",
+      "AwayTeam": "Bromley",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/01/2024",
+      "HomeTeam": "Gateshead",
+      "AwayTeam": "Barnet",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/01/2024",
+      "HomeTeam": "Hartlepool",
+      "AwayTeam": "York",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/01/2024",
+      "HomeTeam": "Maidenhead",
+      "AwayTeam": "Solihull",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/01/2024",
+      "HomeTeam": "Oldham",
+      "AwayTeam": "Woking",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "27/01/2024",
+      "HomeTeam": "Oxford City",
+      "AwayTeam": "Ebbsfleet",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/01/2024",
+      "HomeTeam": "Wealdstone",
+      "AwayTeam": "Halifax",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/01/2024",
+      "HomeTeam": "Solihull",
+      "AwayTeam": "Dag and Red",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "30/01/2024",
+      "HomeTeam": "Wealdstone",
+      "AwayTeam": "Aldershot",
+      "FTHG": 3,
+      "FTAG": 3,
+      "FTR": "D"
+    },
+    {
+      "Date": "03/02/2024",
+      "HomeTeam": "Barnet",
+      "AwayTeam": "Wealdstone",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "03/02/2024",
+      "HomeTeam": "Bromley",
+      "AwayTeam": "Hartlepool",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/02/2024",
+      "HomeTeam": "Dorking",
+      "AwayTeam": "Fylde",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/02/2024",
+      "HomeTeam": "Eastleigh",
+      "AwayTeam": "Chesterfield",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/02/2024",
+      "HomeTeam": "Halifax",
+      "AwayTeam": "Aldershot",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/02/2024",
+      "HomeTeam": "Kidderminster",
+      "AwayTeam": "Oxford City",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/02/2024",
+      "HomeTeam": "Rochdale",
+      "AwayTeam": "Dag and Red",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/02/2024",
+      "HomeTeam": "Solihull",
+      "AwayTeam": "Altrincham",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/02/2024",
+      "HomeTeam": "Southend",
+      "AwayTeam": "Gateshead",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/02/2024",
+      "HomeTeam": "Woking",
+      "AwayTeam": "Boreham Wood",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/02/2024",
+      "HomeTeam": "York",
+      "AwayTeam": "Maidenhead",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "03/02/2024",
+      "HomeTeam": "Ebbsfleet",
+      "AwayTeam": "Oldham",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "06/02/2024",
+      "HomeTeam": "Dag and Red",
+      "AwayTeam": "Chesterfield",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "06/02/2024",
+      "HomeTeam": "Gateshead",
+      "AwayTeam": "Eastleigh",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "06/02/2024",
+      "HomeTeam": "Halifax",
+      "AwayTeam": "Solihull",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "06/02/2024",
+      "HomeTeam": "Wealdstone",
+      "AwayTeam": "Maidenhead",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "06/02/2024",
+      "HomeTeam": "Woking",
+      "AwayTeam": "Oxford City",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/02/2024",
+      "HomeTeam": "Altrincham",
+      "AwayTeam": "Rochdale",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/02/2024",
+      "HomeTeam": "Boreham Wood",
+      "AwayTeam": "Maidenhead",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/02/2024",
+      "HomeTeam": "Chesterfield",
+      "AwayTeam": "Ebbsfleet",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "10/02/2024",
+      "HomeTeam": "Dag and Red",
+      "AwayTeam": "Oxford City",
+      "FTHG": 7,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/02/2024",
+      "HomeTeam": "Dorking",
+      "AwayTeam": "Halifax",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "10/02/2024",
+      "HomeTeam": "Eastleigh",
+      "AwayTeam": "Fylde",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "10/02/2024",
+      "HomeTeam": "Southend",
+      "AwayTeam": "York",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "10/02/2024",
+      "HomeTeam": "Woking",
+      "AwayTeam": "Hartlepool",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "13/02/2024",
+      "HomeTeam": "Aldershot",
+      "AwayTeam": "Fylde",
+      "FTHG": 0,
+      "FTAG": 5,
+      "FTR": "A"
+    },
+    {
+      "Date": "13/02/2024",
+      "HomeTeam": "Halifax",
+      "AwayTeam": "Maidenhead",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/02/2024",
+      "HomeTeam": "Oldham",
+      "AwayTeam": "Boreham Wood",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/02/2024",
+      "HomeTeam": "York",
+      "AwayTeam": "Dorking",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "17/02/2024",
+      "HomeTeam": "Bromley",
+      "AwayTeam": "Chesterfield",
+      "FTHG": 4,
+      "FTAG": 3,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/02/2024",
+      "HomeTeam": "Ebbsfleet",
+      "AwayTeam": "Eastleigh",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/02/2024",
+      "HomeTeam": "Fylde",
+      "AwayTeam": "Barnet",
+      "FTHG": 2,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "17/02/2024",
+      "HomeTeam": "Halifax",
+      "AwayTeam": "Woking",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/02/2024",
+      "HomeTeam": "Hartlepool",
+      "AwayTeam": "Boreham Wood",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/02/2024",
+      "HomeTeam": "Kidderminster",
+      "AwayTeam": "Dorking",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "17/02/2024",
+      "HomeTeam": "Maidenhead",
+      "AwayTeam": "Oldham",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "17/02/2024",
+      "HomeTeam": "Oxford City",
+      "AwayTeam": "Southend",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "17/02/2024",
+      "HomeTeam": "Rochdale",
+      "AwayTeam": "Solihull",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "17/02/2024",
+      "HomeTeam": "Wealdstone",
+      "AwayTeam": "Gateshead",
+      "FTHG": 2,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "17/02/2024",
+      "HomeTeam": "York",
+      "AwayTeam": "Dag and Red",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "17/02/2024",
+      "HomeTeam": "Aldershot",
+      "AwayTeam": "Altrincham",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/02/2024",
+      "HomeTeam": "Aldershot",
+      "AwayTeam": "Barnet",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/02/2024",
+      "HomeTeam": "Bromley",
+      "AwayTeam": "Dag and Red",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "20/02/2024",
+      "HomeTeam": "Ebbsfleet",
+      "AwayTeam": "Woking",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/02/2024",
+      "HomeTeam": "Fylde",
+      "AwayTeam": "Solihull",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "20/02/2024",
+      "HomeTeam": "Hartlepool",
+      "AwayTeam": "Altrincham",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/02/2024",
+      "HomeTeam": "Kidderminster",
+      "AwayTeam": "Gateshead",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/02/2024",
+      "HomeTeam": "Maidenhead",
+      "AwayTeam": "Southend",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/02/2024",
+      "HomeTeam": "Oxford City",
+      "AwayTeam": "Eastleigh",
+      "FTHG": 2,
+      "FTAG": 5,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/02/2024",
+      "HomeTeam": "York",
+      "AwayTeam": "Oldham",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "24/02/2024",
+      "HomeTeam": "Eastleigh",
+      "AwayTeam": "Bromley",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/02/2024",
+      "HomeTeam": "Altrincham",
+      "AwayTeam": "Maidenhead",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "24/02/2024",
+      "HomeTeam": "Barnet",
+      "AwayTeam": "York",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/02/2024",
+      "HomeTeam": "Boreham Wood",
+      "AwayTeam": "Fylde",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/02/2024",
+      "HomeTeam": "Chesterfield",
+      "AwayTeam": "Rochdale",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "24/02/2024",
+      "HomeTeam": "Dag and Red",
+      "AwayTeam": "Halifax",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "24/02/2024",
+      "HomeTeam": "Dorking",
+      "AwayTeam": "Ebbsfleet",
+      "FTHG": 1,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "24/02/2024",
+      "HomeTeam": "Gateshead",
+      "AwayTeam": "Oxford City",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/02/2024",
+      "HomeTeam": "Oldham",
+      "AwayTeam": "Kidderminster",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "24/02/2024",
+      "HomeTeam": "Solihull",
+      "AwayTeam": "Hartlepool",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/02/2024",
+      "HomeTeam": "Southend",
+      "AwayTeam": "Aldershot",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/02/2024",
+      "HomeTeam": "Woking",
+      "AwayTeam": "Wealdstone",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "27/02/2024",
+      "HomeTeam": "Barnet",
+      "AwayTeam": "Chesterfield",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "27/02/2024",
+      "HomeTeam": "Eastleigh",
+      "AwayTeam": "Oldham",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "27/02/2024",
+      "HomeTeam": "Rochdale",
+      "AwayTeam": "Wealdstone",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/02/2024",
+      "HomeTeam": "Solihull",
+      "AwayTeam": "Kidderminster",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "27/02/2024",
+      "HomeTeam": "Southend",
+      "AwayTeam": "Altrincham",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/02/2024",
+      "HomeTeam": "Woking",
+      "AwayTeam": "Gateshead",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/03/2024",
+      "HomeTeam": "Dorking",
+      "AwayTeam": "Chesterfield",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/03/2024",
+      "HomeTeam": "Boreham Wood",
+      "AwayTeam": "Gateshead",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "02/03/2024",
+      "HomeTeam": "Bromley",
+      "AwayTeam": "Halifax",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/03/2024",
+      "HomeTeam": "Dag and Red",
+      "AwayTeam": "Altrincham",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/03/2024",
+      "HomeTeam": "Eastleigh",
+      "AwayTeam": "Solihull",
+      "FTHG": 3,
+      "FTAG": 3,
+      "FTR": "D"
+    },
+    {
+      "Date": "02/03/2024",
+      "HomeTeam": "Ebbsfleet",
+      "AwayTeam": "Rochdale",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/03/2024",
+      "HomeTeam": "Fylde",
+      "AwayTeam": "Maidenhead",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/03/2024",
+      "HomeTeam": "Hartlepool",
+      "AwayTeam": "Barnet",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "02/03/2024",
+      "HomeTeam": "Oldham",
+      "AwayTeam": "Southend",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "02/03/2024",
+      "HomeTeam": "Oxford City",
+      "AwayTeam": "Aldershot",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "02/03/2024",
+      "HomeTeam": "York",
+      "AwayTeam": "Wealdstone",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "05/03/2024",
+      "HomeTeam": "Altrincham",
+      "AwayTeam": "Dorking",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/03/2024",
+      "HomeTeam": "Barnet",
+      "AwayTeam": "Rochdale",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/03/2024",
+      "HomeTeam": "Gateshead",
+      "AwayTeam": "Solihull",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "05/03/2024",
+      "HomeTeam": "Oldham",
+      "AwayTeam": "Bromley",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/03/2024",
+      "HomeTeam": "Southend",
+      "AwayTeam": "Wealdstone",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/03/2024",
+      "HomeTeam": "Woking",
+      "AwayTeam": "Kidderminster",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/03/2024",
+      "HomeTeam": "York",
+      "AwayTeam": "Fylde",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "09/03/2024",
+      "HomeTeam": "Aldershot",
+      "AwayTeam": "Oldham",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/03/2024",
+      "HomeTeam": "Altrincham",
+      "AwayTeam": "Woking",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "09/03/2024",
+      "HomeTeam": "Chesterfield",
+      "AwayTeam": "Fylde",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/03/2024",
+      "HomeTeam": "Halifax",
+      "AwayTeam": "Boreham Wood",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/03/2024",
+      "HomeTeam": "Kidderminster",
+      "AwayTeam": "York",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "09/03/2024",
+      "HomeTeam": "Maidenhead",
+      "AwayTeam": "Dorking",
+      "FTHG": 4,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/03/2024",
+      "HomeTeam": "Rochdale",
+      "AwayTeam": "Oxford City",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "09/03/2024",
+      "HomeTeam": "Southend",
+      "AwayTeam": "Dag and Red",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "12/03/2024",
+      "HomeTeam": "Aldershot",
+      "AwayTeam": "Ebbsfleet",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/03/2024",
+      "HomeTeam": "Altrincham",
+      "AwayTeam": "York",
+      "FTHG": 6,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/03/2024",
+      "HomeTeam": "Chesterfield",
+      "AwayTeam": "Oxford City",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/03/2024",
+      "HomeTeam": "Gateshead",
+      "AwayTeam": "Dag and Red",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/03/2024",
+      "HomeTeam": "Kidderminster",
+      "AwayTeam": "Fylde",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "12/03/2024",
+      "HomeTeam": "Rochdale",
+      "AwayTeam": "Woking",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/03/2024",
+      "HomeTeam": "Solihull",
+      "AwayTeam": "Boreham Wood",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/03/2024",
+      "HomeTeam": "Southend",
+      "AwayTeam": "Dorking",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/03/2024",
+      "HomeTeam": "Oldham",
+      "AwayTeam": "Chesterfield",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "16/03/2024",
+      "HomeTeam": "Boreham Wood",
+      "AwayTeam": "Altrincham",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "16/03/2024",
+      "HomeTeam": "Bromley",
+      "AwayTeam": "Kidderminster",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "16/03/2024",
+      "HomeTeam": "Dag and Red",
+      "AwayTeam": "Maidenhead",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/03/2024",
+      "HomeTeam": "Dorking",
+      "AwayTeam": "Solihull",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "16/03/2024",
+      "HomeTeam": "Eastleigh",
+      "AwayTeam": "Rochdale",
+      "FTHG": 1,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "16/03/2024",
+      "HomeTeam": "Ebbsfleet",
+      "AwayTeam": "Gateshead",
+      "FTHG": 4,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/03/2024",
+      "HomeTeam": "Fylde",
+      "AwayTeam": "Wealdstone",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "16/03/2024",
+      "HomeTeam": "Hartlepool",
+      "AwayTeam": "Southend",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "16/03/2024",
+      "HomeTeam": "Woking",
+      "AwayTeam": "Barnet",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/03/2024",
+      "HomeTeam": "York",
+      "AwayTeam": "Aldershot",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/03/2024",
+      "HomeTeam": "Oxford City",
+      "AwayTeam": "Halifax",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/03/2024",
+      "HomeTeam": "Barnet",
+      "AwayTeam": "Eastleigh",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/03/2024",
+      "HomeTeam": "Halifax",
+      "AwayTeam": "Chesterfield",
+      "FTHG": 4,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/03/2024",
+      "HomeTeam": "Wealdstone",
+      "AwayTeam": "Bromley",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "23/03/2024",
+      "HomeTeam": "Aldershot",
+      "AwayTeam": "Solihull",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "23/03/2024",
+      "HomeTeam": "Altrincham",
+      "AwayTeam": "Gateshead",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "23/03/2024",
+      "HomeTeam": "Barnet",
+      "AwayTeam": "Dorking",
+      "FTHG": 6,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/03/2024",
+      "HomeTeam": "Bromley",
+      "AwayTeam": "York",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "23/03/2024",
+      "HomeTeam": "Chesterfield",
+      "AwayTeam": "Boreham Wood",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/03/2024",
+      "HomeTeam": "Dag and Red",
+      "AwayTeam": "Oldham",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "23/03/2024",
+      "HomeTeam": "Eastleigh",
+      "AwayTeam": "Hartlepool",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "23/03/2024",
+      "HomeTeam": "Fylde",
+      "AwayTeam": "Oxford City",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/03/2024",
+      "HomeTeam": "Rochdale",
+      "AwayTeam": "Maidenhead",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/03/2024",
+      "HomeTeam": "Southend",
+      "AwayTeam": "Woking",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "23/03/2024",
+      "HomeTeam": "Wealdstone",
+      "AwayTeam": "Kidderminster",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "26/03/2024",
+      "HomeTeam": "Altrincham",
+      "AwayTeam": "Wealdstone",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/03/2024",
+      "HomeTeam": "Gateshead",
+      "AwayTeam": "Hartlepool",
+      "FTHG": 7,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/03/2024",
+      "HomeTeam": "Solihull",
+      "AwayTeam": "Southend",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "29/03/2024",
+      "HomeTeam": "Boreham Wood",
+      "AwayTeam": "Dag and Red",
+      "FTHG": 1,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "29/03/2024",
+      "HomeTeam": "Dorking",
+      "AwayTeam": "Bromley",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "29/03/2024",
+      "HomeTeam": "Ebbsfleet",
+      "AwayTeam": "Southend",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "29/03/2024",
+      "HomeTeam": "Gateshead",
+      "AwayTeam": "Rochdale",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/03/2024",
+      "HomeTeam": "Hartlepool",
+      "AwayTeam": "Halifax",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/03/2024",
+      "HomeTeam": "Kidderminster",
+      "AwayTeam": "Altrincham",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "29/03/2024",
+      "HomeTeam": "Maidenhead",
+      "AwayTeam": "Aldershot",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/03/2024",
+      "HomeTeam": "Oldham",
+      "AwayTeam": "Fylde",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "29/03/2024",
+      "HomeTeam": "Oxford City",
+      "AwayTeam": "Wealdstone",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/03/2024",
+      "HomeTeam": "Solihull",
+      "AwayTeam": "Barnet",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "29/03/2024",
+      "HomeTeam": "Woking",
+      "AwayTeam": "Eastleigh",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "29/03/2024",
+      "HomeTeam": "York",
+      "AwayTeam": "Chesterfield",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/04/2024",
+      "HomeTeam": "Aldershot",
+      "AwayTeam": "Dorking",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "01/04/2024",
+      "HomeTeam": "Altrincham",
+      "AwayTeam": "Oldham",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/04/2024",
+      "HomeTeam": "Barnet",
+      "AwayTeam": "Oxford City",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/04/2024",
+      "HomeTeam": "Bromley",
+      "AwayTeam": "Woking",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "01/04/2024",
+      "HomeTeam": "Chesterfield",
+      "AwayTeam": "Kidderminster",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/04/2024",
+      "HomeTeam": "Dag and Red",
+      "AwayTeam": "Ebbsfleet",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "01/04/2024",
+      "HomeTeam": "Eastleigh",
+      "AwayTeam": "Maidenhead",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/04/2024",
+      "HomeTeam": "Rochdale",
+      "AwayTeam": "Hartlepool",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "01/04/2024",
+      "HomeTeam": "Southend",
+      "AwayTeam": "Boreham Wood",
+      "FTHG": 4,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/04/2024",
+      "HomeTeam": "Wealdstone",
+      "AwayTeam": "Solihull",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "02/04/2024",
+      "HomeTeam": "Halifax",
+      "AwayTeam": "York",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "06/04/2024",
+      "HomeTeam": "Oldham",
+      "AwayTeam": "Rochdale",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "06/04/2024",
+      "HomeTeam": "Boreham Wood",
+      "AwayTeam": "Wealdstone",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/04/2024",
+      "HomeTeam": "Dorking",
+      "AwayTeam": "Altrincham",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "06/04/2024",
+      "HomeTeam": "Ebbsfleet",
+      "AwayTeam": "Fylde",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/04/2024",
+      "HomeTeam": "Hartlepool",
+      "AwayTeam": "Aldershot",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/04/2024",
+      "HomeTeam": "Maidenhead",
+      "AwayTeam": "Barnet",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "06/04/2024",
+      "HomeTeam": "Woking",
+      "AwayTeam": "Dag and Red",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/04/2024",
+      "HomeTeam": "York",
+      "AwayTeam": "Eastleigh",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "06/04/2024",
+      "HomeTeam": "Kidderminster",
+      "AwayTeam": "Halifax",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "09/04/2024",
+      "HomeTeam": "Barnet",
+      "AwayTeam": "Bromley",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "09/04/2024",
+      "HomeTeam": "Maidenhead",
+      "AwayTeam": "Hartlepool",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/04/2024",
+      "HomeTeam": "Solihull",
+      "AwayTeam": "Ebbsfleet",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/04/2024",
+      "HomeTeam": "Wealdstone",
+      "AwayTeam": "Southend",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "11/04/2024",
+      "HomeTeam": "Fylde",
+      "AwayTeam": "Gateshead",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/04/2024",
+      "HomeTeam": "Wealdstone",
+      "AwayTeam": "Dorking",
+      "FTHG": 4,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/04/2024",
+      "HomeTeam": "Bromley",
+      "AwayTeam": "Solihull",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/04/2024",
+      "HomeTeam": "Ebbsfleet",
+      "AwayTeam": "Altrincham",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "13/04/2024",
+      "HomeTeam": "Fylde",
+      "AwayTeam": "Southend",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "13/04/2024",
+      "HomeTeam": "Halifax",
+      "AwayTeam": "Barnet",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "13/04/2024",
+      "HomeTeam": "Hartlepool",
+      "AwayTeam": "Dag and Red",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "13/04/2024",
+      "HomeTeam": "Kidderminster",
+      "AwayTeam": "Eastleigh",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "13/04/2024",
+      "HomeTeam": "Maidenhead",
+      "AwayTeam": "Gateshead",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/04/2024",
+      "HomeTeam": "Oxford City",
+      "AwayTeam": "Oldham",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "13/04/2024",
+      "HomeTeam": "Rochdale",
+      "AwayTeam": "Dorking",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "13/04/2024",
+      "HomeTeam": "Wealdstone",
+      "AwayTeam": "Chesterfield",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/04/2024",
+      "HomeTeam": "York",
+      "AwayTeam": "Woking",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/04/2024",
+      "HomeTeam": "Aldershot",
+      "AwayTeam": "Boreham Wood",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "15/04/2024",
+      "HomeTeam": "Gateshead",
+      "AwayTeam": "Chesterfield",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/04/2024",
+      "HomeTeam": "Halifax",
+      "AwayTeam": "Ebbsfleet",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "16/04/2024",
+      "HomeTeam": "Oxford City",
+      "AwayTeam": "Bromley",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "16/04/2024",
+      "HomeTeam": "Rochdale",
+      "AwayTeam": "Boreham Wood",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "16/04/2024",
+      "HomeTeam": "Wealdstone",
+      "AwayTeam": "Eastleigh",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "17/04/2024",
+      "HomeTeam": "Gateshead",
+      "AwayTeam": "Aldershot",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "18/04/2024",
+      "HomeTeam": "Halifax",
+      "AwayTeam": "Oldham",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "20/04/2024",
+      "HomeTeam": "Altrincham",
+      "AwayTeam": "Oxford City",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/04/2024",
+      "HomeTeam": "Barnet",
+      "AwayTeam": "Kidderminster",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/04/2024",
+      "HomeTeam": "Boreham Wood",
+      "AwayTeam": "Ebbsfleet",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "20/04/2024",
+      "HomeTeam": "Chesterfield",
+      "AwayTeam": "Maidenhead",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/04/2024",
+      "HomeTeam": "Dag and Red",
+      "AwayTeam": "Aldershot",
+      "FTHG": 3,
+      "FTAG": 3,
+      "FTR": "D"
+    },
+    {
+      "Date": "20/04/2024",
+      "HomeTeam": "Dorking",
+      "AwayTeam": "Hartlepool",
+      "FTHG": 3,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/04/2024",
+      "HomeTeam": "Eastleigh",
+      "AwayTeam": "Halifax",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/04/2024",
+      "HomeTeam": "Gateshead",
+      "AwayTeam": "Bromley",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/04/2024",
+      "HomeTeam": "Oldham",
+      "AwayTeam": "Wealdstone",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/04/2024",
+      "HomeTeam": "Solihull",
+      "AwayTeam": "York",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/04/2024",
+      "HomeTeam": "Southend",
+      "AwayTeam": "Rochdale",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/04/2024",
+      "HomeTeam": "Woking",
+      "AwayTeam": "Fylde",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    }
+  ]
+}

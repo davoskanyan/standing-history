@@ -1,0 +1,1868 @@
+{
+  "matchweekDates": [
+    "05/08/2024",
+    "11/08/2024",
+    "25/08/2024",
+    "01/09/2024",
+    "15/09/2024",
+    "28/09/2024",
+    "06/10/2024",
+    "19/10/2024",
+    "27/10/2024",
+    "30/10/2024",
+    "03/11/2024",
+    "10/11/2024",
+    "23/11/2024",
+    "01/12/2024",
+    "07/12/2024",
+    "14/12/2024",
+    "21/12/2024",
+    "26/12/2024",
+    "29/12/2024",
+    "02/01/2025",
+    "05/01/2025",
+    "11/01/2025",
+    "15/01/2025",
+    "01/02/2025",
+    "05/02/2025",
+    "16/02/2025",
+    "23/02/2025",
+    "26/02/2025",
+    "02/03/2025",
+    "16/03/2025",
+    "30/03/2025",
+    "06/04/2025",
+    "13/04/2025",
+    "26/04/2025",
+    "04/05/2025",
+    "11/05/2025",
+    "14/05/2025",
+    "18/05/2025"
+  ],
+  "matches": [
+    {
+      "Date": "03/08/2024",
+      "HomeTeam": "Hearts",
+      "AwayTeam": "Rangers",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "03/08/2024",
+      "HomeTeam": "Motherwell",
+      "AwayTeam": "Ross County",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "04/08/2024",
+      "HomeTeam": "Dundee United",
+      "AwayTeam": "Dundee",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "04/08/2024",
+      "HomeTeam": "St Mirren",
+      "AwayTeam": "Hibernian",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/08/2024",
+      "HomeTeam": "Celtic",
+      "AwayTeam": "Kilmarnock",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/08/2024",
+      "HomeTeam": "St Johnstone",
+      "AwayTeam": "Aberdeen",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "10/08/2024",
+      "HomeTeam": "Rangers",
+      "AwayTeam": "Motherwell",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/08/2024",
+      "HomeTeam": "Ross County",
+      "AwayTeam": "Dundee United",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "10/08/2024",
+      "HomeTeam": "Dundee",
+      "AwayTeam": "Hearts",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/08/2024",
+      "HomeTeam": "Hibernian",
+      "AwayTeam": "Celtic",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "11/08/2024",
+      "HomeTeam": "Aberdeen",
+      "AwayTeam": "St Mirren",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/08/2024",
+      "HomeTeam": "Kilmarnock",
+      "AwayTeam": "St Johnstone",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "24/08/2024",
+      "HomeTeam": "Dundee United",
+      "AwayTeam": "St Johnstone",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/08/2024",
+      "HomeTeam": "Hibernian",
+      "AwayTeam": "Dundee",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "24/08/2024",
+      "HomeTeam": "Rangers",
+      "AwayTeam": "Ross County",
+      "FTHG": 6,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/08/2024",
+      "HomeTeam": "St Mirren",
+      "AwayTeam": "Celtic",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "25/08/2024",
+      "HomeTeam": "Aberdeen",
+      "AwayTeam": "Kilmarnock",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/08/2024",
+      "HomeTeam": "Motherwell",
+      "AwayTeam": "Hearts",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "31/08/2024",
+      "HomeTeam": "Dundee",
+      "AwayTeam": "St Mirren",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "31/08/2024",
+      "HomeTeam": "St Johnstone",
+      "AwayTeam": "Motherwell",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "31/08/2024",
+      "HomeTeam": "Ross County",
+      "AwayTeam": "Aberdeen",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/09/2024",
+      "HomeTeam": "Celtic",
+      "AwayTeam": "Rangers",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/09/2024",
+      "HomeTeam": "Hearts",
+      "AwayTeam": "Dundee United",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/09/2024",
+      "HomeTeam": "Kilmarnock",
+      "AwayTeam": "Hibernian",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "14/09/2024",
+      "HomeTeam": "Aberdeen",
+      "AwayTeam": "Motherwell",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/09/2024",
+      "HomeTeam": "Celtic",
+      "AwayTeam": "Hearts",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/09/2024",
+      "HomeTeam": "Hibernian",
+      "AwayTeam": "St Johnstone",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/09/2024",
+      "HomeTeam": "Ross County",
+      "AwayTeam": "Dundee",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/09/2024",
+      "HomeTeam": "St Mirren",
+      "AwayTeam": "Kilmarnock",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "15/09/2024",
+      "HomeTeam": "Dundee United",
+      "AwayTeam": "Rangers",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/09/2024",
+      "HomeTeam": "Ross County",
+      "AwayTeam": "St Johnstone",
+      "FTHG": 3,
+      "FTAG": 3,
+      "FTR": "D"
+    },
+    {
+      "Date": "21/09/2024",
+      "HomeTeam": "St Mirren",
+      "AwayTeam": "Hearts",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/09/2024",
+      "HomeTeam": "Dundee",
+      "AwayTeam": "Aberdeen",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "28/09/2024",
+      "HomeTeam": "Hearts",
+      "AwayTeam": "Ross County",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "28/09/2024",
+      "HomeTeam": "Kilmarnock",
+      "AwayTeam": "Dundee United",
+      "FTHG": 3,
+      "FTAG": 3,
+      "FTR": "D"
+    },
+    {
+      "Date": "28/09/2024",
+      "HomeTeam": "Motherwell",
+      "AwayTeam": "St Mirren",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/09/2024",
+      "HomeTeam": "St Johnstone",
+      "AwayTeam": "Celtic",
+      "FTHG": 0,
+      "FTAG": 6,
+      "FTR": "A"
+    },
+    {
+      "Date": "29/09/2024",
+      "HomeTeam": "Rangers",
+      "AwayTeam": "Hibernian",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/10/2024",
+      "HomeTeam": "Dundee",
+      "AwayTeam": "Kilmarnock",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "05/10/2024",
+      "HomeTeam": "Hibernian",
+      "AwayTeam": "Motherwell",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "05/10/2024",
+      "HomeTeam": "St Mirren",
+      "AwayTeam": "Dundee United",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "06/10/2024",
+      "HomeTeam": "Ross County",
+      "AwayTeam": "Celtic",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "06/10/2024",
+      "HomeTeam": "Aberdeen",
+      "AwayTeam": "Hearts",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/10/2024",
+      "HomeTeam": "Rangers",
+      "AwayTeam": "St Johnstone",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/10/2024",
+      "HomeTeam": "Celtic",
+      "AwayTeam": "Aberdeen",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/10/2024",
+      "HomeTeam": "Dundee United",
+      "AwayTeam": "Hibernian",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/10/2024",
+      "HomeTeam": "Hearts",
+      "AwayTeam": "St Mirren",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/10/2024",
+      "HomeTeam": "Motherwell",
+      "AwayTeam": "Dundee",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/10/2024",
+      "HomeTeam": "St Johnstone",
+      "AwayTeam": "Ross County",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/10/2024",
+      "HomeTeam": "Kilmarnock",
+      "AwayTeam": "Rangers",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/10/2024",
+      "HomeTeam": "Dundee",
+      "AwayTeam": "St Johnstone",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/10/2024",
+      "HomeTeam": "Ross County",
+      "AwayTeam": "Kilmarnock",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/10/2024",
+      "HomeTeam": "Aberdeen",
+      "AwayTeam": "Dundee United",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/10/2024",
+      "HomeTeam": "Hibernian",
+      "AwayTeam": "Hearts",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "27/10/2024",
+      "HomeTeam": "Motherwell",
+      "AwayTeam": "Celtic",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "27/10/2024",
+      "HomeTeam": "Rangers",
+      "AwayTeam": "St Mirren",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/10/2024",
+      "HomeTeam": "Celtic",
+      "AwayTeam": "Dundee",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/10/2024",
+      "HomeTeam": "Dundee United",
+      "AwayTeam": "Motherwell",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "30/10/2024",
+      "HomeTeam": "Hearts",
+      "AwayTeam": "Kilmarnock",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "30/10/2024",
+      "HomeTeam": "Ross County",
+      "AwayTeam": "Hibernian",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "30/10/2024",
+      "HomeTeam": "St Mirren",
+      "AwayTeam": "St Johnstone",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/10/2024",
+      "HomeTeam": "Aberdeen",
+      "AwayTeam": "Rangers",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/11/2024",
+      "HomeTeam": "St Johnstone",
+      "AwayTeam": "Hearts",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "02/11/2024",
+      "HomeTeam": "St Mirren",
+      "AwayTeam": "Ross County",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "03/11/2024",
+      "HomeTeam": "Dundee",
+      "AwayTeam": "Kilmarnock",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/11/2024",
+      "HomeTeam": "Hibernian",
+      "AwayTeam": "Dundee United",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "09/11/2024",
+      "HomeTeam": "Dundee United",
+      "AwayTeam": "Ross County",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/11/2024",
+      "HomeTeam": "Hibernian",
+      "AwayTeam": "St Mirren",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "09/11/2024",
+      "HomeTeam": "Motherwell",
+      "AwayTeam": "St Johnstone",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/11/2024",
+      "HomeTeam": "Aberdeen",
+      "AwayTeam": "Dundee",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/11/2024",
+      "HomeTeam": "Kilmarnock",
+      "AwayTeam": "Celtic",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "10/11/2024",
+      "HomeTeam": "Rangers",
+      "AwayTeam": "Hearts",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/11/2024",
+      "HomeTeam": "St Johnstone",
+      "AwayTeam": "Kilmarnock",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/11/2024",
+      "HomeTeam": "Ross County",
+      "AwayTeam": "Motherwell",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/11/2024",
+      "HomeTeam": "Rangers",
+      "AwayTeam": "Dundee United",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "23/11/2024",
+      "HomeTeam": "St Mirren",
+      "AwayTeam": "Aberdeen",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/11/2024",
+      "HomeTeam": "Dundee",
+      "AwayTeam": "Hibernian",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/11/2024",
+      "HomeTeam": "Hearts",
+      "AwayTeam": "Celtic",
+      "FTHG": 1,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/11/2024",
+      "HomeTeam": "Hibernian",
+      "AwayTeam": "Aberdeen",
+      "FTHG": 3,
+      "FTAG": 3,
+      "FTR": "D"
+    },
+    {
+      "Date": "30/11/2024",
+      "HomeTeam": "Celtic",
+      "AwayTeam": "Ross County",
+      "FTHG": 5,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/11/2024",
+      "HomeTeam": "Dundee United",
+      "AwayTeam": "St Mirren",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/11/2024",
+      "HomeTeam": "Kilmarnock",
+      "AwayTeam": "Dundee",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "30/11/2024",
+      "HomeTeam": "Motherwell",
+      "AwayTeam": "Hibernian",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/12/2024",
+      "HomeTeam": "St Johnstone",
+      "AwayTeam": "Rangers",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/12/2024",
+      "HomeTeam": "Hearts",
+      "AwayTeam": "Aberdeen",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "04/12/2024",
+      "HomeTeam": "Dundee",
+      "AwayTeam": "Motherwell",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/12/2024",
+      "HomeTeam": "Rangers",
+      "AwayTeam": "Kilmarnock",
+      "FTHG": 6,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/12/2024",
+      "HomeTeam": "Aberdeen",
+      "AwayTeam": "Celtic",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "07/12/2024",
+      "HomeTeam": "Aberdeen",
+      "AwayTeam": "St Johnstone",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "07/12/2024",
+      "HomeTeam": "Celtic",
+      "AwayTeam": "Hibernian",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/12/2024",
+      "HomeTeam": "Dundee United",
+      "AwayTeam": "Kilmarnock",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "07/12/2024",
+      "HomeTeam": "Hearts",
+      "AwayTeam": "Dundee",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/12/2024",
+      "HomeTeam": "St Mirren",
+      "AwayTeam": "Motherwell",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "08/12/2024",
+      "HomeTeam": "Ross County",
+      "AwayTeam": "Rangers",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "14/12/2024",
+      "HomeTeam": "Hibernian",
+      "AwayTeam": "Ross County",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/12/2024",
+      "HomeTeam": "Motherwell",
+      "AwayTeam": "Dundee United",
+      "FTHG": 4,
+      "FTAG": 3,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/12/2024",
+      "HomeTeam": "St Johnstone",
+      "AwayTeam": "St Mirren",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "15/12/2024",
+      "HomeTeam": "Kilmarnock",
+      "AwayTeam": "Hearts",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/12/2024",
+      "HomeTeam": "Motherwell",
+      "AwayTeam": "Kilmarnock",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "21/12/2024",
+      "HomeTeam": "Aberdeen",
+      "AwayTeam": "Hibernian",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/12/2024",
+      "HomeTeam": "Rangers",
+      "AwayTeam": "Dundee",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/12/2024",
+      "HomeTeam": "Ross County",
+      "AwayTeam": "St Mirren",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "22/12/2024",
+      "HomeTeam": "Dundee United",
+      "AwayTeam": "Celtic",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "22/12/2024",
+      "HomeTeam": "Hearts",
+      "AwayTeam": "St Johnstone",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/12/2024",
+      "HomeTeam": "Hearts",
+      "AwayTeam": "Hibernian",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/12/2024",
+      "HomeTeam": "Celtic",
+      "AwayTeam": "Motherwell",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/12/2024",
+      "HomeTeam": "Dundee",
+      "AwayTeam": "Ross County",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/12/2024",
+      "HomeTeam": "Kilmarnock",
+      "AwayTeam": "Aberdeen",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/12/2024",
+      "HomeTeam": "St Johnstone",
+      "AwayTeam": "Dundee United",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/12/2024",
+      "HomeTeam": "St Mirren",
+      "AwayTeam": "Rangers",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/12/2024",
+      "HomeTeam": "Celtic",
+      "AwayTeam": "St Johnstone",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/12/2024",
+      "HomeTeam": "Hibernian",
+      "AwayTeam": "Kilmarnock",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/12/2024",
+      "HomeTeam": "Motherwell",
+      "AwayTeam": "Rangers",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "29/12/2024",
+      "HomeTeam": "Ross County",
+      "AwayTeam": "Hearts",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "29/12/2024",
+      "HomeTeam": "St Mirren",
+      "AwayTeam": "Dundee",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "29/12/2024",
+      "HomeTeam": "Dundee United",
+      "AwayTeam": "Aberdeen",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/01/2025",
+      "HomeTeam": "Aberdeen",
+      "AwayTeam": "Ross County",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "02/01/2025",
+      "HomeTeam": "Hearts",
+      "AwayTeam": "Motherwell",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/01/2025",
+      "HomeTeam": "Kilmarnock",
+      "AwayTeam": "St Mirren",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/01/2025",
+      "HomeTeam": "Rangers",
+      "AwayTeam": "Celtic",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/01/2025",
+      "HomeTeam": "St Johnstone",
+      "AwayTeam": "Hibernian",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "02/01/2025",
+      "HomeTeam": "Dundee",
+      "AwayTeam": "Dundee United",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "05/01/2025",
+      "HomeTeam": "Hibernian",
+      "AwayTeam": "Rangers",
+      "FTHG": 3,
+      "FTAG": 3,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/01/2025",
+      "HomeTeam": "Motherwell",
+      "AwayTeam": "Aberdeen",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/01/2025",
+      "HomeTeam": "Celtic",
+      "AwayTeam": "St Mirren",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/01/2025",
+      "HomeTeam": "Dundee United",
+      "AwayTeam": "Hearts",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "05/01/2025",
+      "HomeTeam": "Kilmarnock",
+      "AwayTeam": "Ross County",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "05/01/2025",
+      "HomeTeam": "St Johnstone",
+      "AwayTeam": "Dundee",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "08/01/2025",
+      "HomeTeam": "Celtic",
+      "AwayTeam": "Dundee United",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/01/2025",
+      "HomeTeam": "Kilmarnock",
+      "AwayTeam": "Motherwell",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "09/01/2025",
+      "HomeTeam": "Dundee",
+      "AwayTeam": "Rangers",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "11/01/2025",
+      "HomeTeam": "Ross County",
+      "AwayTeam": "Celtic",
+      "FTHG": 1,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "11/01/2025",
+      "HomeTeam": "Hibernian",
+      "AwayTeam": "Motherwell",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/01/2025",
+      "HomeTeam": "St Mirren",
+      "AwayTeam": "Dundee United",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/01/2025",
+      "HomeTeam": "Aberdeen",
+      "AwayTeam": "Hearts",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "12/01/2025",
+      "HomeTeam": "Rangers",
+      "AwayTeam": "St Johnstone",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/01/2025",
+      "HomeTeam": "Dundee",
+      "AwayTeam": "Celtic",
+      "FTHG": 3,
+      "FTAG": 3,
+      "FTR": "D"
+    },
+    {
+      "Date": "15/01/2025",
+      "HomeTeam": "Rangers",
+      "AwayTeam": "Aberdeen",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/01/2025",
+      "HomeTeam": "Aberdeen",
+      "AwayTeam": "St Mirren",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "25/01/2025",
+      "HomeTeam": "Hearts",
+      "AwayTeam": "Kilmarnock",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/01/2025",
+      "HomeTeam": "Ross County",
+      "AwayTeam": "Hibernian",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "25/01/2025",
+      "HomeTeam": "St Johnstone",
+      "AwayTeam": "Motherwell",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/01/2025",
+      "HomeTeam": "Dundee United",
+      "AwayTeam": "Rangers",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/02/2025",
+      "HomeTeam": "Dundee",
+      "AwayTeam": "Hearts",
+      "FTHG": 0,
+      "FTAG": 6,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/02/2025",
+      "HomeTeam": "Hibernian",
+      "AwayTeam": "Aberdeen",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/02/2025",
+      "HomeTeam": "St Mirren",
+      "AwayTeam": "St Johnstone",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/02/2025",
+      "HomeTeam": "Kilmarnock",
+      "AwayTeam": "Dundee United",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/02/2025",
+      "HomeTeam": "Motherwell",
+      "AwayTeam": "Celtic",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "02/02/2025",
+      "HomeTeam": "Rangers",
+      "AwayTeam": "Ross County",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/02/2025",
+      "HomeTeam": "Celtic",
+      "AwayTeam": "Dundee",
+      "FTHG": 6,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/02/2025",
+      "HomeTeam": "Celtic",
+      "AwayTeam": "Dundee United",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/02/2025",
+      "HomeTeam": "Dundee",
+      "AwayTeam": "Aberdeen",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "15/02/2025",
+      "HomeTeam": "Kilmarnock",
+      "AwayTeam": "St Johnstone",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/02/2025",
+      "HomeTeam": "Motherwell",
+      "AwayTeam": "Ross County",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "16/02/2025",
+      "HomeTeam": "Hearts",
+      "AwayTeam": "Rangers",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "16/02/2025",
+      "HomeTeam": "St Mirren",
+      "AwayTeam": "Hibernian",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "22/02/2025",
+      "HomeTeam": "Hibernian",
+      "AwayTeam": "Celtic",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/02/2025",
+      "HomeTeam": "Aberdeen",
+      "AwayTeam": "Kilmarnock",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/02/2025",
+      "HomeTeam": "Dundee United",
+      "AwayTeam": "Motherwell",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/02/2025",
+      "HomeTeam": "Rangers",
+      "AwayTeam": "St Mirren",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "22/02/2025",
+      "HomeTeam": "Ross County",
+      "AwayTeam": "Dundee",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/02/2025",
+      "HomeTeam": "St Johnstone",
+      "AwayTeam": "Hearts",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "25/02/2025",
+      "HomeTeam": "Celtic",
+      "AwayTeam": "Aberdeen",
+      "FTHG": 5,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/02/2025",
+      "HomeTeam": "Dundee United",
+      "AwayTeam": "Hibernian",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/02/2025",
+      "HomeTeam": "Hearts",
+      "AwayTeam": "St Mirren",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/02/2025",
+      "HomeTeam": "Motherwell",
+      "AwayTeam": "Dundee",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/02/2025",
+      "HomeTeam": "St Johnstone",
+      "AwayTeam": "Ross County",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/02/2025",
+      "HomeTeam": "Kilmarnock",
+      "AwayTeam": "Rangers",
+      "FTHG": 2,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/03/2025",
+      "HomeTeam": "Dundee",
+      "AwayTeam": "St Johnstone",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "01/03/2025",
+      "HomeTeam": "Rangers",
+      "AwayTeam": "Motherwell",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/03/2025",
+      "HomeTeam": "Ross County",
+      "AwayTeam": "Kilmarnock",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/03/2025",
+      "HomeTeam": "St Mirren",
+      "AwayTeam": "Celtic",
+      "FTHG": 2,
+      "FTAG": 5,
+      "FTR": "A"
+    },
+    {
+      "Date": "02/03/2025",
+      "HomeTeam": "Hibernian",
+      "AwayTeam": "Hearts",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/03/2025",
+      "HomeTeam": "Aberdeen",
+      "AwayTeam": "Dundee United",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "15/03/2025",
+      "HomeTeam": "Hearts",
+      "AwayTeam": "Ross County",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/03/2025",
+      "HomeTeam": "Kilmarnock",
+      "AwayTeam": "Hibernian",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "15/03/2025",
+      "HomeTeam": "Motherwell",
+      "AwayTeam": "St Mirren",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "15/03/2025",
+      "HomeTeam": "St Johnstone",
+      "AwayTeam": "Aberdeen",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "16/03/2025",
+      "HomeTeam": "Celtic",
+      "AwayTeam": "Rangers",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "16/03/2025",
+      "HomeTeam": "Dundee United",
+      "AwayTeam": "Dundee",
+      "FTHG": 2,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "29/03/2025",
+      "HomeTeam": "Aberdeen",
+      "AwayTeam": "Motherwell",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/03/2025",
+      "HomeTeam": "Celtic",
+      "AwayTeam": "Hearts",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/03/2025",
+      "HomeTeam": "Hibernian",
+      "AwayTeam": "St Johnstone",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/03/2025",
+      "HomeTeam": "St Mirren",
+      "AwayTeam": "Kilmarnock",
+      "FTHG": 5,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/03/2025",
+      "HomeTeam": "Dundee",
+      "AwayTeam": "Rangers",
+      "FTHG": 3,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "30/03/2025",
+      "HomeTeam": "Ross County",
+      "AwayTeam": "Dundee United",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "05/04/2025",
+      "HomeTeam": "Dundee",
+      "AwayTeam": "St Mirren",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/04/2025",
+      "HomeTeam": "Kilmarnock",
+      "AwayTeam": "Motherwell",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/04/2025",
+      "HomeTeam": "Rangers",
+      "AwayTeam": "Hibernian",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "05/04/2025",
+      "HomeTeam": "Ross County",
+      "AwayTeam": "Aberdeen",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "06/04/2025",
+      "HomeTeam": "St Johnstone",
+      "AwayTeam": "Celtic",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/04/2025",
+      "HomeTeam": "Hearts",
+      "AwayTeam": "Dundee United",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/04/2025",
+      "HomeTeam": "Celtic",
+      "AwayTeam": "Kilmarnock",
+      "FTHG": 5,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/04/2025",
+      "HomeTeam": "Dundee United",
+      "AwayTeam": "St Johnstone",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/04/2025",
+      "HomeTeam": "Motherwell",
+      "AwayTeam": "Hearts",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "12/04/2025",
+      "HomeTeam": "St Mirren",
+      "AwayTeam": "Ross County",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/04/2025",
+      "HomeTeam": "Aberdeen",
+      "AwayTeam": "Rangers",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "13/04/2025",
+      "HomeTeam": "Hibernian",
+      "AwayTeam": "Dundee",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/04/2025",
+      "HomeTeam": "Dundee United",
+      "AwayTeam": "Celtic",
+      "FTHG": 0,
+      "FTAG": 5,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/04/2025",
+      "HomeTeam": "Aberdeen",
+      "AwayTeam": "Hibernian",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/04/2025",
+      "HomeTeam": "Hearts",
+      "AwayTeam": "Dundee",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/04/2025",
+      "HomeTeam": "Kilmarnock",
+      "AwayTeam": "Ross County",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/04/2025",
+      "HomeTeam": "Motherwell",
+      "AwayTeam": "St Johnstone",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/04/2025",
+      "HomeTeam": "St Mirren",
+      "AwayTeam": "Rangers",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "03/05/2025",
+      "HomeTeam": "Dundee",
+      "AwayTeam": "Motherwell",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/05/2025",
+      "HomeTeam": "Hibernian",
+      "AwayTeam": "Dundee United",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/05/2025",
+      "HomeTeam": "Ross County",
+      "AwayTeam": "Hearts",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/05/2025",
+      "HomeTeam": "St Johnstone",
+      "AwayTeam": "Kilmarnock",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/05/2025",
+      "HomeTeam": "St Mirren",
+      "AwayTeam": "Aberdeen",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/05/2025",
+      "HomeTeam": "Rangers",
+      "AwayTeam": "Celtic",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "10/05/2025",
+      "HomeTeam": "Celtic",
+      "AwayTeam": "Hibernian",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/05/2025",
+      "HomeTeam": "Dundee United",
+      "AwayTeam": "St Mirren",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "10/05/2025",
+      "HomeTeam": "Hearts",
+      "AwayTeam": "Motherwell",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/05/2025",
+      "HomeTeam": "Kilmarnock",
+      "AwayTeam": "Dundee",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/05/2025",
+      "HomeTeam": "St Johnstone",
+      "AwayTeam": "Ross County",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/05/2025",
+      "HomeTeam": "Rangers",
+      "AwayTeam": "Aberdeen",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/05/2025",
+      "HomeTeam": "Dundee",
+      "AwayTeam": "Ross County",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "14/05/2025",
+      "HomeTeam": "Hearts",
+      "AwayTeam": "St Johnstone",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/05/2025",
+      "HomeTeam": "Motherwell",
+      "AwayTeam": "Kilmarnock",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/05/2025",
+      "HomeTeam": "Rangers",
+      "AwayTeam": "Dundee United",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/05/2025",
+      "HomeTeam": "St Mirren",
+      "AwayTeam": "Hibernian",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "14/05/2025",
+      "HomeTeam": "Aberdeen",
+      "AwayTeam": "Celtic",
+      "FTHG": 1,
+      "FTAG": 5,
+      "FTR": "A"
+    },
+    {
+      "Date": "17/05/2025",
+      "HomeTeam": "Celtic",
+      "AwayTeam": "St Mirren",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "17/05/2025",
+      "HomeTeam": "Dundee United",
+      "AwayTeam": "Aberdeen",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/05/2025",
+      "HomeTeam": "Hibernian",
+      "AwayTeam": "Rangers",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "18/05/2025",
+      "HomeTeam": "Kilmarnock",
+      "AwayTeam": "Hearts",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "18/05/2025",
+      "HomeTeam": "Ross County",
+      "AwayTeam": "Motherwell",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "18/05/2025",
+      "HomeTeam": "St Johnstone",
+      "AwayTeam": "Dundee",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    }
+  ]
+}

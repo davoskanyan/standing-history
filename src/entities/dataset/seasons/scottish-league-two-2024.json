@@ -1,0 +1,1482 @@
+{
+  "matchweekDates": [
+    "03/08/2024",
+    "10/08/2024",
+    "24/08/2024",
+    "31/08/2024",
+    "14/09/2024",
+    "17/09/2024",
+    "28/09/2024",
+    "05/10/2024",
+    "12/10/2024",
+    "19/10/2024",
+    "02/11/2024",
+    "09/11/2024",
+    "16/11/2024",
+    "07/12/2024",
+    "14/12/2024",
+    "21/12/2024",
+    "28/12/2024",
+    "04/01/2025",
+    "14/01/2025",
+    "25/01/2025",
+    "28/01/2025",
+    "01/02/2025",
+    "08/02/2025",
+    "15/02/2025",
+    "22/02/2025",
+    "01/03/2025",
+    "08/03/2025",
+    "11/03/2025",
+    "15/03/2025",
+    "22/03/2025",
+    "29/03/2025",
+    "05/04/2025",
+    "12/04/2025",
+    "19/04/2025",
+    "26/04/2025",
+    "03/05/2025"
+  ],
+  "matches": [
+    {
+      "Date": "03/08/2024",
+      "HomeTeam": "Bonnyrigg Rose",
+      "AwayTeam": "Peterhead",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/08/2024",
+      "HomeTeam": "Edinburgh City",
+      "AwayTeam": "Stirling",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/08/2024",
+      "HomeTeam": "Elgin",
+      "AwayTeam": "East Fife",
+      "FTHG": 4,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/08/2024",
+      "HomeTeam": "Forfar",
+      "AwayTeam": "Clyde",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "03/08/2024",
+      "HomeTeam": "Stranraer",
+      "AwayTeam": "Spartans",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "10/08/2024",
+      "HomeTeam": "Clyde",
+      "AwayTeam": "Stranraer",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/08/2024",
+      "HomeTeam": "East Fife",
+      "AwayTeam": "Edinburgh City",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/08/2024",
+      "HomeTeam": "Peterhead",
+      "AwayTeam": "Forfar",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/08/2024",
+      "HomeTeam": "Spartans",
+      "AwayTeam": "Bonnyrigg Rose",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/08/2024",
+      "HomeTeam": "Stirling",
+      "AwayTeam": "Elgin",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "17/08/2024",
+      "HomeTeam": "Clyde",
+      "AwayTeam": "Stirling",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "17/08/2024",
+      "HomeTeam": "East Fife",
+      "AwayTeam": "Forfar",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/08/2024",
+      "HomeTeam": "Edinburgh City",
+      "AwayTeam": "Bonnyrigg Rose",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "17/08/2024",
+      "HomeTeam": "Peterhead",
+      "AwayTeam": "Stranraer",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/08/2024",
+      "HomeTeam": "Bonnyrigg Rose",
+      "AwayTeam": "Clyde",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/08/2024",
+      "HomeTeam": "Forfar",
+      "AwayTeam": "Edinburgh City",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "24/08/2024",
+      "HomeTeam": "Spartans",
+      "AwayTeam": "Peterhead",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "24/08/2024",
+      "HomeTeam": "Stirling",
+      "AwayTeam": "East Fife",
+      "FTHG": 0,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "24/08/2024",
+      "HomeTeam": "Stranraer",
+      "AwayTeam": "Elgin",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "31/08/2024",
+      "HomeTeam": "Bonnyrigg Rose",
+      "AwayTeam": "Stranraer",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "31/08/2024",
+      "HomeTeam": "East Fife",
+      "AwayTeam": "Clyde",
+      "FTHG": 5,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "31/08/2024",
+      "HomeTeam": "Edinburgh City",
+      "AwayTeam": "Peterhead",
+      "FTHG": 0,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "31/08/2024",
+      "HomeTeam": "Forfar",
+      "AwayTeam": "Elgin",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "31/08/2024",
+      "HomeTeam": "Stirling",
+      "AwayTeam": "Spartans",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/09/2024",
+      "HomeTeam": "Clyde",
+      "AwayTeam": "Edinburgh City",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "14/09/2024",
+      "HomeTeam": "Elgin",
+      "AwayTeam": "Bonnyrigg Rose",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/09/2024",
+      "HomeTeam": "Peterhead",
+      "AwayTeam": "Stirling",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/09/2024",
+      "HomeTeam": "Spartans",
+      "AwayTeam": "Forfar",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/09/2024",
+      "HomeTeam": "Stranraer",
+      "AwayTeam": "East Fife",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/09/2024",
+      "HomeTeam": "Elgin",
+      "AwayTeam": "Spartans",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "21/09/2024",
+      "HomeTeam": "Clyde",
+      "AwayTeam": "Elgin",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "21/09/2024",
+      "HomeTeam": "East Fife",
+      "AwayTeam": "Peterhead",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/09/2024",
+      "HomeTeam": "Forfar",
+      "AwayTeam": "Stranraer",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/09/2024",
+      "HomeTeam": "Stirling",
+      "AwayTeam": "Bonnyrigg Rose",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "28/09/2024",
+      "HomeTeam": "Bonnyrigg Rose",
+      "AwayTeam": "Forfar",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "28/09/2024",
+      "HomeTeam": "Elgin",
+      "AwayTeam": "Edinburgh City",
+      "FTHG": 3,
+      "FTAG": 3,
+      "FTR": "D"
+    },
+    {
+      "Date": "28/09/2024",
+      "HomeTeam": "Peterhead",
+      "AwayTeam": "Clyde",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "28/09/2024",
+      "HomeTeam": "Spartans",
+      "AwayTeam": "East Fife",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "28/09/2024",
+      "HomeTeam": "Stranraer",
+      "AwayTeam": "Stirling",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "05/10/2024",
+      "HomeTeam": "Clyde",
+      "AwayTeam": "Spartans",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/10/2024",
+      "HomeTeam": "East Fife",
+      "AwayTeam": "Bonnyrigg Rose",
+      "FTHG": 5,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/10/2024",
+      "HomeTeam": "Edinburgh City",
+      "AwayTeam": "Stranraer",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "05/10/2024",
+      "HomeTeam": "Peterhead",
+      "AwayTeam": "Elgin",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "05/10/2024",
+      "HomeTeam": "Stirling",
+      "AwayTeam": "Forfar",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/10/2024",
+      "HomeTeam": "Edinburgh City",
+      "AwayTeam": "Spartans",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/10/2024",
+      "HomeTeam": "Bonnyrigg Rose",
+      "AwayTeam": "Edinburgh City",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/10/2024",
+      "HomeTeam": "Forfar",
+      "AwayTeam": "East Fife",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/10/2024",
+      "HomeTeam": "Spartans",
+      "AwayTeam": "Elgin",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/10/2024",
+      "HomeTeam": "Stirling",
+      "AwayTeam": "Clyde",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/10/2024",
+      "HomeTeam": "Stranraer",
+      "AwayTeam": "Peterhead",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "02/11/2024",
+      "HomeTeam": "Clyde",
+      "AwayTeam": "Bonnyrigg Rose",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "02/11/2024",
+      "HomeTeam": "East Fife",
+      "AwayTeam": "Stirling",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "02/11/2024",
+      "HomeTeam": "Edinburgh City",
+      "AwayTeam": "Forfar",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/11/2024",
+      "HomeTeam": "Elgin",
+      "AwayTeam": "Stranraer",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/11/2024",
+      "HomeTeam": "Peterhead",
+      "AwayTeam": "Spartans",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/11/2024",
+      "HomeTeam": "Bonnyrigg Rose",
+      "AwayTeam": "Elgin",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/11/2024",
+      "HomeTeam": "East Fife",
+      "AwayTeam": "Stranraer",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "09/11/2024",
+      "HomeTeam": "Edinburgh City",
+      "AwayTeam": "Clyde",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/11/2024",
+      "HomeTeam": "Forfar",
+      "AwayTeam": "Spartans",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "09/11/2024",
+      "HomeTeam": "Stirling",
+      "AwayTeam": "Peterhead",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "16/11/2024",
+      "HomeTeam": "Clyde",
+      "AwayTeam": "East Fife",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/11/2024",
+      "HomeTeam": "Elgin",
+      "AwayTeam": "Forfar",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/11/2024",
+      "HomeTeam": "Peterhead",
+      "AwayTeam": "Edinburgh City",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "16/11/2024",
+      "HomeTeam": "Spartans",
+      "AwayTeam": "Stirling",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/11/2024",
+      "HomeTeam": "Stranraer",
+      "AwayTeam": "Bonnyrigg Rose",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "30/11/2024",
+      "HomeTeam": "Bonnyrigg Rose",
+      "AwayTeam": "East Fife",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "03/12/2024",
+      "HomeTeam": "Bonnyrigg Rose",
+      "AwayTeam": "Stirling",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/12/2024",
+      "HomeTeam": "Clyde",
+      "AwayTeam": "Peterhead",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/12/2024",
+      "HomeTeam": "East Fife",
+      "AwayTeam": "Elgin",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/12/2024",
+      "HomeTeam": "Stirling",
+      "AwayTeam": "Edinburgh City",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "10/12/2024",
+      "HomeTeam": "Spartans",
+      "AwayTeam": "Stranraer",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "14/12/2024",
+      "HomeTeam": "Elgin",
+      "AwayTeam": "Stirling",
+      "FTHG": 2,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "14/12/2024",
+      "HomeTeam": "Forfar",
+      "AwayTeam": "Bonnyrigg Rose",
+      "FTHG": 5,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/12/2024",
+      "HomeTeam": "Peterhead",
+      "AwayTeam": "East Fife",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/12/2024",
+      "HomeTeam": "Spartans",
+      "AwayTeam": "Clyde",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/12/2024",
+      "HomeTeam": "Stranraer",
+      "AwayTeam": "Edinburgh City",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "17/12/2024",
+      "HomeTeam": "Elgin",
+      "AwayTeam": "Clyde",
+      "FTHG": 4,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/12/2024",
+      "HomeTeam": "Forfar",
+      "AwayTeam": "Peterhead",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "21/12/2024",
+      "HomeTeam": "Clyde",
+      "AwayTeam": "Forfar",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/12/2024",
+      "HomeTeam": "East Fife",
+      "AwayTeam": "Spartans",
+      "FTHG": 5,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/12/2024",
+      "HomeTeam": "Edinburgh City",
+      "AwayTeam": "Elgin",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/12/2024",
+      "HomeTeam": "Peterhead",
+      "AwayTeam": "Bonnyrigg Rose",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/12/2024",
+      "HomeTeam": "Stirling",
+      "AwayTeam": "Stranraer",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "28/12/2024",
+      "HomeTeam": "Elgin",
+      "AwayTeam": "Peterhead",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/12/2024",
+      "HomeTeam": "Forfar",
+      "AwayTeam": "Stirling",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "28/12/2024",
+      "HomeTeam": "Spartans",
+      "AwayTeam": "Edinburgh City",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/12/2024",
+      "HomeTeam": "Stranraer",
+      "AwayTeam": "Clyde",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "04/01/2025",
+      "HomeTeam": "Clyde",
+      "AwayTeam": "Stirling",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/01/2025",
+      "HomeTeam": "East Fife",
+      "AwayTeam": "Forfar",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/01/2025",
+      "HomeTeam": "Edinburgh City",
+      "AwayTeam": "Bonnyrigg Rose",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/01/2025",
+      "HomeTeam": "Edinburgh City",
+      "AwayTeam": "East Fife",
+      "FTHG": 2,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "11/01/2025",
+      "HomeTeam": "East Fife",
+      "AwayTeam": "Clyde",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/01/2025",
+      "HomeTeam": "Edinburgh City",
+      "AwayTeam": "Peterhead",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "11/01/2025",
+      "HomeTeam": "Forfar",
+      "AwayTeam": "Elgin",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "14/01/2025",
+      "HomeTeam": "Peterhead",
+      "AwayTeam": "Stranraer",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/01/2025",
+      "HomeTeam": "Clyde",
+      "AwayTeam": "Edinburgh City",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "18/01/2025",
+      "HomeTeam": "Peterhead",
+      "AwayTeam": "Stirling",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "18/01/2025",
+      "HomeTeam": "Stranraer",
+      "AwayTeam": "East Fife",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/01/2025",
+      "HomeTeam": "Bonnyrigg Rose",
+      "AwayTeam": "Spartans",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "25/01/2025",
+      "HomeTeam": "Clyde",
+      "AwayTeam": "Elgin",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "25/01/2025",
+      "HomeTeam": "East Fife",
+      "AwayTeam": "Edinburgh City",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/01/2025",
+      "HomeTeam": "Forfar",
+      "AwayTeam": "Stranraer",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "25/01/2025",
+      "HomeTeam": "Spartans",
+      "AwayTeam": "Peterhead",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/01/2025",
+      "HomeTeam": "Stirling",
+      "AwayTeam": "Bonnyrigg Rose",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/01/2025",
+      "HomeTeam": "Bonnyrigg Rose",
+      "AwayTeam": "Stranraer",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/02/2025",
+      "HomeTeam": "Bonnyrigg Rose",
+      "AwayTeam": "Clyde",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/02/2025",
+      "HomeTeam": "Edinburgh City",
+      "AwayTeam": "Stirling",
+      "FTHG": 4,
+      "FTAG": 3,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/02/2025",
+      "HomeTeam": "Elgin",
+      "AwayTeam": "East Fife",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/02/2025",
+      "HomeTeam": "Peterhead",
+      "AwayTeam": "Forfar",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "01/02/2025",
+      "HomeTeam": "Stranraer",
+      "AwayTeam": "Spartans",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/02/2025",
+      "HomeTeam": "Elgin",
+      "AwayTeam": "Bonnyrigg Rose",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/02/2025",
+      "HomeTeam": "Stirling",
+      "AwayTeam": "Spartans",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "08/02/2025",
+      "HomeTeam": "Bonnyrigg Rose",
+      "AwayTeam": "Peterhead",
+      "FTHG": 3,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "08/02/2025",
+      "HomeTeam": "Clyde",
+      "AwayTeam": "Stranraer",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/02/2025",
+      "HomeTeam": "Forfar",
+      "AwayTeam": "Edinburgh City",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "08/02/2025",
+      "HomeTeam": "Spartans",
+      "AwayTeam": "East Fife",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "08/02/2025",
+      "HomeTeam": "Stirling",
+      "AwayTeam": "Elgin",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/02/2025",
+      "HomeTeam": "East Fife",
+      "AwayTeam": "Bonnyrigg Rose",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "15/02/2025",
+      "HomeTeam": "Edinburgh City",
+      "AwayTeam": "Spartans",
+      "FTHG": 5,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/02/2025",
+      "HomeTeam": "Peterhead",
+      "AwayTeam": "Clyde",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "15/02/2025",
+      "HomeTeam": "Stirling",
+      "AwayTeam": "Forfar",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/02/2025",
+      "HomeTeam": "Stranraer",
+      "AwayTeam": "Elgin",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/02/2025",
+      "HomeTeam": "Bonnyrigg Rose",
+      "AwayTeam": "Forfar",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "22/02/2025",
+      "HomeTeam": "Clyde",
+      "AwayTeam": "Spartans",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "22/02/2025",
+      "HomeTeam": "East Fife",
+      "AwayTeam": "Peterhead",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "22/02/2025",
+      "HomeTeam": "Elgin",
+      "AwayTeam": "Edinburgh City",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "22/02/2025",
+      "HomeTeam": "Stranraer",
+      "AwayTeam": "Stirling",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/02/2025",
+      "HomeTeam": "Spartans",
+      "AwayTeam": "Forfar",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "01/03/2025",
+      "HomeTeam": "Edinburgh City",
+      "AwayTeam": "Stranraer",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/03/2025",
+      "HomeTeam": "Forfar",
+      "AwayTeam": "Clyde",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/03/2025",
+      "HomeTeam": "Peterhead",
+      "AwayTeam": "Elgin",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/03/2025",
+      "HomeTeam": "Spartans",
+      "AwayTeam": "Bonnyrigg Rose",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/03/2025",
+      "HomeTeam": "Stirling",
+      "AwayTeam": "East Fife",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/03/2025",
+      "HomeTeam": "Stranraer",
+      "AwayTeam": "Forfar",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "08/03/2025",
+      "HomeTeam": "Bonnyrigg Rose",
+      "AwayTeam": "Edinburgh City",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "08/03/2025",
+      "HomeTeam": "Clyde",
+      "AwayTeam": "East Fife",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "08/03/2025",
+      "HomeTeam": "Elgin",
+      "AwayTeam": "Forfar",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "08/03/2025",
+      "HomeTeam": "Spartans",
+      "AwayTeam": "Stirling",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "08/03/2025",
+      "HomeTeam": "Stranraer",
+      "AwayTeam": "Peterhead",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "11/03/2025",
+      "HomeTeam": "Elgin",
+      "AwayTeam": "Spartans",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "15/03/2025",
+      "HomeTeam": "Bonnyrigg Rose",
+      "AwayTeam": "Stirling",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "15/03/2025",
+      "HomeTeam": "East Fife",
+      "AwayTeam": "Stranraer",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "15/03/2025",
+      "HomeTeam": "Elgin",
+      "AwayTeam": "Clyde",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/03/2025",
+      "HomeTeam": "Forfar",
+      "AwayTeam": "Spartans",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "15/03/2025",
+      "HomeTeam": "Peterhead",
+      "AwayTeam": "Edinburgh City",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/03/2025",
+      "HomeTeam": "Clyde",
+      "AwayTeam": "Bonnyrigg Rose",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/03/2025",
+      "HomeTeam": "Edinburgh City",
+      "AwayTeam": "East Fife",
+      "FTHG": 5,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/03/2025",
+      "HomeTeam": "Spartans",
+      "AwayTeam": "Elgin",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "22/03/2025",
+      "HomeTeam": "Stirling",
+      "AwayTeam": "Peterhead",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "22/03/2025",
+      "HomeTeam": "Stranraer",
+      "AwayTeam": "Forfar",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "29/03/2025",
+      "HomeTeam": "Bonnyrigg Rose",
+      "AwayTeam": "Elgin",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "29/03/2025",
+      "HomeTeam": "East Fife",
+      "AwayTeam": "Spartans",
+      "FTHG": 4,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/03/2025",
+      "HomeTeam": "Forfar",
+      "AwayTeam": "Peterhead",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "29/03/2025",
+      "HomeTeam": "Stirling",
+      "AwayTeam": "Edinburgh City",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/03/2025",
+      "HomeTeam": "Stranraer",
+      "AwayTeam": "Clyde",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "05/04/2025",
+      "HomeTeam": "Edinburgh City",
+      "AwayTeam": "Clyde",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/04/2025",
+      "HomeTeam": "Elgin",
+      "AwayTeam": "Stirling",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "05/04/2025",
+      "HomeTeam": "Forfar",
+      "AwayTeam": "East Fife",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/04/2025",
+      "HomeTeam": "Peterhead",
+      "AwayTeam": "Bonnyrigg Rose",
+      "FTHG": 5,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/04/2025",
+      "HomeTeam": "Spartans",
+      "AwayTeam": "Stranraer",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/04/2025",
+      "HomeTeam": "Bonnyrigg Rose",
+      "AwayTeam": "East Fife",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/04/2025",
+      "HomeTeam": "Clyde",
+      "AwayTeam": "Forfar",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "12/04/2025",
+      "HomeTeam": "Edinburgh City",
+      "AwayTeam": "Elgin",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/04/2025",
+      "HomeTeam": "Peterhead",
+      "AwayTeam": "Spartans",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/04/2025",
+      "HomeTeam": "Stirling",
+      "AwayTeam": "Stranraer",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/04/2025",
+      "HomeTeam": "East Fife",
+      "AwayTeam": "Stirling",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/04/2025",
+      "HomeTeam": "Elgin",
+      "AwayTeam": "Peterhead",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/04/2025",
+      "HomeTeam": "Forfar",
+      "AwayTeam": "Bonnyrigg Rose",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/04/2025",
+      "HomeTeam": "Spartans",
+      "AwayTeam": "Clyde",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/04/2025",
+      "HomeTeam": "Stranraer",
+      "AwayTeam": "Edinburgh City",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/04/2025",
+      "HomeTeam": "Bonnyrigg Rose",
+      "AwayTeam": "Spartans",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/04/2025",
+      "HomeTeam": "Edinburgh City",
+      "AwayTeam": "Forfar",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "26/04/2025",
+      "HomeTeam": "Elgin",
+      "AwayTeam": "Stranraer",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/04/2025",
+      "HomeTeam": "Peterhead",
+      "AwayTeam": "East Fife",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/04/2025",
+      "HomeTeam": "Stirling",
+      "AwayTeam": "Clyde",
+      "FTHG": 1,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/05/2025",
+      "HomeTeam": "Clyde",
+      "AwayTeam": "Peterhead",
+      "FTHG": 6,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/05/2025",
+      "HomeTeam": "East Fife",
+      "AwayTeam": "Elgin",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/05/2025",
+      "HomeTeam": "Forfar",
+      "AwayTeam": "Stirling",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "03/05/2025",
+      "HomeTeam": "Spartans",
+      "AwayTeam": "Edinburgh City",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/05/2025",
+      "HomeTeam": "Stranraer",
+      "AwayTeam": "Bonnyrigg Rose",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    }
+  ]
+}

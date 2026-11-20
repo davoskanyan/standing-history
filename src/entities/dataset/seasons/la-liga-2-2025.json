@@ -1,0 +1,2498 @@
+{
+  "matchweekDates": [
+    "18/08/2025",
+    "25/08/2025",
+    "01/09/2025",
+    "08/09/2025",
+    "15/09/2025",
+    "22/09/2025",
+    "29/09/2025",
+    "06/10/2025",
+    "13/10/2025",
+    "24/10/2025",
+    "31/10/2025",
+    "05/11/2025",
+    "14/11/2025",
+    "21/11/2025",
+    "26/11/2025",
+    "30/11/2025",
+    "08/12/2025",
+    "15/12/2025",
+    "21/12/2025",
+    "04/01/2026",
+    "12/01/2026",
+    "19/01/2026",
+    "26/01/2026",
+    "02/02/2026",
+    "13/02/2026",
+    "20/02/2026",
+    "25/02/2026",
+    "02/03/2026"
+  ],
+  "matches": [
+    {
+      "Date": "15/08/2025",
+      "HomeTeam": "Burgos",
+      "AwayTeam": "Cultural Leonesa",
+      "FTHG": 5,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/08/2025",
+      "HomeTeam": "Valladolid",
+      "AwayTeam": "Ceuta",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/08/2025",
+      "HomeTeam": "Santander",
+      "AwayTeam": "Castellon",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/08/2025",
+      "HomeTeam": "Malaga",
+      "AwayTeam": "Eibar",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "16/08/2025",
+      "HomeTeam": "Granada",
+      "AwayTeam": "La Coruna",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "17/08/2025",
+      "HomeTeam": "Sociedad B",
+      "AwayTeam": "Zaragoza",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/08/2025",
+      "HomeTeam": "Cadiz",
+      "AwayTeam": "Mirandes",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/08/2025",
+      "HomeTeam": "Huesca",
+      "AwayTeam": "Leganes",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "17/08/2025",
+      "HomeTeam": "Las Palmas",
+      "AwayTeam": "Andorra",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "18/08/2025",
+      "HomeTeam": "Sp Gijon",
+      "AwayTeam": "Cordoba",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "18/08/2025",
+      "HomeTeam": "Almeria",
+      "AwayTeam": "Albacete",
+      "FTHG": 4,
+      "FTAG": 4,
+      "FTR": "D"
+    },
+    {
+      "Date": "22/08/2025",
+      "HomeTeam": "Eibar",
+      "AwayTeam": "Granada",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/08/2025",
+      "HomeTeam": "Castellon",
+      "AwayTeam": "Valladolid",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "22/08/2025",
+      "HomeTeam": "Leganes",
+      "AwayTeam": "Cadiz",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "23/08/2025",
+      "HomeTeam": "Mirandes",
+      "AwayTeam": "Huesca",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "23/08/2025",
+      "HomeTeam": "Ceuta",
+      "AwayTeam": "Sp Gijon",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "23/08/2025",
+      "HomeTeam": "Zaragoza",
+      "AwayTeam": "Andorra",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "24/08/2025",
+      "HomeTeam": "La Coruna",
+      "AwayTeam": "Burgos",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "24/08/2025",
+      "HomeTeam": "Cultural Leonesa",
+      "AwayTeam": "Almeria",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "24/08/2025",
+      "HomeTeam": "Malaga",
+      "AwayTeam": "Sociedad B",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/08/2025",
+      "HomeTeam": "Albacete",
+      "AwayTeam": "Santander",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "25/08/2025",
+      "HomeTeam": "Cordoba",
+      "AwayTeam": "Las Palmas",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "29/08/2025",
+      "HomeTeam": "Sociedad B",
+      "AwayTeam": "Almeria",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "29/08/2025",
+      "HomeTeam": "Sp Gijon",
+      "AwayTeam": "Cultural Leonesa",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/08/2025",
+      "HomeTeam": "Santander",
+      "AwayTeam": "Ceuta",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/08/2025",
+      "HomeTeam": "Valladolid",
+      "AwayTeam": "Cordoba",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "30/08/2025",
+      "HomeTeam": "Castellon",
+      "AwayTeam": "Zaragoza",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "31/08/2025",
+      "HomeTeam": "Andorra",
+      "AwayTeam": "Burgos",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "31/08/2025",
+      "HomeTeam": "Cadiz",
+      "AwayTeam": "Albacete",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "31/08/2025",
+      "HomeTeam": "Las Palmas",
+      "AwayTeam": "Malaga",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "31/08/2025",
+      "HomeTeam": "Granada",
+      "AwayTeam": "Mirandes",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/09/2025",
+      "HomeTeam": "Huesca",
+      "AwayTeam": "Eibar",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/09/2025",
+      "HomeTeam": "Leganes",
+      "AwayTeam": "La Coruna",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/09/2025",
+      "HomeTeam": "Albacete",
+      "AwayTeam": "Mirandes",
+      "FTHG": 1,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "05/09/2025",
+      "HomeTeam": "Cordoba",
+      "AwayTeam": "Castellon",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/09/2025",
+      "HomeTeam": "La Coruna",
+      "AwayTeam": "Sp Gijon",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/09/2025",
+      "HomeTeam": "Zaragoza",
+      "AwayTeam": "Valladolid",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "06/09/2025",
+      "HomeTeam": "Malaga",
+      "AwayTeam": "Granada",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "07/09/2025",
+      "HomeTeam": "Ceuta",
+      "AwayTeam": "Huesca",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/09/2025",
+      "HomeTeam": "Burgos",
+      "AwayTeam": "Las Palmas",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "07/09/2025",
+      "HomeTeam": "Sociedad B",
+      "AwayTeam": "Cadiz",
+      "FTHG": 3,
+      "FTAG": 3,
+      "FTR": "D"
+    },
+    {
+      "Date": "07/09/2025",
+      "HomeTeam": "Almeria",
+      "AwayTeam": "Santander",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "07/09/2025",
+      "HomeTeam": "Cultural Leonesa",
+      "AwayTeam": "Leganes",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "08/09/2025",
+      "HomeTeam": "Eibar",
+      "AwayTeam": "Andorra",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/09/2025",
+      "HomeTeam": "Las Palmas",
+      "AwayTeam": "Sociedad B",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/09/2025",
+      "HomeTeam": "Cadiz",
+      "AwayTeam": "Eibar",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/09/2025",
+      "HomeTeam": "Mirandes",
+      "AwayTeam": "La Coruna",
+      "FTHG": 1,
+      "FTAG": 5,
+      "FTR": "A"
+    },
+    {
+      "Date": "13/09/2025",
+      "HomeTeam": "Huesca",
+      "AwayTeam": "Malaga",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/09/2025",
+      "HomeTeam": "Valladolid",
+      "AwayTeam": "Almeria",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/09/2025",
+      "HomeTeam": "Andorra",
+      "AwayTeam": "Cordoba",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/09/2025",
+      "HomeTeam": "Santander",
+      "AwayTeam": "Cultural Leonesa",
+      "FTHG": 2,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "14/09/2025",
+      "HomeTeam": "Castellon",
+      "AwayTeam": "Ceuta",
+      "FTHG": 3,
+      "FTAG": 3,
+      "FTR": "D"
+    },
+    {
+      "Date": "14/09/2025",
+      "HomeTeam": "Sp Gijon",
+      "AwayTeam": "Burgos",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "14/09/2025",
+      "HomeTeam": "Granada",
+      "AwayTeam": "Leganes",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "15/09/2025",
+      "HomeTeam": "Zaragoza",
+      "AwayTeam": "Albacete",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/09/2025",
+      "HomeTeam": "La Coruna",
+      "AwayTeam": "Huesca",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/09/2025",
+      "HomeTeam": "Cultural Leonesa",
+      "AwayTeam": "Castellon",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/09/2025",
+      "HomeTeam": "Andorra",
+      "AwayTeam": "Mirandes",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "20/09/2025",
+      "HomeTeam": "Leganes",
+      "AwayTeam": "Las Palmas",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/09/2025",
+      "HomeTeam": "Almeria",
+      "AwayTeam": "Sp Gijon",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/09/2025",
+      "HomeTeam": "Ceuta",
+      "AwayTeam": "Zaragoza",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/09/2025",
+      "HomeTeam": "Albacete",
+      "AwayTeam": "Valladolid",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/09/2025",
+      "HomeTeam": "Eibar",
+      "AwayTeam": "Sociedad B",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/09/2025",
+      "HomeTeam": "Malaga",
+      "AwayTeam": "Cadiz",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/09/2025",
+      "HomeTeam": "Cordoba",
+      "AwayTeam": "Santander",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "22/09/2025",
+      "HomeTeam": "Burgos",
+      "AwayTeam": "Granada",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "26/09/2025",
+      "HomeTeam": "Mirandes",
+      "AwayTeam": "Zaragoza",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "27/09/2025",
+      "HomeTeam": "Eibar",
+      "AwayTeam": "La Coruna",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "27/09/2025",
+      "HomeTeam": "Santander",
+      "AwayTeam": "Andorra",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "27/09/2025",
+      "HomeTeam": "Las Palmas",
+      "AwayTeam": "Almeria",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "28/09/2025",
+      "HomeTeam": "Sociedad B",
+      "AwayTeam": "Cordoba",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "28/09/2025",
+      "HomeTeam": "Burgos",
+      "AwayTeam": "Malaga",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/09/2025",
+      "HomeTeam": "Cadiz",
+      "AwayTeam": "Ceuta",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "28/09/2025",
+      "HomeTeam": "Sp Gijon",
+      "AwayTeam": "Albacete",
+      "FTHG": 3,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "28/09/2025",
+      "HomeTeam": "Valladolid",
+      "AwayTeam": "Cultural Leonesa",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "28/09/2025",
+      "HomeTeam": "Huesca",
+      "AwayTeam": "Granada",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "29/09/2025",
+      "HomeTeam": "Leganes",
+      "AwayTeam": "Castellon",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/10/2025",
+      "HomeTeam": "Ceuta",
+      "AwayTeam": "Eibar",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/10/2025",
+      "HomeTeam": "La Coruna",
+      "AwayTeam": "Almeria",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "04/10/2025",
+      "HomeTeam": "Andorra",
+      "AwayTeam": "Leganes",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "04/10/2025",
+      "HomeTeam": "Huesca",
+      "AwayTeam": "Burgos",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/10/2025",
+      "HomeTeam": "Granada",
+      "AwayTeam": "Sociedad B",
+      "FTHG": 5,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/10/2025",
+      "HomeTeam": "Zaragoza",
+      "AwayTeam": "Cordoba",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "05/10/2025",
+      "HomeTeam": "Castellon",
+      "AwayTeam": "Sp Gijon",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/10/2025",
+      "HomeTeam": "Santander",
+      "AwayTeam": "Malaga",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/10/2025",
+      "HomeTeam": "Valladolid",
+      "AwayTeam": "Mirandes",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/10/2025",
+      "HomeTeam": "Las Palmas",
+      "AwayTeam": "Cadiz",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/10/2025",
+      "HomeTeam": "Cultural Leonesa",
+      "AwayTeam": "Albacete",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "10/10/2025",
+      "HomeTeam": "Granada",
+      "AwayTeam": "Las Palmas",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "11/10/2025",
+      "HomeTeam": "Mirandes",
+      "AwayTeam": "Leganes",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "11/10/2025",
+      "HomeTeam": "Almeria",
+      "AwayTeam": "Zaragoza",
+      "FTHG": 4,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/10/2025",
+      "HomeTeam": "Sociedad B",
+      "AwayTeam": "Andorra",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/10/2025",
+      "HomeTeam": "Albacete",
+      "AwayTeam": "Ceuta",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "12/10/2025",
+      "HomeTeam": "Eibar",
+      "AwayTeam": "Castellon",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "12/10/2025",
+      "HomeTeam": "Sp Gijon",
+      "AwayTeam": "Santander",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/10/2025",
+      "HomeTeam": "Burgos",
+      "AwayTeam": "Valladolid",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/10/2025",
+      "HomeTeam": "Cadiz",
+      "AwayTeam": "Huesca",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/10/2025",
+      "HomeTeam": "Malaga",
+      "AwayTeam": "La Coruna",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/10/2025",
+      "HomeTeam": "Cordoba",
+      "AwayTeam": "Cultural Leonesa",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/10/2025",
+      "HomeTeam": "Andorra",
+      "AwayTeam": "Granada",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "18/10/2025",
+      "HomeTeam": "Ceuta",
+      "AwayTeam": "Mirandes",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "18/10/2025",
+      "HomeTeam": "Zaragoza",
+      "AwayTeam": "Cultural Leonesa",
+      "FTHG": 0,
+      "FTAG": 5,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/10/2025",
+      "HomeTeam": "Leganes",
+      "AwayTeam": "Malaga",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/10/2025",
+      "HomeTeam": "Castellon",
+      "AwayTeam": "Albacete",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/10/2025",
+      "HomeTeam": "Valladolid",
+      "AwayTeam": "Sp Gijon",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/10/2025",
+      "HomeTeam": "Cordoba",
+      "AwayTeam": "Almeria",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/10/2025",
+      "HomeTeam": "Santander",
+      "AwayTeam": "La Coruna",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/10/2025",
+      "HomeTeam": "Las Palmas",
+      "AwayTeam": "Eibar",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/10/2025",
+      "HomeTeam": "Cadiz",
+      "AwayTeam": "Burgos",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "24/10/2025",
+      "HomeTeam": "Huesca",
+      "AwayTeam": "Las Palmas",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "25/10/2025",
+      "HomeTeam": "Cultural Leonesa",
+      "AwayTeam": "Ceuta",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "25/10/2025",
+      "HomeTeam": "Albacete",
+      "AwayTeam": "Cordoba",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "25/10/2025",
+      "HomeTeam": "Eibar",
+      "AwayTeam": "Leganes",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "25/10/2025",
+      "HomeTeam": "Burgos",
+      "AwayTeam": "Sociedad B",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/10/2025",
+      "HomeTeam": "Granada",
+      "AwayTeam": "Cadiz",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "25/10/2025",
+      "HomeTeam": "Mirandes",
+      "AwayTeam": "Santander",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/10/2025",
+      "HomeTeam": "Malaga",
+      "AwayTeam": "Andorra",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/10/2025",
+      "HomeTeam": "Almeria",
+      "AwayTeam": "Castellon",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/10/2025",
+      "HomeTeam": "Sp Gijon",
+      "AwayTeam": "Zaragoza",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/10/2025",
+      "HomeTeam": "La Coruna",
+      "AwayTeam": "Valladolid",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "31/10/2025",
+      "HomeTeam": "Santander",
+      "AwayTeam": "Sociedad B",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/11/2025",
+      "HomeTeam": "Cultural Leonesa",
+      "AwayTeam": "Mirandes",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/11/2025",
+      "HomeTeam": "Albacete",
+      "AwayTeam": "Huesca",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/11/2025",
+      "HomeTeam": "Leganes",
+      "AwayTeam": "Burgos",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/11/2025",
+      "HomeTeam": "Almeria",
+      "AwayTeam": "Eibar",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/11/2025",
+      "HomeTeam": "Andorra",
+      "AwayTeam": "Cadiz",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "02/11/2025",
+      "HomeTeam": "Cordoba",
+      "AwayTeam": "Ceuta",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/11/2025",
+      "HomeTeam": "Sp Gijon",
+      "AwayTeam": "Las Palmas",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "02/11/2025",
+      "HomeTeam": "Castellon",
+      "AwayTeam": "Malaga",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/11/2025",
+      "HomeTeam": "Zaragoza",
+      "AwayTeam": "La Coruna",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/11/2025",
+      "HomeTeam": "Valladolid",
+      "AwayTeam": "Granada",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/11/2025",
+      "HomeTeam": "Sociedad B",
+      "AwayTeam": "Huesca",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/11/2025",
+      "HomeTeam": "Mirandes",
+      "AwayTeam": "Sp Gijon",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/11/2025",
+      "HomeTeam": "Sociedad B",
+      "AwayTeam": "Leganes",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/11/2025",
+      "HomeTeam": "Eibar",
+      "AwayTeam": "Albacete",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/11/2025",
+      "HomeTeam": "Huesca",
+      "AwayTeam": "Andorra",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "08/11/2025",
+      "HomeTeam": "La Coruna",
+      "AwayTeam": "Cultural Leonesa",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/11/2025",
+      "HomeTeam": "Malaga",
+      "AwayTeam": "Cordoba",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "09/11/2025",
+      "HomeTeam": "Las Palmas",
+      "AwayTeam": "Santander",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/11/2025",
+      "HomeTeam": "Granada",
+      "AwayTeam": "Zaragoza",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/11/2025",
+      "HomeTeam": "Cadiz",
+      "AwayTeam": "Valladolid",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "10/11/2025",
+      "HomeTeam": "Burgos",
+      "AwayTeam": "Castellon",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "14/11/2025",
+      "HomeTeam": "Valladolid",
+      "AwayTeam": "Las Palmas",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "15/11/2025",
+      "HomeTeam": "Albacete",
+      "AwayTeam": "Andorra",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/11/2025",
+      "HomeTeam": "Castellon",
+      "AwayTeam": "Sociedad B",
+      "FTHG": 5,
+      "FTAG": 4,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/11/2025",
+      "HomeTeam": "Santander",
+      "AwayTeam": "Granada",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "16/11/2025",
+      "HomeTeam": "Ceuta",
+      "AwayTeam": "Leganes",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "16/11/2025",
+      "HomeTeam": "Almeria",
+      "AwayTeam": "Cadiz",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/11/2025",
+      "HomeTeam": "Sp Gijon",
+      "AwayTeam": "Eibar",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "16/11/2025",
+      "HomeTeam": "Cordoba",
+      "AwayTeam": "La Coruna",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "16/11/2025",
+      "HomeTeam": "Mirandes",
+      "AwayTeam": "Burgos",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "16/11/2025",
+      "HomeTeam": "Zaragoza",
+      "AwayTeam": "Huesca",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/11/2025",
+      "HomeTeam": "Cultural Leonesa",
+      "AwayTeam": "Malaga",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/11/2025",
+      "HomeTeam": "Las Palmas",
+      "AwayTeam": "Albacete",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/11/2025",
+      "HomeTeam": "Andorra",
+      "AwayTeam": "Castellon",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "22/11/2025",
+      "HomeTeam": "Eibar",
+      "AwayTeam": "Zaragoza",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "22/11/2025",
+      "HomeTeam": "Leganes",
+      "AwayTeam": "Almeria",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "22/11/2025",
+      "HomeTeam": "Granada",
+      "AwayTeam": "Cordoba",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "23/11/2025",
+      "HomeTeam": "La Coruna",
+      "AwayTeam": "Ceuta",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/11/2025",
+      "HomeTeam": "Cadiz",
+      "AwayTeam": "Cultural Leonesa",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "23/11/2025",
+      "HomeTeam": "Huesca",
+      "AwayTeam": "Sp Gijon",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/11/2025",
+      "HomeTeam": "Burgos",
+      "AwayTeam": "Santander",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "23/11/2025",
+      "HomeTeam": "Malaga",
+      "AwayTeam": "Mirandes",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/11/2025",
+      "HomeTeam": "Sociedad B",
+      "AwayTeam": "Valladolid",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/11/2025",
+      "HomeTeam": "Ceuta",
+      "AwayTeam": "Almeria",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/11/2025",
+      "HomeTeam": "Sp Gijon",
+      "AwayTeam": "Andorra",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "29/11/2025",
+      "HomeTeam": "Ceuta",
+      "AwayTeam": "Burgos",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/11/2025",
+      "HomeTeam": "Cultural Leonesa",
+      "AwayTeam": "Granada",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "29/11/2025",
+      "HomeTeam": "Albacete",
+      "AwayTeam": "La Coruna",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "29/11/2025",
+      "HomeTeam": "Almeria",
+      "AwayTeam": "Huesca",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "29/11/2025",
+      "HomeTeam": "Valladolid",
+      "AwayTeam": "Malaga",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "30/11/2025",
+      "HomeTeam": "Zaragoza",
+      "AwayTeam": "Leganes",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/11/2025",
+      "HomeTeam": "Santander",
+      "AwayTeam": "Eibar",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/11/2025",
+      "HomeTeam": "Cordoba",
+      "AwayTeam": "Cadiz",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "30/11/2025",
+      "HomeTeam": "Mirandes",
+      "AwayTeam": "Sociedad B",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/11/2025",
+      "HomeTeam": "Castellon",
+      "AwayTeam": "Las Palmas",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/12/2025",
+      "HomeTeam": "Andorra",
+      "AwayTeam": "Almeria",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "06/12/2025",
+      "HomeTeam": "Huesca",
+      "AwayTeam": "Valladolid",
+      "FTHG": 1,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "06/12/2025",
+      "HomeTeam": "Sociedad B",
+      "AwayTeam": "Sp Gijon",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "07/12/2025",
+      "HomeTeam": "Cadiz",
+      "AwayTeam": "Santander",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "07/12/2025",
+      "HomeTeam": "Leganes",
+      "AwayTeam": "Cordoba",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "07/12/2025",
+      "HomeTeam": "Eibar",
+      "AwayTeam": "Cultural Leonesa",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "07/12/2025",
+      "HomeTeam": "La Coruna",
+      "AwayTeam": "Castellon",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "07/12/2025",
+      "HomeTeam": "Granada",
+      "AwayTeam": "Ceuta",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "08/12/2025",
+      "HomeTeam": "Burgos",
+      "AwayTeam": "Albacete",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "08/12/2025",
+      "HomeTeam": "Las Palmas",
+      "AwayTeam": "Mirandes",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "08/12/2025",
+      "HomeTeam": "Malaga",
+      "AwayTeam": "Zaragoza",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "12/12/2025",
+      "HomeTeam": "Cultural Leonesa",
+      "AwayTeam": "Huesca",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "13/12/2025",
+      "HomeTeam": "Cordoba",
+      "AwayTeam": "Eibar",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "13/12/2025",
+      "HomeTeam": "Sp Gijon",
+      "AwayTeam": "Granada",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/12/2025",
+      "HomeTeam": "Valladolid",
+      "AwayTeam": "Andorra",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "13/12/2025",
+      "HomeTeam": "Santander",
+      "AwayTeam": "Leganes",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "13/12/2025",
+      "HomeTeam": "La Coruna",
+      "AwayTeam": "Sociedad B",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "13/12/2025",
+      "HomeTeam": "Zaragoza",
+      "AwayTeam": "Cadiz",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "14/12/2025",
+      "HomeTeam": "Albacete",
+      "AwayTeam": "Malaga",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "14/12/2025",
+      "HomeTeam": "Almeria",
+      "AwayTeam": "Burgos",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "14/12/2025",
+      "HomeTeam": "Ceuta",
+      "AwayTeam": "Las Palmas",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "15/12/2025",
+      "HomeTeam": "Castellon",
+      "AwayTeam": "Mirandes",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/12/2025",
+      "HomeTeam": "Eibar",
+      "AwayTeam": "Valladolid",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/12/2025",
+      "HomeTeam": "Andorra",
+      "AwayTeam": "La Coruna",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/12/2025",
+      "HomeTeam": "Huesca",
+      "AwayTeam": "Santander",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "20/12/2025",
+      "HomeTeam": "Leganes",
+      "AwayTeam": "Sp Gijon",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/12/2025",
+      "HomeTeam": "Las Palmas",
+      "AwayTeam": "Cultural Leonesa",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/12/2025",
+      "HomeTeam": "Malaga",
+      "AwayTeam": "Almeria",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/12/2025",
+      "HomeTeam": "Mirandes",
+      "AwayTeam": "Cordoba",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/12/2025",
+      "HomeTeam": "Sociedad B",
+      "AwayTeam": "Ceuta",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/12/2025",
+      "HomeTeam": "Burgos",
+      "AwayTeam": "Zaragoza",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "21/12/2025",
+      "HomeTeam": "Granada",
+      "AwayTeam": "Albacete",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "21/12/2025",
+      "HomeTeam": "Cadiz",
+      "AwayTeam": "Castellon",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/01/2026",
+      "HomeTeam": "Eibar",
+      "AwayTeam": "Mirandes",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/01/2026",
+      "HomeTeam": "Cultural Leonesa",
+      "AwayTeam": "Sociedad B",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "03/01/2026",
+      "HomeTeam": "Almeria",
+      "AwayTeam": "Granada",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/01/2026",
+      "HomeTeam": "Castellon",
+      "AwayTeam": "Huesca",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/01/2026",
+      "HomeTeam": "Valladolid",
+      "AwayTeam": "Santander",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "03/01/2026",
+      "HomeTeam": "Cordoba",
+      "AwayTeam": "Burgos",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/01/2026",
+      "HomeTeam": "Sp Gijon",
+      "AwayTeam": "Malaga",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "04/01/2026",
+      "HomeTeam": "Ceuta",
+      "AwayTeam": "Andorra",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/01/2026",
+      "HomeTeam": "Albacete",
+      "AwayTeam": "Leganes",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "04/01/2026",
+      "HomeTeam": "Zaragoza",
+      "AwayTeam": "Las Palmas",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "04/01/2026",
+      "HomeTeam": "La Coruna",
+      "AwayTeam": "Cadiz",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "09/01/2026",
+      "HomeTeam": "Cadiz",
+      "AwayTeam": "Sp Gijon",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/01/2026",
+      "HomeTeam": "Mirandes",
+      "AwayTeam": "Almeria",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "10/01/2026",
+      "HomeTeam": "Sociedad B",
+      "AwayTeam": "Albacete",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "10/01/2026",
+      "HomeTeam": "Andorra",
+      "AwayTeam": "Cultural Leonesa",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "10/01/2026",
+      "HomeTeam": "Burgos",
+      "AwayTeam": "Eibar",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/01/2026",
+      "HomeTeam": "Las Palmas",
+      "AwayTeam": "La Coruna",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "10/01/2026",
+      "HomeTeam": "Santander",
+      "AwayTeam": "Zaragoza",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "11/01/2026",
+      "HomeTeam": "Leganes",
+      "AwayTeam": "Valladolid",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/01/2026",
+      "HomeTeam": "Granada",
+      "AwayTeam": "Castellon",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "11/01/2026",
+      "HomeTeam": "Malaga",
+      "AwayTeam": "Ceuta",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/01/2026",
+      "HomeTeam": "Huesca",
+      "AwayTeam": "Cordoba",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "16/01/2026",
+      "HomeTeam": "Castellon",
+      "AwayTeam": "Leganes",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/01/2026",
+      "HomeTeam": "Ceuta",
+      "AwayTeam": "Valladolid",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "17/01/2026",
+      "HomeTeam": "Cultural Leonesa",
+      "AwayTeam": "Sp Gijon",
+      "FTHG": 2,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "17/01/2026",
+      "HomeTeam": "Zaragoza",
+      "AwayTeam": "Sociedad B",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "17/01/2026",
+      "HomeTeam": "Almeria",
+      "AwayTeam": "La Coruna",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "18/01/2026",
+      "HomeTeam": "Mirandes",
+      "AwayTeam": "Andorra",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "18/01/2026",
+      "HomeTeam": "Santander",
+      "AwayTeam": "Las Palmas",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "18/01/2026",
+      "HomeTeam": "Albacete",
+      "AwayTeam": "Cadiz",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "18/01/2026",
+      "HomeTeam": "Burgos",
+      "AwayTeam": "Huesca",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "18/01/2026",
+      "HomeTeam": "Cordoba",
+      "AwayTeam": "Malaga",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/01/2026",
+      "HomeTeam": "Granada",
+      "AwayTeam": "Eibar",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "23/01/2026",
+      "HomeTeam": "Malaga",
+      "AwayTeam": "Burgos",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/01/2026",
+      "HomeTeam": "Valladolid",
+      "AwayTeam": "Albacete",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "24/01/2026",
+      "HomeTeam": "Leganes",
+      "AwayTeam": "Sociedad B",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/01/2026",
+      "HomeTeam": "Las Palmas",
+      "AwayTeam": "Cordoba",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "24/01/2026",
+      "HomeTeam": "Sp Gijon",
+      "AwayTeam": "Mirandes",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/01/2026",
+      "HomeTeam": "Cadiz",
+      "AwayTeam": "Granada",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "25/01/2026",
+      "HomeTeam": "Andorra",
+      "AwayTeam": "Huesca",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "25/01/2026",
+      "HomeTeam": "Eibar",
+      "AwayTeam": "Almeria",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/01/2026",
+      "HomeTeam": "Zaragoza",
+      "AwayTeam": "Castellon",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "25/01/2026",
+      "HomeTeam": "La Coruna",
+      "AwayTeam": "Santander",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/01/2026",
+      "HomeTeam": "Ceuta",
+      "AwayTeam": "Cultural Leonesa",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/01/2026",
+      "HomeTeam": "Sociedad B",
+      "AwayTeam": "Las Palmas",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "31/01/2026",
+      "HomeTeam": "Albacete",
+      "AwayTeam": "Zaragoza",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "31/01/2026",
+      "HomeTeam": "Burgos",
+      "AwayTeam": "Leganes",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "31/01/2026",
+      "HomeTeam": "Cultural Leonesa",
+      "AwayTeam": "La Coruna",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "31/01/2026",
+      "HomeTeam": "Cordoba",
+      "AwayTeam": "Valladolid",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/02/2026",
+      "HomeTeam": "Almeria",
+      "AwayTeam": "Ceuta",
+      "FTHG": 4,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/02/2026",
+      "HomeTeam": "Eibar",
+      "AwayTeam": "Sp Gijon",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/02/2026",
+      "HomeTeam": "Castellon",
+      "AwayTeam": "Andorra",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/02/2026",
+      "HomeTeam": "Huesca",
+      "AwayTeam": "Cadiz",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/02/2026",
+      "HomeTeam": "Granada",
+      "AwayTeam": "Santander",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/02/2026",
+      "HomeTeam": "Mirandes",
+      "AwayTeam": "Malaga",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/02/2026",
+      "HomeTeam": "Leganes",
+      "AwayTeam": "Granada",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/02/2026",
+      "HomeTeam": "Andorra",
+      "AwayTeam": "Sociedad B",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "07/02/2026",
+      "HomeTeam": "Las Palmas",
+      "AwayTeam": "Burgos",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "07/02/2026",
+      "HomeTeam": "Zaragoza",
+      "AwayTeam": "Eibar",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "08/02/2026",
+      "HomeTeam": "Valladolid",
+      "AwayTeam": "Castellon",
+      "FTHG": 0,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "08/02/2026",
+      "HomeTeam": "Cadiz",
+      "AwayTeam": "Almeria",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "08/02/2026",
+      "HomeTeam": "La Coruna",
+      "AwayTeam": "Albacete",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/02/2026",
+      "HomeTeam": "Sp Gijon",
+      "AwayTeam": "Huesca",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/02/2026",
+      "HomeTeam": "Malaga",
+      "AwayTeam": "Cultural Leonesa",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/02/2026",
+      "HomeTeam": "Santander",
+      "AwayTeam": "Mirandes",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/02/2026",
+      "HomeTeam": "Almeria",
+      "AwayTeam": "Andorra",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/02/2026",
+      "HomeTeam": "Cordoba",
+      "AwayTeam": "Leganes",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/02/2026",
+      "HomeTeam": "Burgos",
+      "AwayTeam": "Cadiz",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "14/02/2026",
+      "HomeTeam": "Cultural Leonesa",
+      "AwayTeam": "Zaragoza",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "14/02/2026",
+      "HomeTeam": "Granada",
+      "AwayTeam": "Valladolid",
+      "FTHG": 5,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/02/2026",
+      "HomeTeam": "Mirandes",
+      "AwayTeam": "Las Palmas",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "15/02/2026",
+      "HomeTeam": "Eibar",
+      "AwayTeam": "Santander",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/02/2026",
+      "HomeTeam": "Huesca",
+      "AwayTeam": "Ceuta",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/02/2026",
+      "HomeTeam": "Albacete",
+      "AwayTeam": "Sp Gijon",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "15/02/2026",
+      "HomeTeam": "Castellon",
+      "AwayTeam": "La Coruna",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/02/2026",
+      "HomeTeam": "Sociedad B",
+      "AwayTeam": "Malaga",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/02/2026",
+      "HomeTeam": "Ceuta",
+      "AwayTeam": "Granada",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/02/2026",
+      "HomeTeam": "Leganes",
+      "AwayTeam": "Cultural Leonesa",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "21/02/2026",
+      "HomeTeam": "Huesca",
+      "AwayTeam": "Mirandes",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/02/2026",
+      "HomeTeam": "La Coruna",
+      "AwayTeam": "Eibar",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/02/2026",
+      "HomeTeam": "Almeria",
+      "AwayTeam": "Cordoba",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/02/2026",
+      "HomeTeam": "Las Palmas",
+      "AwayTeam": "Castellon",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "22/02/2026",
+      "HomeTeam": "Sp Gijon",
+      "AwayTeam": "Valladolid",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "22/02/2026",
+      "HomeTeam": "Andorra",
+      "AwayTeam": "Zaragoza",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/02/2026",
+      "HomeTeam": "Santander",
+      "AwayTeam": "Burgos",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/02/2026",
+      "HomeTeam": "Malaga",
+      "AwayTeam": "Albacete",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/02/2026",
+      "HomeTeam": "Cadiz",
+      "AwayTeam": "Sociedad B",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "25/02/2026",
+      "HomeTeam": "Ceuta",
+      "AwayTeam": "Cordoba",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/02/2026",
+      "HomeTeam": "Albacete",
+      "AwayTeam": "Almeria",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "28/02/2026",
+      "HomeTeam": "Zaragoza",
+      "AwayTeam": "Burgos",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "28/02/2026",
+      "HomeTeam": "Granada",
+      "AwayTeam": "Malaga",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "28/02/2026",
+      "HomeTeam": "Valladolid",
+      "AwayTeam": "Huesca",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/02/2026",
+      "HomeTeam": "Castellon",
+      "AwayTeam": "Santander",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/03/2026",
+      "HomeTeam": "Sociedad B",
+      "AwayTeam": "La Coruna",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/03/2026",
+      "HomeTeam": "Mirandes",
+      "AwayTeam": "Ceuta",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/03/2026",
+      "HomeTeam": "Cultural Leonesa",
+      "AwayTeam": "Las Palmas",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/03/2026",
+      "HomeTeam": "Eibar",
+      "AwayTeam": "Cadiz",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/03/2026",
+      "HomeTeam": "Sp Gijon",
+      "AwayTeam": "Leganes",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "02/03/2026",
+      "HomeTeam": "Cordoba",
+      "AwayTeam": "Andorra",
+      "FTHG": 1,
+      "FTAG": 4,
+      "FTR": "A"
+    }
+  ]
+}

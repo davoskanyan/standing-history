@@ -1,0 +1,3084 @@
+{
+  "matchweekDates": [
+    "26/07/2021",
+    "07/08/2021",
+    "14/08/2021",
+    "21/08/2021",
+    "28/08/2021",
+    "11/09/2021",
+    "14/09/2021",
+    "18/09/2021",
+    "21/09/2021",
+    "27/09/2021",
+    "02/10/2021",
+    "18/10/2021",
+    "25/10/2021",
+    "01/11/2021",
+    "06/11/2021",
+    "22/11/2021",
+    "06/12/2021",
+    "13/12/2021",
+    "21/12/2021",
+    "15/01/2022",
+    "24/01/2022",
+    "05/02/2022",
+    "12/02/2022",
+    "15/02/2022",
+    "21/02/2022",
+    "28/02/2022",
+    "07/03/2022",
+    "12/03/2022",
+    "15/03/2022",
+    "19/03/2022",
+    "04/04/2022",
+    "11/04/2022",
+    "16/04/2022",
+    "19/04/2022",
+    "25/04/2022",
+    "02/05/2022",
+    "07/05/2022",
+    "14/05/2022"
+  ],
+  "matches": [
+    {
+      "Date": "24/07/2021",
+      "HomeTeam": "Bastia",
+      "AwayTeam": "Nimes",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "24/07/2021",
+      "HomeTeam": "Amiens",
+      "AwayTeam": "Auxerre",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "24/07/2021",
+      "HomeTeam": "Caen",
+      "AwayTeam": "Rodez",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/07/2021",
+      "HomeTeam": "Dunkerque",
+      "AwayTeam": "Quevilly Rouen",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "24/07/2021",
+      "HomeTeam": "Grenoble",
+      "AwayTeam": "Paris FC",
+      "FTHG": 0,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "24/07/2021",
+      "HomeTeam": "Le Havre",
+      "AwayTeam": "Guingamp",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "24/07/2021",
+      "HomeTeam": "Pau FC",
+      "AwayTeam": "Nancy",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/07/2021",
+      "HomeTeam": "Toulouse",
+      "AwayTeam": "Ajaccio",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "24/07/2021",
+      "HomeTeam": "Valenciennes",
+      "AwayTeam": "Niort",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "26/07/2021",
+      "HomeTeam": "Dijon",
+      "AwayTeam": "Sochaux",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "31/07/2021",
+      "HomeTeam": "Nimes",
+      "AwayTeam": "Dijon",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "31/07/2021",
+      "HomeTeam": "Ajaccio",
+      "AwayTeam": "Amiens",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "31/07/2021",
+      "HomeTeam": "Guingamp",
+      "AwayTeam": "Valenciennes",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "31/07/2021",
+      "HomeTeam": "Nancy",
+      "AwayTeam": "Toulouse",
+      "FTHG": 0,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "31/07/2021",
+      "HomeTeam": "Niort",
+      "AwayTeam": "Caen",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "31/07/2021",
+      "HomeTeam": "Paris FC",
+      "AwayTeam": "Dunkerque",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "31/07/2021",
+      "HomeTeam": "Rodez",
+      "AwayTeam": "Pau FC",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "31/07/2021",
+      "HomeTeam": "Sochaux",
+      "AwayTeam": "Le Havre",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "02/08/2021",
+      "HomeTeam": "Auxerre",
+      "AwayTeam": "Grenoble",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/08/2021",
+      "HomeTeam": "Caen",
+      "AwayTeam": "Sochaux",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "07/08/2021",
+      "HomeTeam": "Amiens",
+      "AwayTeam": "Quevilly Rouen",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "07/08/2021",
+      "HomeTeam": "Auxerre",
+      "AwayTeam": "Ajaccio",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "07/08/2021",
+      "HomeTeam": "Dijon",
+      "AwayTeam": "Rodez",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "07/08/2021",
+      "HomeTeam": "Dunkerque",
+      "AwayTeam": "Niort",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "07/08/2021",
+      "HomeTeam": "Grenoble",
+      "AwayTeam": "Guingamp",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "07/08/2021",
+      "HomeTeam": "Le Havre",
+      "AwayTeam": "Paris FC",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "07/08/2021",
+      "HomeTeam": "Pau FC",
+      "AwayTeam": "Toulouse",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "07/08/2021",
+      "HomeTeam": "Valenciennes",
+      "AwayTeam": "Nimes",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "11/08/2021",
+      "HomeTeam": "Bastia",
+      "AwayTeam": "Nancy",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "14/08/2021",
+      "HomeTeam": "Toulouse",
+      "AwayTeam": "Bastia",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/08/2021",
+      "HomeTeam": "Guingamp",
+      "AwayTeam": "Amiens",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "14/08/2021",
+      "HomeTeam": "Nancy",
+      "AwayTeam": "Valenciennes",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "14/08/2021",
+      "HomeTeam": "Nimes",
+      "AwayTeam": "Pau FC",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "14/08/2021",
+      "HomeTeam": "Niort",
+      "AwayTeam": "Grenoble",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/08/2021",
+      "HomeTeam": "Quevilly Rouen",
+      "AwayTeam": "Dijon",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/08/2021",
+      "HomeTeam": "Rodez",
+      "AwayTeam": "Le Havre",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "14/08/2021",
+      "HomeTeam": "Sochaux",
+      "AwayTeam": "Dunkerque",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/08/2021",
+      "HomeTeam": "Paris FC",
+      "AwayTeam": "Auxerre",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "18/08/2021",
+      "HomeTeam": "Quevilly Rouen",
+      "AwayTeam": "Bastia",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/08/2021",
+      "HomeTeam": "Dijon",
+      "AwayTeam": "Toulouse",
+      "FTHG": 2,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/08/2021",
+      "HomeTeam": "Amiens",
+      "AwayTeam": "Sochaux",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "21/08/2021",
+      "HomeTeam": "Caen",
+      "AwayTeam": "Nancy",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/08/2021",
+      "HomeTeam": "Dunkerque",
+      "AwayTeam": "Nimes",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/08/2021",
+      "HomeTeam": "Grenoble",
+      "AwayTeam": "Quevilly Rouen",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/08/2021",
+      "HomeTeam": "Le Havre",
+      "AwayTeam": "Niort",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/08/2021",
+      "HomeTeam": "Pau FC",
+      "AwayTeam": "Bastia",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/08/2021",
+      "HomeTeam": "Valenciennes",
+      "AwayTeam": "Rodez",
+      "FTHG": 1,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "23/08/2021",
+      "HomeTeam": "Auxerre",
+      "AwayTeam": "Guingamp",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "25/08/2021",
+      "HomeTeam": "Ajaccio",
+      "AwayTeam": "Caen",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/08/2021",
+      "HomeTeam": "Nimes",
+      "AwayTeam": "Caen",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "28/08/2021",
+      "HomeTeam": "Toulouse",
+      "AwayTeam": "Valenciennes",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/08/2021",
+      "HomeTeam": "Bastia",
+      "AwayTeam": "Le Havre",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "28/08/2021",
+      "HomeTeam": "Guingamp",
+      "AwayTeam": "Ajaccio",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "28/08/2021",
+      "HomeTeam": "Nancy",
+      "AwayTeam": "Auxerre",
+      "FTHG": 1,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "28/08/2021",
+      "HomeTeam": "Niort",
+      "AwayTeam": "Amiens",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "28/08/2021",
+      "HomeTeam": "Pau FC",
+      "AwayTeam": "Dijon",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/08/2021",
+      "HomeTeam": "Quevilly Rouen",
+      "AwayTeam": "Paris FC",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "28/08/2021",
+      "HomeTeam": "Rodez",
+      "AwayTeam": "Dunkerque",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "28/08/2021",
+      "HomeTeam": "Sochaux",
+      "AwayTeam": "Grenoble",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/09/2021",
+      "HomeTeam": "Paris FC",
+      "AwayTeam": "Guingamp",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "11/09/2021",
+      "HomeTeam": "Ajaccio",
+      "AwayTeam": "Sochaux",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/09/2021",
+      "HomeTeam": "Amiens",
+      "AwayTeam": "Rodez",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "11/09/2021",
+      "HomeTeam": "Auxerre",
+      "AwayTeam": "Niort",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/09/2021",
+      "HomeTeam": "Caen",
+      "AwayTeam": "Pau FC",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "11/09/2021",
+      "HomeTeam": "Dijon",
+      "AwayTeam": "Bastia",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/09/2021",
+      "HomeTeam": "Dunkerque",
+      "AwayTeam": "Nancy",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "11/09/2021",
+      "HomeTeam": "Grenoble",
+      "AwayTeam": "Nimes",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/09/2021",
+      "HomeTeam": "Valenciennes",
+      "AwayTeam": "Quevilly Rouen",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "13/09/2021",
+      "HomeTeam": "Le Havre",
+      "AwayTeam": "Toulouse",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "14/09/2021",
+      "HomeTeam": "Ajaccio",
+      "AwayTeam": "Paris FC",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "18/09/2021",
+      "HomeTeam": "Sochaux",
+      "AwayTeam": "Paris FC",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "18/09/2021",
+      "HomeTeam": "Toulouse",
+      "AwayTeam": "Grenoble",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "18/09/2021",
+      "HomeTeam": "Bastia",
+      "AwayTeam": "Caen",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "18/09/2021",
+      "HomeTeam": "Dijon",
+      "AwayTeam": "Dunkerque",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "18/09/2021",
+      "HomeTeam": "Nancy",
+      "AwayTeam": "Le Havre",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "18/09/2021",
+      "HomeTeam": "Nimes",
+      "AwayTeam": "Amiens",
+      "FTHG": 3,
+      "FTAG": 3,
+      "FTR": "D"
+    },
+    {
+      "Date": "18/09/2021",
+      "HomeTeam": "Niort",
+      "AwayTeam": "Guingamp",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "18/09/2021",
+      "HomeTeam": "Pau FC",
+      "AwayTeam": "Valenciennes",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "18/09/2021",
+      "HomeTeam": "Quevilly Rouen",
+      "AwayTeam": "Auxerre",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "18/09/2021",
+      "HomeTeam": "Rodez",
+      "AwayTeam": "Ajaccio",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/09/2021",
+      "HomeTeam": "Ajaccio",
+      "AwayTeam": "Niort",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "21/09/2021",
+      "HomeTeam": "Amiens",
+      "AwayTeam": "Pau FC",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "21/09/2021",
+      "HomeTeam": "Auxerre",
+      "AwayTeam": "Rodez",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/09/2021",
+      "HomeTeam": "Caen",
+      "AwayTeam": "Dijon",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/09/2021",
+      "HomeTeam": "Dunkerque",
+      "AwayTeam": "Toulouse",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/09/2021",
+      "HomeTeam": "Grenoble",
+      "AwayTeam": "Nancy",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/09/2021",
+      "HomeTeam": "Guingamp",
+      "AwayTeam": "Sochaux",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/09/2021",
+      "HomeTeam": "Le Havre",
+      "AwayTeam": "Quevilly Rouen",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/09/2021",
+      "HomeTeam": "Paris FC",
+      "AwayTeam": "Nimes",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/09/2021",
+      "HomeTeam": "Valenciennes",
+      "AwayTeam": "Bastia",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/09/2021",
+      "HomeTeam": "Dijon",
+      "AwayTeam": "Valenciennes",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "24/09/2021",
+      "HomeTeam": "Nancy",
+      "AwayTeam": "Amiens",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "24/09/2021",
+      "HomeTeam": "Nimes",
+      "AwayTeam": "Le Havre",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "24/09/2021",
+      "HomeTeam": "Niort",
+      "AwayTeam": "Paris FC",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/09/2021",
+      "HomeTeam": "Pau FC",
+      "AwayTeam": "Dunkerque",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "24/09/2021",
+      "HomeTeam": "Quevilly Rouen",
+      "AwayTeam": "Guingamp",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "24/09/2021",
+      "HomeTeam": "Rodez",
+      "AwayTeam": "Grenoble",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "24/09/2021",
+      "HomeTeam": "Sochaux",
+      "AwayTeam": "Auxerre",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "25/09/2021",
+      "HomeTeam": "Bastia",
+      "AwayTeam": "Ajaccio",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/09/2021",
+      "HomeTeam": "Toulouse",
+      "AwayTeam": "Caen",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "02/10/2021",
+      "HomeTeam": "Amiens",
+      "AwayTeam": "Toulouse",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "02/10/2021",
+      "HomeTeam": "Auxerre",
+      "AwayTeam": "Nimes",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "02/10/2021",
+      "HomeTeam": "Ajaccio",
+      "AwayTeam": "Quevilly Rouen",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "02/10/2021",
+      "HomeTeam": "Caen",
+      "AwayTeam": "Valenciennes",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "02/10/2021",
+      "HomeTeam": "Dunkerque",
+      "AwayTeam": "Bastia",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/10/2021",
+      "HomeTeam": "Grenoble",
+      "AwayTeam": "Pau FC",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/10/2021",
+      "HomeTeam": "Guingamp",
+      "AwayTeam": "Rodez",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/10/2021",
+      "HomeTeam": "Le Havre",
+      "AwayTeam": "Dijon",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/10/2021",
+      "HomeTeam": "Paris FC",
+      "AwayTeam": "Nancy",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "02/10/2021",
+      "HomeTeam": "Sochaux",
+      "AwayTeam": "Niort",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/10/2021",
+      "HomeTeam": "Toulouse",
+      "AwayTeam": "Auxerre",
+      "FTHG": 6,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/10/2021",
+      "HomeTeam": "Bastia",
+      "AwayTeam": "Grenoble",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "16/10/2021",
+      "HomeTeam": "Caen",
+      "AwayTeam": "Le Havre",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "16/10/2021",
+      "HomeTeam": "Dijon",
+      "AwayTeam": "Amiens",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/10/2021",
+      "HomeTeam": "Nancy",
+      "AwayTeam": "Guingamp",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/10/2021",
+      "HomeTeam": "Pau FC",
+      "AwayTeam": "Paris FC",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/10/2021",
+      "HomeTeam": "Quevilly Rouen",
+      "AwayTeam": "Niort",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "16/10/2021",
+      "HomeTeam": "Rodez",
+      "AwayTeam": "Sochaux",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "16/10/2021",
+      "HomeTeam": "Valenciennes",
+      "AwayTeam": "Dunkerque",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "18/10/2021",
+      "HomeTeam": "Nimes",
+      "AwayTeam": "Ajaccio",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "23/10/2021",
+      "HomeTeam": "Paris FC",
+      "AwayTeam": "Toulouse",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "23/10/2021",
+      "HomeTeam": "Ajaccio",
+      "AwayTeam": "Nancy",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/10/2021",
+      "HomeTeam": "Amiens",
+      "AwayTeam": "Valenciennes",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/10/2021",
+      "HomeTeam": "Dunkerque",
+      "AwayTeam": "Caen",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "23/10/2021",
+      "HomeTeam": "Grenoble",
+      "AwayTeam": "Dijon",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "23/10/2021",
+      "HomeTeam": "Guingamp",
+      "AwayTeam": "Nimes",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/10/2021",
+      "HomeTeam": "Le Havre",
+      "AwayTeam": "Pau FC",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/10/2021",
+      "HomeTeam": "Niort",
+      "AwayTeam": "Rodez",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "23/10/2021",
+      "HomeTeam": "Sochaux",
+      "AwayTeam": "Quevilly Rouen",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "25/10/2021",
+      "HomeTeam": "Auxerre",
+      "AwayTeam": "Bastia",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/10/2021",
+      "HomeTeam": "Toulouse",
+      "AwayTeam": "Guingamp",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "30/10/2021",
+      "HomeTeam": "Bastia",
+      "AwayTeam": "Amiens",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "30/10/2021",
+      "HomeTeam": "Caen",
+      "AwayTeam": "Grenoble",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "30/10/2021",
+      "HomeTeam": "Dijon",
+      "AwayTeam": "Paris FC",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "30/10/2021",
+      "HomeTeam": "Dunkerque",
+      "AwayTeam": "Le Havre",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/10/2021",
+      "HomeTeam": "Nancy",
+      "AwayTeam": "Sochaux",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "30/10/2021",
+      "HomeTeam": "Nimes",
+      "AwayTeam": "Niort",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "30/10/2021",
+      "HomeTeam": "Pau FC",
+      "AwayTeam": "Ajaccio",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/10/2021",
+      "HomeTeam": "Rodez",
+      "AwayTeam": "Quevilly Rouen",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/11/2021",
+      "HomeTeam": "Valenciennes",
+      "AwayTeam": "Auxerre",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "06/11/2021",
+      "HomeTeam": "Auxerre",
+      "AwayTeam": "Pau FC",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/11/2021",
+      "HomeTeam": "Sochaux",
+      "AwayTeam": "Nimes",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "06/11/2021",
+      "HomeTeam": "Ajaccio",
+      "AwayTeam": "Dijon",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/11/2021",
+      "HomeTeam": "Amiens",
+      "AwayTeam": "Caen",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "06/11/2021",
+      "HomeTeam": "Grenoble",
+      "AwayTeam": "Dunkerque",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/11/2021",
+      "HomeTeam": "Guingamp",
+      "AwayTeam": "Bastia",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "06/11/2021",
+      "HomeTeam": "Le Havre",
+      "AwayTeam": "Valenciennes",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "06/11/2021",
+      "HomeTeam": "Niort",
+      "AwayTeam": "Nancy",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "06/11/2021",
+      "HomeTeam": "Paris FC",
+      "AwayTeam": "Rodez",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/11/2021",
+      "HomeTeam": "Quevilly Rouen",
+      "AwayTeam": "Toulouse",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "20/11/2021",
+      "HomeTeam": "Toulouse",
+      "AwayTeam": "Sochaux",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/11/2021",
+      "HomeTeam": "Bastia",
+      "AwayTeam": "Niort",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/11/2021",
+      "HomeTeam": "Caen",
+      "AwayTeam": "Paris FC",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/11/2021",
+      "HomeTeam": "Dunkerque",
+      "AwayTeam": "Ajaccio",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/11/2021",
+      "HomeTeam": "Le Havre",
+      "AwayTeam": "Amiens",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "20/11/2021",
+      "HomeTeam": "Nancy",
+      "AwayTeam": "Rodez",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/11/2021",
+      "HomeTeam": "Nimes",
+      "AwayTeam": "Quevilly Rouen",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/11/2021",
+      "HomeTeam": "Pau FC",
+      "AwayTeam": "Guingamp",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/11/2021",
+      "HomeTeam": "Valenciennes",
+      "AwayTeam": "Grenoble",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/11/2021",
+      "HomeTeam": "Dijon",
+      "AwayTeam": "Auxerre",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/12/2021",
+      "HomeTeam": "Ajaccio",
+      "AwayTeam": "Valenciennes",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "03/12/2021",
+      "HomeTeam": "Amiens",
+      "AwayTeam": "Dunkerque",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/12/2021",
+      "HomeTeam": "Grenoble",
+      "AwayTeam": "Le Havre",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/12/2021",
+      "HomeTeam": "Guingamp",
+      "AwayTeam": "Dijon",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/12/2021",
+      "HomeTeam": "Paris FC",
+      "AwayTeam": "Bastia",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/12/2021",
+      "HomeTeam": "Quevilly Rouen",
+      "AwayTeam": "Nancy",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/12/2021",
+      "HomeTeam": "Rodez",
+      "AwayTeam": "Nimes",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/12/2021",
+      "HomeTeam": "Sochaux",
+      "AwayTeam": "Pau FC",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/12/2021",
+      "HomeTeam": "Auxerre",
+      "AwayTeam": "Caen",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "06/12/2021",
+      "HomeTeam": "Niort",
+      "AwayTeam": "Toulouse",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/12/2021",
+      "HomeTeam": "Le Havre",
+      "AwayTeam": "Ajaccio",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "11/12/2021",
+      "HomeTeam": "Amiens",
+      "AwayTeam": "Grenoble",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/12/2021",
+      "HomeTeam": "Bastia",
+      "AwayTeam": "Sochaux",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "11/12/2021",
+      "HomeTeam": "Caen",
+      "AwayTeam": "Guingamp",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/12/2021",
+      "HomeTeam": "Dijon",
+      "AwayTeam": "Niort",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "11/12/2021",
+      "HomeTeam": "Dunkerque",
+      "AwayTeam": "Auxerre",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "11/12/2021",
+      "HomeTeam": "Nimes",
+      "AwayTeam": "Nancy",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/12/2021",
+      "HomeTeam": "Pau FC",
+      "AwayTeam": "Quevilly Rouen",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "11/12/2021",
+      "HomeTeam": "Valenciennes",
+      "AwayTeam": "Paris FC",
+      "FTHG": 1,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "13/12/2021",
+      "HomeTeam": "Toulouse",
+      "AwayTeam": "Rodez",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "21/12/2021",
+      "HomeTeam": "Ajaccio",
+      "AwayTeam": "Grenoble",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/12/2021",
+      "HomeTeam": "Auxerre",
+      "AwayTeam": "Le Havre",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/12/2021",
+      "HomeTeam": "Guingamp",
+      "AwayTeam": "Dunkerque",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/12/2021",
+      "HomeTeam": "Nancy",
+      "AwayTeam": "Dijon",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/12/2021",
+      "HomeTeam": "Nimes",
+      "AwayTeam": "Toulouse",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/12/2021",
+      "HomeTeam": "Niort",
+      "AwayTeam": "Pau FC",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/12/2021",
+      "HomeTeam": "Paris FC",
+      "AwayTeam": "Amiens",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/12/2021",
+      "HomeTeam": "Quevilly Rouen",
+      "AwayTeam": "Caen",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "21/12/2021",
+      "HomeTeam": "Rodez",
+      "AwayTeam": "Bastia",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "21/12/2021",
+      "HomeTeam": "Sochaux",
+      "AwayTeam": "Valenciennes",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "08/01/2022",
+      "HomeTeam": "Le Havre",
+      "AwayTeam": "Sochaux",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "08/01/2022",
+      "HomeTeam": "Bastia",
+      "AwayTeam": "Quevilly Rouen",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/01/2022",
+      "HomeTeam": "Dijon",
+      "AwayTeam": "Nimes",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "08/01/2022",
+      "HomeTeam": "Grenoble",
+      "AwayTeam": "Auxerre",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "08/01/2022",
+      "HomeTeam": "Pau FC",
+      "AwayTeam": "Rodez",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/01/2022",
+      "HomeTeam": "Valenciennes",
+      "AwayTeam": "Guingamp",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "15/01/2022",
+      "HomeTeam": "Guingamp",
+      "AwayTeam": "Grenoble",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "15/01/2022",
+      "HomeTeam": "Nancy",
+      "AwayTeam": "Bastia",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/01/2022",
+      "HomeTeam": "Rodez",
+      "AwayTeam": "Dijon",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "15/01/2022",
+      "HomeTeam": "Sochaux",
+      "AwayTeam": "Caen",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/01/2022",
+      "HomeTeam": "Toulouse",
+      "AwayTeam": "Pau FC",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "17/01/2022",
+      "HomeTeam": "Paris FC",
+      "AwayTeam": "Le Havre",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/01/2022",
+      "HomeTeam": "Amiens",
+      "AwayTeam": "Ajaccio",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/01/2022",
+      "HomeTeam": "Toulouse",
+      "AwayTeam": "Nancy",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/01/2022",
+      "HomeTeam": "Amiens",
+      "AwayTeam": "Guingamp",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/01/2022",
+      "HomeTeam": "Bastia",
+      "AwayTeam": "Toulouse",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "22/01/2022",
+      "HomeTeam": "Dijon",
+      "AwayTeam": "Quevilly Rouen",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/01/2022",
+      "HomeTeam": "Dunkerque",
+      "AwayTeam": "Sochaux",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "22/01/2022",
+      "HomeTeam": "Le Havre",
+      "AwayTeam": "Rodez",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "24/01/2022",
+      "HomeTeam": "Caen",
+      "AwayTeam": "Ajaccio",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/01/2022",
+      "HomeTeam": "Quevilly Rouen",
+      "AwayTeam": "Amiens",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "28/01/2022",
+      "HomeTeam": "Ajaccio",
+      "AwayTeam": "Auxerre",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "28/01/2022",
+      "HomeTeam": "Caen",
+      "AwayTeam": "Niort",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "28/01/2022",
+      "HomeTeam": "Dunkerque",
+      "AwayTeam": "Paris FC",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "28/01/2022",
+      "HomeTeam": "Nimes",
+      "AwayTeam": "Valenciennes",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/02/2022",
+      "HomeTeam": "Auxerre",
+      "AwayTeam": "Paris FC",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/02/2022",
+      "HomeTeam": "Niort",
+      "AwayTeam": "Dunkerque",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/02/2022",
+      "HomeTeam": "Pau FC",
+      "AwayTeam": "Nimes",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/02/2022",
+      "HomeTeam": "Valenciennes",
+      "AwayTeam": "Nancy",
+      "FTHG": 6,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/02/2022",
+      "HomeTeam": "Toulouse",
+      "AwayTeam": "Dijon",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/02/2022",
+      "HomeTeam": "Bastia",
+      "AwayTeam": "Pau FC",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/02/2022",
+      "HomeTeam": "Guingamp",
+      "AwayTeam": "Auxerre",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/02/2022",
+      "HomeTeam": "Nancy",
+      "AwayTeam": "Caen",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/02/2022",
+      "HomeTeam": "Nimes",
+      "AwayTeam": "Dunkerque",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "05/02/2022",
+      "HomeTeam": "Niort",
+      "AwayTeam": "Le Havre",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/02/2022",
+      "HomeTeam": "Quevilly Rouen",
+      "AwayTeam": "Grenoble",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/02/2022",
+      "HomeTeam": "Rodez",
+      "AwayTeam": "Valenciennes",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/02/2022",
+      "HomeTeam": "Sochaux",
+      "AwayTeam": "Amiens",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "07/02/2022",
+      "HomeTeam": "Paris FC",
+      "AwayTeam": "Ajaccio",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/02/2022",
+      "HomeTeam": "Valenciennes",
+      "AwayTeam": "Toulouse",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/02/2022",
+      "HomeTeam": "Ajaccio",
+      "AwayTeam": "Guingamp",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/02/2022",
+      "HomeTeam": "Amiens",
+      "AwayTeam": "Niort",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/02/2022",
+      "HomeTeam": "Auxerre",
+      "AwayTeam": "Nancy",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "12/02/2022",
+      "HomeTeam": "Caen",
+      "AwayTeam": "Nimes",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/02/2022",
+      "HomeTeam": "Dijon",
+      "AwayTeam": "Pau FC",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/02/2022",
+      "HomeTeam": "Dunkerque",
+      "AwayTeam": "Rodez",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/02/2022",
+      "HomeTeam": "Grenoble",
+      "AwayTeam": "Sochaux",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/02/2022",
+      "HomeTeam": "Paris FC",
+      "AwayTeam": "Quevilly Rouen",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/02/2022",
+      "HomeTeam": "Le Havre",
+      "AwayTeam": "Bastia",
+      "FTHG": 2,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "15/02/2022",
+      "HomeTeam": "Grenoble",
+      "AwayTeam": "Niort",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/02/2022",
+      "HomeTeam": "Sochaux",
+      "AwayTeam": "Ajaccio",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/02/2022",
+      "HomeTeam": "Bastia",
+      "AwayTeam": "Dijon",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/02/2022",
+      "HomeTeam": "Guingamp",
+      "AwayTeam": "Paris FC",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/02/2022",
+      "HomeTeam": "Nancy",
+      "AwayTeam": "Dunkerque",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/02/2022",
+      "HomeTeam": "Nimes",
+      "AwayTeam": "Grenoble",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/02/2022",
+      "HomeTeam": "Niort",
+      "AwayTeam": "Auxerre",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/02/2022",
+      "HomeTeam": "Pau FC",
+      "AwayTeam": "Caen",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/02/2022",
+      "HomeTeam": "Quevilly Rouen",
+      "AwayTeam": "Valenciennes",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/02/2022",
+      "HomeTeam": "Rodez",
+      "AwayTeam": "Amiens",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "21/02/2022",
+      "HomeTeam": "Toulouse",
+      "AwayTeam": "Le Havre",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/02/2022",
+      "HomeTeam": "Paris FC",
+      "AwayTeam": "Sochaux",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/02/2022",
+      "HomeTeam": "Ajaccio",
+      "AwayTeam": "Rodez",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/02/2022",
+      "HomeTeam": "Amiens",
+      "AwayTeam": "Nimes",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/02/2022",
+      "HomeTeam": "Auxerre",
+      "AwayTeam": "Quevilly Rouen",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/02/2022",
+      "HomeTeam": "Caen",
+      "AwayTeam": "Bastia",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/02/2022",
+      "HomeTeam": "Dunkerque",
+      "AwayTeam": "Dijon",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/02/2022",
+      "HomeTeam": "Guingamp",
+      "AwayTeam": "Niort",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/02/2022",
+      "HomeTeam": "Le Havre",
+      "AwayTeam": "Nancy",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/02/2022",
+      "HomeTeam": "Valenciennes",
+      "AwayTeam": "Pau FC",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/02/2022",
+      "HomeTeam": "Grenoble",
+      "AwayTeam": "Toulouse",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "05/03/2022",
+      "HomeTeam": "Nimes",
+      "AwayTeam": "Paris FC",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/03/2022",
+      "HomeTeam": "Bastia",
+      "AwayTeam": "Valenciennes",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/03/2022",
+      "HomeTeam": "Dijon",
+      "AwayTeam": "Caen",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/03/2022",
+      "HomeTeam": "Nancy",
+      "AwayTeam": "Grenoble",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "05/03/2022",
+      "HomeTeam": "Niort",
+      "AwayTeam": "Ajaccio",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "05/03/2022",
+      "HomeTeam": "Pau FC",
+      "AwayTeam": "Amiens",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/03/2022",
+      "HomeTeam": "Quevilly Rouen",
+      "AwayTeam": "Le Havre",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "05/03/2022",
+      "HomeTeam": "Rodez",
+      "AwayTeam": "Auxerre",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "05/03/2022",
+      "HomeTeam": "Sochaux",
+      "AwayTeam": "Guingamp",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/03/2022",
+      "HomeTeam": "Toulouse",
+      "AwayTeam": "Dunkerque",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/03/2022",
+      "HomeTeam": "Ajaccio",
+      "AwayTeam": "Bastia",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/03/2022",
+      "HomeTeam": "Auxerre",
+      "AwayTeam": "Sochaux",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/03/2022",
+      "HomeTeam": "Amiens",
+      "AwayTeam": "Nancy",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/03/2022",
+      "HomeTeam": "Caen",
+      "AwayTeam": "Toulouse",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/03/2022",
+      "HomeTeam": "Dunkerque",
+      "AwayTeam": "Pau FC",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/03/2022",
+      "HomeTeam": "Grenoble",
+      "AwayTeam": "Rodez",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "12/03/2022",
+      "HomeTeam": "Guingamp",
+      "AwayTeam": "Quevilly Rouen",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "12/03/2022",
+      "HomeTeam": "Le Havre",
+      "AwayTeam": "Nimes",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/03/2022",
+      "HomeTeam": "Paris FC",
+      "AwayTeam": "Niort",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/03/2022",
+      "HomeTeam": "Valenciennes",
+      "AwayTeam": "Dijon",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "15/03/2022",
+      "HomeTeam": "Bastia",
+      "AwayTeam": "Dunkerque",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/03/2022",
+      "HomeTeam": "Dijon",
+      "AwayTeam": "Le Havre",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/03/2022",
+      "HomeTeam": "Nancy",
+      "AwayTeam": "Paris FC",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/03/2022",
+      "HomeTeam": "Nimes",
+      "AwayTeam": "Auxerre",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "15/03/2022",
+      "HomeTeam": "Niort",
+      "AwayTeam": "Sochaux",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "15/03/2022",
+      "HomeTeam": "Pau FC",
+      "AwayTeam": "Grenoble",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "15/03/2022",
+      "HomeTeam": "Quevilly Rouen",
+      "AwayTeam": "Ajaccio",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "15/03/2022",
+      "HomeTeam": "Rodez",
+      "AwayTeam": "Guingamp",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "15/03/2022",
+      "HomeTeam": "Toulouse",
+      "AwayTeam": "Amiens",
+      "FTHG": 6,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/03/2022",
+      "HomeTeam": "Valenciennes",
+      "AwayTeam": "Caen",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/03/2022",
+      "HomeTeam": "Auxerre",
+      "AwayTeam": "Toulouse",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/03/2022",
+      "HomeTeam": "Le Havre",
+      "AwayTeam": "Caen",
+      "FTHG": 2,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/03/2022",
+      "HomeTeam": "Ajaccio",
+      "AwayTeam": "Nimes",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/03/2022",
+      "HomeTeam": "Amiens",
+      "AwayTeam": "Dijon",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/03/2022",
+      "HomeTeam": "Dunkerque",
+      "AwayTeam": "Valenciennes",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/03/2022",
+      "HomeTeam": "Grenoble",
+      "AwayTeam": "Bastia",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/03/2022",
+      "HomeTeam": "Guingamp",
+      "AwayTeam": "Nancy",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/03/2022",
+      "HomeTeam": "Niort",
+      "AwayTeam": "Quevilly Rouen",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/03/2022",
+      "HomeTeam": "Paris FC",
+      "AwayTeam": "Pau FC",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/03/2022",
+      "HomeTeam": "Sochaux",
+      "AwayTeam": "Rodez",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/04/2022",
+      "HomeTeam": "Toulouse",
+      "AwayTeam": "Paris FC",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/04/2022",
+      "HomeTeam": "Bastia",
+      "AwayTeam": "Auxerre",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "02/04/2022",
+      "HomeTeam": "Caen",
+      "AwayTeam": "Dunkerque",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/04/2022",
+      "HomeTeam": "Dijon",
+      "AwayTeam": "Grenoble",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/04/2022",
+      "HomeTeam": "Nimes",
+      "AwayTeam": "Guingamp",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "02/04/2022",
+      "HomeTeam": "Pau FC",
+      "AwayTeam": "Le Havre",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/04/2022",
+      "HomeTeam": "Quevilly Rouen",
+      "AwayTeam": "Sochaux",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "02/04/2022",
+      "HomeTeam": "Rodez",
+      "AwayTeam": "Niort",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "02/04/2022",
+      "HomeTeam": "Valenciennes",
+      "AwayTeam": "Amiens",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "04/04/2022",
+      "HomeTeam": "Nancy",
+      "AwayTeam": "Ajaccio",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "09/04/2022",
+      "HomeTeam": "Guingamp",
+      "AwayTeam": "Toulouse",
+      "FTHG": 2,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "09/04/2022",
+      "HomeTeam": "Ajaccio",
+      "AwayTeam": "Pau FC",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/04/2022",
+      "HomeTeam": "Amiens",
+      "AwayTeam": "Bastia",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "09/04/2022",
+      "HomeTeam": "Auxerre",
+      "AwayTeam": "Valenciennes",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/04/2022",
+      "HomeTeam": "Grenoble",
+      "AwayTeam": "Caen",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "09/04/2022",
+      "HomeTeam": "Le Havre",
+      "AwayTeam": "Dunkerque",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/04/2022",
+      "HomeTeam": "Niort",
+      "AwayTeam": "Nimes",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "09/04/2022",
+      "HomeTeam": "Quevilly Rouen",
+      "AwayTeam": "Rodez",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/04/2022",
+      "HomeTeam": "Sochaux",
+      "AwayTeam": "Nancy",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/04/2022",
+      "HomeTeam": "Paris FC",
+      "AwayTeam": "Dijon",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "16/04/2022",
+      "HomeTeam": "Pau FC",
+      "AwayTeam": "Auxerre",
+      "FTHG": 1,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "16/04/2022",
+      "HomeTeam": "Toulouse",
+      "AwayTeam": "Quevilly Rouen",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/04/2022",
+      "HomeTeam": "Bastia",
+      "AwayTeam": "Guingamp",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "16/04/2022",
+      "HomeTeam": "Caen",
+      "AwayTeam": "Amiens",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "16/04/2022",
+      "HomeTeam": "Dijon",
+      "AwayTeam": "Ajaccio",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "16/04/2022",
+      "HomeTeam": "Dunkerque",
+      "AwayTeam": "Grenoble",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "16/04/2022",
+      "HomeTeam": "Nancy",
+      "AwayTeam": "Niort",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "16/04/2022",
+      "HomeTeam": "Nimes",
+      "AwayTeam": "Sochaux",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "16/04/2022",
+      "HomeTeam": "Rodez",
+      "AwayTeam": "Paris FC",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "16/04/2022",
+      "HomeTeam": "Valenciennes",
+      "AwayTeam": "Le Havre",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/04/2022",
+      "HomeTeam": "Ajaccio",
+      "AwayTeam": "Dunkerque",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/04/2022",
+      "HomeTeam": "Amiens",
+      "AwayTeam": "Le Havre",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/04/2022",
+      "HomeTeam": "Auxerre",
+      "AwayTeam": "Dijon",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/04/2022",
+      "HomeTeam": "Grenoble",
+      "AwayTeam": "Valenciennes",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/04/2022",
+      "HomeTeam": "Guingamp",
+      "AwayTeam": "Pau FC",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/04/2022",
+      "HomeTeam": "Niort",
+      "AwayTeam": "Bastia",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/04/2022",
+      "HomeTeam": "Paris FC",
+      "AwayTeam": "Caen",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/04/2022",
+      "HomeTeam": "Quevilly Rouen",
+      "AwayTeam": "Nimes",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/04/2022",
+      "HomeTeam": "Rodez",
+      "AwayTeam": "Nancy",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/04/2022",
+      "HomeTeam": "Sochaux",
+      "AwayTeam": "Toulouse",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "22/04/2022",
+      "HomeTeam": "Bastia",
+      "AwayTeam": "Paris FC",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/04/2022",
+      "HomeTeam": "Dijon",
+      "AwayTeam": "Guingamp",
+      "FTHG": 3,
+      "FTAG": 3,
+      "FTR": "D"
+    },
+    {
+      "Date": "22/04/2022",
+      "HomeTeam": "Dunkerque",
+      "AwayTeam": "Amiens",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "22/04/2022",
+      "HomeTeam": "Le Havre",
+      "AwayTeam": "Grenoble",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "22/04/2022",
+      "HomeTeam": "Nancy",
+      "AwayTeam": "Quevilly Rouen",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "22/04/2022",
+      "HomeTeam": "Nimes",
+      "AwayTeam": "Rodez",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/04/2022",
+      "HomeTeam": "Pau FC",
+      "AwayTeam": "Sochaux",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "22/04/2022",
+      "HomeTeam": "Valenciennes",
+      "AwayTeam": "Ajaccio",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "23/04/2022",
+      "HomeTeam": "Caen",
+      "AwayTeam": "Auxerre",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "25/04/2022",
+      "HomeTeam": "Toulouse",
+      "AwayTeam": "Niort",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/04/2022",
+      "HomeTeam": "Auxerre",
+      "AwayTeam": "Dunkerque",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/04/2022",
+      "HomeTeam": "Ajaccio",
+      "AwayTeam": "Le Havre",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/04/2022",
+      "HomeTeam": "Grenoble",
+      "AwayTeam": "Amiens",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "30/04/2022",
+      "HomeTeam": "Guingamp",
+      "AwayTeam": "Caen",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/04/2022",
+      "HomeTeam": "Nancy",
+      "AwayTeam": "Nimes",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "30/04/2022",
+      "HomeTeam": "Niort",
+      "AwayTeam": "Dijon",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "30/04/2022",
+      "HomeTeam": "Paris FC",
+      "AwayTeam": "Valenciennes",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "30/04/2022",
+      "HomeTeam": "Quevilly Rouen",
+      "AwayTeam": "Pau FC",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "30/04/2022",
+      "HomeTeam": "Sochaux",
+      "AwayTeam": "Bastia",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/05/2022",
+      "HomeTeam": "Rodez",
+      "AwayTeam": "Toulouse",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/05/2022",
+      "HomeTeam": "Amiens",
+      "AwayTeam": "Paris FC",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "07/05/2022",
+      "HomeTeam": "Bastia",
+      "AwayTeam": "Rodez",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "07/05/2022",
+      "HomeTeam": "Caen",
+      "AwayTeam": "Quevilly Rouen",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/05/2022",
+      "HomeTeam": "Dijon",
+      "AwayTeam": "Nancy",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "07/05/2022",
+      "HomeTeam": "Dunkerque",
+      "AwayTeam": "Guingamp",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "07/05/2022",
+      "HomeTeam": "Grenoble",
+      "AwayTeam": "Ajaccio",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "07/05/2022",
+      "HomeTeam": "Le Havre",
+      "AwayTeam": "Auxerre",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "07/05/2022",
+      "HomeTeam": "Pau FC",
+      "AwayTeam": "Niort",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "07/05/2022",
+      "HomeTeam": "Toulouse",
+      "AwayTeam": "Nimes",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/05/2022",
+      "HomeTeam": "Valenciennes",
+      "AwayTeam": "Sochaux",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/05/2022",
+      "HomeTeam": "Ajaccio",
+      "AwayTeam": "Toulouse",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/05/2022",
+      "HomeTeam": "Auxerre",
+      "AwayTeam": "Amiens",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/05/2022",
+      "HomeTeam": "Guingamp",
+      "AwayTeam": "Le Havre",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/05/2022",
+      "HomeTeam": "Nancy",
+      "AwayTeam": "Pau FC",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "14/05/2022",
+      "HomeTeam": "Nimes",
+      "AwayTeam": "Bastia",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "14/05/2022",
+      "HomeTeam": "Niort",
+      "AwayTeam": "Valenciennes",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "14/05/2022",
+      "HomeTeam": "Paris FC",
+      "AwayTeam": "Grenoble",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/05/2022",
+      "HomeTeam": "Quevilly Rouen",
+      "AwayTeam": "Dunkerque",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/05/2022",
+      "HomeTeam": "Rodez",
+      "AwayTeam": "Caen",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/05/2022",
+      "HomeTeam": "Sochaux",
+      "AwayTeam": "Dijon",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    }
+  ]
+}

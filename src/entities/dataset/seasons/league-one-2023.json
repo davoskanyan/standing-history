@@ -1,0 +1,4468 @@
+{
+  "matchweekDates": [
+    "05/08/2023",
+    "12/08/2023",
+    "15/08/2023",
+    "19/08/2023",
+    "26/08/2023",
+    "04/09/2023",
+    "16/09/2023",
+    "23/09/2023",
+    "30/09/2023",
+    "03/10/2023",
+    "07/10/2023",
+    "21/10/2023",
+    "24/10/2023",
+    "28/10/2023",
+    "31/10/2023",
+    "11/11/2023",
+    "25/11/2023",
+    "28/11/2023",
+    "09/12/2023",
+    "16/12/2023",
+    "23/12/2023",
+    "26/12/2023",
+    "29/12/2023",
+    "01/01/2024",
+    "06/01/2024",
+    "16/01/2024",
+    "23/01/2024",
+    "27/01/2024",
+    "03/02/2024",
+    "10/02/2024",
+    "13/02/2024",
+    "17/02/2024",
+    "24/02/2024",
+    "27/02/2024",
+    "02/03/2024",
+    "09/03/2024",
+    "12/03/2024",
+    "16/03/2024",
+    "29/03/2024",
+    "01/04/2024",
+    "06/04/2024",
+    "09/04/2024",
+    "13/04/2024",
+    "20/04/2024",
+    "23/04/2024",
+    "27/04/2024"
+  ],
+  "matches": [
+    {
+      "Date": "05/08/2023",
+      "HomeTeam": "Barnsley",
+      "AwayTeam": "Port Vale",
+      "FTHG": 7,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/08/2023",
+      "HomeTeam": "Blackpool",
+      "AwayTeam": "Burton",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/08/2023",
+      "HomeTeam": "Bolton",
+      "AwayTeam": "Lincoln",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/08/2023",
+      "HomeTeam": "Cambridge",
+      "AwayTeam": "Oxford",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/08/2023",
+      "HomeTeam": "Carlisle",
+      "AwayTeam": "Fleetwood Town",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/08/2023",
+      "HomeTeam": "Charlton",
+      "AwayTeam": "Leyton Orient",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/08/2023",
+      "HomeTeam": "Derby",
+      "AwayTeam": "Wigan",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "05/08/2023",
+      "HomeTeam": "Northampton",
+      "AwayTeam": "Stevenage",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "05/08/2023",
+      "HomeTeam": "Portsmouth",
+      "AwayTeam": "Bristol Rvs",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/08/2023",
+      "HomeTeam": "Reading",
+      "AwayTeam": "Peterboro",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "05/08/2023",
+      "HomeTeam": "Shrewsbury",
+      "AwayTeam": "Cheltenham",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/08/2023",
+      "HomeTeam": "Wycombe",
+      "AwayTeam": "Exeter",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/08/2023",
+      "HomeTeam": "Bristol Rvs",
+      "AwayTeam": "Barnsley",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "12/08/2023",
+      "HomeTeam": "Burton",
+      "AwayTeam": "Derby",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/08/2023",
+      "HomeTeam": "Cheltenham",
+      "AwayTeam": "Bolton",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/08/2023",
+      "HomeTeam": "Exeter",
+      "AwayTeam": "Blackpool",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "12/08/2023",
+      "HomeTeam": "Fleetwood Town",
+      "AwayTeam": "Cambridge",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/08/2023",
+      "HomeTeam": "Leyton Orient",
+      "AwayTeam": "Portsmouth",
+      "FTHG": 0,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/08/2023",
+      "HomeTeam": "Lincoln",
+      "AwayTeam": "Wycombe",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/08/2023",
+      "HomeTeam": "Oxford",
+      "AwayTeam": "Carlisle",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/08/2023",
+      "HomeTeam": "Peterboro",
+      "AwayTeam": "Charlton",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/08/2023",
+      "HomeTeam": "Port Vale",
+      "AwayTeam": "Reading",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/08/2023",
+      "HomeTeam": "Stevenage",
+      "AwayTeam": "Shrewsbury",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/08/2023",
+      "HomeTeam": "Wigan",
+      "AwayTeam": "Northampton",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/08/2023",
+      "HomeTeam": "Barnsley",
+      "AwayTeam": "Peterboro",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "15/08/2023",
+      "HomeTeam": "Blackpool",
+      "AwayTeam": "Port Vale",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "15/08/2023",
+      "HomeTeam": "Bolton",
+      "AwayTeam": "Fleetwood Town",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/08/2023",
+      "HomeTeam": "Cambridge",
+      "AwayTeam": "Stevenage",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "15/08/2023",
+      "HomeTeam": "Carlisle",
+      "AwayTeam": "Wigan",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "15/08/2023",
+      "HomeTeam": "Charlton",
+      "AwayTeam": "Bristol Rvs",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "15/08/2023",
+      "HomeTeam": "Derby",
+      "AwayTeam": "Oxford",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "15/08/2023",
+      "HomeTeam": "Northampton",
+      "AwayTeam": "Lincoln",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "15/08/2023",
+      "HomeTeam": "Shrewsbury",
+      "AwayTeam": "Burton",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/08/2023",
+      "HomeTeam": "Wycombe",
+      "AwayTeam": "Leyton Orient",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/08/2023",
+      "HomeTeam": "Portsmouth",
+      "AwayTeam": "Exeter",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/08/2023",
+      "HomeTeam": "Reading",
+      "AwayTeam": "Cheltenham",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/08/2023",
+      "HomeTeam": "Bolton",
+      "AwayTeam": "Wigan",
+      "FTHG": 0,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/08/2023",
+      "HomeTeam": "Barnsley",
+      "AwayTeam": "Oxford",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/08/2023",
+      "HomeTeam": "Blackpool",
+      "AwayTeam": "Leyton Orient",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/08/2023",
+      "HomeTeam": "Cambridge",
+      "AwayTeam": "Bristol Rvs",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/08/2023",
+      "HomeTeam": "Carlisle",
+      "AwayTeam": "Exeter",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/08/2023",
+      "HomeTeam": "Charlton",
+      "AwayTeam": "Port Vale",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/08/2023",
+      "HomeTeam": "Derby",
+      "AwayTeam": "Fleetwood Town",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/08/2023",
+      "HomeTeam": "Northampton",
+      "AwayTeam": "Peterboro",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/08/2023",
+      "HomeTeam": "Portsmouth",
+      "AwayTeam": "Cheltenham",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/08/2023",
+      "HomeTeam": "Reading",
+      "AwayTeam": "Stevenage",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/08/2023",
+      "HomeTeam": "Shrewsbury",
+      "AwayTeam": "Lincoln",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/08/2023",
+      "HomeTeam": "Wycombe",
+      "AwayTeam": "Burton",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "26/08/2023",
+      "HomeTeam": "Bristol Rvs",
+      "AwayTeam": "Wycombe",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/08/2023",
+      "HomeTeam": "Burton",
+      "AwayTeam": "Bolton",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "26/08/2023",
+      "HomeTeam": "Cheltenham",
+      "AwayTeam": "Northampton",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/08/2023",
+      "HomeTeam": "Exeter",
+      "AwayTeam": "Reading",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/08/2023",
+      "HomeTeam": "Fleetwood Town",
+      "AwayTeam": "Shrewsbury",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/08/2023",
+      "HomeTeam": "Leyton Orient",
+      "AwayTeam": "Cambridge",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/08/2023",
+      "HomeTeam": "Lincoln",
+      "AwayTeam": "Blackpool",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/08/2023",
+      "HomeTeam": "Oxford",
+      "AwayTeam": "Charlton",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/08/2023",
+      "HomeTeam": "Peterboro",
+      "AwayTeam": "Derby",
+      "FTHG": 2,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/08/2023",
+      "HomeTeam": "Port Vale",
+      "AwayTeam": "Carlisle",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/08/2023",
+      "HomeTeam": "Stevenage",
+      "AwayTeam": "Portsmouth",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "26/08/2023",
+      "HomeTeam": "Wigan",
+      "AwayTeam": "Barnsley",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "02/09/2023",
+      "HomeTeam": "Blackpool",
+      "AwayTeam": "Wigan",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/09/2023",
+      "HomeTeam": "Bolton",
+      "AwayTeam": "Derby",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/09/2023",
+      "HomeTeam": "Bristol Rvs",
+      "AwayTeam": "Lincoln",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "02/09/2023",
+      "HomeTeam": "Burton",
+      "AwayTeam": "Exeter",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "02/09/2023",
+      "HomeTeam": "Carlisle",
+      "AwayTeam": "Shrewsbury",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/09/2023",
+      "HomeTeam": "Charlton",
+      "AwayTeam": "Fleetwood Town",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/09/2023",
+      "HomeTeam": "Cheltenham",
+      "AwayTeam": "Barnsley",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "02/09/2023",
+      "HomeTeam": "Leyton Orient",
+      "AwayTeam": "Stevenage",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "02/09/2023",
+      "HomeTeam": "Northampton",
+      "AwayTeam": "Wycombe",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "02/09/2023",
+      "HomeTeam": "Oxford",
+      "AwayTeam": "Port Vale",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "02/09/2023",
+      "HomeTeam": "Portsmouth",
+      "AwayTeam": "Peterboro",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/09/2023",
+      "HomeTeam": "Cambridge",
+      "AwayTeam": "Reading",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/09/2023",
+      "HomeTeam": "Exeter",
+      "AwayTeam": "Leyton Orient",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "09/09/2023",
+      "HomeTeam": "Stevenage",
+      "AwayTeam": "Carlisle",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "16/09/2023",
+      "HomeTeam": "Barnsley",
+      "AwayTeam": "Burton",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/09/2023",
+      "HomeTeam": "Derby",
+      "AwayTeam": "Portsmouth",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "16/09/2023",
+      "HomeTeam": "Exeter",
+      "AwayTeam": "Cheltenham",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/09/2023",
+      "HomeTeam": "Fleetwood Town",
+      "AwayTeam": "Oxford",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "16/09/2023",
+      "HomeTeam": "Lincoln",
+      "AwayTeam": "Carlisle",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "16/09/2023",
+      "HomeTeam": "Peterboro",
+      "AwayTeam": "Leyton Orient",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "16/09/2023",
+      "HomeTeam": "Port Vale",
+      "AwayTeam": "Northampton",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/09/2023",
+      "HomeTeam": "Reading",
+      "AwayTeam": "Bolton",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/09/2023",
+      "HomeTeam": "Shrewsbury",
+      "AwayTeam": "Bristol Rvs",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "16/09/2023",
+      "HomeTeam": "Stevenage",
+      "AwayTeam": "Charlton",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "16/09/2023",
+      "HomeTeam": "Wigan",
+      "AwayTeam": "Cambridge",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/09/2023",
+      "HomeTeam": "Wycombe",
+      "AwayTeam": "Blackpool",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/09/2023",
+      "HomeTeam": "Barnsley",
+      "AwayTeam": "Portsmouth",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/09/2023",
+      "HomeTeam": "Peterboro",
+      "AwayTeam": "Cheltenham",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/09/2023",
+      "HomeTeam": "Port Vale",
+      "AwayTeam": "Burton",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "23/09/2023",
+      "HomeTeam": "Blackpool",
+      "AwayTeam": "Reading",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/09/2023",
+      "HomeTeam": "Bolton",
+      "AwayTeam": "Peterboro",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "23/09/2023",
+      "HomeTeam": "Bristol Rvs",
+      "AwayTeam": "Wigan",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/09/2023",
+      "HomeTeam": "Burton",
+      "AwayTeam": "Fleetwood Town",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "23/09/2023",
+      "HomeTeam": "Cambridge",
+      "AwayTeam": "Port Vale",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "23/09/2023",
+      "HomeTeam": "Carlisle",
+      "AwayTeam": "Derby",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "23/09/2023",
+      "HomeTeam": "Charlton",
+      "AwayTeam": "Wycombe",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/09/2023",
+      "HomeTeam": "Cheltenham",
+      "AwayTeam": "Stevenage",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "23/09/2023",
+      "HomeTeam": "Leyton Orient",
+      "AwayTeam": "Shrewsbury",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/09/2023",
+      "HomeTeam": "Northampton",
+      "AwayTeam": "Barnsley",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "23/09/2023",
+      "HomeTeam": "Oxford",
+      "AwayTeam": "Exeter",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/09/2023",
+      "HomeTeam": "Portsmouth",
+      "AwayTeam": "Lincoln",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/09/2023",
+      "HomeTeam": "Barnsley",
+      "AwayTeam": "Blackpool",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "30/09/2023",
+      "HomeTeam": "Derby",
+      "AwayTeam": "Cambridge",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "30/09/2023",
+      "HomeTeam": "Exeter",
+      "AwayTeam": "Northampton",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "30/09/2023",
+      "HomeTeam": "Fleetwood Town",
+      "AwayTeam": "Leyton Orient",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/09/2023",
+      "HomeTeam": "Lincoln",
+      "AwayTeam": "Cheltenham",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/09/2023",
+      "HomeTeam": "Peterboro",
+      "AwayTeam": "Bristol Rvs",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/09/2023",
+      "HomeTeam": "Port Vale",
+      "AwayTeam": "Bolton",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "30/09/2023",
+      "HomeTeam": "Reading",
+      "AwayTeam": "Burton",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "30/09/2023",
+      "HomeTeam": "Shrewsbury",
+      "AwayTeam": "Charlton",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "30/09/2023",
+      "HomeTeam": "Stevenage",
+      "AwayTeam": "Oxford",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "30/09/2023",
+      "HomeTeam": "Wigan",
+      "AwayTeam": "Portsmouth",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "30/09/2023",
+      "HomeTeam": "Wycombe",
+      "AwayTeam": "Carlisle",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/10/2023",
+      "HomeTeam": "Blackpool",
+      "AwayTeam": "Derby",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/10/2023",
+      "HomeTeam": "Bolton",
+      "AwayTeam": "Stevenage",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/10/2023",
+      "HomeTeam": "Bristol Rvs",
+      "AwayTeam": "Port Vale",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/10/2023",
+      "HomeTeam": "Burton",
+      "AwayTeam": "Wigan",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/10/2023",
+      "HomeTeam": "Cambridge",
+      "AwayTeam": "Barnsley",
+      "FTHG": 0,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/10/2023",
+      "HomeTeam": "Carlisle",
+      "AwayTeam": "Peterboro",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "03/10/2023",
+      "HomeTeam": "Charlton",
+      "AwayTeam": "Exeter",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/10/2023",
+      "HomeTeam": "Cheltenham",
+      "AwayTeam": "Fleetwood Town",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/10/2023",
+      "HomeTeam": "Northampton",
+      "AwayTeam": "Reading",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/10/2023",
+      "HomeTeam": "Oxford",
+      "AwayTeam": "Shrewsbury",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/10/2023",
+      "HomeTeam": "Portsmouth",
+      "AwayTeam": "Wycombe",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/10/2023",
+      "HomeTeam": "Oxford",
+      "AwayTeam": "Bristol Rvs",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/10/2023",
+      "HomeTeam": "Bolton",
+      "AwayTeam": "Carlisle",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "07/10/2023",
+      "HomeTeam": "Charlton",
+      "AwayTeam": "Blackpool",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "07/10/2023",
+      "HomeTeam": "Cheltenham",
+      "AwayTeam": "Derby",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "07/10/2023",
+      "HomeTeam": "Exeter",
+      "AwayTeam": "Barnsley",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "07/10/2023",
+      "HomeTeam": "Fleetwood Town",
+      "AwayTeam": "Wycombe",
+      "FTHG": 1,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "07/10/2023",
+      "HomeTeam": "Leyton Orient",
+      "AwayTeam": "Reading",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/10/2023",
+      "HomeTeam": "Peterboro",
+      "AwayTeam": "Lincoln",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/10/2023",
+      "HomeTeam": "Portsmouth",
+      "AwayTeam": "Port Vale",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/10/2023",
+      "HomeTeam": "Shrewsbury",
+      "AwayTeam": "Northampton",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/10/2023",
+      "HomeTeam": "Stevenage",
+      "AwayTeam": "Wigan",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/10/2023",
+      "HomeTeam": "Burton",
+      "AwayTeam": "Cambridge",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/10/2023",
+      "HomeTeam": "Blackpool",
+      "AwayTeam": "Stevenage",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/10/2023",
+      "HomeTeam": "Cambridge",
+      "AwayTeam": "Shrewsbury",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "14/10/2023",
+      "HomeTeam": "Carlisle",
+      "AwayTeam": "Leyton Orient",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "14/10/2023",
+      "HomeTeam": "Lincoln",
+      "AwayTeam": "Burton",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/10/2023",
+      "HomeTeam": "Bolton",
+      "AwayTeam": "Northampton",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/10/2023",
+      "HomeTeam": "Burton",
+      "AwayTeam": "Bristol Rvs",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/10/2023",
+      "HomeTeam": "Charlton",
+      "AwayTeam": "Reading",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/10/2023",
+      "HomeTeam": "Cheltenham",
+      "AwayTeam": "Cambridge",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/10/2023",
+      "HomeTeam": "Exeter",
+      "AwayTeam": "Wigan",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/10/2023",
+      "HomeTeam": "Fleetwood Town",
+      "AwayTeam": "Lincoln",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/10/2023",
+      "HomeTeam": "Leyton Orient",
+      "AwayTeam": "Barnsley",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "21/10/2023",
+      "HomeTeam": "Oxford",
+      "AwayTeam": "Blackpool",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "21/10/2023",
+      "HomeTeam": "Peterboro",
+      "AwayTeam": "Wycombe",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "21/10/2023",
+      "HomeTeam": "Portsmouth",
+      "AwayTeam": "Carlisle",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/10/2023",
+      "HomeTeam": "Shrewsbury",
+      "AwayTeam": "Derby",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/10/2023",
+      "HomeTeam": "Stevenage",
+      "AwayTeam": "Port Vale",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "24/10/2023",
+      "HomeTeam": "Barnsley",
+      "AwayTeam": "Shrewsbury",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/10/2023",
+      "HomeTeam": "Blackpool",
+      "AwayTeam": "Cheltenham",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/10/2023",
+      "HomeTeam": "Bristol Rvs",
+      "AwayTeam": "Stevenage",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "24/10/2023",
+      "HomeTeam": "Cambridge",
+      "AwayTeam": "Portsmouth",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "24/10/2023",
+      "HomeTeam": "Carlisle",
+      "AwayTeam": "Burton",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/10/2023",
+      "HomeTeam": "Derby",
+      "AwayTeam": "Exeter",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/10/2023",
+      "HomeTeam": "Lincoln",
+      "AwayTeam": "Charlton",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/10/2023",
+      "HomeTeam": "Northampton",
+      "AwayTeam": "Leyton Orient",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "24/10/2023",
+      "HomeTeam": "Port Vale",
+      "AwayTeam": "Peterboro",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "24/10/2023",
+      "HomeTeam": "Wigan",
+      "AwayTeam": "Oxford",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/10/2023",
+      "HomeTeam": "Wycombe",
+      "AwayTeam": "Bolton",
+      "FTHG": 2,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "24/10/2023",
+      "HomeTeam": "Reading",
+      "AwayTeam": "Fleetwood Town",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "28/10/2023",
+      "HomeTeam": "Barnsley",
+      "AwayTeam": "Fleetwood Town",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "28/10/2023",
+      "HomeTeam": "Blackpool",
+      "AwayTeam": "Peterboro",
+      "FTHG": 2,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "28/10/2023",
+      "HomeTeam": "Bristol Rvs",
+      "AwayTeam": "Northampton",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/10/2023",
+      "HomeTeam": "Burton",
+      "AwayTeam": "Leyton Orient",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "28/10/2023",
+      "HomeTeam": "Cambridge",
+      "AwayTeam": "Carlisle",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/10/2023",
+      "HomeTeam": "Charlton",
+      "AwayTeam": "Bolton",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "28/10/2023",
+      "HomeTeam": "Exeter",
+      "AwayTeam": "Lincoln",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "28/10/2023",
+      "HomeTeam": "Oxford",
+      "AwayTeam": "Wycombe",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "28/10/2023",
+      "HomeTeam": "Port Vale",
+      "AwayTeam": "Cheltenham",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "28/10/2023",
+      "HomeTeam": "Reading",
+      "AwayTeam": "Portsmouth",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "28/10/2023",
+      "HomeTeam": "Stevenage",
+      "AwayTeam": "Derby",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/10/2023",
+      "HomeTeam": "Wigan",
+      "AwayTeam": "Shrewsbury",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "31/10/2023",
+      "HomeTeam": "Derby",
+      "AwayTeam": "Northampton",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "31/10/2023",
+      "HomeTeam": "Lincoln",
+      "AwayTeam": "Oxford",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "31/10/2023",
+      "HomeTeam": "Wigan",
+      "AwayTeam": "Charlton",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "31/10/2023",
+      "HomeTeam": "Wycombe",
+      "AwayTeam": "Cambridge",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "01/11/2023",
+      "HomeTeam": "Fleetwood Town",
+      "AwayTeam": "Blackpool",
+      "FTHG": 3,
+      "FTAG": 3,
+      "FTR": "D"
+    },
+    {
+      "Date": "07/11/2023",
+      "HomeTeam": "Shrewsbury",
+      "AwayTeam": "Bolton",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "07/11/2023",
+      "HomeTeam": "Wigan",
+      "AwayTeam": "Peterboro",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/11/2023",
+      "HomeTeam": "Reading",
+      "AwayTeam": "Bristol Rvs",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "11/11/2023",
+      "HomeTeam": "Peterboro",
+      "AwayTeam": "Cambridge",
+      "FTHG": 5,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/11/2023",
+      "HomeTeam": "Bolton",
+      "AwayTeam": "Blackpool",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/11/2023",
+      "HomeTeam": "Carlisle",
+      "AwayTeam": "Bristol Rvs",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "11/11/2023",
+      "HomeTeam": "Cheltenham",
+      "AwayTeam": "Wigan",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "11/11/2023",
+      "HomeTeam": "Derby",
+      "AwayTeam": "Barnsley",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/11/2023",
+      "HomeTeam": "Fleetwood Town",
+      "AwayTeam": "Exeter",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/11/2023",
+      "HomeTeam": "Leyton Orient",
+      "AwayTeam": "Oxford",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "11/11/2023",
+      "HomeTeam": "Lincoln",
+      "AwayTeam": "Port Vale",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "11/11/2023",
+      "HomeTeam": "Northampton",
+      "AwayTeam": "Burton",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/11/2023",
+      "HomeTeam": "Portsmouth",
+      "AwayTeam": "Charlton",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "11/11/2023",
+      "HomeTeam": "Shrewsbury",
+      "AwayTeam": "Reading",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/11/2023",
+      "HomeTeam": "Wycombe",
+      "AwayTeam": "Stevenage",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "18/11/2023",
+      "HomeTeam": "Blackpool",
+      "AwayTeam": "Shrewsbury",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "18/11/2023",
+      "HomeTeam": "Stevenage",
+      "AwayTeam": "Lincoln",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/11/2023",
+      "HomeTeam": "Leyton Orient",
+      "AwayTeam": "Lincoln",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "25/11/2023",
+      "HomeTeam": "Bolton",
+      "AwayTeam": "Exeter",
+      "FTHG": 7,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/11/2023",
+      "HomeTeam": "Carlisle",
+      "AwayTeam": "Charlton",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "25/11/2023",
+      "HomeTeam": "Cheltenham",
+      "AwayTeam": "Oxford",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/11/2023",
+      "HomeTeam": "Derby",
+      "AwayTeam": "Bristol Rvs",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/11/2023",
+      "HomeTeam": "Fleetwood Town",
+      "AwayTeam": "Stevenage",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "25/11/2023",
+      "HomeTeam": "Leyton Orient",
+      "AwayTeam": "Wigan",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "25/11/2023",
+      "HomeTeam": "Lincoln",
+      "AwayTeam": "Barnsley",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "25/11/2023",
+      "HomeTeam": "Northampton",
+      "AwayTeam": "Cambridge",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/11/2023",
+      "HomeTeam": "Peterboro",
+      "AwayTeam": "Burton",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/11/2023",
+      "HomeTeam": "Portsmouth",
+      "AwayTeam": "Blackpool",
+      "FTHG": 0,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "25/11/2023",
+      "HomeTeam": "Shrewsbury",
+      "AwayTeam": "Port Vale",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/11/2023",
+      "HomeTeam": "Wycombe",
+      "AwayTeam": "Reading",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "28/11/2023",
+      "HomeTeam": "Barnsley",
+      "AwayTeam": "Wycombe",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/11/2023",
+      "HomeTeam": "Blackpool",
+      "AwayTeam": "Northampton",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "28/11/2023",
+      "HomeTeam": "Bristol Rvs",
+      "AwayTeam": "Leyton Orient",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "28/11/2023",
+      "HomeTeam": "Burton",
+      "AwayTeam": "Portsmouth",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "28/11/2023",
+      "HomeTeam": "Cambridge",
+      "AwayTeam": "Lincoln",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "28/11/2023",
+      "HomeTeam": "Charlton",
+      "AwayTeam": "Cheltenham",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/11/2023",
+      "HomeTeam": "Exeter",
+      "AwayTeam": "Shrewsbury",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "28/11/2023",
+      "HomeTeam": "Oxford",
+      "AwayTeam": "Bolton",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "28/11/2023",
+      "HomeTeam": "Port Vale",
+      "AwayTeam": "Derby",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "28/11/2023",
+      "HomeTeam": "Stevenage",
+      "AwayTeam": "Peterboro",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "28/11/2023",
+      "HomeTeam": "Wigan",
+      "AwayTeam": "Fleetwood Town",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/11/2023",
+      "HomeTeam": "Reading",
+      "AwayTeam": "Carlisle",
+      "FTHG": 5,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/12/2023",
+      "HomeTeam": "Northampton",
+      "AwayTeam": "Portsmouth",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "09/12/2023",
+      "HomeTeam": "Blackpool",
+      "AwayTeam": "Carlisle",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/12/2023",
+      "HomeTeam": "Bristol Rvs",
+      "AwayTeam": "Cheltenham",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "09/12/2023",
+      "HomeTeam": "Burton",
+      "AwayTeam": "Stevenage",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "09/12/2023",
+      "HomeTeam": "Charlton",
+      "AwayTeam": "Cambridge",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "09/12/2023",
+      "HomeTeam": "Exeter",
+      "AwayTeam": "Port Vale",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "09/12/2023",
+      "HomeTeam": "Leyton Orient",
+      "AwayTeam": "Derby",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "09/12/2023",
+      "HomeTeam": "Northampton",
+      "AwayTeam": "Fleetwood Town",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/12/2023",
+      "HomeTeam": "Peterboro",
+      "AwayTeam": "Oxford",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/12/2023",
+      "HomeTeam": "Reading",
+      "AwayTeam": "Barnsley",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "09/12/2023",
+      "HomeTeam": "Wigan",
+      "AwayTeam": "Lincoln",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "09/12/2023",
+      "HomeTeam": "Wycombe",
+      "AwayTeam": "Shrewsbury",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "11/12/2023",
+      "HomeTeam": "Portsmouth",
+      "AwayTeam": "Bolton",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/12/2023",
+      "HomeTeam": "Reading",
+      "AwayTeam": "Oxford",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "16/12/2023",
+      "HomeTeam": "Barnsley",
+      "AwayTeam": "Charlton",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "16/12/2023",
+      "HomeTeam": "Bolton",
+      "AwayTeam": "Bristol Rvs",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "16/12/2023",
+      "HomeTeam": "Cambridge",
+      "AwayTeam": "Blackpool",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/12/2023",
+      "HomeTeam": "Carlisle",
+      "AwayTeam": "Northampton",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "16/12/2023",
+      "HomeTeam": "Cheltenham",
+      "AwayTeam": "Leyton Orient",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "16/12/2023",
+      "HomeTeam": "Derby",
+      "AwayTeam": "Wycombe",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "16/12/2023",
+      "HomeTeam": "Fleetwood Town",
+      "AwayTeam": "Peterboro",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "16/12/2023",
+      "HomeTeam": "Lincoln",
+      "AwayTeam": "Reading",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "16/12/2023",
+      "HomeTeam": "Oxford",
+      "AwayTeam": "Burton",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/12/2023",
+      "HomeTeam": "Port Vale",
+      "AwayTeam": "Wigan",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/12/2023",
+      "HomeTeam": "Shrewsbury",
+      "AwayTeam": "Portsmouth",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "16/12/2023",
+      "HomeTeam": "Stevenage",
+      "AwayTeam": "Exeter",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "21/12/2023",
+      "HomeTeam": "Derby",
+      "AwayTeam": "Lincoln",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/12/2023",
+      "HomeTeam": "Cambridge",
+      "AwayTeam": "Exeter",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/12/2023",
+      "HomeTeam": "Barnsley",
+      "AwayTeam": "Stevenage",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/12/2023",
+      "HomeTeam": "Blackpool",
+      "AwayTeam": "Bristol Rvs",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/12/2023",
+      "HomeTeam": "Bolton",
+      "AwayTeam": "Leyton Orient",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/12/2023",
+      "HomeTeam": "Carlisle",
+      "AwayTeam": "Cheltenham",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "23/12/2023",
+      "HomeTeam": "Charlton",
+      "AwayTeam": "Burton",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "23/12/2023",
+      "HomeTeam": "Northampton",
+      "AwayTeam": "Oxford",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/12/2023",
+      "HomeTeam": "Portsmouth",
+      "AwayTeam": "Fleetwood Town",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "23/12/2023",
+      "HomeTeam": "Reading",
+      "AwayTeam": "Wigan",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/12/2023",
+      "HomeTeam": "Shrewsbury",
+      "AwayTeam": "Peterboro",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "23/12/2023",
+      "HomeTeam": "Wycombe",
+      "AwayTeam": "Port Vale",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "26/12/2023",
+      "HomeTeam": "Leyton Orient",
+      "AwayTeam": "Charlton",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/12/2023",
+      "HomeTeam": "Bristol Rvs",
+      "AwayTeam": "Portsmouth",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/12/2023",
+      "HomeTeam": "Burton",
+      "AwayTeam": "Blackpool",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/12/2023",
+      "HomeTeam": "Cheltenham",
+      "AwayTeam": "Shrewsbury",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/12/2023",
+      "HomeTeam": "Exeter",
+      "AwayTeam": "Wycombe",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/12/2023",
+      "HomeTeam": "Fleetwood Town",
+      "AwayTeam": "Carlisle",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "26/12/2023",
+      "HomeTeam": "Lincoln",
+      "AwayTeam": "Bolton",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/12/2023",
+      "HomeTeam": "Oxford",
+      "AwayTeam": "Cambridge",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/12/2023",
+      "HomeTeam": "Peterboro",
+      "AwayTeam": "Reading",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "26/12/2023",
+      "HomeTeam": "Port Vale",
+      "AwayTeam": "Barnsley",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/12/2023",
+      "HomeTeam": "Stevenage",
+      "AwayTeam": "Northampton",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/12/2023",
+      "HomeTeam": "Wigan",
+      "AwayTeam": "Derby",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "29/12/2023",
+      "HomeTeam": "Wigan",
+      "AwayTeam": "Carlisle",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/12/2023",
+      "HomeTeam": "Bristol Rvs",
+      "AwayTeam": "Charlton",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/12/2023",
+      "HomeTeam": "Burton",
+      "AwayTeam": "Shrewsbury",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/12/2023",
+      "HomeTeam": "Cheltenham",
+      "AwayTeam": "Reading",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "29/12/2023",
+      "HomeTeam": "Exeter",
+      "AwayTeam": "Portsmouth",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "29/12/2023",
+      "HomeTeam": "Fleetwood Town",
+      "AwayTeam": "Bolton",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "29/12/2023",
+      "HomeTeam": "Leyton Orient",
+      "AwayTeam": "Wycombe",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "29/12/2023",
+      "HomeTeam": "Lincoln",
+      "AwayTeam": "Northampton",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "29/12/2023",
+      "HomeTeam": "Oxford",
+      "AwayTeam": "Derby",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "29/12/2023",
+      "HomeTeam": "Peterboro",
+      "AwayTeam": "Barnsley",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "29/12/2023",
+      "HomeTeam": "Port Vale",
+      "AwayTeam": "Blackpool",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/01/2024",
+      "HomeTeam": "Barnsley",
+      "AwayTeam": "Wigan",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "01/01/2024",
+      "HomeTeam": "Blackpool",
+      "AwayTeam": "Lincoln",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/01/2024",
+      "HomeTeam": "Bolton",
+      "AwayTeam": "Burton",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/01/2024",
+      "HomeTeam": "Cambridge",
+      "AwayTeam": "Leyton Orient",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/01/2024",
+      "HomeTeam": "Carlisle",
+      "AwayTeam": "Port Vale",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/01/2024",
+      "HomeTeam": "Charlton",
+      "AwayTeam": "Oxford",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/01/2024",
+      "HomeTeam": "Derby",
+      "AwayTeam": "Peterboro",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/01/2024",
+      "HomeTeam": "Northampton",
+      "AwayTeam": "Cheltenham",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/01/2024",
+      "HomeTeam": "Portsmouth",
+      "AwayTeam": "Stevenage",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/01/2024",
+      "HomeTeam": "Reading",
+      "AwayTeam": "Exeter",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/01/2024",
+      "HomeTeam": "Shrewsbury",
+      "AwayTeam": "Fleetwood Town",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/01/2024",
+      "HomeTeam": "Wycombe",
+      "AwayTeam": "Bristol Rvs",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/01/2024",
+      "HomeTeam": "Fleetwood Town",
+      "AwayTeam": "Derby",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "06/01/2024",
+      "HomeTeam": "Burton",
+      "AwayTeam": "Wycombe",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "06/01/2024",
+      "HomeTeam": "Cheltenham",
+      "AwayTeam": "Portsmouth",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/01/2024",
+      "HomeTeam": "Exeter",
+      "AwayTeam": "Carlisle",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/01/2024",
+      "HomeTeam": "Port Vale",
+      "AwayTeam": "Charlton",
+      "FTHG": 3,
+      "FTAG": 3,
+      "FTR": "D"
+    },
+    {
+      "Date": "13/01/2024",
+      "HomeTeam": "Barnsley",
+      "AwayTeam": "Bristol Rvs",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/01/2024",
+      "HomeTeam": "Blackpool",
+      "AwayTeam": "Exeter",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/01/2024",
+      "HomeTeam": "Cambridge",
+      "AwayTeam": "Fleetwood Town",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/01/2024",
+      "HomeTeam": "Carlisle",
+      "AwayTeam": "Oxford",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "13/01/2024",
+      "HomeTeam": "Charlton",
+      "AwayTeam": "Peterboro",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "13/01/2024",
+      "HomeTeam": "Northampton",
+      "AwayTeam": "Wigan",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "13/01/2024",
+      "HomeTeam": "Portsmouth",
+      "AwayTeam": "Leyton Orient",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "13/01/2024",
+      "HomeTeam": "Shrewsbury",
+      "AwayTeam": "Stevenage",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "13/01/2024",
+      "HomeTeam": "Wycombe",
+      "AwayTeam": "Lincoln",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "15/01/2024",
+      "HomeTeam": "Derby",
+      "AwayTeam": "Burton",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/01/2024",
+      "HomeTeam": "Barnsley",
+      "AwayTeam": "Carlisle",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/01/2024",
+      "HomeTeam": "Bristol Rvs",
+      "AwayTeam": "Blackpool",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/01/2024",
+      "HomeTeam": "Burton",
+      "AwayTeam": "Charlton",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/01/2024",
+      "HomeTeam": "Exeter",
+      "AwayTeam": "Cambridge",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "20/01/2024",
+      "HomeTeam": "Fleetwood Town",
+      "AwayTeam": "Portsmouth",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/01/2024",
+      "HomeTeam": "Leyton Orient",
+      "AwayTeam": "Bolton",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/01/2024",
+      "HomeTeam": "Lincoln",
+      "AwayTeam": "Derby",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "20/01/2024",
+      "HomeTeam": "Peterboro",
+      "AwayTeam": "Shrewsbury",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/01/2024",
+      "HomeTeam": "Wigan",
+      "AwayTeam": "Reading",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/01/2024",
+      "HomeTeam": "Bolton",
+      "AwayTeam": "Cheltenham",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/01/2024",
+      "HomeTeam": "Bristol Rvs",
+      "AwayTeam": "Exeter",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "23/01/2024",
+      "HomeTeam": "Charlton",
+      "AwayTeam": "Northampton",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "23/01/2024",
+      "HomeTeam": "Oxford",
+      "AwayTeam": "Barnsley",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "23/01/2024",
+      "HomeTeam": "Wigan",
+      "AwayTeam": "Wycombe",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/01/2024",
+      "HomeTeam": "Reading",
+      "AwayTeam": "Derby",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/01/2024",
+      "HomeTeam": "Barnsley",
+      "AwayTeam": "Exeter",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "27/01/2024",
+      "HomeTeam": "Blackpool",
+      "AwayTeam": "Charlton",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "27/01/2024",
+      "HomeTeam": "Bristol Rvs",
+      "AwayTeam": "Oxford",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/01/2024",
+      "HomeTeam": "Cambridge",
+      "AwayTeam": "Burton",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "27/01/2024",
+      "HomeTeam": "Carlisle",
+      "AwayTeam": "Bolton",
+      "FTHG": 1,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "27/01/2024",
+      "HomeTeam": "Derby",
+      "AwayTeam": "Cheltenham",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/01/2024",
+      "HomeTeam": "Lincoln",
+      "AwayTeam": "Peterboro",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "27/01/2024",
+      "HomeTeam": "Northampton",
+      "AwayTeam": "Shrewsbury",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "27/01/2024",
+      "HomeTeam": "Port Vale",
+      "AwayTeam": "Portsmouth",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "27/01/2024",
+      "HomeTeam": "Reading",
+      "AwayTeam": "Leyton Orient",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "27/01/2024",
+      "HomeTeam": "Wigan",
+      "AwayTeam": "Stevenage",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "27/01/2024",
+      "HomeTeam": "Wycombe",
+      "AwayTeam": "Fleetwood Town",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "30/01/2024",
+      "HomeTeam": "Oxford",
+      "AwayTeam": "Portsmouth",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "03/02/2024",
+      "HomeTeam": "Oxford",
+      "AwayTeam": "Reading",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "03/02/2024",
+      "HomeTeam": "Bolton",
+      "AwayTeam": "Barnsley",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "03/02/2024",
+      "HomeTeam": "Burton",
+      "AwayTeam": "Lincoln",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/02/2024",
+      "HomeTeam": "Charlton",
+      "AwayTeam": "Derby",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/02/2024",
+      "HomeTeam": "Cheltenham",
+      "AwayTeam": "Wycombe",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/02/2024",
+      "HomeTeam": "Exeter",
+      "AwayTeam": "Bristol Rvs",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/02/2024",
+      "HomeTeam": "Fleetwood Town",
+      "AwayTeam": "Port Vale",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/02/2024",
+      "HomeTeam": "Leyton Orient",
+      "AwayTeam": "Carlisle",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/02/2024",
+      "HomeTeam": "Peterboro",
+      "AwayTeam": "Wigan",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/02/2024",
+      "HomeTeam": "Portsmouth",
+      "AwayTeam": "Northampton",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/02/2024",
+      "HomeTeam": "Shrewsbury",
+      "AwayTeam": "Cambridge",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/02/2024",
+      "HomeTeam": "Stevenage",
+      "AwayTeam": "Blackpool",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/02/2024",
+      "HomeTeam": "Bristol Rvs",
+      "AwayTeam": "Fleetwood Town",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "06/02/2024",
+      "HomeTeam": "Exeter",
+      "AwayTeam": "Peterboro",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/02/2024",
+      "HomeTeam": "Port Vale",
+      "AwayTeam": "Leyton Orient",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "06/02/2024",
+      "HomeTeam": "Stevenage",
+      "AwayTeam": "Reading",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "10/02/2024",
+      "HomeTeam": "Barnsley",
+      "AwayTeam": "Leyton Orient",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/02/2024",
+      "HomeTeam": "Blackpool",
+      "AwayTeam": "Oxford",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "10/02/2024",
+      "HomeTeam": "Bristol Rvs",
+      "AwayTeam": "Burton",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "10/02/2024",
+      "HomeTeam": "Cambridge",
+      "AwayTeam": "Cheltenham",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "10/02/2024",
+      "HomeTeam": "Carlisle",
+      "AwayTeam": "Portsmouth",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "10/02/2024",
+      "HomeTeam": "Derby",
+      "AwayTeam": "Shrewsbury",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "10/02/2024",
+      "HomeTeam": "Lincoln",
+      "AwayTeam": "Fleetwood Town",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/02/2024",
+      "HomeTeam": "Northampton",
+      "AwayTeam": "Bolton",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "10/02/2024",
+      "HomeTeam": "Port Vale",
+      "AwayTeam": "Stevenage",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "10/02/2024",
+      "HomeTeam": "Reading",
+      "AwayTeam": "Charlton",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/02/2024",
+      "HomeTeam": "Wigan",
+      "AwayTeam": "Exeter",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "10/02/2024",
+      "HomeTeam": "Wycombe",
+      "AwayTeam": "Peterboro",
+      "FTHG": 5,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/02/2024",
+      "HomeTeam": "Bolton",
+      "AwayTeam": "Wycombe",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/02/2024",
+      "HomeTeam": "Charlton",
+      "AwayTeam": "Lincoln",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "13/02/2024",
+      "HomeTeam": "Cheltenham",
+      "AwayTeam": "Blackpool",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/02/2024",
+      "HomeTeam": "Exeter",
+      "AwayTeam": "Derby",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "13/02/2024",
+      "HomeTeam": "Fleetwood Town",
+      "AwayTeam": "Reading",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "13/02/2024",
+      "HomeTeam": "Leyton Orient",
+      "AwayTeam": "Northampton",
+      "FTHG": 4,
+      "FTAG": 3,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/02/2024",
+      "HomeTeam": "Oxford",
+      "AwayTeam": "Wigan",
+      "FTHG": 4,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/02/2024",
+      "HomeTeam": "Portsmouth",
+      "AwayTeam": "Cambridge",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/02/2024",
+      "HomeTeam": "Shrewsbury",
+      "AwayTeam": "Barnsley",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "13/02/2024",
+      "HomeTeam": "Stevenage",
+      "AwayTeam": "Bristol Rvs",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "17/02/2024",
+      "HomeTeam": "Bolton",
+      "AwayTeam": "Charlton",
+      "FTHG": 3,
+      "FTAG": 3,
+      "FTR": "D"
+    },
+    {
+      "Date": "17/02/2024",
+      "HomeTeam": "Carlisle",
+      "AwayTeam": "Cambridge",
+      "FTHG": 0,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "17/02/2024",
+      "HomeTeam": "Cheltenham",
+      "AwayTeam": "Port Vale",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/02/2024",
+      "HomeTeam": "Derby",
+      "AwayTeam": "Stevenage",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/02/2024",
+      "HomeTeam": "Fleetwood Town",
+      "AwayTeam": "Barnsley",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "17/02/2024",
+      "HomeTeam": "Leyton Orient",
+      "AwayTeam": "Burton",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "17/02/2024",
+      "HomeTeam": "Lincoln",
+      "AwayTeam": "Exeter",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/02/2024",
+      "HomeTeam": "Northampton",
+      "AwayTeam": "Bristol Rvs",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/02/2024",
+      "HomeTeam": "Peterboro",
+      "AwayTeam": "Blackpool",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "17/02/2024",
+      "HomeTeam": "Portsmouth",
+      "AwayTeam": "Reading",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/02/2024",
+      "HomeTeam": "Shrewsbury",
+      "AwayTeam": "Wigan",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "17/02/2024",
+      "HomeTeam": "Wycombe",
+      "AwayTeam": "Oxford",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "20/02/2024",
+      "HomeTeam": "Cambridge",
+      "AwayTeam": "Bolton",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/02/2024",
+      "HomeTeam": "Oxford",
+      "AwayTeam": "Northampton",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "20/02/2024",
+      "HomeTeam": "Reading",
+      "AwayTeam": "Port Vale",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/02/2024",
+      "HomeTeam": "Wigan",
+      "AwayTeam": "Cheltenham",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "24/02/2024",
+      "HomeTeam": "Cambridge",
+      "AwayTeam": "Peterboro",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "24/02/2024",
+      "HomeTeam": "Barnsley",
+      "AwayTeam": "Derby",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/02/2024",
+      "HomeTeam": "Blackpool",
+      "AwayTeam": "Bolton",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/02/2024",
+      "HomeTeam": "Bristol Rvs",
+      "AwayTeam": "Carlisle",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/02/2024",
+      "HomeTeam": "Burton",
+      "AwayTeam": "Northampton",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "24/02/2024",
+      "HomeTeam": "Charlton",
+      "AwayTeam": "Portsmouth",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "24/02/2024",
+      "HomeTeam": "Exeter",
+      "AwayTeam": "Fleetwood Town",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "24/02/2024",
+      "HomeTeam": "Oxford",
+      "AwayTeam": "Leyton Orient",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "24/02/2024",
+      "HomeTeam": "Port Vale",
+      "AwayTeam": "Lincoln",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "24/02/2024",
+      "HomeTeam": "Reading",
+      "AwayTeam": "Shrewsbury",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "24/02/2024",
+      "HomeTeam": "Stevenage",
+      "AwayTeam": "Wycombe",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/02/2024",
+      "HomeTeam": "Burton",
+      "AwayTeam": "Carlisle",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "27/02/2024",
+      "HomeTeam": "Derby",
+      "AwayTeam": "Charlton",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "27/02/2024",
+      "HomeTeam": "Leyton Orient",
+      "AwayTeam": "Blackpool",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/02/2024",
+      "HomeTeam": "Lincoln",
+      "AwayTeam": "Shrewsbury",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/02/2024",
+      "HomeTeam": "Port Vale",
+      "AwayTeam": "Fleetwood Town",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "27/02/2024",
+      "HomeTeam": "Stevenage",
+      "AwayTeam": "Cambridge",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/02/2024",
+      "HomeTeam": "Wigan",
+      "AwayTeam": "Bolton",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/02/2024",
+      "HomeTeam": "Wycombe",
+      "AwayTeam": "Cheltenham",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/03/2024",
+      "HomeTeam": "Bolton",
+      "AwayTeam": "Cambridge",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/03/2024",
+      "HomeTeam": "Carlisle",
+      "AwayTeam": "Reading",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "02/03/2024",
+      "HomeTeam": "Cheltenham",
+      "AwayTeam": "Burton",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "02/03/2024",
+      "HomeTeam": "Derby",
+      "AwayTeam": "Port Vale",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/03/2024",
+      "HomeTeam": "Fleetwood Town",
+      "AwayTeam": "Wigan",
+      "FTHG": 4,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/03/2024",
+      "HomeTeam": "Leyton Orient",
+      "AwayTeam": "Bristol Rvs",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "02/03/2024",
+      "HomeTeam": "Lincoln",
+      "AwayTeam": "Stevenage",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "02/03/2024",
+      "HomeTeam": "Northampton",
+      "AwayTeam": "Charlton",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "02/03/2024",
+      "HomeTeam": "Peterboro",
+      "AwayTeam": "Exeter",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/03/2024",
+      "HomeTeam": "Portsmouth",
+      "AwayTeam": "Oxford",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/03/2024",
+      "HomeTeam": "Shrewsbury",
+      "AwayTeam": "Blackpool",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "02/03/2024",
+      "HomeTeam": "Wycombe",
+      "AwayTeam": "Barnsley",
+      "FTHG": 2,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "05/03/2024",
+      "HomeTeam": "Barnsley",
+      "AwayTeam": "Bolton",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/03/2024",
+      "HomeTeam": "Cheltenham",
+      "AwayTeam": "Charlton",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "05/03/2024",
+      "HomeTeam": "Peterboro",
+      "AwayTeam": "Northampton",
+      "FTHG": 5,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/03/2024",
+      "HomeTeam": "Barnsley",
+      "AwayTeam": "Lincoln",
+      "FTHG": 1,
+      "FTAG": 5,
+      "FTR": "A"
+    },
+    {
+      "Date": "09/03/2024",
+      "HomeTeam": "Blackpool",
+      "AwayTeam": "Portsmouth",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "09/03/2024",
+      "HomeTeam": "Bristol Rvs",
+      "AwayTeam": "Derby",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "09/03/2024",
+      "HomeTeam": "Burton",
+      "AwayTeam": "Peterboro",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "09/03/2024",
+      "HomeTeam": "Cambridge",
+      "AwayTeam": "Northampton",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "09/03/2024",
+      "HomeTeam": "Charlton",
+      "AwayTeam": "Carlisle",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/03/2024",
+      "HomeTeam": "Exeter",
+      "AwayTeam": "Bolton",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "09/03/2024",
+      "HomeTeam": "Oxford",
+      "AwayTeam": "Cheltenham",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/03/2024",
+      "HomeTeam": "Port Vale",
+      "AwayTeam": "Shrewsbury",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "09/03/2024",
+      "HomeTeam": "Reading",
+      "AwayTeam": "Wycombe",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "09/03/2024",
+      "HomeTeam": "Stevenage",
+      "AwayTeam": "Fleetwood Town",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "09/03/2024",
+      "HomeTeam": "Wigan",
+      "AwayTeam": "Leyton Orient",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/03/2024",
+      "HomeTeam": "Carlisle",
+      "AwayTeam": "Barnsley",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/03/2024",
+      "HomeTeam": "Derby",
+      "AwayTeam": "Reading",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/03/2024",
+      "HomeTeam": "Fleetwood Town",
+      "AwayTeam": "Bristol Rvs",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "12/03/2024",
+      "HomeTeam": "Leyton Orient",
+      "AwayTeam": "Port Vale",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "12/03/2024",
+      "HomeTeam": "Lincoln",
+      "AwayTeam": "Cambridge",
+      "FTHG": 6,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/03/2024",
+      "HomeTeam": "Northampton",
+      "AwayTeam": "Blackpool",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/03/2024",
+      "HomeTeam": "Portsmouth",
+      "AwayTeam": "Burton",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/03/2024",
+      "HomeTeam": "Shrewsbury",
+      "AwayTeam": "Exeter",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/03/2024",
+      "HomeTeam": "Wycombe",
+      "AwayTeam": "Wigan",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/03/2024",
+      "HomeTeam": "Bolton",
+      "AwayTeam": "Oxford",
+      "FTHG": 5,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/03/2024",
+      "HomeTeam": "Peterboro",
+      "AwayTeam": "Stevenage",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/03/2024",
+      "HomeTeam": "Barnsley",
+      "AwayTeam": "Cheltenham",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "16/03/2024",
+      "HomeTeam": "Derby",
+      "AwayTeam": "Bolton",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/03/2024",
+      "HomeTeam": "Exeter",
+      "AwayTeam": "Burton",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/03/2024",
+      "HomeTeam": "Fleetwood Town",
+      "AwayTeam": "Charlton",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "16/03/2024",
+      "HomeTeam": "Lincoln",
+      "AwayTeam": "Bristol Rvs",
+      "FTHG": 5,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/03/2024",
+      "HomeTeam": "Peterboro",
+      "AwayTeam": "Portsmouth",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "16/03/2024",
+      "HomeTeam": "Port Vale",
+      "AwayTeam": "Oxford",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "16/03/2024",
+      "HomeTeam": "Reading",
+      "AwayTeam": "Cambridge",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/03/2024",
+      "HomeTeam": "Shrewsbury",
+      "AwayTeam": "Carlisle",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/03/2024",
+      "HomeTeam": "Stevenage",
+      "AwayTeam": "Leyton Orient",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "16/03/2024",
+      "HomeTeam": "Wigan",
+      "AwayTeam": "Blackpool",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/03/2024",
+      "HomeTeam": "Wycombe",
+      "AwayTeam": "Northampton",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/03/2024",
+      "HomeTeam": "Burton",
+      "AwayTeam": "Port Vale",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "23/03/2024",
+      "HomeTeam": "Carlisle",
+      "AwayTeam": "Stevenage",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "23/03/2024",
+      "HomeTeam": "Northampton",
+      "AwayTeam": "Derby",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/03/2024",
+      "HomeTeam": "Barnsley",
+      "AwayTeam": "Cambridge",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "29/03/2024",
+      "HomeTeam": "Derby",
+      "AwayTeam": "Blackpool",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/03/2024",
+      "HomeTeam": "Exeter",
+      "AwayTeam": "Charlton",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "29/03/2024",
+      "HomeTeam": "Fleetwood Town",
+      "AwayTeam": "Cheltenham",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "29/03/2024",
+      "HomeTeam": "Lincoln",
+      "AwayTeam": "Leyton Orient",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/03/2024",
+      "HomeTeam": "Peterboro",
+      "AwayTeam": "Carlisle",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "29/03/2024",
+      "HomeTeam": "Port Vale",
+      "AwayTeam": "Bristol Rvs",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/03/2024",
+      "HomeTeam": "Reading",
+      "AwayTeam": "Northampton",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/03/2024",
+      "HomeTeam": "Shrewsbury",
+      "AwayTeam": "Oxford",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "29/03/2024",
+      "HomeTeam": "Stevenage",
+      "AwayTeam": "Bolton",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "29/03/2024",
+      "HomeTeam": "Wigan",
+      "AwayTeam": "Burton",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "29/03/2024",
+      "HomeTeam": "Wycombe",
+      "AwayTeam": "Portsmouth",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/04/2024",
+      "HomeTeam": "Blackpool",
+      "AwayTeam": "Wycombe",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "01/04/2024",
+      "HomeTeam": "Bolton",
+      "AwayTeam": "Reading",
+      "FTHG": 5,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/04/2024",
+      "HomeTeam": "Bristol Rvs",
+      "AwayTeam": "Shrewsbury",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "01/04/2024",
+      "HomeTeam": "Burton",
+      "AwayTeam": "Barnsley",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/04/2024",
+      "HomeTeam": "Cambridge",
+      "AwayTeam": "Wigan",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/04/2024",
+      "HomeTeam": "Carlisle",
+      "AwayTeam": "Lincoln",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/04/2024",
+      "HomeTeam": "Charlton",
+      "AwayTeam": "Stevenage",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "01/04/2024",
+      "HomeTeam": "Cheltenham",
+      "AwayTeam": "Exeter",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/04/2024",
+      "HomeTeam": "Leyton Orient",
+      "AwayTeam": "Peterboro",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/04/2024",
+      "HomeTeam": "Northampton",
+      "AwayTeam": "Port Vale",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/04/2024",
+      "HomeTeam": "Oxford",
+      "AwayTeam": "Fleetwood Town",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/04/2024",
+      "HomeTeam": "Portsmouth",
+      "AwayTeam": "Derby",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "06/04/2024",
+      "HomeTeam": "Blackpool",
+      "AwayTeam": "Cambridge",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/04/2024",
+      "HomeTeam": "Bristol Rvs",
+      "AwayTeam": "Bolton",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "06/04/2024",
+      "HomeTeam": "Burton",
+      "AwayTeam": "Oxford",
+      "FTHG": 0,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "06/04/2024",
+      "HomeTeam": "Charlton",
+      "AwayTeam": "Barnsley",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/04/2024",
+      "HomeTeam": "Exeter",
+      "AwayTeam": "Stevenage",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/04/2024",
+      "HomeTeam": "Leyton Orient",
+      "AwayTeam": "Cheltenham",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/04/2024",
+      "HomeTeam": "Northampton",
+      "AwayTeam": "Carlisle",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/04/2024",
+      "HomeTeam": "Portsmouth",
+      "AwayTeam": "Shrewsbury",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/04/2024",
+      "HomeTeam": "Reading",
+      "AwayTeam": "Lincoln",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "06/04/2024",
+      "HomeTeam": "Wigan",
+      "AwayTeam": "Port Vale",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "09/04/2024",
+      "HomeTeam": "Blackpool",
+      "AwayTeam": "Fleetwood Town",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/04/2024",
+      "HomeTeam": "Bristol Rvs",
+      "AwayTeam": "Reading",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "09/04/2024",
+      "HomeTeam": "Charlton",
+      "AwayTeam": "Wigan",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "09/04/2024",
+      "HomeTeam": "Cheltenham",
+      "AwayTeam": "Carlisle",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "09/04/2024",
+      "HomeTeam": "Leyton Orient",
+      "AwayTeam": "Exeter",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "09/04/2024",
+      "HomeTeam": "Stevenage",
+      "AwayTeam": "Barnsley",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/04/2024",
+      "HomeTeam": "Peterboro",
+      "AwayTeam": "Port Vale",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/04/2024",
+      "HomeTeam": "Wycombe",
+      "AwayTeam": "Derby",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "13/04/2024",
+      "HomeTeam": "Barnsley",
+      "AwayTeam": "Reading",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "13/04/2024",
+      "HomeTeam": "Bolton",
+      "AwayTeam": "Portsmouth",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "13/04/2024",
+      "HomeTeam": "Cambridge",
+      "AwayTeam": "Charlton",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "13/04/2024",
+      "HomeTeam": "Carlisle",
+      "AwayTeam": "Blackpool",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "13/04/2024",
+      "HomeTeam": "Cheltenham",
+      "AwayTeam": "Bristol Rvs",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "13/04/2024",
+      "HomeTeam": "Derby",
+      "AwayTeam": "Leyton Orient",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/04/2024",
+      "HomeTeam": "Fleetwood Town",
+      "AwayTeam": "Northampton",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/04/2024",
+      "HomeTeam": "Lincoln",
+      "AwayTeam": "Wigan",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "13/04/2024",
+      "HomeTeam": "Oxford",
+      "AwayTeam": "Peterboro",
+      "FTHG": 5,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/04/2024",
+      "HomeTeam": "Port Vale",
+      "AwayTeam": "Exeter",
+      "FTHG": 2,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "13/04/2024",
+      "HomeTeam": "Shrewsbury",
+      "AwayTeam": "Wycombe",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "13/04/2024",
+      "HomeTeam": "Stevenage",
+      "AwayTeam": "Burton",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "16/04/2024",
+      "HomeTeam": "Bolton",
+      "AwayTeam": "Shrewsbury",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "16/04/2024",
+      "HomeTeam": "Bristol Rvs",
+      "AwayTeam": "Cambridge",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/04/2024",
+      "HomeTeam": "Burton",
+      "AwayTeam": "Cheltenham",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "16/04/2024",
+      "HomeTeam": "Oxford",
+      "AwayTeam": "Lincoln",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "16/04/2024",
+      "HomeTeam": "Peterboro",
+      "AwayTeam": "Fleetwood Town",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/04/2024",
+      "HomeTeam": "Port Vale",
+      "AwayTeam": "Wycombe",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "16/04/2024",
+      "HomeTeam": "Portsmouth",
+      "AwayTeam": "Barnsley",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/04/2024",
+      "HomeTeam": "Oxford",
+      "AwayTeam": "Stevenage",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "20/04/2024",
+      "HomeTeam": "Northampton",
+      "AwayTeam": "Exeter",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/04/2024",
+      "HomeTeam": "Blackpool",
+      "AwayTeam": "Barnsley",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/04/2024",
+      "HomeTeam": "Bolton",
+      "AwayTeam": "Port Vale",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/04/2024",
+      "HomeTeam": "Bristol Rvs",
+      "AwayTeam": "Peterboro",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/04/2024",
+      "HomeTeam": "Burton",
+      "AwayTeam": "Reading",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/04/2024",
+      "HomeTeam": "Cambridge",
+      "AwayTeam": "Derby",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/04/2024",
+      "HomeTeam": "Carlisle",
+      "AwayTeam": "Wycombe",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/04/2024",
+      "HomeTeam": "Charlton",
+      "AwayTeam": "Shrewsbury",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "20/04/2024",
+      "HomeTeam": "Cheltenham",
+      "AwayTeam": "Lincoln",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/04/2024",
+      "HomeTeam": "Leyton Orient",
+      "AwayTeam": "Fleetwood Town",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/04/2024",
+      "HomeTeam": "Portsmouth",
+      "AwayTeam": "Wigan",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "23/04/2024",
+      "HomeTeam": "Cambridge",
+      "AwayTeam": "Wycombe",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "23/04/2024",
+      "HomeTeam": "Cheltenham",
+      "AwayTeam": "Peterboro",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/04/2024",
+      "HomeTeam": "Barnsley",
+      "AwayTeam": "Northampton",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "27/04/2024",
+      "HomeTeam": "Derby",
+      "AwayTeam": "Carlisle",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/04/2024",
+      "HomeTeam": "Exeter",
+      "AwayTeam": "Oxford",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "27/04/2024",
+      "HomeTeam": "Fleetwood Town",
+      "AwayTeam": "Burton",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/04/2024",
+      "HomeTeam": "Lincoln",
+      "AwayTeam": "Portsmouth",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "27/04/2024",
+      "HomeTeam": "Peterboro",
+      "AwayTeam": "Bolton",
+      "FTHG": 3,
+      "FTAG": 3,
+      "FTR": "D"
+    },
+    {
+      "Date": "27/04/2024",
+      "HomeTeam": "Port Vale",
+      "AwayTeam": "Cambridge",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "27/04/2024",
+      "HomeTeam": "Reading",
+      "AwayTeam": "Blackpool",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/04/2024",
+      "HomeTeam": "Shrewsbury",
+      "AwayTeam": "Leyton Orient",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "27/04/2024",
+      "HomeTeam": "Stevenage",
+      "AwayTeam": "Cheltenham",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/04/2024",
+      "HomeTeam": "Wigan",
+      "AwayTeam": "Bristol Rvs",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/04/2024",
+      "HomeTeam": "Wycombe",
+      "AwayTeam": "Charlton",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    }
+  ]
+}

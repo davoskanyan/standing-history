@@ -1,20 +1,35 @@
+import fs from "node:fs/promises";
+import path from "node:path";
+
 import type { MatchRow } from "@/shared/lib/standings";
 
-import { datasets as generatedDatasets } from "./registry.generated";
+import { seasons } from "./registry.generated";
 
-export interface DatasetEntry {
+export interface SeasonSummary {
   slug: string;
   label: string;
-  matches: MatchRow[];
+  matchweekCount: number;
+}
+
+export interface SeasonData {
   matchweekDates: string[];
+  matches: MatchRow[];
 }
 
-const datasets: DatasetEntry[] = [...generatedDatasets];
+const SEASONS_DIR = path.join(process.cwd(), "src/entities/dataset/seasons");
 
-export function getDataset(slug: string): DatasetEntry | undefined {
-  return datasets.find((d) => d.slug === slug);
+export function getSeason(slug: string): SeasonSummary | undefined {
+  return seasons.find((s) => s.slug === slug);
 }
 
-export function getAllDatasets(): DatasetEntry[] {
-  return datasets;
+export function getAllSeasons(): SeasonSummary[] {
+  return seasons;
+}
+
+export async function loadSeasonData(slug: string): Promise<SeasonData> {
+  const file = await fs.readFile(
+    path.join(SEASONS_DIR, `${slug}.json`),
+    "utf8"
+  );
+  return JSON.parse(file) as SeasonData;
 }

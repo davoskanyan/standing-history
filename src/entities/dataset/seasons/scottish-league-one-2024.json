@@ -1,0 +1,1482 @@
+{
+  "matchweekDates": [
+    "03/08/2024",
+    "10/08/2024",
+    "17/08/2024",
+    "24/08/2024",
+    "31/08/2024",
+    "14/09/2024",
+    "21/09/2024",
+    "28/09/2024",
+    "05/10/2024",
+    "19/10/2024",
+    "26/10/2024",
+    "02/11/2024",
+    "09/11/2024",
+    "16/11/2024",
+    "07/12/2024",
+    "14/12/2024",
+    "21/12/2024",
+    "28/12/2024",
+    "04/01/2025",
+    "11/01/2025",
+    "25/01/2025",
+    "01/02/2025",
+    "08/02/2025",
+    "15/02/2025",
+    "22/02/2025",
+    "01/03/2025",
+    "08/03/2025",
+    "11/03/2025",
+    "15/03/2025",
+    "22/03/2025",
+    "29/03/2025",
+    "05/04/2025",
+    "12/04/2025",
+    "19/04/2025",
+    "26/04/2025",
+    "03/05/2025"
+  ],
+  "matches": [
+    {
+      "Date": "03/08/2024",
+      "HomeTeam": "Alloa",
+      "AwayTeam": "Queen of Sth",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "03/08/2024",
+      "HomeTeam": "Cove Rangers",
+      "AwayTeam": "Annan Athletic",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/08/2024",
+      "HomeTeam": "Inverness C",
+      "AwayTeam": "Dumbarton",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "03/08/2024",
+      "HomeTeam": "Montrose",
+      "AwayTeam": "Kelty Hearts",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "03/08/2024",
+      "HomeTeam": "Stenhousemuir",
+      "AwayTeam": "Arbroath",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/08/2024",
+      "HomeTeam": "Annan Athletic",
+      "AwayTeam": "Inverness C",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/08/2024",
+      "HomeTeam": "Arbroath",
+      "AwayTeam": "Montrose",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "10/08/2024",
+      "HomeTeam": "Dumbarton",
+      "AwayTeam": "Alloa",
+      "FTHG": 3,
+      "FTAG": 3,
+      "FTR": "D"
+    },
+    {
+      "Date": "10/08/2024",
+      "HomeTeam": "Kelty Hearts",
+      "AwayTeam": "Stenhousemuir",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/08/2024",
+      "HomeTeam": "Queen of Sth",
+      "AwayTeam": "Cove Rangers",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/08/2024",
+      "HomeTeam": "Alloa",
+      "AwayTeam": "Stenhousemuir",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/08/2024",
+      "HomeTeam": "Arbroath",
+      "AwayTeam": "Kelty Hearts",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "17/08/2024",
+      "HomeTeam": "Cove Rangers",
+      "AwayTeam": "Dumbarton",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "17/08/2024",
+      "HomeTeam": "Inverness C",
+      "AwayTeam": "Montrose",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "17/08/2024",
+      "HomeTeam": "Queen of Sth",
+      "AwayTeam": "Annan Athletic",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/08/2024",
+      "HomeTeam": "Annan Athletic",
+      "AwayTeam": "Alloa",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "24/08/2024",
+      "HomeTeam": "Dumbarton",
+      "AwayTeam": "Arbroath",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "24/08/2024",
+      "HomeTeam": "Kelty Hearts",
+      "AwayTeam": "Inverness C",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "24/08/2024",
+      "HomeTeam": "Stenhousemuir",
+      "AwayTeam": "Cove Rangers",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/08/2024",
+      "HomeTeam": "Montrose",
+      "AwayTeam": "Queen of Sth",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "31/08/2024",
+      "HomeTeam": "Arbroath",
+      "AwayTeam": "Alloa",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "31/08/2024",
+      "HomeTeam": "Cove Rangers",
+      "AwayTeam": "Montrose",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "31/08/2024",
+      "HomeTeam": "Dumbarton",
+      "AwayTeam": "Kelty Hearts",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "31/08/2024",
+      "HomeTeam": "Inverness C",
+      "AwayTeam": "Queen of Sth",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "31/08/2024",
+      "HomeTeam": "Stenhousemuir",
+      "AwayTeam": "Annan Athletic",
+      "FTHG": 5,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/09/2024",
+      "HomeTeam": "Alloa",
+      "AwayTeam": "Inverness C",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "14/09/2024",
+      "HomeTeam": "Annan Athletic",
+      "AwayTeam": "Dumbarton",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "14/09/2024",
+      "HomeTeam": "Kelty Hearts",
+      "AwayTeam": "Cove Rangers",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "14/09/2024",
+      "HomeTeam": "Montrose",
+      "AwayTeam": "Stenhousemuir",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/09/2024",
+      "HomeTeam": "Queen of Sth",
+      "AwayTeam": "Arbroath",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/09/2024",
+      "HomeTeam": "Alloa",
+      "AwayTeam": "Kelty Hearts",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/09/2024",
+      "HomeTeam": "Arbroath",
+      "AwayTeam": "Annan Athletic",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/09/2024",
+      "HomeTeam": "Dumbarton",
+      "AwayTeam": "Montrose",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/09/2024",
+      "HomeTeam": "Inverness C",
+      "AwayTeam": "Cove Rangers",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "21/09/2024",
+      "HomeTeam": "Stenhousemuir",
+      "AwayTeam": "Queen of Sth",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "28/09/2024",
+      "HomeTeam": "Inverness C",
+      "AwayTeam": "Stenhousemuir",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "28/09/2024",
+      "HomeTeam": "Kelty Hearts",
+      "AwayTeam": "Annan Athletic",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/09/2024",
+      "HomeTeam": "Montrose",
+      "AwayTeam": "Alloa",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "28/09/2024",
+      "HomeTeam": "Queen of Sth",
+      "AwayTeam": "Dumbarton",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/09/2024",
+      "HomeTeam": "Cove Rangers",
+      "AwayTeam": "Arbroath",
+      "FTHG": 2,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "05/10/2024",
+      "HomeTeam": "Alloa",
+      "AwayTeam": "Cove Rangers",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "05/10/2024",
+      "HomeTeam": "Annan Athletic",
+      "AwayTeam": "Montrose",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/10/2024",
+      "HomeTeam": "Arbroath",
+      "AwayTeam": "Inverness C",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/10/2024",
+      "HomeTeam": "Dumbarton",
+      "AwayTeam": "Stenhousemuir",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "05/10/2024",
+      "HomeTeam": "Queen of Sth",
+      "AwayTeam": "Kelty Hearts",
+      "FTHG": 1,
+      "FTAG": 5,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/10/2024",
+      "HomeTeam": "Arbroath",
+      "AwayTeam": "Dumbarton",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/10/2024",
+      "HomeTeam": "Cove Rangers",
+      "AwayTeam": "Queen of Sth",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/10/2024",
+      "HomeTeam": "Inverness C",
+      "AwayTeam": "Annan Athletic",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/10/2024",
+      "HomeTeam": "Kelty Hearts",
+      "AwayTeam": "Montrose",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/10/2024",
+      "HomeTeam": "Stenhousemuir",
+      "AwayTeam": "Alloa",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/10/2024",
+      "HomeTeam": "Alloa",
+      "AwayTeam": "Arbroath",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/10/2024",
+      "HomeTeam": "Dumbarton",
+      "AwayTeam": "Inverness C",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/10/2024",
+      "HomeTeam": "Montrose",
+      "AwayTeam": "Cove Rangers",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/10/2024",
+      "HomeTeam": "Stenhousemuir",
+      "AwayTeam": "Kelty Hearts",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/10/2024",
+      "HomeTeam": "Annan Athletic",
+      "AwayTeam": "Queen of Sth",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/11/2024",
+      "HomeTeam": "Dumbarton",
+      "AwayTeam": "Cove Rangers",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "02/11/2024",
+      "HomeTeam": "Alloa",
+      "AwayTeam": "Annan Athletic",
+      "FTHG": 5,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/11/2024",
+      "HomeTeam": "Arbroath",
+      "AwayTeam": "Stenhousemuir",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/11/2024",
+      "HomeTeam": "Inverness C",
+      "AwayTeam": "Kelty Hearts",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "02/11/2024",
+      "HomeTeam": "Queen of Sth",
+      "AwayTeam": "Montrose",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/11/2024",
+      "HomeTeam": "Annan Athletic",
+      "AwayTeam": "Stenhousemuir",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "09/11/2024",
+      "HomeTeam": "Cove Rangers",
+      "AwayTeam": "Inverness C",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "09/11/2024",
+      "HomeTeam": "Kelty Hearts",
+      "AwayTeam": "Dumbarton",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/11/2024",
+      "HomeTeam": "Montrose",
+      "AwayTeam": "Arbroath",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "09/11/2024",
+      "HomeTeam": "Queen of Sth",
+      "AwayTeam": "Alloa",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "16/11/2024",
+      "HomeTeam": "Annan Athletic",
+      "AwayTeam": "Kelty Hearts",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "16/11/2024",
+      "HomeTeam": "Arbroath",
+      "AwayTeam": "Cove Rangers",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/11/2024",
+      "HomeTeam": "Dumbarton",
+      "AwayTeam": "Queen of Sth",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/11/2024",
+      "HomeTeam": "Inverness C",
+      "AwayTeam": "Alloa",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/11/2024",
+      "HomeTeam": "Stenhousemuir",
+      "AwayTeam": "Montrose",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/11/2024",
+      "HomeTeam": "Montrose",
+      "AwayTeam": "Annan Athletic",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/12/2024",
+      "HomeTeam": "Alloa",
+      "AwayTeam": "Dumbarton",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "03/12/2024",
+      "HomeTeam": "Cove Rangers",
+      "AwayTeam": "Stenhousemuir",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "07/12/2024",
+      "HomeTeam": "Annan Athletic",
+      "AwayTeam": "Cove Rangers",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "07/12/2024",
+      "HomeTeam": "Kelty Hearts",
+      "AwayTeam": "Alloa",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "07/12/2024",
+      "HomeTeam": "Montrose",
+      "AwayTeam": "Inverness C",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "07/12/2024",
+      "HomeTeam": "Stenhousemuir",
+      "AwayTeam": "Dumbarton",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/12/2024",
+      "HomeTeam": "Arbroath",
+      "AwayTeam": "Queen of Sth",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/12/2024",
+      "HomeTeam": "Alloa",
+      "AwayTeam": "Montrose",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "14/12/2024",
+      "HomeTeam": "Cove Rangers",
+      "AwayTeam": "Kelty Hearts",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "14/12/2024",
+      "HomeTeam": "Dumbarton",
+      "AwayTeam": "Annan Athletic",
+      "FTHG": 1,
+      "FTAG": 5,
+      "FTR": "A"
+    },
+    {
+      "Date": "14/12/2024",
+      "HomeTeam": "Inverness C",
+      "AwayTeam": "Arbroath",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "14/12/2024",
+      "HomeTeam": "Queen of Sth",
+      "AwayTeam": "Stenhousemuir",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/12/2024",
+      "HomeTeam": "Kelty Hearts",
+      "AwayTeam": "Arbroath",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/12/2024",
+      "HomeTeam": "Annan Athletic",
+      "AwayTeam": "Arbroath",
+      "FTHG": 0,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/12/2024",
+      "HomeTeam": "Cove Rangers",
+      "AwayTeam": "Alloa",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/12/2024",
+      "HomeTeam": "Kelty Hearts",
+      "AwayTeam": "Queen of Sth",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/12/2024",
+      "HomeTeam": "Montrose",
+      "AwayTeam": "Dumbarton",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/12/2024",
+      "HomeTeam": "Stenhousemuir",
+      "AwayTeam": "Inverness C",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "28/12/2024",
+      "HomeTeam": "Alloa",
+      "AwayTeam": "Stenhousemuir",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "28/12/2024",
+      "HomeTeam": "Arbroath",
+      "AwayTeam": "Montrose",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/12/2024",
+      "HomeTeam": "Dumbarton",
+      "AwayTeam": "Kelty Hearts",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/12/2024",
+      "HomeTeam": "Inverness C",
+      "AwayTeam": "Cove Rangers",
+      "FTHG": 1,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "28/12/2024",
+      "HomeTeam": "Queen of Sth",
+      "AwayTeam": "Annan Athletic",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "04/01/2025",
+      "HomeTeam": "Arbroath",
+      "AwayTeam": "Alloa",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "04/01/2025",
+      "HomeTeam": "Inverness C",
+      "AwayTeam": "Dumbarton",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/01/2025",
+      "HomeTeam": "Montrose",
+      "AwayTeam": "Kelty Hearts",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "04/01/2025",
+      "HomeTeam": "Queen of Sth",
+      "AwayTeam": "Cove Rangers",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/01/2025",
+      "HomeTeam": "Stenhousemuir",
+      "AwayTeam": "Annan Athletic",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "11/01/2025",
+      "HomeTeam": "Alloa",
+      "AwayTeam": "Queen of Sth",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "11/01/2025",
+      "HomeTeam": "Kelty Hearts",
+      "AwayTeam": "Stenhousemuir",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "18/01/2025",
+      "HomeTeam": "Annan Athletic",
+      "AwayTeam": "Inverness C",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/01/2025",
+      "HomeTeam": "Queen of Sth",
+      "AwayTeam": "Inverness C",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/01/2025",
+      "HomeTeam": "Alloa",
+      "AwayTeam": "Inverness C",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "25/01/2025",
+      "HomeTeam": "Queen of Sth",
+      "AwayTeam": "Dumbarton",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/01/2025",
+      "HomeTeam": "Stenhousemuir",
+      "AwayTeam": "Cove Rangers",
+      "FTHG": 0,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "25/01/2025",
+      "HomeTeam": "Annan Athletic",
+      "AwayTeam": "Montrose",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "01/02/2025",
+      "HomeTeam": "Cove Rangers",
+      "AwayTeam": "Arbroath",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/02/2025",
+      "HomeTeam": "Dumbarton",
+      "AwayTeam": "Alloa",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "01/02/2025",
+      "HomeTeam": "Inverness C",
+      "AwayTeam": "Queen of Sth",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/02/2025",
+      "HomeTeam": "Kelty Hearts",
+      "AwayTeam": "Annan Athletic",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/02/2025",
+      "HomeTeam": "Montrose",
+      "AwayTeam": "Stenhousemuir",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "08/02/2025",
+      "HomeTeam": "Annan Athletic",
+      "AwayTeam": "Dumbarton",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/02/2025",
+      "HomeTeam": "Arbroath",
+      "AwayTeam": "Inverness C",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/02/2025",
+      "HomeTeam": "Montrose",
+      "AwayTeam": "Alloa",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "08/02/2025",
+      "HomeTeam": "Stenhousemuir",
+      "AwayTeam": "Queen of Sth",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/02/2025",
+      "HomeTeam": "Cove Rangers",
+      "AwayTeam": "Montrose",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "15/02/2025",
+      "HomeTeam": "Alloa",
+      "AwayTeam": "Kelty Hearts",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/02/2025",
+      "HomeTeam": "Cove Rangers",
+      "AwayTeam": "Annan Athletic",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/02/2025",
+      "HomeTeam": "Dumbarton",
+      "AwayTeam": "Montrose",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "15/02/2025",
+      "HomeTeam": "Queen of Sth",
+      "AwayTeam": "Arbroath",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "22/02/2025",
+      "HomeTeam": "Annan Athletic",
+      "AwayTeam": "Alloa",
+      "FTHG": 3,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "22/02/2025",
+      "HomeTeam": "Cove Rangers",
+      "AwayTeam": "Dumbarton",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/02/2025",
+      "HomeTeam": "Kelty Hearts",
+      "AwayTeam": "Inverness C",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "22/02/2025",
+      "HomeTeam": "Montrose",
+      "AwayTeam": "Queen of Sth",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "22/02/2025",
+      "HomeTeam": "Stenhousemuir",
+      "AwayTeam": "Arbroath",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/02/2025",
+      "HomeTeam": "Arbroath",
+      "AwayTeam": "Kelty Hearts",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/03/2025",
+      "HomeTeam": "Alloa",
+      "AwayTeam": "Cove Rangers",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/03/2025",
+      "HomeTeam": "Arbroath",
+      "AwayTeam": "Annan Athletic",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/03/2025",
+      "HomeTeam": "Dumbarton",
+      "AwayTeam": "Stenhousemuir",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/03/2025",
+      "HomeTeam": "Inverness C",
+      "AwayTeam": "Montrose",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "01/03/2025",
+      "HomeTeam": "Queen of Sth",
+      "AwayTeam": "Kelty Hearts",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "04/03/2025",
+      "HomeTeam": "Dumbarton",
+      "AwayTeam": "Arbroath",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "08/03/2025",
+      "HomeTeam": "Alloa",
+      "AwayTeam": "Arbroath",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "08/03/2025",
+      "HomeTeam": "Annan Athletic",
+      "AwayTeam": "Stenhousemuir",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "08/03/2025",
+      "HomeTeam": "Cove Rangers",
+      "AwayTeam": "Queen of Sth",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/03/2025",
+      "HomeTeam": "Dumbarton",
+      "AwayTeam": "Inverness C",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "08/03/2025",
+      "HomeTeam": "Kelty Hearts",
+      "AwayTeam": "Montrose",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "11/03/2025",
+      "HomeTeam": "Kelty Hearts",
+      "AwayTeam": "Cove Rangers",
+      "FTHG": 0,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "11/03/2025",
+      "HomeTeam": "Inverness C",
+      "AwayTeam": "Stenhousemuir",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/03/2025",
+      "HomeTeam": "Arbroath",
+      "AwayTeam": "Dumbarton",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "15/03/2025",
+      "HomeTeam": "Inverness C",
+      "AwayTeam": "Annan Athletic",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "15/03/2025",
+      "HomeTeam": "Montrose",
+      "AwayTeam": "Cove Rangers",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "15/03/2025",
+      "HomeTeam": "Queen of Sth",
+      "AwayTeam": "Alloa",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/03/2025",
+      "HomeTeam": "Stenhousemuir",
+      "AwayTeam": "Kelty Hearts",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "22/03/2025",
+      "HomeTeam": "Dumbarton",
+      "AwayTeam": "Queen of Sth",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "22/03/2025",
+      "HomeTeam": "Inverness C",
+      "AwayTeam": "Alloa",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "22/03/2025",
+      "HomeTeam": "Kelty Hearts",
+      "AwayTeam": "Arbroath",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "22/03/2025",
+      "HomeTeam": "Montrose",
+      "AwayTeam": "Annan Athletic",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/03/2025",
+      "HomeTeam": "Cove Rangers",
+      "AwayTeam": "Stenhousemuir",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "29/03/2025",
+      "HomeTeam": "Alloa",
+      "AwayTeam": "Dumbarton",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "29/03/2025",
+      "HomeTeam": "Annan Athletic",
+      "AwayTeam": "Kelty Hearts",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/03/2025",
+      "HomeTeam": "Arbroath",
+      "AwayTeam": "Cove Rangers",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/03/2025",
+      "HomeTeam": "Queen of Sth",
+      "AwayTeam": "Inverness C",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/03/2025",
+      "HomeTeam": "Stenhousemuir",
+      "AwayTeam": "Montrose",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "05/04/2025",
+      "HomeTeam": "Annan Athletic",
+      "AwayTeam": "Queen of Sth",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "05/04/2025",
+      "HomeTeam": "Cove Rangers",
+      "AwayTeam": "Inverness C",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "05/04/2025",
+      "HomeTeam": "Kelty Hearts",
+      "AwayTeam": "Dumbarton",
+      "FTHG": 0,
+      "FTAG": 6,
+      "FTR": "A"
+    },
+    {
+      "Date": "05/04/2025",
+      "HomeTeam": "Montrose",
+      "AwayTeam": "Arbroath",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "05/04/2025",
+      "HomeTeam": "Stenhousemuir",
+      "AwayTeam": "Alloa",
+      "FTHG": 1,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/04/2025",
+      "HomeTeam": "Alloa",
+      "AwayTeam": "Annan Athletic",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/04/2025",
+      "HomeTeam": "Dumbarton",
+      "AwayTeam": "Cove Rangers",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/04/2025",
+      "HomeTeam": "Inverness C",
+      "AwayTeam": "Kelty Hearts",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/04/2025",
+      "HomeTeam": "Queen of Sth",
+      "AwayTeam": "Montrose",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/04/2025",
+      "HomeTeam": "Arbroath",
+      "AwayTeam": "Stenhousemuir",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/04/2025",
+      "HomeTeam": "Annan Athletic",
+      "AwayTeam": "Arbroath",
+      "FTHG": 5,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/04/2025",
+      "HomeTeam": "Cove Rangers",
+      "AwayTeam": "Alloa",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/04/2025",
+      "HomeTeam": "Kelty Hearts",
+      "AwayTeam": "Queen of Sth",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/04/2025",
+      "HomeTeam": "Montrose",
+      "AwayTeam": "Dumbarton",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/04/2025",
+      "HomeTeam": "Stenhousemuir",
+      "AwayTeam": "Inverness C",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "26/04/2025",
+      "HomeTeam": "Alloa",
+      "AwayTeam": "Montrose",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/04/2025",
+      "HomeTeam": "Cove Rangers",
+      "AwayTeam": "Kelty Hearts",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "26/04/2025",
+      "HomeTeam": "Dumbarton",
+      "AwayTeam": "Annan Athletic",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/04/2025",
+      "HomeTeam": "Inverness C",
+      "AwayTeam": "Arbroath",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/04/2025",
+      "HomeTeam": "Queen of Sth",
+      "AwayTeam": "Stenhousemuir",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/05/2025",
+      "HomeTeam": "Annan Athletic",
+      "AwayTeam": "Cove Rangers",
+      "FTHG": 2,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/05/2025",
+      "HomeTeam": "Arbroath",
+      "AwayTeam": "Queen of Sth",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "03/05/2025",
+      "HomeTeam": "Kelty Hearts",
+      "AwayTeam": "Alloa",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/05/2025",
+      "HomeTeam": "Montrose",
+      "AwayTeam": "Inverness C",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/05/2025",
+      "HomeTeam": "Stenhousemuir",
+      "AwayTeam": "Dumbarton",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    }
+  ]
+}
