@@ -2,6 +2,8 @@ import fs from "fs";
 import path from "path";
 import { fileURLToPath } from "url";
 
+import { LEAGUE_MAPPING } from "./leagues.mjs";
+
 function parseCsv(text) {
   const lines = text.trim().split(/\r?\n/);
   if (lines.length === 0) return [];
@@ -22,33 +24,10 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const dataDir = path.join(__dirname, "../src/entities/dataset/data");
 const entityDir = path.join(__dirname, "../src/entities/dataset");
 
-const YEAR_FOLDERS = ["2020", "2021", "2022", "2023", "2024", "2025", "2026"];
-
-// Must match src/entities/dataset/league-mapping.ts (used for registry generation only)
-const LEAGUE_MAPPING = {
-  E0: { label: "Premier League", slugPrefix: "premier-league" },
-  E1: { label: "Championship", slugPrefix: "championship" },
-  E2: { label: "League One", slugPrefix: "league-one" },
-  E3: { label: "League Two", slugPrefix: "league-two" },
-  EC: { label: "Conference", slugPrefix: "conference" },
-  SP1: { label: "La Liga", slugPrefix: "la-liga" },
-  SP2: { label: "La Liga 2", slugPrefix: "la-liga-2" },
-  D1: { label: "Bundesliga", slugPrefix: "bundesliga" },
-  D2: { label: "2. Bundesliga", slugPrefix: "2-bundesliga" },
-  F1: { label: "Ligue 1", slugPrefix: "ligue-1" },
-  F2: { label: "Ligue 2", slugPrefix: "ligue-2" },
-  I1: { label: "Serie A", slugPrefix: "serie-a" },
-  I2: { label: "Serie B", slugPrefix: "serie-b" },
-  N1: { label: "Eredivisie", slugPrefix: "eredivisie" },
-  B1: { label: "Belgian Pro League", slugPrefix: "belgian-pro-league" },
-  P1: { label: "Primeira Liga", slugPrefix: "primeira-liga" },
-  T1: { label: "Süper Lig", slugPrefix: "super-lig" },
-  G1: { label: "Super League Greece", slugPrefix: "super-league-greece" },
-  SC0: { label: "Scottish Premiership", slugPrefix: "scottish-premiership" },
-  SC1: { label: "Scottish Championship", slugPrefix: "scottish-championship" },
-  SC2: { label: "Scottish League One", slugPrefix: "scottish-league-one" },
-  SC3: { label: "Scottish League Two", slugPrefix: "scottish-league-two" },
-};
+const YEAR_FOLDERS = fs
+  .readdirSync(dataDir)
+  .filter((name) => /^\d{4}$/.test(name))
+  .sort();
 
 function getSeasonSlugAndLabel(divCode, year) {
   const mapping = LEAGUE_MAPPING[divCode];

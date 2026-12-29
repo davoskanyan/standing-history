@@ -3,7 +3,9 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "data:convert": "node scripts/csv-to-json.mjs",
+    "data:download": "node scripts/download-csv.mjs",
+    "data:update": "npm run data:download && npm run data:convert",
+    "data:convert": "node scripts/csv-to-json.mjs && prettier --write --log-level warn src/entities/dataset/seasons src/entities/dataset/registry.generated.ts",
     "dev": "next dev",
     "build": "next build",
     "start": "next start",

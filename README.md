@@ -23,7 +23,7 @@ A football standings archive that lets you replay any matchweek from any season 
 - **Multiple leagues** — Premier League, Championship, League One, League Two, Conference (England); La Liga, La Liga 2 (Spain); Bundesliga, 2. Bundesliga (Germany); Ligue 1, Ligue 2 (France); Serie A, Serie B (Italy); Eredivisie (Netherlands); Belgian Pro League; Primeira Liga (Portugal); Süper Lig (Turkey); Super League Greece; Scottish Premiership, Championship, League One, League Two.
 - **Many seasons per league** — Historical data by season; “Latest” and season chips for quick access.
 - **Matchweek-based standings** — Standings computed up to the selected matchweek from match results (3 pts win, 1 draw, 0 loss; tie-break by goal difference).
-- **Data source** — [football-data.co.uk](https://www.football-data.co.uk/downloadm.php); CSV data is processed into JSON (see `registry.generated.ts` and dataset entities).
+- **Data source** — [football-data.co.uk](https://www.football-data.co.uk/downloadm.php); CSV data is processed into JSON (see `registry.generated.ts` and dataset entities). A daily GitHub Actions workflow updates the current season; run `npm run data:update` to do it locally.
 
 ### SEO & sharing
 
