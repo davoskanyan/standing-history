@@ -1,0 +1,1979 @@
+{
+  "matchweekDates": [
+    "15/08/2026",
+    "22/08/2026",
+    "01/09/2026",
+    "05/09/2026",
+    "10/09/2026",
+    "17/09/2026",
+    "26/09/2026",
+    "10/10/2026",
+    "17/10/2026",
+    "20/10/2026",
+    "24/10/2026",
+    "31/10/2026",
+    "03/11/2026",
+    "21/11/2026",
+    "26/11/2026",
+    "01/12/2026",
+    "05/12/2026",
+    "12/12/2026",
+    "19/12/2026",
+    "26/12/2026",
+    "26/12/2026"
+  ],
+  "matches": [
+    {
+      "Date": "15/08/2026",
+      "HomeTeam": "Notts County",
+      "AwayTeam": "Leicester",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "15/08/2026",
+      "HomeTeam": "Oxford",
+      "AwayTeam": "Milton Keynes Dons",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "15/08/2026",
+      "HomeTeam": "Reading",
+      "AwayTeam": "Luton",
+      "FTHG": 3,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "15/08/2026",
+      "HomeTeam": "Barnsley",
+      "AwayTeam": "Bromley",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "15/08/2026",
+      "HomeTeam": "Blackpool",
+      "AwayTeam": "Wycombe",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "15/08/2026",
+      "HomeTeam": "Bradford",
+      "AwayTeam": "Peterboro",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/08/2026",
+      "HomeTeam": "Burton",
+      "AwayTeam": "Stevenage",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "15/08/2026",
+      "HomeTeam": "Cambridge",
+      "AwayTeam": "Wigan",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/08/2026",
+      "HomeTeam": "Huddersfield",
+      "AwayTeam": "AFC Wimbledon",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/08/2026",
+      "HomeTeam": "Leyton Orient",
+      "AwayTeam": "Sheffield Weds",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "15/08/2026",
+      "HomeTeam": "Mansfield",
+      "AwayTeam": "Doncaster",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/08/2026",
+      "HomeTeam": "Plymouth",
+      "AwayTeam": "Stockport",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/08/2026",
+      "HomeTeam": "Sheffield Weds",
+      "AwayTeam": "Bradford",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "22/08/2026",
+      "HomeTeam": "Doncaster",
+      "AwayTeam": "Barnsley",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "22/08/2026",
+      "HomeTeam": "Luton",
+      "AwayTeam": "Notts County",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "22/08/2026",
+      "HomeTeam": "AFC Wimbledon",
+      "AwayTeam": "Reading",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "22/08/2026",
+      "HomeTeam": "Bromley",
+      "AwayTeam": "Cambridge",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "22/08/2026",
+      "HomeTeam": "Leicester",
+      "AwayTeam": "Burton",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "22/08/2026",
+      "HomeTeam": "Milton Keynes Dons",
+      "AwayTeam": "Huddersfield",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "22/08/2026",
+      "HomeTeam": "Peterboro",
+      "AwayTeam": "Mansfield",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/08/2026",
+      "HomeTeam": "Stevenage",
+      "AwayTeam": "Oxford",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "22/08/2026",
+      "HomeTeam": "Stockport",
+      "AwayTeam": "Blackpool",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "22/08/2026",
+      "HomeTeam": "Wigan",
+      "AwayTeam": "Leyton Orient",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "22/08/2026",
+      "HomeTeam": "Wycombe",
+      "AwayTeam": "Plymouth",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "29/08/2026",
+      "HomeTeam": "Blackpool",
+      "AwayTeam": "Peterboro",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/08/2026",
+      "HomeTeam": "Milton Keynes Dons",
+      "AwayTeam": "Leicester",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "29/08/2026",
+      "HomeTeam": "Cambridge",
+      "AwayTeam": "Huddersfield",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "29/08/2026",
+      "HomeTeam": "Leyton Orient",
+      "AwayTeam": "Barnsley",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "29/08/2026",
+      "HomeTeam": "Notts County",
+      "AwayTeam": "Burton",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/08/2026",
+      "HomeTeam": "Plymouth",
+      "AwayTeam": "Bradford",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/08/2026",
+      "HomeTeam": "Sheffield Weds",
+      "AwayTeam": "Bromley",
+      "FTHG": 7,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/08/2026",
+      "HomeTeam": "Stevenage",
+      "AwayTeam": "Doncaster",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "29/08/2026",
+      "HomeTeam": "Stockport",
+      "AwayTeam": "Wycombe",
+      "FTHG": 5,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/08/2026",
+      "HomeTeam": "AFC Wimbledon",
+      "AwayTeam": "Wigan",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/08/2026",
+      "HomeTeam": "Mansfield",
+      "AwayTeam": "Luton",
+      "FTHG": 5,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/09/2026",
+      "HomeTeam": "Bradford",
+      "AwayTeam": "Cambridge",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/09/2026",
+      "HomeTeam": "Bromley",
+      "AwayTeam": "Leyton Orient",
+      "FTHG": 0,
+      "FTAG": 5,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/09/2026",
+      "HomeTeam": "Doncaster",
+      "AwayTeam": "Notts County",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "01/09/2026",
+      "HomeTeam": "Huddersfield",
+      "AwayTeam": "Oxford",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/09/2026",
+      "HomeTeam": "Leicester",
+      "AwayTeam": "Plymouth",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/09/2026",
+      "HomeTeam": "Peterboro",
+      "AwayTeam": "Stevenage",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "01/09/2026",
+      "HomeTeam": "Wycombe",
+      "AwayTeam": "Sheffield Weds",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "02/09/2026",
+      "HomeTeam": "Barnsley",
+      "AwayTeam": "Blackpool",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/09/2026",
+      "HomeTeam": "Burton",
+      "AwayTeam": "AFC Wimbledon",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/09/2026",
+      "HomeTeam": "Luton",
+      "AwayTeam": "Stockport",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/09/2026",
+      "HomeTeam": "Wigan",
+      "AwayTeam": "Milton Keynes Dons",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/09/2026",
+      "HomeTeam": "Reading",
+      "AwayTeam": "Mansfield",
+      "FTHG": 5,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/09/2026",
+      "HomeTeam": "Peterboro",
+      "AwayTeam": "Sheffield Weds",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "05/09/2026",
+      "HomeTeam": "Wigan",
+      "AwayTeam": "Stockport",
+      "FTHG": 0,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "05/09/2026",
+      "HomeTeam": "Barnsley",
+      "AwayTeam": "Stevenage",
+      "FTHG": 1,
+      "FTAG": 5,
+      "FTR": "A"
+    },
+    {
+      "Date": "05/09/2026",
+      "HomeTeam": "Bradford",
+      "AwayTeam": "Mansfield",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/09/2026",
+      "HomeTeam": "Burton",
+      "AwayTeam": "Cambridge",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/09/2026",
+      "HomeTeam": "Doncaster",
+      "AwayTeam": "Plymouth",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "05/09/2026",
+      "HomeTeam": "Huddersfield",
+      "AwayTeam": "Notts County",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/09/2026",
+      "HomeTeam": "Leicester",
+      "AwayTeam": "Oxford",
+      "FTHG": 0,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "05/09/2026",
+      "HomeTeam": "Luton",
+      "AwayTeam": "Leyton Orient",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/09/2026",
+      "HomeTeam": "Reading",
+      "AwayTeam": "Blackpool",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/09/2026",
+      "HomeTeam": "Wycombe",
+      "AwayTeam": "Milton Keynes Dons",
+      "FTHG": 3,
+      "FTAG": 3,
+      "FTR": "D"
+    },
+    {
+      "Date": "07/09/2026",
+      "HomeTeam": "Bromley",
+      "AwayTeam": "AFC Wimbledon",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "10/09/2026",
+      "HomeTeam": "Stevenage",
+      "AwayTeam": "Luton",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/09/2026",
+      "HomeTeam": "Leyton Orient",
+      "AwayTeam": "Wycombe",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/09/2026",
+      "HomeTeam": "Notts County",
+      "AwayTeam": "Bradford",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/09/2026",
+      "HomeTeam": "AFC Wimbledon",
+      "AwayTeam": "Doncaster",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/09/2026",
+      "HomeTeam": "Blackpool",
+      "AwayTeam": "Bromley",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "12/09/2026",
+      "HomeTeam": "Cambridge",
+      "AwayTeam": "Reading",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/09/2026",
+      "HomeTeam": "Mansfield",
+      "AwayTeam": "Huddersfield",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "12/09/2026",
+      "HomeTeam": "Milton Keynes Dons",
+      "AwayTeam": "Peterboro",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "12/09/2026",
+      "HomeTeam": "Oxford",
+      "AwayTeam": "Burton",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/09/2026",
+      "HomeTeam": "Plymouth",
+      "AwayTeam": "Barnsley",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/09/2026",
+      "HomeTeam": "Sheffield Weds",
+      "AwayTeam": "Wigan",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "12/09/2026",
+      "HomeTeam": "Stockport",
+      "AwayTeam": "Leicester",
+      "FTHG": 3,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "17/09/2026",
+      "HomeTeam": "AFC Wimbledon",
+      "AwayTeam": "Milton Keynes Dons",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/09/2026",
+      "HomeTeam": "Barnsley",
+      "AwayTeam": "Leicester",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/09/2026",
+      "HomeTeam": "Burton",
+      "AwayTeam": "Mansfield",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/09/2026",
+      "HomeTeam": "Blackpool",
+      "AwayTeam": "Plymouth",
+      "FTHG": 2,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/09/2026",
+      "HomeTeam": "Bromley",
+      "AwayTeam": "Huddersfield",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/09/2026",
+      "HomeTeam": "Leyton Orient",
+      "AwayTeam": "Stevenage",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/09/2026",
+      "HomeTeam": "Luton",
+      "AwayTeam": "Bradford",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/09/2026",
+      "HomeTeam": "Oxford",
+      "AwayTeam": "Cambridge",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/09/2026",
+      "HomeTeam": "Peterboro",
+      "AwayTeam": "Doncaster",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/09/2026",
+      "HomeTeam": "Reading",
+      "AwayTeam": "Notts County",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/09/2026",
+      "HomeTeam": "Sheffield Weds",
+      "AwayTeam": "Stockport",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/09/2026",
+      "HomeTeam": "Wigan",
+      "AwayTeam": "Wycombe",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/09/2026",
+      "HomeTeam": "Cambridge",
+      "AwayTeam": "AFC Wimbledon",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "26/09/2026",
+      "HomeTeam": "Plymouth",
+      "AwayTeam": "Burton",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/09/2026",
+      "HomeTeam": "Stockport",
+      "AwayTeam": "Peterboro",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/09/2026",
+      "HomeTeam": "Wycombe",
+      "AwayTeam": "Reading",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "03/10/2026",
+      "HomeTeam": "Burton",
+      "AwayTeam": "Huddersfield",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/10/2026",
+      "HomeTeam": "Leyton Orient",
+      "AwayTeam": "Plymouth",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/10/2026",
+      "HomeTeam": "Reading",
+      "AwayTeam": "Bradford",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "10/10/2026",
+      "HomeTeam": "Notts County",
+      "AwayTeam": "Oxford",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "10/10/2026",
+      "HomeTeam": "Plymouth",
+      "AwayTeam": "AFC Wimbledon",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/10/2026",
+      "HomeTeam": "Bradford",
+      "AwayTeam": "Leyton Orient",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "10/10/2026",
+      "HomeTeam": "Cambridge",
+      "AwayTeam": "Blackpool",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/10/2026",
+      "HomeTeam": "Doncaster",
+      "AwayTeam": "Burton",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/10/2026",
+      "HomeTeam": "Huddersfield",
+      "AwayTeam": "Sheffield Weds",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "10/10/2026",
+      "HomeTeam": "Leicester",
+      "AwayTeam": "Peterboro",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "10/10/2026",
+      "HomeTeam": "Mansfield",
+      "AwayTeam": "Bromley",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/10/2026",
+      "HomeTeam": "Milton Keynes Dons",
+      "AwayTeam": "Reading",
+      "FTHG": 1,
+      "FTAG": 5,
+      "FTR": "A"
+    },
+    {
+      "Date": "10/10/2026",
+      "HomeTeam": "Stevenage",
+      "AwayTeam": "Wigan",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/10/2026",
+      "HomeTeam": "Stockport",
+      "AwayTeam": "Barnsley",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/10/2026",
+      "HomeTeam": "Wycombe",
+      "AwayTeam": "Luton",
+      "FTHG": 1,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "15/10/2026",
+      "HomeTeam": "Mansfield",
+      "AwayTeam": "Oxford",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "17/10/2026",
+      "HomeTeam": "Milton Keynes Dons",
+      "AwayTeam": "Luton",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/10/2026",
+      "HomeTeam": "Peterboro",
+      "AwayTeam": "Burton",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "17/10/2026",
+      "HomeTeam": "Barnsley",
+      "AwayTeam": "Cambridge",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "17/10/2026",
+      "HomeTeam": "Bradford",
+      "AwayTeam": "Stevenage",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/10/2026",
+      "HomeTeam": "Leicester",
+      "AwayTeam": "Doncaster",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/10/2026",
+      "HomeTeam": "Leyton Orient",
+      "AwayTeam": "Blackpool",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/10/2026",
+      "HomeTeam": "Plymouth",
+      "AwayTeam": "Huddersfield",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "17/10/2026",
+      "HomeTeam": "Sheffield Weds",
+      "AwayTeam": "AFC Wimbledon",
+      "FTHG": 5,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/10/2026",
+      "HomeTeam": "Stockport",
+      "AwayTeam": "Bromley",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/10/2026",
+      "HomeTeam": "Wigan",
+      "AwayTeam": "Reading",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/10/2026",
+      "HomeTeam": "Wycombe",
+      "AwayTeam": "Notts County",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/10/2026",
+      "HomeTeam": "AFC Wimbledon",
+      "AwayTeam": "Mansfield",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/10/2026",
+      "HomeTeam": "Blackpool",
+      "AwayTeam": "Milton Keynes Dons",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/10/2026",
+      "HomeTeam": "Bromley",
+      "AwayTeam": "Leicester",
+      "FTHG": 0,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/10/2026",
+      "HomeTeam": "Burton",
+      "AwayTeam": "Bradford",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "20/10/2026",
+      "HomeTeam": "Cambridge",
+      "AwayTeam": "Wycombe",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "20/10/2026",
+      "HomeTeam": "Doncaster",
+      "AwayTeam": "Stockport",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/10/2026",
+      "HomeTeam": "Huddersfield",
+      "AwayTeam": "Peterboro",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/10/2026",
+      "HomeTeam": "Luton",
+      "AwayTeam": "Barnsley",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/10/2026",
+      "HomeTeam": "Notts County",
+      "AwayTeam": "Sheffield Weds",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/10/2026",
+      "HomeTeam": "Oxford",
+      "AwayTeam": "Wigan",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/10/2026",
+      "HomeTeam": "Stevenage",
+      "AwayTeam": "Plymouth",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/10/2026",
+      "HomeTeam": "Reading",
+      "AwayTeam": "Leyton Orient",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/10/2026",
+      "HomeTeam": "Huddersfield",
+      "AwayTeam": "Wigan",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/10/2026",
+      "HomeTeam": "Luton",
+      "AwayTeam": "Leicester",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/10/2026",
+      "HomeTeam": "AFC Wimbledon",
+      "AwayTeam": "Wycombe",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "24/10/2026",
+      "HomeTeam": "Blackpool",
+      "AwayTeam": "Mansfield",
+      "FTHG": 1,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "24/10/2026",
+      "HomeTeam": "Bromley",
+      "AwayTeam": "Peterboro",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "24/10/2026",
+      "HomeTeam": "Burton",
+      "AwayTeam": "Leyton Orient",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/10/2026",
+      "HomeTeam": "Cambridge",
+      "AwayTeam": "Plymouth",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "24/10/2026",
+      "HomeTeam": "Doncaster",
+      "AwayTeam": "Sheffield Weds",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/10/2026",
+      "HomeTeam": "Notts County",
+      "AwayTeam": "Stockport",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "24/10/2026",
+      "HomeTeam": "Oxford",
+      "AwayTeam": "Bradford",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "24/10/2026",
+      "HomeTeam": "Reading",
+      "AwayTeam": "Barnsley",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/10/2026",
+      "HomeTeam": "Stevenage",
+      "AwayTeam": "Milton Keynes Dons",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "27/10/2026",
+      "HomeTeam": "Leicester",
+      "AwayTeam": "Wigan",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/10/2026",
+      "HomeTeam": "Luton",
+      "AwayTeam": "Doncaster",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/10/2026",
+      "HomeTeam": "Milton Keynes Dons",
+      "AwayTeam": "Bromley",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/10/2026",
+      "HomeTeam": "Oxford",
+      "AwayTeam": "Stockport",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/10/2026",
+      "HomeTeam": "Sheffield Weds",
+      "AwayTeam": "Cambridge",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "31/10/2026",
+      "HomeTeam": "Bradford",
+      "AwayTeam": "Huddersfield",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "31/10/2026",
+      "HomeTeam": "Leyton Orient",
+      "AwayTeam": "Cambridge",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "31/10/2026",
+      "HomeTeam": "Plymouth",
+      "AwayTeam": "Reading",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "31/10/2026",
+      "HomeTeam": "Barnsley",
+      "AwayTeam": "Oxford",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "31/10/2026",
+      "HomeTeam": "Leicester",
+      "AwayTeam": "Stevenage",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "31/10/2026",
+      "HomeTeam": "Mansfield",
+      "AwayTeam": "Notts County",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "31/10/2026",
+      "HomeTeam": "Milton Keynes Dons",
+      "AwayTeam": "Doncaster",
+      "FTHG": 6,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "31/10/2026",
+      "HomeTeam": "Peterboro",
+      "AwayTeam": "Luton",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "31/10/2026",
+      "HomeTeam": "Stockport",
+      "AwayTeam": "AFC Wimbledon",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "31/10/2026",
+      "HomeTeam": "Wigan",
+      "AwayTeam": "Bromley",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "31/10/2026",
+      "HomeTeam": "Wycombe",
+      "AwayTeam": "Burton",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/11/2026",
+      "HomeTeam": "Sheffield Weds",
+      "AwayTeam": "Blackpool",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "03/11/2026",
+      "HomeTeam": "Huddersfield",
+      "AwayTeam": "Luton",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "03/11/2026",
+      "HomeTeam": "Wigan",
+      "AwayTeam": "Mansfield",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "04/11/2026",
+      "HomeTeam": "Oxford",
+      "AwayTeam": "Reading",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/11/2026",
+      "HomeTeam": "AFC Wimbledon",
+      "AwayTeam": "Blackpool",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/11/2026",
+      "HomeTeam": "Milton Keynes Dons",
+      "AwayTeam": "Burton",
+      "FTHG": 6,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/11/2026",
+      "HomeTeam": "Sheffield Weds",
+      "AwayTeam": "Plymouth",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/11/2026",
+      "HomeTeam": "Stockport",
+      "AwayTeam": "Reading",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/11/2026",
+      "HomeTeam": "Wigan",
+      "AwayTeam": "Barnsley",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/11/2026",
+      "HomeTeam": "Barnsley",
+      "AwayTeam": "Sheffield Weds",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/11/2026",
+      "HomeTeam": "Blackpool",
+      "AwayTeam": "Wigan",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/11/2026",
+      "HomeTeam": "Reading",
+      "AwayTeam": "Bromley",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/11/2026",
+      "HomeTeam": "Bradford",
+      "AwayTeam": "Doncaster",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "21/11/2026",
+      "HomeTeam": "Burton",
+      "AwayTeam": "Luton",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/11/2026",
+      "HomeTeam": "Cambridge",
+      "AwayTeam": "Stockport",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/11/2026",
+      "HomeTeam": "Huddersfield",
+      "AwayTeam": "Leicester",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/11/2026",
+      "HomeTeam": "Leyton Orient",
+      "AwayTeam": "AFC Wimbledon",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/11/2026",
+      "HomeTeam": "Mansfield",
+      "AwayTeam": "Milton Keynes Dons",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "21/11/2026",
+      "HomeTeam": "Notts County",
+      "AwayTeam": "Stevenage",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/11/2026",
+      "HomeTeam": "Oxford",
+      "AwayTeam": "Wycombe",
+      "FTHG": 4,
+      "FTAG": 3,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/11/2026",
+      "HomeTeam": "Plymouth",
+      "AwayTeam": "Peterboro",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "24/11/2026",
+      "HomeTeam": "Blackpool",
+      "AwayTeam": "Leicester",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "24/11/2026",
+      "HomeTeam": "Bradford",
+      "AwayTeam": "Barnsley",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/11/2026",
+      "HomeTeam": "Bromley",
+      "AwayTeam": "Wycombe",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "24/11/2026",
+      "HomeTeam": "Stevenage",
+      "AwayTeam": "Sheffield Weds",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "26/11/2026",
+      "HomeTeam": "Doncaster",
+      "AwayTeam": "Huddersfield",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "28/11/2026",
+      "HomeTeam": "Milton Keynes Dons",
+      "AwayTeam": "Notts County",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "28/11/2026",
+      "HomeTeam": "Peterboro",
+      "AwayTeam": "Cambridge",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "28/11/2026",
+      "HomeTeam": "AFC Wimbledon",
+      "AwayTeam": "Barnsley",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/11/2026",
+      "HomeTeam": "Bromley",
+      "AwayTeam": "Burton",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "28/11/2026",
+      "HomeTeam": "Leicester",
+      "AwayTeam": "Mansfield",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/11/2026",
+      "HomeTeam": "Luton",
+      "AwayTeam": "Oxford",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "28/11/2026",
+      "HomeTeam": "Sheffield Weds",
+      "AwayTeam": "Reading",
+      "FTHG": 1,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "28/11/2026",
+      "HomeTeam": "Stevenage",
+      "AwayTeam": "Blackpool",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "28/11/2026",
+      "HomeTeam": "Stockport",
+      "AwayTeam": "Leyton Orient",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "28/11/2026",
+      "HomeTeam": "Wigan",
+      "AwayTeam": "Plymouth",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "28/11/2026",
+      "HomeTeam": "Wycombe",
+      "AwayTeam": "Bradford",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "01/12/2026",
+      "HomeTeam": "Leyton Orient",
+      "AwayTeam": "Peterboro",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/12/2026",
+      "HomeTeam": "Barnsley",
+      "AwayTeam": "Wycombe",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "01/12/2026",
+      "HomeTeam": "Blackpool",
+      "AwayTeam": "Luton",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/12/2026",
+      "HomeTeam": "Bradford",
+      "AwayTeam": "Milton Keynes Dons",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "01/12/2026",
+      "HomeTeam": "Burton",
+      "AwayTeam": "Wigan",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "01/12/2026",
+      "HomeTeam": "Cambridge",
+      "AwayTeam": "Leicester",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/12/2026",
+      "HomeTeam": "Huddersfield",
+      "AwayTeam": "Stevenage",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/12/2026",
+      "HomeTeam": "Mansfield",
+      "AwayTeam": "Stockport",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/12/2026",
+      "HomeTeam": "Notts County",
+      "AwayTeam": "AFC Wimbledon",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "01/12/2026",
+      "HomeTeam": "Oxford",
+      "AwayTeam": "Sheffield Weds",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/12/2026",
+      "HomeTeam": "Plymouth",
+      "AwayTeam": "Bromley",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "01/12/2026",
+      "HomeTeam": "Reading",
+      "AwayTeam": "Doncaster",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "05/12/2026",
+      "HomeTeam": "Peterboro",
+      "AwayTeam": "Oxford",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "10/12/2026",
+      "HomeTeam": "Leicester",
+      "AwayTeam": "Sheffield Weds",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/12/2026",
+      "HomeTeam": "Burton",
+      "AwayTeam": "Reading",
+      "FTHG": 2,
+      "FTAG": 5,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/12/2026",
+      "HomeTeam": "Stevenage",
+      "AwayTeam": "Stockport",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "12/12/2026",
+      "HomeTeam": "Bradford",
+      "AwayTeam": "AFC Wimbledon",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/12/2026",
+      "HomeTeam": "Doncaster",
+      "AwayTeam": "Bromley",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "12/12/2026",
+      "HomeTeam": "Huddersfield",
+      "AwayTeam": "Leyton Orient",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/12/2026",
+      "HomeTeam": "Luton",
+      "AwayTeam": "Wigan",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/12/2026",
+      "HomeTeam": "Mansfield",
+      "AwayTeam": "Wycombe",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/12/2026",
+      "HomeTeam": "Milton Keynes Dons",
+      "AwayTeam": "Cambridge",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/12/2026",
+      "HomeTeam": "Notts County",
+      "AwayTeam": "Plymouth",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/12/2026",
+      "HomeTeam": "Oxford",
+      "AwayTeam": "Blackpool",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/12/2026",
+      "HomeTeam": "Peterboro",
+      "AwayTeam": "Barnsley",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "15/12/2026",
+      "HomeTeam": "Barnsley",
+      "AwayTeam": "Milton Keynes Dons",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "15/12/2026",
+      "HomeTeam": "Doncaster",
+      "AwayTeam": "Oxford",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/12/2026",
+      "HomeTeam": "Peterboro",
+      "AwayTeam": "Notts County",
+      "FTHG": 1,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "18/12/2026",
+      "HomeTeam": "Cambridge",
+      "AwayTeam": "Stevenage",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/12/2026",
+      "HomeTeam": "Barnsley",
+      "AwayTeam": "Huddersfield",
+      "FTHG": 3,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/12/2026",
+      "HomeTeam": "Sheffield Weds",
+      "AwayTeam": "Luton",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/12/2026",
+      "HomeTeam": "AFC Wimbledon",
+      "AwayTeam": "Oxford",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/12/2026",
+      "HomeTeam": "Blackpool",
+      "AwayTeam": "Burton",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/12/2026",
+      "HomeTeam": "Bromley",
+      "AwayTeam": "Bradford",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/12/2026",
+      "HomeTeam": "Leyton Orient",
+      "AwayTeam": "Notts County",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/12/2026",
+      "HomeTeam": "Plymouth",
+      "AwayTeam": "Mansfield",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/12/2026",
+      "HomeTeam": "Reading",
+      "AwayTeam": "Leicester",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/12/2026",
+      "HomeTeam": "Stockport",
+      "AwayTeam": "Milton Keynes Dons",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/12/2026",
+      "HomeTeam": "Wigan",
+      "AwayTeam": "Peterboro",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/12/2026",
+      "HomeTeam": "Wycombe",
+      "AwayTeam": "Doncaster",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "22/12/2026",
+      "HomeTeam": "Mansfield",
+      "AwayTeam": "Leyton Orient",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "26/12/2026",
+      "HomeTeam": "Bradford",
+      "AwayTeam": "Stockport",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/12/2026",
+      "HomeTeam": "Burton",
+      "AwayTeam": "Sheffield Weds",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "26/12/2026",
+      "HomeTeam": "Doncaster",
+      "AwayTeam": "Wigan",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/12/2026",
+      "HomeTeam": "Huddersfield",
+      "AwayTeam": "Blackpool",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "26/12/2026",
+      "HomeTeam": "Leicester",
+      "AwayTeam": "AFC Wimbledon",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/12/2026",
+      "HomeTeam": "Luton",
+      "AwayTeam": "Bromley",
+      "FTHG": 5,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/12/2026",
+      "HomeTeam": "Mansfield",
+      "AwayTeam": "Barnsley",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/12/2026",
+      "HomeTeam": "Milton Keynes Dons",
+      "AwayTeam": "Leyton Orient",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/12/2026",
+      "HomeTeam": "Notts County",
+      "AwayTeam": "Cambridge",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/12/2026",
+      "HomeTeam": "Oxford",
+      "AwayTeam": "Plymouth",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/12/2026",
+      "HomeTeam": "Peterboro",
+      "AwayTeam": "Wycombe",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/12/2026",
+      "HomeTeam": "Stevenage",
+      "AwayTeam": "Reading",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    }
+  ]
+}

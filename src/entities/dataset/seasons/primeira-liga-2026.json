@@ -1,0 +1,1126 @@
+{
+  "matchweekDates": [
+    "10/08/2026",
+    "22/08/2026",
+    "29/08/2026",
+    "05/09/2026",
+    "12/09/2026",
+    "19/09/2026",
+    "09/10/2026",
+    "19/10/2026",
+    "26/10/2026",
+    "02/11/2026",
+    "27/11/2026",
+    "04/12/2026",
+    "11/12/2026",
+    "19/12/2026",
+    "27/12/2026",
+    "28/12/2026"
+  ],
+  "matches": [
+    {
+      "Date": "07/08/2026",
+      "HomeTeam": "Estoril",
+      "AwayTeam": "Famalicao",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "08/08/2026",
+      "HomeTeam": "Maritimo",
+      "AwayTeam": "Casa Pia",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/08/2026",
+      "HomeTeam": "Guimaraes",
+      "AwayTeam": "Arouca",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "08/08/2026",
+      "HomeTeam": "Estrela",
+      "AwayTeam": "Sp Lisbon",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "09/08/2026",
+      "HomeTeam": "Porto",
+      "AwayTeam": "Alverca",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/08/2026",
+      "HomeTeam": "Benfica",
+      "AwayTeam": "Academico Viseu",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "09/08/2026",
+      "HomeTeam": "Gil Vicente",
+      "AwayTeam": "Rio Ave",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/08/2026",
+      "HomeTeam": "Moreirense",
+      "AwayTeam": "Sp Braga",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "10/08/2026",
+      "HomeTeam": "Santa Clara",
+      "AwayTeam": "Nacional",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "14/08/2026",
+      "HomeTeam": "Sp Lisbon",
+      "AwayTeam": "Guimaraes",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/08/2026",
+      "HomeTeam": "Alverca",
+      "AwayTeam": "Estrela",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "15/08/2026",
+      "HomeTeam": "Academico Viseu",
+      "AwayTeam": "Santa Clara",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "15/08/2026",
+      "HomeTeam": "Rio Ave",
+      "AwayTeam": "Porto",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "16/08/2026",
+      "HomeTeam": "Nacional",
+      "AwayTeam": "Estoril",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/08/2026",
+      "HomeTeam": "Arouca",
+      "AwayTeam": "Moreirense",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/08/2026",
+      "HomeTeam": "Famalicao",
+      "AwayTeam": "Maritimo",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "17/08/2026",
+      "HomeTeam": "Casa Pia",
+      "AwayTeam": "Benfica",
+      "FTHG": 0,
+      "FTAG": 7,
+      "FTR": "A"
+    },
+    {
+      "Date": "22/08/2026",
+      "HomeTeam": "Maritimo",
+      "AwayTeam": "Academico Viseu",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "22/08/2026",
+      "HomeTeam": "Estoril",
+      "AwayTeam": "Rio Ave",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "22/08/2026",
+      "HomeTeam": "Sp Lisbon",
+      "AwayTeam": "Alverca",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/08/2026",
+      "HomeTeam": "Guimaraes",
+      "AwayTeam": "Nacional",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/08/2026",
+      "HomeTeam": "Santa Clara",
+      "AwayTeam": "Famalicao",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/08/2026",
+      "HomeTeam": "Porto",
+      "AwayTeam": "Arouca",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/08/2026",
+      "HomeTeam": "Gil Vicente",
+      "AwayTeam": "Casa Pia",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/08/2026",
+      "HomeTeam": "Rio Ave",
+      "AwayTeam": "Sp Lisbon",
+      "FTHG": 0,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "29/08/2026",
+      "HomeTeam": "Alverca",
+      "AwayTeam": "Santa Clara",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "29/08/2026",
+      "HomeTeam": "Arouca",
+      "AwayTeam": "Maritimo",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/08/2026",
+      "HomeTeam": "Academico Viseu",
+      "AwayTeam": "Porto",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "30/08/2026",
+      "HomeTeam": "Nacional",
+      "AwayTeam": "Estrela",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "30/08/2026",
+      "HomeTeam": "Casa Pia",
+      "AwayTeam": "Moreirense",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "30/08/2026",
+      "HomeTeam": "Famalicao",
+      "AwayTeam": "Gil Vicente",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "31/08/2026",
+      "HomeTeam": "Benfica",
+      "AwayTeam": "Estoril",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "31/08/2026",
+      "HomeTeam": "Sp Braga",
+      "AwayTeam": "Guimaraes",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/09/2026",
+      "HomeTeam": "Porto",
+      "AwayTeam": "Moreirense",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/09/2026",
+      "HomeTeam": "Estrela",
+      "AwayTeam": "Famalicao",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/09/2026",
+      "HomeTeam": "Alverca",
+      "AwayTeam": "Sp Braga",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "05/09/2026",
+      "HomeTeam": "Maritimo",
+      "AwayTeam": "Benfica",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "05/09/2026",
+      "HomeTeam": "Sp Lisbon",
+      "AwayTeam": "Nacional",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/09/2026",
+      "HomeTeam": "Santa Clara",
+      "AwayTeam": "Rio Ave",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/09/2026",
+      "HomeTeam": "Guimaraes",
+      "AwayTeam": "Casa Pia",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "06/09/2026",
+      "HomeTeam": "Gil Vicente",
+      "AwayTeam": "Academico Viseu",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "07/09/2026",
+      "HomeTeam": "Estoril",
+      "AwayTeam": "Arouca",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "09/09/2026",
+      "HomeTeam": "Moreirense",
+      "AwayTeam": "Benfica",
+      "FTHG": 0,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "10/09/2026",
+      "HomeTeam": "Estrela",
+      "AwayTeam": "Sp Braga",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/09/2026",
+      "HomeTeam": "Nacional",
+      "AwayTeam": "Alverca",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/09/2026",
+      "HomeTeam": "Casa Pia",
+      "AwayTeam": "Porto",
+      "FTHG": 1,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/09/2026",
+      "HomeTeam": "Academico Viseu",
+      "AwayTeam": "Guimaraes",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/09/2026",
+      "HomeTeam": "Arouca",
+      "AwayTeam": "Santa Clara",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "13/09/2026",
+      "HomeTeam": "Benfica",
+      "AwayTeam": "Gil Vicente",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/09/2026",
+      "HomeTeam": "Famalicao",
+      "AwayTeam": "Sp Lisbon",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "14/09/2026",
+      "HomeTeam": "Rio Ave",
+      "AwayTeam": "Estrela",
+      "FTHG": 3,
+      "FTAG": 3,
+      "FTR": "D"
+    },
+    {
+      "Date": "14/09/2026",
+      "HomeTeam": "Moreirense",
+      "AwayTeam": "Maritimo",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/09/2026",
+      "HomeTeam": "Sp Braga",
+      "AwayTeam": "Estoril",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/09/2026",
+      "HomeTeam": "Gil Vicente",
+      "AwayTeam": "Maritimo",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/09/2026",
+      "HomeTeam": "Nacional",
+      "AwayTeam": "Famalicao",
+      "FTHG": 0,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/09/2026",
+      "HomeTeam": "Alverca",
+      "AwayTeam": "Rio Ave",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/09/2026",
+      "HomeTeam": "Sp Lisbon",
+      "AwayTeam": "Arouca",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "20/09/2026",
+      "HomeTeam": "Estrela",
+      "AwayTeam": "Academico Viseu",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/09/2026",
+      "HomeTeam": "Guimaraes",
+      "AwayTeam": "Moreirense",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "20/09/2026",
+      "HomeTeam": "Estoril",
+      "AwayTeam": "Casa Pia",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/09/2026",
+      "HomeTeam": "Santa Clara",
+      "AwayTeam": "Sp Braga",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "20/09/2026",
+      "HomeTeam": "Porto",
+      "AwayTeam": "Benfica",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/10/2026",
+      "HomeTeam": "Moreirense",
+      "AwayTeam": "Gil Vicente",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "09/10/2026",
+      "HomeTeam": "Sp Braga",
+      "AwayTeam": "Sp Lisbon",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "10/10/2026",
+      "HomeTeam": "Maritimo",
+      "AwayTeam": "Porto",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "10/10/2026",
+      "HomeTeam": "Academico Viseu",
+      "AwayTeam": "Estoril",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/10/2026",
+      "HomeTeam": "Casa Pia",
+      "AwayTeam": "Santa Clara",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "11/10/2026",
+      "HomeTeam": "Rio Ave",
+      "AwayTeam": "Nacional",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/10/2026",
+      "HomeTeam": "Benfica",
+      "AwayTeam": "Guimaraes",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/10/2026",
+      "HomeTeam": "Arouca",
+      "AwayTeam": "Estrela",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/10/2026",
+      "HomeTeam": "Famalicao",
+      "AwayTeam": "Alverca",
+      "FTHG": 1,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/10/2026",
+      "HomeTeam": "Sp Braga",
+      "AwayTeam": "Gil Vicente",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "23/10/2026",
+      "HomeTeam": "Guimaraes",
+      "AwayTeam": "Maritimo",
+      "FTHG": 5,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/10/2026",
+      "HomeTeam": "Estrela",
+      "AwayTeam": "Casa Pia",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "24/10/2026",
+      "HomeTeam": "Alverca",
+      "AwayTeam": "Arouca",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "24/10/2026",
+      "HomeTeam": "Gil Vicente",
+      "AwayTeam": "Porto",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "25/10/2026",
+      "HomeTeam": "Estoril",
+      "AwayTeam": "Moreirense",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "25/10/2026",
+      "HomeTeam": "Nacional",
+      "AwayTeam": "Sp Braga",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/10/2026",
+      "HomeTeam": "Rio Ave",
+      "AwayTeam": "Famalicao",
+      "FTHG": 0,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "25/10/2026",
+      "HomeTeam": "Sp Lisbon",
+      "AwayTeam": "Academico Viseu",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/10/2026",
+      "HomeTeam": "Santa Clara",
+      "AwayTeam": "Benfica",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "30/10/2026",
+      "HomeTeam": "Casa Pia",
+      "AwayTeam": "Sp Lisbon",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "31/10/2026",
+      "HomeTeam": "Moreirense",
+      "AwayTeam": "Estrela",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "31/10/2026",
+      "HomeTeam": "Porto",
+      "AwayTeam": "Estoril",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/11/2026",
+      "HomeTeam": "Arouca",
+      "AwayTeam": "Nacional",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/11/2026",
+      "HomeTeam": "Academico Viseu",
+      "AwayTeam": "Rio Ave",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/11/2026",
+      "HomeTeam": "Maritimo",
+      "AwayTeam": "Santa Clara",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/11/2026",
+      "HomeTeam": "Sp Braga",
+      "AwayTeam": "Famalicao",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/11/2026",
+      "HomeTeam": "Benfica",
+      "AwayTeam": "Alverca",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/11/2026",
+      "HomeTeam": "Gil Vicente",
+      "AwayTeam": "Guimaraes",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "06/11/2026",
+      "HomeTeam": "Famalicao",
+      "AwayTeam": "Arouca",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/11/2026",
+      "HomeTeam": "Alverca",
+      "AwayTeam": "Casa Pia",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "07/11/2026",
+      "HomeTeam": "Sp Lisbon",
+      "AwayTeam": "Moreirense",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/11/2026",
+      "HomeTeam": "Nacional",
+      "AwayTeam": "Academico Viseu",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/11/2026",
+      "HomeTeam": "Santa Clara",
+      "AwayTeam": "Gil Vicente",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "08/11/2026",
+      "HomeTeam": "Guimaraes",
+      "AwayTeam": "Porto",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "08/11/2026",
+      "HomeTeam": "Estrela",
+      "AwayTeam": "Benfica",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "08/11/2026",
+      "HomeTeam": "Rio Ave",
+      "AwayTeam": "Sp Braga",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "27/11/2026",
+      "HomeTeam": "Maritimo",
+      "AwayTeam": "Nacional",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "28/11/2026",
+      "HomeTeam": "Arouca",
+      "AwayTeam": "Rio Ave",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "28/11/2026",
+      "HomeTeam": "Moreirense",
+      "AwayTeam": "Santa Clara",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "28/11/2026",
+      "HomeTeam": "Academico Viseu",
+      "AwayTeam": "Alverca",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "28/11/2026",
+      "HomeTeam": "Guimaraes",
+      "AwayTeam": "Estrela",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "29/11/2026",
+      "HomeTeam": "Gil Vicente",
+      "AwayTeam": "Estoril",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/11/2026",
+      "HomeTeam": "Porto",
+      "AwayTeam": "Sp Lisbon",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/11/2026",
+      "HomeTeam": "Benfica",
+      "AwayTeam": "Famalicao",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/11/2026",
+      "HomeTeam": "Casa Pia",
+      "AwayTeam": "Sp Braga",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "04/12/2026",
+      "HomeTeam": "Sp Lisbon",
+      "AwayTeam": "Maritimo",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/12/2026",
+      "HomeTeam": "Nacional",
+      "AwayTeam": "Benfica",
+      "FTHG": 0,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "05/12/2026",
+      "HomeTeam": "Santa Clara",
+      "AwayTeam": "Porto",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/12/2026",
+      "HomeTeam": "Sp Braga",
+      "AwayTeam": "Arouca",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/12/2026",
+      "HomeTeam": "Estrela",
+      "AwayTeam": "Gil Vicente",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/12/2026",
+      "HomeTeam": "Rio Ave",
+      "AwayTeam": "Casa Pia",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "06/12/2026",
+      "HomeTeam": "Estoril",
+      "AwayTeam": "Guimaraes",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "06/12/2026",
+      "HomeTeam": "Famalicao",
+      "AwayTeam": "Academico Viseu",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/12/2026",
+      "HomeTeam": "Alverca",
+      "AwayTeam": "Moreirense",
+      "FTHG": 4,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/12/2026",
+      "HomeTeam": "Academico Viseu",
+      "AwayTeam": "Arouca",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "12/12/2026",
+      "HomeTeam": "Estoril",
+      "AwayTeam": "Santa Clara",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/12/2026",
+      "HomeTeam": "Maritimo",
+      "AwayTeam": "Rio Ave",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/12/2026",
+      "HomeTeam": "Gil Vicente",
+      "AwayTeam": "Sp Lisbon",
+      "FTHG": 0,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "13/12/2026",
+      "HomeTeam": "Casa Pia",
+      "AwayTeam": "Nacional",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "13/12/2026",
+      "HomeTeam": "Moreirense",
+      "AwayTeam": "Famalicao",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "13/12/2026",
+      "HomeTeam": "Guimaraes",
+      "AwayTeam": "Alverca",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/12/2026",
+      "HomeTeam": "Porto",
+      "AwayTeam": "Estrela",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/12/2026",
+      "HomeTeam": "Benfica",
+      "AwayTeam": "Sp Braga",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/12/2026",
+      "HomeTeam": "Alverca",
+      "AwayTeam": "Gil Vicente",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/12/2026",
+      "HomeTeam": "Arouca",
+      "AwayTeam": "Casa Pia",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "20/12/2026",
+      "HomeTeam": "Nacional",
+      "AwayTeam": "Moreirense",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "20/12/2026",
+      "HomeTeam": "Estrela",
+      "AwayTeam": "Maritimo",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "20/12/2026",
+      "HomeTeam": "Santa Clara",
+      "AwayTeam": "Guimaraes",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "21/12/2026",
+      "HomeTeam": "Rio Ave",
+      "AwayTeam": "Benfica",
+      "FTHG": 2,
+      "FTAG": 5,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/12/2026",
+      "HomeTeam": "Famalicao",
+      "AwayTeam": "Porto",
+      "FTHG": 3,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "22/12/2026",
+      "HomeTeam": "Sp Braga",
+      "AwayTeam": "Academico Viseu",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/12/2026",
+      "HomeTeam": "Sp Lisbon",
+      "AwayTeam": "Estoril",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/12/2026",
+      "HomeTeam": "Santa Clara",
+      "AwayTeam": "Estrela",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/12/2026",
+      "HomeTeam": "Maritimo",
+      "AwayTeam": "Sp Braga",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "28/12/2026",
+      "HomeTeam": "Gil Vicente",
+      "AwayTeam": "Arouca",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "28/12/2026",
+      "HomeTeam": "Porto",
+      "AwayTeam": "Nacional",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    }
+  ]
+}

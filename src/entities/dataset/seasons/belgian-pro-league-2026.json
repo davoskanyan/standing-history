@@ -1,0 +1,1174 @@
+{
+  "matchweekDates": [
+    "09/08/2026",
+    "16/08/2026",
+    "29/08/2026",
+    "03/09/2026",
+    "06/09/2026",
+    "13/09/2026",
+    "20/09/2026",
+    "11/10/2026",
+    "30/10/2026",
+    "04/11/2026",
+    "08/11/2026",
+    "22/11/2026",
+    "29/11/2026",
+    "13/12/2026",
+    "20/12/2026",
+    "27/12/2026"
+  ],
+  "matches": [
+    {
+      "Date": "07/08/2026",
+      "HomeTeam": "Club Brugge",
+      "AwayTeam": "Kortrijk",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/08/2026",
+      "HomeTeam": "Standard",
+      "AwayTeam": "Cercle Brugge",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "08/08/2026",
+      "HomeTeam": "St Truiden",
+      "AwayTeam": "Lommel SK",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "08/08/2026",
+      "HomeTeam": "Westerlo",
+      "AwayTeam": "St. Gilloise",
+      "FTHG": 1,
+      "FTAG": 5,
+      "FTR": "A"
+    },
+    {
+      "Date": "09/08/2026",
+      "HomeTeam": "Gent",
+      "AwayTeam": "Mechelen",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/08/2026",
+      "HomeTeam": "Charleroi",
+      "AwayTeam": "Oud-Heverlee Leuven",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/08/2026",
+      "HomeTeam": "Waregem",
+      "AwayTeam": "Genk",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/08/2026",
+      "HomeTeam": "Anderlecht",
+      "AwayTeam": "RAAL La Louviere",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/08/2026",
+      "HomeTeam": "Antwerp",
+      "AwayTeam": "Beveren",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/08/2026",
+      "HomeTeam": "Cercle Brugge",
+      "AwayTeam": "St Truiden",
+      "FTHG": 3,
+      "FTAG": 3,
+      "FTR": "D"
+    },
+    {
+      "Date": "15/08/2026",
+      "HomeTeam": "St. Gilloise",
+      "AwayTeam": "Waregem",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "15/08/2026",
+      "HomeTeam": "Kortrijk",
+      "AwayTeam": "Antwerp",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "15/08/2026",
+      "HomeTeam": "Genk",
+      "AwayTeam": "Westerlo",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/08/2026",
+      "HomeTeam": "Oud-Heverlee Leuven",
+      "AwayTeam": "Club Brugge",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "16/08/2026",
+      "HomeTeam": "Beveren",
+      "AwayTeam": "Anderlecht",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/08/2026",
+      "HomeTeam": "RAAL La Louviere",
+      "AwayTeam": "Gent",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "16/08/2026",
+      "HomeTeam": "Mechelen",
+      "AwayTeam": "Standard",
+      "FTHG": 3,
+      "FTAG": 3,
+      "FTR": "D"
+    },
+    {
+      "Date": "16/08/2026",
+      "HomeTeam": "Lommel SK",
+      "AwayTeam": "Charleroi",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/08/2026",
+      "HomeTeam": "Standard",
+      "AwayTeam": "RAAL La Louviere",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/08/2026",
+      "HomeTeam": "Waregem",
+      "AwayTeam": "Beveren",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/08/2026",
+      "HomeTeam": "Charleroi",
+      "AwayTeam": "Mechelen",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/08/2026",
+      "HomeTeam": "Antwerp",
+      "AwayTeam": "Genk",
+      "FTHG": 4,
+      "FTAG": 4,
+      "FTR": "D"
+    },
+    {
+      "Date": "23/08/2026",
+      "HomeTeam": "Lommel SK",
+      "AwayTeam": "Westerlo",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/08/2026",
+      "HomeTeam": "Club Brugge",
+      "AwayTeam": "Cercle Brugge",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/08/2026",
+      "HomeTeam": "Genk",
+      "AwayTeam": "Beveren",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/08/2026",
+      "HomeTeam": "RAAL La Louviere",
+      "AwayTeam": "Mechelen",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "29/08/2026",
+      "HomeTeam": "Kortrijk",
+      "AwayTeam": "Charleroi",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "29/08/2026",
+      "HomeTeam": "Cercle Brugge",
+      "AwayTeam": "Lommel SK",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "29/08/2026",
+      "HomeTeam": "Oud-Heverlee Leuven",
+      "AwayTeam": "Standard",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "30/08/2026",
+      "HomeTeam": "Gent",
+      "AwayTeam": "Club Brugge",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/08/2026",
+      "HomeTeam": "Antwerp",
+      "AwayTeam": "St Truiden",
+      "FTHG": 1,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "30/08/2026",
+      "HomeTeam": "St. Gilloise",
+      "AwayTeam": "Anderlecht",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/08/2026",
+      "HomeTeam": "Westerlo",
+      "AwayTeam": "Waregem",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "02/09/2026",
+      "HomeTeam": "St Truiden",
+      "AwayTeam": "St. Gilloise",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/09/2026",
+      "HomeTeam": "Anderlecht",
+      "AwayTeam": "Kortrijk",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/09/2026",
+      "HomeTeam": "Gent",
+      "AwayTeam": "Oud-Heverlee Leuven",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/09/2026",
+      "HomeTeam": "Lommel SK",
+      "AwayTeam": "Club Brugge",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "05/09/2026",
+      "HomeTeam": "Charleroi",
+      "AwayTeam": "St. Gilloise",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "05/09/2026",
+      "HomeTeam": "Mechelen",
+      "AwayTeam": "Westerlo",
+      "FTHG": 0,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "05/09/2026",
+      "HomeTeam": "St Truiden",
+      "AwayTeam": "RAAL La Louviere",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/09/2026",
+      "HomeTeam": "Standard",
+      "AwayTeam": "Antwerp",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/09/2026",
+      "HomeTeam": "Cercle Brugge",
+      "AwayTeam": "Gent",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "06/09/2026",
+      "HomeTeam": "Kortrijk",
+      "AwayTeam": "Waregem",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "06/09/2026",
+      "HomeTeam": "Anderlecht",
+      "AwayTeam": "Genk",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "06/09/2026",
+      "HomeTeam": "Beveren",
+      "AwayTeam": "Oud-Heverlee Leuven",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/09/2026",
+      "HomeTeam": "Mechelen",
+      "AwayTeam": "Anderlecht",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/09/2026",
+      "HomeTeam": "Beveren",
+      "AwayTeam": "St Truiden",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/09/2026",
+      "HomeTeam": "Westerlo",
+      "AwayTeam": "Standard",
+      "FTHG": 4,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/09/2026",
+      "HomeTeam": "Oud-Heverlee Leuven",
+      "AwayTeam": "Cercle Brugge",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "12/09/2026",
+      "HomeTeam": "St. Gilloise",
+      "AwayTeam": "Lommel SK",
+      "FTHG": 5,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/09/2026",
+      "HomeTeam": "Club Brugge",
+      "AwayTeam": "Antwerp",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/09/2026",
+      "HomeTeam": "Genk",
+      "AwayTeam": "Gent",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "13/09/2026",
+      "HomeTeam": "Waregem",
+      "AwayTeam": "Charleroi",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "13/09/2026",
+      "HomeTeam": "RAAL La Louviere",
+      "AwayTeam": "Kortrijk",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "18/09/2026",
+      "HomeTeam": "Gent",
+      "AwayTeam": "Standard",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/09/2026",
+      "HomeTeam": "Oud-Heverlee Leuven",
+      "AwayTeam": "RAAL La Louviere",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/09/2026",
+      "HomeTeam": "Charleroi",
+      "AwayTeam": "Cercle Brugge",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/09/2026",
+      "HomeTeam": "Anderlecht",
+      "AwayTeam": "Waregem",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/09/2026",
+      "HomeTeam": "Lommel SK",
+      "AwayTeam": "Mechelen",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "20/09/2026",
+      "HomeTeam": "Antwerp",
+      "AwayTeam": "St. Gilloise",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/09/2026",
+      "HomeTeam": "St Truiden",
+      "AwayTeam": "Westerlo",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/09/2026",
+      "HomeTeam": "Club Brugge",
+      "AwayTeam": "Genk",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/09/2026",
+      "HomeTeam": "Kortrijk",
+      "AwayTeam": "Beveren",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/10/2026",
+      "HomeTeam": "Beveren",
+      "AwayTeam": "Lommel SK",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "10/10/2026",
+      "HomeTeam": "Cercle Brugge",
+      "AwayTeam": "Anderlecht",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "10/10/2026",
+      "HomeTeam": "RAAL La Louviere",
+      "AwayTeam": "Club Brugge",
+      "FTHG": 1,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "10/10/2026",
+      "HomeTeam": "Genk",
+      "AwayTeam": "Kortrijk",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/10/2026",
+      "HomeTeam": "Waregem",
+      "AwayTeam": "Gent",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "11/10/2026",
+      "HomeTeam": "Standard",
+      "AwayTeam": "Charleroi",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "11/10/2026",
+      "HomeTeam": "St. Gilloise",
+      "AwayTeam": "Oud-Heverlee Leuven",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "11/10/2026",
+      "HomeTeam": "Westerlo",
+      "AwayTeam": "Antwerp",
+      "FTHG": 5,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/10/2026",
+      "HomeTeam": "Mechelen",
+      "AwayTeam": "St Truiden",
+      "FTHG": 4,
+      "FTAG": 3,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/10/2026",
+      "HomeTeam": "Antwerp",
+      "AwayTeam": "Charleroi",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/10/2026",
+      "HomeTeam": "Oud-Heverlee Leuven",
+      "AwayTeam": "Lommel SK",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "24/10/2026",
+      "HomeTeam": "RAAL La Louviere",
+      "AwayTeam": "Waregem",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/10/2026",
+      "HomeTeam": "Westerlo",
+      "AwayTeam": "Beveren",
+      "FTHG": 4,
+      "FTAG": 4,
+      "FTR": "D"
+    },
+    {
+      "Date": "25/10/2026",
+      "HomeTeam": "Genk",
+      "AwayTeam": "Standard",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/10/2026",
+      "HomeTeam": "Club Brugge",
+      "AwayTeam": "St Truiden",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/10/2026",
+      "HomeTeam": "Gent",
+      "AwayTeam": "Anderlecht",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/10/2026",
+      "HomeTeam": "St. Gilloise",
+      "AwayTeam": "Cercle Brugge",
+      "FTHG": 5,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/10/2026",
+      "HomeTeam": "Waregem",
+      "AwayTeam": "Club Brugge",
+      "FTHG": 2,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "31/10/2026",
+      "HomeTeam": "Mechelen",
+      "AwayTeam": "Genk",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "31/10/2026",
+      "HomeTeam": "Standard",
+      "AwayTeam": "Kortrijk",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "31/10/2026",
+      "HomeTeam": "Anderlecht",
+      "AwayTeam": "Westerlo",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "31/10/2026",
+      "HomeTeam": "Beveren",
+      "AwayTeam": "St. Gilloise",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/11/2026",
+      "HomeTeam": "Cercle Brugge",
+      "AwayTeam": "Antwerp",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/11/2026",
+      "HomeTeam": "St Truiden",
+      "AwayTeam": "Oud-Heverlee Leuven",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/11/2026",
+      "HomeTeam": "Lommel SK",
+      "AwayTeam": "Gent",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/11/2026",
+      "HomeTeam": "Charleroi",
+      "AwayTeam": "RAAL La Louviere",
+      "FTHG": 5,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/11/2026",
+      "HomeTeam": "Kortrijk",
+      "AwayTeam": "Mechelen",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "06/11/2026",
+      "HomeTeam": "Standard",
+      "AwayTeam": "Beveren",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/11/2026",
+      "HomeTeam": "Westerlo",
+      "AwayTeam": "Charleroi",
+      "FTHG": 1,
+      "FTAG": 5,
+      "FTR": "A"
+    },
+    {
+      "Date": "07/11/2026",
+      "HomeTeam": "Oud-Heverlee Leuven",
+      "AwayTeam": "Mechelen",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/11/2026",
+      "HomeTeam": "Antwerp",
+      "AwayTeam": "Lommel SK",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "07/11/2026",
+      "HomeTeam": "RAAL La Louviere",
+      "AwayTeam": "Cercle Brugge",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "08/11/2026",
+      "HomeTeam": "Club Brugge",
+      "AwayTeam": "Anderlecht",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "08/11/2026",
+      "HomeTeam": "Gent",
+      "AwayTeam": "Kortrijk",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/11/2026",
+      "HomeTeam": "St. Gilloise",
+      "AwayTeam": "Genk",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/11/2026",
+      "HomeTeam": "St Truiden",
+      "AwayTeam": "Waregem",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/11/2026",
+      "HomeTeam": "Cercle Brugge",
+      "AwayTeam": "Westerlo",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/11/2026",
+      "HomeTeam": "Charleroi",
+      "AwayTeam": "St Truiden",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "21/11/2026",
+      "HomeTeam": "Genk",
+      "AwayTeam": "RAAL La Louviere",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/11/2026",
+      "HomeTeam": "Mechelen",
+      "AwayTeam": "Club Brugge",
+      "FTHG": 1,
+      "FTAG": 5,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/11/2026",
+      "HomeTeam": "Waregem",
+      "AwayTeam": "Antwerp",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "22/11/2026",
+      "HomeTeam": "Beveren",
+      "AwayTeam": "Gent",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/11/2026",
+      "HomeTeam": "Kortrijk",
+      "AwayTeam": "St. Gilloise",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "22/11/2026",
+      "HomeTeam": "Anderlecht",
+      "AwayTeam": "Oud-Heverlee Leuven",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/11/2026",
+      "HomeTeam": "Lommel SK",
+      "AwayTeam": "Standard",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "27/11/2026",
+      "HomeTeam": "Oud-Heverlee Leuven",
+      "AwayTeam": "Kortrijk",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "28/11/2026",
+      "HomeTeam": "Westerlo",
+      "AwayTeam": "RAAL La Louviere",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "28/11/2026",
+      "HomeTeam": "Cercle Brugge",
+      "AwayTeam": "Mechelen",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/11/2026",
+      "HomeTeam": "Charleroi",
+      "AwayTeam": "Beveren",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "28/11/2026",
+      "HomeTeam": "Lommel SK",
+      "AwayTeam": "Waregem",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "29/11/2026",
+      "HomeTeam": "St Truiden",
+      "AwayTeam": "Genk",
+      "FTHG": 3,
+      "FTAG": 3,
+      "FTR": "D"
+    },
+    {
+      "Date": "29/11/2026",
+      "HomeTeam": "Antwerp",
+      "AwayTeam": "Anderlecht",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "29/11/2026",
+      "HomeTeam": "Standard",
+      "AwayTeam": "Club Brugge",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/11/2026",
+      "HomeTeam": "St. Gilloise",
+      "AwayTeam": "Gent",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/12/2026",
+      "HomeTeam": "Genk",
+      "AwayTeam": "Oud-Heverlee Leuven",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/12/2026",
+      "HomeTeam": "Kortrijk",
+      "AwayTeam": "Lommel SK",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "12/12/2026",
+      "HomeTeam": "RAAL La Louviere",
+      "AwayTeam": "Antwerp",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "12/12/2026",
+      "HomeTeam": "Beveren",
+      "AwayTeam": "Cercle Brugge",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/12/2026",
+      "HomeTeam": "Waregem",
+      "AwayTeam": "Standard",
+      "FTHG": 4,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/12/2026",
+      "HomeTeam": "Anderlecht",
+      "AwayTeam": "Charleroi",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/12/2026",
+      "HomeTeam": "Club Brugge",
+      "AwayTeam": "Westerlo",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/12/2026",
+      "HomeTeam": "Mechelen",
+      "AwayTeam": "St. Gilloise",
+      "FTHG": 0,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "13/12/2026",
+      "HomeTeam": "Gent",
+      "AwayTeam": "St Truiden",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "18/12/2026",
+      "HomeTeam": "Antwerp",
+      "AwayTeam": "Oud-Heverlee Leuven",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/12/2026",
+      "HomeTeam": "Beveren",
+      "AwayTeam": "Mechelen",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/12/2026",
+      "HomeTeam": "Cercle Brugge",
+      "AwayTeam": "Waregem",
+      "FTHG": 3,
+      "FTAG": 3,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/12/2026",
+      "HomeTeam": "Charleroi",
+      "AwayTeam": "Genk",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/12/2026",
+      "HomeTeam": "Lommel SK",
+      "AwayTeam": "RAAL La Louviere",
+      "FTHG": 3,
+      "FTAG": 3,
+      "FTR": "D"
+    },
+    {
+      "Date": "20/12/2026",
+      "HomeTeam": "Standard",
+      "AwayTeam": "Anderlecht",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/12/2026",
+      "HomeTeam": "St Truiden",
+      "AwayTeam": "Kortrijk",
+      "FTHG": 5,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/12/2026",
+      "HomeTeam": "St. Gilloise",
+      "AwayTeam": "Club Brugge",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "20/12/2026",
+      "HomeTeam": "Westerlo",
+      "AwayTeam": "Gent",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/12/2026",
+      "HomeTeam": "Club Brugge",
+      "AwayTeam": "Charleroi",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "26/12/2026",
+      "HomeTeam": "Kortrijk",
+      "AwayTeam": "Cercle Brugge",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/12/2026",
+      "HomeTeam": "Oud-Heverlee Leuven",
+      "AwayTeam": "Westerlo",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "26/12/2026",
+      "HomeTeam": "RAAL La Louviere",
+      "AwayTeam": "Beveren",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/12/2026",
+      "HomeTeam": "Standard",
+      "AwayTeam": "St. Gilloise",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "27/12/2026",
+      "HomeTeam": "Anderlecht",
+      "AwayTeam": "St Truiden",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "27/12/2026",
+      "HomeTeam": "Genk",
+      "AwayTeam": "Lommel SK",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "27/12/2026",
+      "HomeTeam": "Gent",
+      "AwayTeam": "Antwerp",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/12/2026",
+      "HomeTeam": "Mechelen",
+      "AwayTeam": "Waregem",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    }
+  ]
+}

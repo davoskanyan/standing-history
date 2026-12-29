@@ -1,0 +1,2326 @@
+{
+  "matchweekDates": [
+    "08/08/2026",
+    "15/08/2026",
+    "22/08/2026",
+    "28/08/2026",
+    "01/09/2026",
+    "05/09/2026",
+    "12/09/2026",
+    "16/09/2026",
+    "19/09/2026",
+    "26/09/2026",
+    "30/09/2026",
+    "09/10/2026",
+    "24/10/2026",
+    "27/10/2026",
+    "31/10/2026",
+    "14/11/2026",
+    "21/11/2026",
+    "24/11/2026",
+    "28/11/2026",
+    "05/12/2026",
+    "09/12/2026",
+    "19/12/2026",
+    "26/12/2026",
+    "28/12/2026"
+  ],
+  "matches": [
+    {
+      "Date": "08/08/2026",
+      "HomeTeam": "Altrincham",
+      "AwayTeam": "Southend",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "08/08/2026",
+      "HomeTeam": "Boreham Wood",
+      "AwayTeam": "Tamworth",
+      "FTHG": 3,
+      "FTAG": 3,
+      "FTR": "D"
+    },
+    {
+      "Date": "08/08/2026",
+      "HomeTeam": "Boston Utd",
+      "AwayTeam": "Aldershot",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "08/08/2026",
+      "HomeTeam": "Carlisle",
+      "AwayTeam": "Worthing",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "08/08/2026",
+      "HomeTeam": "Eastleigh",
+      "AwayTeam": "Gateshead",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/08/2026",
+      "HomeTeam": "Forest Green",
+      "AwayTeam": "Halifax",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/08/2026",
+      "HomeTeam": "Fylde",
+      "AwayTeam": "Wealdstone",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "08/08/2026",
+      "HomeTeam": "Harrogate",
+      "AwayTeam": "Solihull",
+      "FTHG": 5,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/08/2026",
+      "HomeTeam": "Hartlepool",
+      "AwayTeam": "Barrow",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/08/2026",
+      "HomeTeam": "Hornchurch",
+      "AwayTeam": "Kidderminster",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/08/2026",
+      "HomeTeam": "Scunthorpe",
+      "AwayTeam": "Yeovil",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "08/08/2026",
+      "HomeTeam": "Woking",
+      "AwayTeam": "Sutton",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "15/08/2026",
+      "HomeTeam": "Aldershot",
+      "AwayTeam": "Hartlepool",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "15/08/2026",
+      "HomeTeam": "Barrow",
+      "AwayTeam": "Hornchurch",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "15/08/2026",
+      "HomeTeam": "Gateshead",
+      "AwayTeam": "Woking",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/08/2026",
+      "HomeTeam": "Halifax",
+      "AwayTeam": "Boreham Wood",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "15/08/2026",
+      "HomeTeam": "Kidderminster",
+      "AwayTeam": "Eastleigh",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/08/2026",
+      "HomeTeam": "Solihull",
+      "AwayTeam": "Boston Utd",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "15/08/2026",
+      "HomeTeam": "Southend",
+      "AwayTeam": "Scunthorpe",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/08/2026",
+      "HomeTeam": "Sutton",
+      "AwayTeam": "Altrincham",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/08/2026",
+      "HomeTeam": "Tamworth",
+      "AwayTeam": "Fylde",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "15/08/2026",
+      "HomeTeam": "Wealdstone",
+      "AwayTeam": "Harrogate",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "15/08/2026",
+      "HomeTeam": "Worthing",
+      "AwayTeam": "Forest Green",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "15/08/2026",
+      "HomeTeam": "Yeovil",
+      "AwayTeam": "Carlisle",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "22/08/2026",
+      "HomeTeam": "Boston Utd",
+      "AwayTeam": "Altrincham",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/08/2026",
+      "HomeTeam": "Carlisle",
+      "AwayTeam": "Hornchurch",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/08/2026",
+      "HomeTeam": "Eastleigh",
+      "AwayTeam": "Scunthorpe",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/08/2026",
+      "HomeTeam": "Forest Green",
+      "AwayTeam": "Boreham Wood",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "22/08/2026",
+      "HomeTeam": "Halifax",
+      "AwayTeam": "Tamworth",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/08/2026",
+      "HomeTeam": "Harrogate",
+      "AwayTeam": "Barrow",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "22/08/2026",
+      "HomeTeam": "Kidderminster",
+      "AwayTeam": "Aldershot",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "22/08/2026",
+      "HomeTeam": "Solihull",
+      "AwayTeam": "Southend",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "22/08/2026",
+      "HomeTeam": "Sutton",
+      "AwayTeam": "Hartlepool",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/08/2026",
+      "HomeTeam": "Woking",
+      "AwayTeam": "Fylde",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/08/2026",
+      "HomeTeam": "Worthing",
+      "AwayTeam": "Wealdstone",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/08/2026",
+      "HomeTeam": "Yeovil",
+      "AwayTeam": "Gateshead",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/08/2026",
+      "HomeTeam": "Boreham Wood",
+      "AwayTeam": "Boston Utd",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/08/2026",
+      "HomeTeam": "Aldershot",
+      "AwayTeam": "Harrogate",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/08/2026",
+      "HomeTeam": "Altrincham",
+      "AwayTeam": "Halifax",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/08/2026",
+      "HomeTeam": "Barrow",
+      "AwayTeam": "Yeovil",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "28/08/2026",
+      "HomeTeam": "Fylde",
+      "AwayTeam": "Forest Green",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/08/2026",
+      "HomeTeam": "Gateshead",
+      "AwayTeam": "Sutton",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "28/08/2026",
+      "HomeTeam": "Hartlepool",
+      "AwayTeam": "Eastleigh",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "28/08/2026",
+      "HomeTeam": "Hornchurch",
+      "AwayTeam": "Woking",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/08/2026",
+      "HomeTeam": "Scunthorpe",
+      "AwayTeam": "Solihull",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/08/2026",
+      "HomeTeam": "Southend",
+      "AwayTeam": "Kidderminster",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "28/08/2026",
+      "HomeTeam": "Tamworth",
+      "AwayTeam": "Worthing",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/08/2026",
+      "HomeTeam": "Wealdstone",
+      "AwayTeam": "Carlisle",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "31/08/2026",
+      "HomeTeam": "Boston Utd",
+      "AwayTeam": "Hornchurch",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "31/08/2026",
+      "HomeTeam": "Carlisle",
+      "AwayTeam": "Scunthorpe",
+      "FTHG": 4,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "31/08/2026",
+      "HomeTeam": "Eastleigh",
+      "AwayTeam": "Aldershot",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "31/08/2026",
+      "HomeTeam": "Forest Green",
+      "AwayTeam": "Altrincham",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "31/08/2026",
+      "HomeTeam": "Harrogate",
+      "AwayTeam": "Gateshead",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "31/08/2026",
+      "HomeTeam": "Kidderminster",
+      "AwayTeam": "Barrow",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "31/08/2026",
+      "HomeTeam": "Solihull",
+      "AwayTeam": "Fylde",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "31/08/2026",
+      "HomeTeam": "Sutton",
+      "AwayTeam": "Wealdstone",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "31/08/2026",
+      "HomeTeam": "Woking",
+      "AwayTeam": "Southend",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "31/08/2026",
+      "HomeTeam": "Worthing",
+      "AwayTeam": "Boreham Wood",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "31/08/2026",
+      "HomeTeam": "Yeovil",
+      "AwayTeam": "Tamworth",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/09/2026",
+      "HomeTeam": "Halifax",
+      "AwayTeam": "Hartlepool",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/09/2026",
+      "HomeTeam": "Altrincham",
+      "AwayTeam": "Eastleigh",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/09/2026",
+      "HomeTeam": "Aldershot",
+      "AwayTeam": "Halifax",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/09/2026",
+      "HomeTeam": "Southend",
+      "AwayTeam": "Yeovil",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/09/2026",
+      "HomeTeam": "Barrow",
+      "AwayTeam": "Sutton",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/09/2026",
+      "HomeTeam": "Fylde",
+      "AwayTeam": "Worthing",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/09/2026",
+      "HomeTeam": "Gateshead",
+      "AwayTeam": "Solihull",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/09/2026",
+      "HomeTeam": "Hartlepool",
+      "AwayTeam": "Woking",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/09/2026",
+      "HomeTeam": "Hornchurch",
+      "AwayTeam": "Forest Green",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "05/09/2026",
+      "HomeTeam": "Scunthorpe",
+      "AwayTeam": "Harrogate",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "05/09/2026",
+      "HomeTeam": "Tamworth",
+      "AwayTeam": "Boston Utd",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/09/2026",
+      "HomeTeam": "Wealdstone",
+      "AwayTeam": "Kidderminster",
+      "FTHG": 1,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "05/09/2026",
+      "HomeTeam": "Boreham Wood",
+      "AwayTeam": "Carlisle",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/09/2026",
+      "HomeTeam": "Kidderminster",
+      "AwayTeam": "Hartlepool",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/09/2026",
+      "HomeTeam": "Harrogate",
+      "AwayTeam": "Tamworth",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/09/2026",
+      "HomeTeam": "Worthing",
+      "AwayTeam": "Barrow",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "12/09/2026",
+      "HomeTeam": "Boston Utd",
+      "AwayTeam": "Wealdstone",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/09/2026",
+      "HomeTeam": "Eastleigh",
+      "AwayTeam": "Boreham Wood",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "12/09/2026",
+      "HomeTeam": "Forest Green",
+      "AwayTeam": "Gateshead",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/09/2026",
+      "HomeTeam": "Halifax",
+      "AwayTeam": "Hornchurch",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/09/2026",
+      "HomeTeam": "Solihull",
+      "AwayTeam": "Aldershot",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/09/2026",
+      "HomeTeam": "Sutton",
+      "AwayTeam": "Scunthorpe",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/09/2026",
+      "HomeTeam": "Woking",
+      "AwayTeam": "Altrincham",
+      "FTHG": 5,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/09/2026",
+      "HomeTeam": "Yeovil",
+      "AwayTeam": "Fylde",
+      "FTHG": 1,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/09/2026",
+      "HomeTeam": "Carlisle",
+      "AwayTeam": "Southend",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "15/09/2026",
+      "HomeTeam": "Aldershot",
+      "AwayTeam": "Yeovil",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "15/09/2026",
+      "HomeTeam": "Boston Utd",
+      "AwayTeam": "Woking",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "15/09/2026",
+      "HomeTeam": "Carlisle",
+      "AwayTeam": "Forest Green",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "15/09/2026",
+      "HomeTeam": "Harrogate",
+      "AwayTeam": "Fylde",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "15/09/2026",
+      "HomeTeam": "Solihull",
+      "AwayTeam": "Barrow",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/09/2026",
+      "HomeTeam": "Southend",
+      "AwayTeam": "Tamworth",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/09/2026",
+      "HomeTeam": "Sutton",
+      "AwayTeam": "Eastleigh",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/09/2026",
+      "HomeTeam": "Wealdstone",
+      "AwayTeam": "Halifax",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "15/09/2026",
+      "HomeTeam": "Worthing",
+      "AwayTeam": "Hornchurch",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/09/2026",
+      "HomeTeam": "Altrincham",
+      "AwayTeam": "Hartlepool",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/09/2026",
+      "HomeTeam": "Kidderminster",
+      "AwayTeam": "Gateshead",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/09/2026",
+      "HomeTeam": "Scunthorpe",
+      "AwayTeam": "Boreham Wood",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "18/09/2026",
+      "HomeTeam": "Yeovil",
+      "AwayTeam": "Solihull",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/09/2026",
+      "HomeTeam": "Hartlepool",
+      "AwayTeam": "Worthing",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/09/2026",
+      "HomeTeam": "Tamworth",
+      "AwayTeam": "Wealdstone",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/09/2026",
+      "HomeTeam": "Barrow",
+      "AwayTeam": "Aldershot",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/09/2026",
+      "HomeTeam": "Boreham Wood",
+      "AwayTeam": "Harrogate",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/09/2026",
+      "HomeTeam": "Eastleigh",
+      "AwayTeam": "Carlisle",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/09/2026",
+      "HomeTeam": "Forest Green",
+      "AwayTeam": "Boston Utd",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/09/2026",
+      "HomeTeam": "Fylde",
+      "AwayTeam": "Altrincham",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/09/2026",
+      "HomeTeam": "Gateshead",
+      "AwayTeam": "Southend",
+      "FTHG": 1,
+      "FTAG": 6,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/09/2026",
+      "HomeTeam": "Halifax",
+      "AwayTeam": "Sutton",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/09/2026",
+      "HomeTeam": "Woking",
+      "AwayTeam": "Kidderminster",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/09/2026",
+      "HomeTeam": "Hornchurch",
+      "AwayTeam": "Scunthorpe",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/09/2026",
+      "HomeTeam": "Aldershot",
+      "AwayTeam": "Tamworth",
+      "FTHG": 5,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/09/2026",
+      "HomeTeam": "Altrincham",
+      "AwayTeam": "Hornchurch",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/09/2026",
+      "HomeTeam": "Boston Utd",
+      "AwayTeam": "Fylde",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/09/2026",
+      "HomeTeam": "Carlisle",
+      "AwayTeam": "Woking",
+      "FTHG": 2,
+      "FTAG": 5,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/09/2026",
+      "HomeTeam": "Harrogate",
+      "AwayTeam": "Eastleigh",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/09/2026",
+      "HomeTeam": "Kidderminster",
+      "AwayTeam": "Yeovil",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/09/2026",
+      "HomeTeam": "Scunthorpe",
+      "AwayTeam": "Hartlepool",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/09/2026",
+      "HomeTeam": "Solihull",
+      "AwayTeam": "Boreham Wood",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/09/2026",
+      "HomeTeam": "Southend",
+      "AwayTeam": "Barrow",
+      "FTHG": 2,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/09/2026",
+      "HomeTeam": "Sutton",
+      "AwayTeam": "Forest Green",
+      "FTHG": 3,
+      "FTAG": 3,
+      "FTR": "D"
+    },
+    {
+      "Date": "26/09/2026",
+      "HomeTeam": "Wealdstone",
+      "AwayTeam": "Gateshead",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/09/2026",
+      "HomeTeam": "Worthing",
+      "AwayTeam": "Halifax",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/09/2026",
+      "HomeTeam": "Boreham Wood",
+      "AwayTeam": "Kidderminster",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/09/2026",
+      "HomeTeam": "Barrow",
+      "AwayTeam": "Scunthorpe",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/09/2026",
+      "HomeTeam": "Forest Green",
+      "AwayTeam": "Wealdstone",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "29/09/2026",
+      "HomeTeam": "Fylde",
+      "AwayTeam": "Carlisle",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "29/09/2026",
+      "HomeTeam": "Gateshead",
+      "AwayTeam": "Altrincham",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "29/09/2026",
+      "HomeTeam": "Halifax",
+      "AwayTeam": "Boston Utd",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "29/09/2026",
+      "HomeTeam": "Hartlepool",
+      "AwayTeam": "Harrogate",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "29/09/2026",
+      "HomeTeam": "Hornchurch",
+      "AwayTeam": "Aldershot",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/09/2026",
+      "HomeTeam": "Woking",
+      "AwayTeam": "Solihull",
+      "FTHG": 2,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "29/09/2026",
+      "HomeTeam": "Yeovil",
+      "AwayTeam": "Worthing",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "30/09/2026",
+      "HomeTeam": "Eastleigh",
+      "AwayTeam": "Southend",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "30/09/2026",
+      "HomeTeam": "Tamworth",
+      "AwayTeam": "Sutton",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/10/2026",
+      "HomeTeam": "Aldershot",
+      "AwayTeam": "Carlisle",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/10/2026",
+      "HomeTeam": "Barrow",
+      "AwayTeam": "Wealdstone",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/10/2026",
+      "HomeTeam": "Boreham Wood",
+      "AwayTeam": "Altrincham",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/10/2026",
+      "HomeTeam": "Eastleigh",
+      "AwayTeam": "Woking",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/10/2026",
+      "HomeTeam": "Gateshead",
+      "AwayTeam": "Worthing",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/10/2026",
+      "HomeTeam": "Harrogate",
+      "AwayTeam": "Hornchurch",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/10/2026",
+      "HomeTeam": "Hartlepool",
+      "AwayTeam": "Tamworth",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/10/2026",
+      "HomeTeam": "Kidderminster",
+      "AwayTeam": "Sutton",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "03/10/2026",
+      "HomeTeam": "Solihull",
+      "AwayTeam": "Halifax",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/10/2026",
+      "HomeTeam": "Southend",
+      "AwayTeam": "Fylde",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/10/2026",
+      "HomeTeam": "Yeovil",
+      "AwayTeam": "Boston Utd",
+      "FTHG": 6,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/10/2026",
+      "HomeTeam": "Sutton",
+      "AwayTeam": "Boreham Wood",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "10/10/2026",
+      "HomeTeam": "Altrincham",
+      "AwayTeam": "Aldershot",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/10/2026",
+      "HomeTeam": "Carlisle",
+      "AwayTeam": "Kidderminster",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "10/10/2026",
+      "HomeTeam": "Boston Utd",
+      "AwayTeam": "Southend",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "10/10/2026",
+      "HomeTeam": "Fylde",
+      "AwayTeam": "Scunthorpe",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/10/2026",
+      "HomeTeam": "Halifax",
+      "AwayTeam": "Gateshead",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/10/2026",
+      "HomeTeam": "Hornchurch",
+      "AwayTeam": "Eastleigh",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/10/2026",
+      "HomeTeam": "Tamworth",
+      "AwayTeam": "Barrow",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "10/10/2026",
+      "HomeTeam": "Wealdstone",
+      "AwayTeam": "Yeovil",
+      "FTHG": 0,
+      "FTAG": 6,
+      "FTR": "A"
+    },
+    {
+      "Date": "10/10/2026",
+      "HomeTeam": "Woking",
+      "AwayTeam": "Harrogate",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "10/10/2026",
+      "HomeTeam": "Worthing",
+      "AwayTeam": "Solihull",
+      "FTHG": 5,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/10/2026",
+      "HomeTeam": "Forest Green",
+      "AwayTeam": "Hartlepool",
+      "FTHG": 2,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "24/10/2026",
+      "HomeTeam": "Eastleigh",
+      "AwayTeam": "Boston Utd",
+      "FTHG": 4,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/10/2026",
+      "HomeTeam": "Harrogate",
+      "AwayTeam": "Sutton",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/10/2026",
+      "HomeTeam": "Aldershot",
+      "AwayTeam": "Wealdstone",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "24/10/2026",
+      "HomeTeam": "Boreham Wood",
+      "AwayTeam": "Fylde",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/10/2026",
+      "HomeTeam": "Hartlepool",
+      "AwayTeam": "Hornchurch",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/10/2026",
+      "HomeTeam": "Scunthorpe",
+      "AwayTeam": "Woking",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "24/10/2026",
+      "HomeTeam": "Solihull",
+      "AwayTeam": "Carlisle",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "24/10/2026",
+      "HomeTeam": "Southend",
+      "AwayTeam": "Halifax",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "24/10/2026",
+      "HomeTeam": "Yeovil",
+      "AwayTeam": "Altrincham",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "24/10/2026",
+      "HomeTeam": "Kidderminster",
+      "AwayTeam": "Worthing",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "27/10/2026",
+      "HomeTeam": "Altrincham",
+      "AwayTeam": "Kidderminster",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "27/10/2026",
+      "HomeTeam": "Boston Utd",
+      "AwayTeam": "Gateshead",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/10/2026",
+      "HomeTeam": "Fylde",
+      "AwayTeam": "Hartlepool",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/10/2026",
+      "HomeTeam": "Halifax",
+      "AwayTeam": "Barrow",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "27/10/2026",
+      "HomeTeam": "Hornchurch",
+      "AwayTeam": "Yeovil",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "27/10/2026",
+      "HomeTeam": "Tamworth",
+      "AwayTeam": "Scunthorpe",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/10/2026",
+      "HomeTeam": "Wealdstone",
+      "AwayTeam": "Solihull",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "27/10/2026",
+      "HomeTeam": "Woking",
+      "AwayTeam": "Boreham Wood",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "27/10/2026",
+      "HomeTeam": "Worthing",
+      "AwayTeam": "Southend",
+      "FTHG": 3,
+      "FTAG": 3,
+      "FTR": "D"
+    },
+    {
+      "Date": "28/10/2026",
+      "HomeTeam": "Carlisle",
+      "AwayTeam": "Harrogate",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/10/2026",
+      "HomeTeam": "Forest Green",
+      "AwayTeam": "Eastleigh",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/10/2026",
+      "HomeTeam": "Sutton",
+      "AwayTeam": "Aldershot",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/10/2026",
+      "HomeTeam": "Fylde",
+      "AwayTeam": "Hornchurch",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "31/10/2026",
+      "HomeTeam": "Forest Green",
+      "AwayTeam": "Harrogate",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "31/10/2026",
+      "HomeTeam": "Halifax",
+      "AwayTeam": "Yeovil",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "31/10/2026",
+      "HomeTeam": "Aldershot",
+      "AwayTeam": "Gateshead",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "31/10/2026",
+      "HomeTeam": "Altrincham",
+      "AwayTeam": "Carlisle",
+      "FTHG": 2,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "31/10/2026",
+      "HomeTeam": "Barrow",
+      "AwayTeam": "Eastleigh",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "31/10/2026",
+      "HomeTeam": "Boreham Wood",
+      "AwayTeam": "Hartlepool",
+      "FTHG": 4,
+      "FTAG": 3,
+      "FTR": "H"
+    },
+    {
+      "Date": "31/10/2026",
+      "HomeTeam": "Solihull",
+      "AwayTeam": "Kidderminster",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "31/10/2026",
+      "HomeTeam": "Tamworth",
+      "AwayTeam": "Woking",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "31/10/2026",
+      "HomeTeam": "Wealdstone",
+      "AwayTeam": "Southend",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "31/10/2026",
+      "HomeTeam": "Worthing",
+      "AwayTeam": "Sutton",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "31/10/2026",
+      "HomeTeam": "Boston Utd",
+      "AwayTeam": "Scunthorpe",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/11/2026",
+      "HomeTeam": "Carlisle",
+      "AwayTeam": "Boston Utd",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/11/2026",
+      "HomeTeam": "Eastleigh",
+      "AwayTeam": "Fylde",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "14/11/2026",
+      "HomeTeam": "Gateshead",
+      "AwayTeam": "Barrow",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "14/11/2026",
+      "HomeTeam": "Harrogate",
+      "AwayTeam": "Altrincham",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/11/2026",
+      "HomeTeam": "Hartlepool",
+      "AwayTeam": "Wealdstone",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "14/11/2026",
+      "HomeTeam": "Hornchurch",
+      "AwayTeam": "Tamworth",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/11/2026",
+      "HomeTeam": "Kidderminster",
+      "AwayTeam": "Halifax",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "14/11/2026",
+      "HomeTeam": "Scunthorpe",
+      "AwayTeam": "Worthing",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "14/11/2026",
+      "HomeTeam": "Southend",
+      "AwayTeam": "Aldershot",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/11/2026",
+      "HomeTeam": "Sutton",
+      "AwayTeam": "Solihull",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "14/11/2026",
+      "HomeTeam": "Yeovil",
+      "AwayTeam": "Boreham Wood",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "20/11/2026",
+      "HomeTeam": "Southend",
+      "AwayTeam": "Boreham Wood",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/11/2026",
+      "HomeTeam": "Solihull",
+      "AwayTeam": "Altrincham",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/11/2026",
+      "HomeTeam": "Tamworth",
+      "AwayTeam": "Eastleigh",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/11/2026",
+      "HomeTeam": "Aldershot",
+      "AwayTeam": "Scunthorpe",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/11/2026",
+      "HomeTeam": "Barrow",
+      "AwayTeam": "Carlisle",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/11/2026",
+      "HomeTeam": "Gateshead",
+      "AwayTeam": "Hartlepool",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/11/2026",
+      "HomeTeam": "Halifax",
+      "AwayTeam": "Woking",
+      "FTHG": 5,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/11/2026",
+      "HomeTeam": "Kidderminster",
+      "AwayTeam": "Fylde",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "21/11/2026",
+      "HomeTeam": "Sutton",
+      "AwayTeam": "Boston Utd",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/11/2026",
+      "HomeTeam": "Wealdstone",
+      "AwayTeam": "Hornchurch",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/11/2026",
+      "HomeTeam": "Worthing",
+      "AwayTeam": "Harrogate",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/11/2026",
+      "HomeTeam": "Yeovil",
+      "AwayTeam": "Forest Green",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/11/2026",
+      "HomeTeam": "Altrincham",
+      "AwayTeam": "Wealdstone",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/11/2026",
+      "HomeTeam": "Boston Utd",
+      "AwayTeam": "Barrow",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "24/11/2026",
+      "HomeTeam": "Carlisle",
+      "AwayTeam": "Tamworth",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "24/11/2026",
+      "HomeTeam": "Eastleigh",
+      "AwayTeam": "Yeovil",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "24/11/2026",
+      "HomeTeam": "Forest Green",
+      "AwayTeam": "Southend",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "24/11/2026",
+      "HomeTeam": "Fylde",
+      "AwayTeam": "Halifax",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "24/11/2026",
+      "HomeTeam": "Hornchurch",
+      "AwayTeam": "Sutton",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "24/11/2026",
+      "HomeTeam": "Scunthorpe",
+      "AwayTeam": "Gateshead",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "24/11/2026",
+      "HomeTeam": "Woking",
+      "AwayTeam": "Worthing",
+      "FTHG": 4,
+      "FTAG": 3,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/11/2026",
+      "HomeTeam": "Boreham Wood",
+      "AwayTeam": "Aldershot",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/11/2026",
+      "HomeTeam": "Harrogate",
+      "AwayTeam": "Kidderminster",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/11/2026",
+      "HomeTeam": "Hartlepool",
+      "AwayTeam": "Solihull",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/11/2026",
+      "HomeTeam": "Scunthorpe",
+      "AwayTeam": "Wealdstone",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/11/2026",
+      "HomeTeam": "Fylde",
+      "AwayTeam": "Aldershot",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "28/11/2026",
+      "HomeTeam": "Woking",
+      "AwayTeam": "Barrow",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "28/11/2026",
+      "HomeTeam": "Altrincham",
+      "AwayTeam": "Worthing",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "28/11/2026",
+      "HomeTeam": "Boreham Wood",
+      "AwayTeam": "Gateshead",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/11/2026",
+      "HomeTeam": "Boston Utd",
+      "AwayTeam": "Kidderminster",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "28/11/2026",
+      "HomeTeam": "Carlisle",
+      "AwayTeam": "Sutton",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/11/2026",
+      "HomeTeam": "Eastleigh",
+      "AwayTeam": "Halifax",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/11/2026",
+      "HomeTeam": "Forest Green",
+      "AwayTeam": "Tamworth",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/11/2026",
+      "HomeTeam": "Hornchurch",
+      "AwayTeam": "Solihull",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/11/2026",
+      "HomeTeam": "Hartlepool",
+      "AwayTeam": "Southend",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "04/12/2026",
+      "HomeTeam": "Wealdstone",
+      "AwayTeam": "Woking",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/12/2026",
+      "HomeTeam": "Gateshead",
+      "AwayTeam": "Hornchurch",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/12/2026",
+      "HomeTeam": "Aldershot",
+      "AwayTeam": "Forest Green",
+      "FTHG": 2,
+      "FTAG": 5,
+      "FTR": "A"
+    },
+    {
+      "Date": "05/12/2026",
+      "HomeTeam": "Solihull",
+      "AwayTeam": "Eastleigh",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/12/2026",
+      "HomeTeam": "Southend",
+      "AwayTeam": "Harrogate",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/12/2026",
+      "HomeTeam": "Tamworth",
+      "AwayTeam": "Altrincham",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/12/2026",
+      "HomeTeam": "Worthing",
+      "AwayTeam": "Boston Utd",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/12/2026",
+      "HomeTeam": "Yeovil",
+      "AwayTeam": "Hartlepool",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "08/12/2026",
+      "HomeTeam": "Boreham Wood",
+      "AwayTeam": "Sutton",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "08/12/2026",
+      "HomeTeam": "Aldershot",
+      "AwayTeam": "Altrincham",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/12/2026",
+      "HomeTeam": "Eastleigh",
+      "AwayTeam": "Hornchurch",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/12/2026",
+      "HomeTeam": "Harrogate",
+      "AwayTeam": "Woking",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "08/12/2026",
+      "HomeTeam": "Hartlepool",
+      "AwayTeam": "Forest Green",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "08/12/2026",
+      "HomeTeam": "Kidderminster",
+      "AwayTeam": "Carlisle",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "08/12/2026",
+      "HomeTeam": "Solihull",
+      "AwayTeam": "Worthing",
+      "FTHG": 4,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/12/2026",
+      "HomeTeam": "Southend",
+      "AwayTeam": "Boston Utd",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/12/2026",
+      "HomeTeam": "Barrow",
+      "AwayTeam": "Tamworth",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/12/2026",
+      "HomeTeam": "Gateshead",
+      "AwayTeam": "Halifax",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "09/12/2026",
+      "HomeTeam": "Scunthorpe",
+      "AwayTeam": "Fylde",
+      "FTHG": 4,
+      "FTAG": 5,
+      "FTR": "A"
+    },
+    {
+      "Date": "09/12/2026",
+      "HomeTeam": "Yeovil",
+      "AwayTeam": "Wealdstone",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "18/12/2026",
+      "HomeTeam": "Fylde",
+      "AwayTeam": "Southend",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/12/2026",
+      "HomeTeam": "Boston Utd",
+      "AwayTeam": "Yeovil",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/12/2026",
+      "HomeTeam": "Hornchurch",
+      "AwayTeam": "Harrogate",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/12/2026",
+      "HomeTeam": "Sutton",
+      "AwayTeam": "Kidderminster",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/12/2026",
+      "HomeTeam": "Woking",
+      "AwayTeam": "Eastleigh",
+      "FTHG": 4,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/12/2026",
+      "HomeTeam": "Altrincham",
+      "AwayTeam": "Boreham Wood",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/12/2026",
+      "HomeTeam": "Forest Green",
+      "AwayTeam": "Scunthorpe",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/12/2026",
+      "HomeTeam": "Worthing",
+      "AwayTeam": "Gateshead",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/12/2026",
+      "HomeTeam": "Tamworth",
+      "AwayTeam": "Hartlepool",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "20/12/2026",
+      "HomeTeam": "Halifax",
+      "AwayTeam": "Solihull",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/12/2026",
+      "HomeTeam": "Wealdstone",
+      "AwayTeam": "Barrow",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "20/12/2026",
+      "HomeTeam": "Carlisle",
+      "AwayTeam": "Aldershot",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/12/2026",
+      "HomeTeam": "Aldershot",
+      "AwayTeam": "Woking",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/12/2026",
+      "HomeTeam": "Eastleigh",
+      "AwayTeam": "Worthing",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/12/2026",
+      "HomeTeam": "Boreham Wood",
+      "AwayTeam": "Wealdstone",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "26/12/2026",
+      "HomeTeam": "Gateshead",
+      "AwayTeam": "Carlisle",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/12/2026",
+      "HomeTeam": "Harrogate",
+      "AwayTeam": "Halifax",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/12/2026",
+      "HomeTeam": "Hartlepool",
+      "AwayTeam": "Boston Utd",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/12/2026",
+      "HomeTeam": "Kidderminster",
+      "AwayTeam": "Forest Green",
+      "FTHG": 0,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/12/2026",
+      "HomeTeam": "Scunthorpe",
+      "AwayTeam": "Altrincham",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/12/2026",
+      "HomeTeam": "Solihull",
+      "AwayTeam": "Tamworth",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/12/2026",
+      "HomeTeam": "Southend",
+      "AwayTeam": "Hornchurch",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/12/2026",
+      "HomeTeam": "Yeovil",
+      "AwayTeam": "Sutton",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/12/2026",
+      "HomeTeam": "Altrincham",
+      "AwayTeam": "Barrow",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "28/12/2026",
+      "HomeTeam": "Carlisle",
+      "AwayTeam": "Hartlepool",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "28/12/2026",
+      "HomeTeam": "Fylde",
+      "AwayTeam": "Gateshead",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/12/2026",
+      "HomeTeam": "Halifax",
+      "AwayTeam": "Scunthorpe",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "28/12/2026",
+      "HomeTeam": "Hornchurch",
+      "AwayTeam": "Boreham Wood",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "28/12/2026",
+      "HomeTeam": "Sutton",
+      "AwayTeam": "Southend",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "28/12/2026",
+      "HomeTeam": "Tamworth",
+      "AwayTeam": "Kidderminster",
+      "FTHG": 2,
+      "FTAG": 6,
+      "FTR": "A"
+    },
+    {
+      "Date": "28/12/2026",
+      "HomeTeam": "Woking",
+      "AwayTeam": "Yeovil",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/12/2026",
+      "HomeTeam": "Worthing",
+      "AwayTeam": "Aldershot",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    }
+  ]
+}

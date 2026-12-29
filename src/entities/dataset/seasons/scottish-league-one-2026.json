@@ -1,0 +1,826 @@
+{
+  "matchweekDates": [
+    "01/08/2026",
+    "08/08/2026",
+    "22/08/2026",
+    "29/08/2026",
+    "05/09/2026",
+    "12/09/2026",
+    "19/09/2026",
+    "03/10/2026",
+    "10/10/2026",
+    "17/10/2026",
+    "24/10/2026",
+    "31/10/2026",
+    "07/11/2026",
+    "14/11/2026",
+    "21/11/2026",
+    "05/12/2026",
+    "12/12/2026",
+    "15/12/2026",
+    "19/12/2026",
+    "26/12/2026"
+  ],
+  "matches": [
+    {
+      "Date": "01/08/2026",
+      "HomeTeam": "Alloa",
+      "AwayTeam": "East Fife",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "01/08/2026",
+      "HomeTeam": "Cove Rangers",
+      "AwayTeam": "Airdrie Utd",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "01/08/2026",
+      "HomeTeam": "East Kilbride",
+      "AwayTeam": "Queen of Sth",
+      "FTHG": 5,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/08/2026",
+      "HomeTeam": "Montrose",
+      "AwayTeam": "Hamilton",
+      "FTHG": 0,
+      "FTAG": 5,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/08/2026",
+      "HomeTeam": "Peterhead",
+      "AwayTeam": "Ross County",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "08/08/2026",
+      "HomeTeam": "Airdrie Utd",
+      "AwayTeam": "East Kilbride",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "08/08/2026",
+      "HomeTeam": "East Fife",
+      "AwayTeam": "Cove Rangers",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/08/2026",
+      "HomeTeam": "Hamilton",
+      "AwayTeam": "Alloa",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/08/2026",
+      "HomeTeam": "Queen of Sth",
+      "AwayTeam": "Peterhead",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "08/08/2026",
+      "HomeTeam": "Ross County",
+      "AwayTeam": "Montrose",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/08/2026",
+      "HomeTeam": "Alloa",
+      "AwayTeam": "Montrose",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/08/2026",
+      "HomeTeam": "East Kilbride",
+      "AwayTeam": "Cove Rangers",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/08/2026",
+      "HomeTeam": "Hamilton",
+      "AwayTeam": "Airdrie Utd",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/08/2026",
+      "HomeTeam": "Peterhead",
+      "AwayTeam": "East Fife",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/08/2026",
+      "HomeTeam": "Airdrie Utd",
+      "AwayTeam": "Ross County",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "22/08/2026",
+      "HomeTeam": "Cove Rangers",
+      "AwayTeam": "Peterhead",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/08/2026",
+      "HomeTeam": "East Fife",
+      "AwayTeam": "Hamilton",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "22/08/2026",
+      "HomeTeam": "Montrose",
+      "AwayTeam": "East Kilbride",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/08/2026",
+      "HomeTeam": "Queen of Sth",
+      "AwayTeam": "Alloa",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "29/08/2026",
+      "HomeTeam": "Airdrie Utd",
+      "AwayTeam": "East Fife",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "29/08/2026",
+      "HomeTeam": "Alloa",
+      "AwayTeam": "Peterhead",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "29/08/2026",
+      "HomeTeam": "Hamilton",
+      "AwayTeam": "Cove Rangers",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/08/2026",
+      "HomeTeam": "Montrose",
+      "AwayTeam": "Queen of Sth",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/08/2026",
+      "HomeTeam": "Ross County",
+      "AwayTeam": "East Kilbride",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/09/2026",
+      "HomeTeam": "Cove Rangers",
+      "AwayTeam": "Alloa",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/09/2026",
+      "HomeTeam": "East Fife",
+      "AwayTeam": "Ross County",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/09/2026",
+      "HomeTeam": "East Kilbride",
+      "AwayTeam": "Hamilton",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "05/09/2026",
+      "HomeTeam": "Peterhead",
+      "AwayTeam": "Montrose",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "05/09/2026",
+      "HomeTeam": "Queen of Sth",
+      "AwayTeam": "Airdrie Utd",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/09/2026",
+      "HomeTeam": "Airdrie Utd",
+      "AwayTeam": "Alloa",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/09/2026",
+      "HomeTeam": "East Kilbride",
+      "AwayTeam": "Peterhead",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/09/2026",
+      "HomeTeam": "Montrose",
+      "AwayTeam": "Cove Rangers",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/09/2026",
+      "HomeTeam": "Queen of Sth",
+      "AwayTeam": "East Fife",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "15/09/2026",
+      "HomeTeam": "Ross County",
+      "AwayTeam": "Queen of Sth",
+      "FTHG": 8,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/09/2026",
+      "HomeTeam": "Alloa",
+      "AwayTeam": "East Kilbride",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/09/2026",
+      "HomeTeam": "Cove Rangers",
+      "AwayTeam": "Ross County",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/09/2026",
+      "HomeTeam": "East Fife",
+      "AwayTeam": "Montrose",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/09/2026",
+      "HomeTeam": "Hamilton",
+      "AwayTeam": "Queen of Sth",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/09/2026",
+      "HomeTeam": "Peterhead",
+      "AwayTeam": "Airdrie Utd",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/10/2026",
+      "HomeTeam": "Airdrie Utd",
+      "AwayTeam": "Montrose",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/10/2026",
+      "HomeTeam": "East Fife",
+      "AwayTeam": "East Kilbride",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/10/2026",
+      "HomeTeam": "Queen of Sth",
+      "AwayTeam": "Cove Rangers",
+      "FTHG": 4,
+      "FTAG": 3,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/10/2026",
+      "HomeTeam": "Ross County",
+      "AwayTeam": "Alloa",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/10/2026",
+      "HomeTeam": "Hamilton",
+      "AwayTeam": "Peterhead",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/10/2026",
+      "HomeTeam": "Alloa",
+      "AwayTeam": "Hamilton",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "10/10/2026",
+      "HomeTeam": "Cove Rangers",
+      "AwayTeam": "East Fife",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "10/10/2026",
+      "HomeTeam": "East Kilbride",
+      "AwayTeam": "Airdrie Utd",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "10/10/2026",
+      "HomeTeam": "Montrose",
+      "AwayTeam": "Ross County",
+      "FTHG": 0,
+      "FTAG": 5,
+      "FTR": "A"
+    },
+    {
+      "Date": "10/10/2026",
+      "HomeTeam": "Peterhead",
+      "AwayTeam": "Queen of Sth",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "17/10/2026",
+      "HomeTeam": "East Fife",
+      "AwayTeam": "Alloa",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "17/10/2026",
+      "HomeTeam": "East Kilbride",
+      "AwayTeam": "Montrose",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "17/10/2026",
+      "HomeTeam": "Peterhead",
+      "AwayTeam": "Cove Rangers",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/10/2026",
+      "HomeTeam": "Queen of Sth",
+      "AwayTeam": "Ross County",
+      "FTHG": 1,
+      "FTAG": 7,
+      "FTR": "A"
+    },
+    {
+      "Date": "17/10/2026",
+      "HomeTeam": "Airdrie Utd",
+      "AwayTeam": "Hamilton",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "24/10/2026",
+      "HomeTeam": "Alloa",
+      "AwayTeam": "Queen of Sth",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "24/10/2026",
+      "HomeTeam": "Hamilton",
+      "AwayTeam": "East Fife",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/10/2026",
+      "HomeTeam": "Montrose",
+      "AwayTeam": "Peterhead",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/10/2026",
+      "HomeTeam": "Ross County",
+      "AwayTeam": "Airdrie Utd",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/10/2026",
+      "HomeTeam": "Ross County",
+      "AwayTeam": "Hamilton",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "31/10/2026",
+      "HomeTeam": "Airdrie Utd",
+      "AwayTeam": "Cove Rangers",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "31/10/2026",
+      "HomeTeam": "East Fife",
+      "AwayTeam": "Queen of Sth",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "31/10/2026",
+      "HomeTeam": "East Kilbride",
+      "AwayTeam": "Ross County",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "31/10/2026",
+      "HomeTeam": "Hamilton",
+      "AwayTeam": "Montrose",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "31/10/2026",
+      "HomeTeam": "Peterhead",
+      "AwayTeam": "Alloa",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/11/2026",
+      "HomeTeam": "Alloa",
+      "AwayTeam": "Airdrie Utd",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "07/11/2026",
+      "HomeTeam": "Cove Rangers",
+      "AwayTeam": "Hamilton",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/11/2026",
+      "HomeTeam": "Montrose",
+      "AwayTeam": "East Fife",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "07/11/2026",
+      "HomeTeam": "Queen of Sth",
+      "AwayTeam": "East Kilbride",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "07/11/2026",
+      "HomeTeam": "Ross County",
+      "AwayTeam": "Peterhead",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/11/2026",
+      "HomeTeam": "Airdrie Utd",
+      "AwayTeam": "Queen of Sth",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/11/2026",
+      "HomeTeam": "Cove Rangers",
+      "AwayTeam": "Montrose",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/11/2026",
+      "HomeTeam": "East Fife",
+      "AwayTeam": "Peterhead",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/11/2026",
+      "HomeTeam": "East Kilbride",
+      "AwayTeam": "Alloa",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/11/2026",
+      "HomeTeam": "Hamilton",
+      "AwayTeam": "Ross County",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/11/2026",
+      "HomeTeam": "East Fife",
+      "AwayTeam": "Airdrie Utd",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/11/2026",
+      "HomeTeam": "Peterhead",
+      "AwayTeam": "East Kilbride",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/11/2026",
+      "HomeTeam": "Queen of Sth",
+      "AwayTeam": "Hamilton",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/11/2026",
+      "HomeTeam": "Ross County",
+      "AwayTeam": "Cove Rangers",
+      "FTHG": 5,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/11/2026",
+      "HomeTeam": "Montrose",
+      "AwayTeam": "Alloa",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/12/2026",
+      "HomeTeam": "Airdrie Utd",
+      "AwayTeam": "Peterhead",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/12/2026",
+      "HomeTeam": "Alloa",
+      "AwayTeam": "Cove Rangers",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "05/12/2026",
+      "HomeTeam": "Hamilton",
+      "AwayTeam": "East Kilbride",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/12/2026",
+      "HomeTeam": "Queen of Sth",
+      "AwayTeam": "Montrose",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/12/2026",
+      "HomeTeam": "Ross County",
+      "AwayTeam": "East Fife",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/12/2026",
+      "HomeTeam": "Alloa",
+      "AwayTeam": "Ross County",
+      "FTHG": 2,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/12/2026",
+      "HomeTeam": "Cove Rangers",
+      "AwayTeam": "Queen of Sth",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "12/12/2026",
+      "HomeTeam": "Montrose",
+      "AwayTeam": "Airdrie Utd",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/12/2026",
+      "HomeTeam": "Peterhead",
+      "AwayTeam": "Hamilton",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "12/12/2026",
+      "HomeTeam": "East Kilbride",
+      "AwayTeam": "East Fife",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/12/2026",
+      "HomeTeam": "Cove Rangers",
+      "AwayTeam": "East Kilbride",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/12/2026",
+      "HomeTeam": "Airdrie Utd",
+      "AwayTeam": "Ross County",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/12/2026",
+      "HomeTeam": "East Fife",
+      "AwayTeam": "Cove Rangers",
+      "FTHG": 0,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/12/2026",
+      "HomeTeam": "Hamilton",
+      "AwayTeam": "Alloa",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/12/2026",
+      "HomeTeam": "Montrose",
+      "AwayTeam": "East Kilbride",
+      "FTHG": 0,
+      "FTAG": 6,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/12/2026",
+      "HomeTeam": "Queen of Sth",
+      "AwayTeam": "Peterhead",
+      "FTHG": 1,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "23/12/2026",
+      "HomeTeam": "Alloa",
+      "AwayTeam": "East Fife",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "23/12/2026",
+      "HomeTeam": "Ross County",
+      "AwayTeam": "Montrose",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "26/12/2026",
+      "HomeTeam": "Cove Rangers",
+      "AwayTeam": "Peterhead",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/12/2026",
+      "HomeTeam": "East Kilbride",
+      "AwayTeam": "Queen of Sth",
+      "FTHG": 7,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/12/2026",
+      "HomeTeam": "Hamilton",
+      "AwayTeam": "Airdrie Utd",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    }
+  ]
+}

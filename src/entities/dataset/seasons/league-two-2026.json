@@ -1,0 +1,2027 @@
+{
+  "matchweekDates": [
+    "15/08/2026",
+    "22/08/2026",
+    "29/08/2026",
+    "01/09/2026",
+    "05/09/2026",
+    "12/09/2026",
+    "19/09/2026",
+    "03/10/2026",
+    "10/10/2026",
+    "17/10/2026",
+    "20/10/2026",
+    "24/10/2026",
+    "31/10/2026",
+    "14/11/2026",
+    "21/11/2026",
+    "28/11/2026",
+    "01/12/2026",
+    "12/12/2026",
+    "19/12/2026",
+    "26/12/2026",
+    "26/12/2026"
+  ],
+  "matches": [
+    {
+      "Date": "15/08/2026",
+      "HomeTeam": "Newport County",
+      "AwayTeam": "Rochdale",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/08/2026",
+      "HomeTeam": "Oldham",
+      "AwayTeam": "Port Vale",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/08/2026",
+      "HomeTeam": "Accrington",
+      "AwayTeam": "Colchester",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "15/08/2026",
+      "HomeTeam": "Barnet",
+      "AwayTeam": "Salford",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/08/2026",
+      "HomeTeam": "Cheltenham",
+      "AwayTeam": "Rotherham",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/08/2026",
+      "HomeTeam": "Chesterfield",
+      "AwayTeam": "Fleetwood Town",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "15/08/2026",
+      "HomeTeam": "Crawley Town",
+      "AwayTeam": "Crewe",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "15/08/2026",
+      "HomeTeam": "Gillingham",
+      "AwayTeam": "Walsall",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "15/08/2026",
+      "HomeTeam": "Grimsby",
+      "AwayTeam": "Exeter",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/08/2026",
+      "HomeTeam": "Northampton",
+      "AwayTeam": "Swindon",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "15/08/2026",
+      "HomeTeam": "Tranmere",
+      "AwayTeam": "Shrewsbury",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/08/2026",
+      "HomeTeam": "York",
+      "AwayTeam": "Bristol Rvs",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/08/2026",
+      "HomeTeam": "Bristol Rvs",
+      "AwayTeam": "Newport County",
+      "FTHG": 5,
+      "FTAG": 3,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/08/2026",
+      "HomeTeam": "Salford",
+      "AwayTeam": "Chesterfield",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "22/08/2026",
+      "HomeTeam": "Walsall",
+      "AwayTeam": "Grimsby",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "22/08/2026",
+      "HomeTeam": "Colchester",
+      "AwayTeam": "Oldham",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/08/2026",
+      "HomeTeam": "Crewe",
+      "AwayTeam": "Northampton",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/08/2026",
+      "HomeTeam": "Exeter",
+      "AwayTeam": "Accrington",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/08/2026",
+      "HomeTeam": "Fleetwood Town",
+      "AwayTeam": "Gillingham",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "22/08/2026",
+      "HomeTeam": "Port Vale",
+      "AwayTeam": "Tranmere",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "22/08/2026",
+      "HomeTeam": "Rochdale",
+      "AwayTeam": "Crawley Town",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "22/08/2026",
+      "HomeTeam": "Rotherham",
+      "AwayTeam": "York",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "22/08/2026",
+      "HomeTeam": "Shrewsbury",
+      "AwayTeam": "Barnet",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "22/08/2026",
+      "HomeTeam": "Swindon",
+      "AwayTeam": "Cheltenham",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/08/2026",
+      "HomeTeam": "Barnet",
+      "AwayTeam": "Cheltenham",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "29/08/2026",
+      "HomeTeam": "Port Vale",
+      "AwayTeam": "Crewe",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "29/08/2026",
+      "HomeTeam": "Rotherham",
+      "AwayTeam": "Chesterfield",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/08/2026",
+      "HomeTeam": "Colchester",
+      "AwayTeam": "Rochdale",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/08/2026",
+      "HomeTeam": "Crawley Town",
+      "AwayTeam": "Bristol Rvs",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "29/08/2026",
+      "HomeTeam": "Gillingham",
+      "AwayTeam": "Northampton",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "29/08/2026",
+      "HomeTeam": "Grimsby",
+      "AwayTeam": "Fleetwood Town",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "29/08/2026",
+      "HomeTeam": "Newport County",
+      "AwayTeam": "Tranmere",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "29/08/2026",
+      "HomeTeam": "Oldham",
+      "AwayTeam": "Swindon",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/08/2026",
+      "HomeTeam": "Shrewsbury",
+      "AwayTeam": "Salford",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/08/2026",
+      "HomeTeam": "Walsall",
+      "AwayTeam": "Accrington",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/08/2026",
+      "HomeTeam": "York",
+      "AwayTeam": "Exeter",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/09/2026",
+      "HomeTeam": "Accrington",
+      "AwayTeam": "Grimsby",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "01/09/2026",
+      "HomeTeam": "Bristol Rvs",
+      "AwayTeam": "Colchester",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/09/2026",
+      "HomeTeam": "Cheltenham",
+      "AwayTeam": "York",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/09/2026",
+      "HomeTeam": "Chesterfield",
+      "AwayTeam": "Gillingham",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "01/09/2026",
+      "HomeTeam": "Crewe",
+      "AwayTeam": "Walsall",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "01/09/2026",
+      "HomeTeam": "Exeter",
+      "AwayTeam": "Barnet",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "01/09/2026",
+      "HomeTeam": "Fleetwood Town",
+      "AwayTeam": "Oldham",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "01/09/2026",
+      "HomeTeam": "Northampton",
+      "AwayTeam": "Crawley Town",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "01/09/2026",
+      "HomeTeam": "Rochdale",
+      "AwayTeam": "Shrewsbury",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/09/2026",
+      "HomeTeam": "Salford",
+      "AwayTeam": "Newport County",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/09/2026",
+      "HomeTeam": "Swindon",
+      "AwayTeam": "Port Vale",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/09/2026",
+      "HomeTeam": "Tranmere",
+      "AwayTeam": "Rotherham",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/09/2026",
+      "HomeTeam": "Fleetwood Town",
+      "AwayTeam": "Shrewsbury",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/09/2026",
+      "HomeTeam": "Salford",
+      "AwayTeam": "Port Vale",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/09/2026",
+      "HomeTeam": "Accrington",
+      "AwayTeam": "Crawley Town",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/09/2026",
+      "HomeTeam": "Bristol Rvs",
+      "AwayTeam": "Rotherham",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/09/2026",
+      "HomeTeam": "Cheltenham",
+      "AwayTeam": "Grimsby",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/09/2026",
+      "HomeTeam": "Chesterfield",
+      "AwayTeam": "Barnet",
+      "FTHG": 3,
+      "FTAG": 3,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/09/2026",
+      "HomeTeam": "Crewe",
+      "AwayTeam": "York",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/09/2026",
+      "HomeTeam": "Exeter",
+      "AwayTeam": "Walsall",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/09/2026",
+      "HomeTeam": "Northampton",
+      "AwayTeam": "Newport County",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/09/2026",
+      "HomeTeam": "Rochdale",
+      "AwayTeam": "Gillingham",
+      "FTHG": 1,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "05/09/2026",
+      "HomeTeam": "Swindon",
+      "AwayTeam": "Colchester",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/09/2026",
+      "HomeTeam": "Tranmere",
+      "AwayTeam": "Oldham",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/09/2026",
+      "HomeTeam": "Crawley Town",
+      "AwayTeam": "Cheltenham",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/09/2026",
+      "HomeTeam": "Grimsby",
+      "AwayTeam": "Bristol Rvs",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/09/2026",
+      "HomeTeam": "Barnet",
+      "AwayTeam": "Accrington",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/09/2026",
+      "HomeTeam": "Colchester",
+      "AwayTeam": "Crewe",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "12/09/2026",
+      "HomeTeam": "Gillingham",
+      "AwayTeam": "Tranmere",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/09/2026",
+      "HomeTeam": "Newport County",
+      "AwayTeam": "Fleetwood Town",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "12/09/2026",
+      "HomeTeam": "Oldham",
+      "AwayTeam": "Chesterfield",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/09/2026",
+      "HomeTeam": "Port Vale",
+      "AwayTeam": "Exeter",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/09/2026",
+      "HomeTeam": "Rotherham",
+      "AwayTeam": "Salford",
+      "FTHG": 3,
+      "FTAG": 3,
+      "FTR": "D"
+    },
+    {
+      "Date": "12/09/2026",
+      "HomeTeam": "Shrewsbury",
+      "AwayTeam": "Northampton",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/09/2026",
+      "HomeTeam": "Walsall",
+      "AwayTeam": "Rochdale",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "12/09/2026",
+      "HomeTeam": "York",
+      "AwayTeam": "Swindon",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/09/2026",
+      "HomeTeam": "Rochdale",
+      "AwayTeam": "Oldham",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/09/2026",
+      "HomeTeam": "Walsall",
+      "AwayTeam": "Port Vale",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/09/2026",
+      "HomeTeam": "Accrington",
+      "AwayTeam": "Newport County",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/09/2026",
+      "HomeTeam": "Barnet",
+      "AwayTeam": "Fleetwood Town",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/09/2026",
+      "HomeTeam": "Chesterfield",
+      "AwayTeam": "York",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/09/2026",
+      "HomeTeam": "Colchester",
+      "AwayTeam": "Cheltenham",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/09/2026",
+      "HomeTeam": "Crewe",
+      "AwayTeam": "Shrewsbury",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/09/2026",
+      "HomeTeam": "Exeter",
+      "AwayTeam": "Tranmere",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/09/2026",
+      "HomeTeam": "Gillingham",
+      "AwayTeam": "Bristol Rvs",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/09/2026",
+      "HomeTeam": "Grimsby",
+      "AwayTeam": "Crawley Town",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/09/2026",
+      "HomeTeam": "Northampton",
+      "AwayTeam": "Rotherham",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/09/2026",
+      "HomeTeam": "Salford",
+      "AwayTeam": "Swindon",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/09/2026",
+      "HomeTeam": "Bristol Rvs",
+      "AwayTeam": "Exeter",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/09/2026",
+      "HomeTeam": "Cheltenham",
+      "AwayTeam": "Chesterfield",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/09/2026",
+      "HomeTeam": "Fleetwood Town",
+      "AwayTeam": "Rochdale",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/09/2026",
+      "HomeTeam": "Newport County",
+      "AwayTeam": "Grimsby",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/09/2026",
+      "HomeTeam": "Rotherham",
+      "AwayTeam": "Crewe",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "26/09/2026",
+      "HomeTeam": "Shrewsbury",
+      "AwayTeam": "Colchester",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "26/09/2026",
+      "HomeTeam": "Swindon",
+      "AwayTeam": "Accrington",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "26/09/2026",
+      "HomeTeam": "Tranmere",
+      "AwayTeam": "Walsall",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "26/09/2026",
+      "HomeTeam": "York",
+      "AwayTeam": "Gillingham",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/09/2026",
+      "HomeTeam": "Oldham",
+      "AwayTeam": "Salford",
+      "FTHG": 1,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/10/2026",
+      "HomeTeam": "Chesterfield",
+      "AwayTeam": "Tranmere",
+      "FTHG": 4,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/10/2026",
+      "HomeTeam": "Accrington",
+      "AwayTeam": "Cheltenham",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/10/2026",
+      "HomeTeam": "Crewe",
+      "AwayTeam": "Bristol Rvs",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/10/2026",
+      "HomeTeam": "Exeter",
+      "AwayTeam": "Rotherham",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/10/2026",
+      "HomeTeam": "Gillingham",
+      "AwayTeam": "Newport County",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "03/10/2026",
+      "HomeTeam": "Grimsby",
+      "AwayTeam": "Shrewsbury",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/10/2026",
+      "HomeTeam": "Rochdale",
+      "AwayTeam": "Swindon",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/10/2026",
+      "HomeTeam": "Salford",
+      "AwayTeam": "Fleetwood Town",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/10/2026",
+      "HomeTeam": "Oldham",
+      "AwayTeam": "Accrington",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "10/10/2026",
+      "HomeTeam": "Swindon",
+      "AwayTeam": "Crewe",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "10/10/2026",
+      "HomeTeam": "Bristol Rvs",
+      "AwayTeam": "Barnet",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "10/10/2026",
+      "HomeTeam": "Cheltenham",
+      "AwayTeam": "Salford",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "10/10/2026",
+      "HomeTeam": "Crawley Town",
+      "AwayTeam": "Chesterfield",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "10/10/2026",
+      "HomeTeam": "Fleetwood Town",
+      "AwayTeam": "Walsall",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "10/10/2026",
+      "HomeTeam": "Newport County",
+      "AwayTeam": "Colchester",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/10/2026",
+      "HomeTeam": "Port Vale",
+      "AwayTeam": "Grimsby",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/10/2026",
+      "HomeTeam": "Rotherham",
+      "AwayTeam": "Gillingham",
+      "FTHG": 1,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "10/10/2026",
+      "HomeTeam": "Shrewsbury",
+      "AwayTeam": "Exeter",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "10/10/2026",
+      "HomeTeam": "Tranmere",
+      "AwayTeam": "Rochdale",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "10/10/2026",
+      "HomeTeam": "York",
+      "AwayTeam": "Northampton",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "17/10/2026",
+      "HomeTeam": "Fleetwood Town",
+      "AwayTeam": "Rotherham",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/10/2026",
+      "HomeTeam": "Shrewsbury",
+      "AwayTeam": "Bristol Rvs",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/10/2026",
+      "HomeTeam": "Accrington",
+      "AwayTeam": "Gillingham",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/10/2026",
+      "HomeTeam": "Colchester",
+      "AwayTeam": "Exeter",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "17/10/2026",
+      "HomeTeam": "Crewe",
+      "AwayTeam": "Rochdale",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/10/2026",
+      "HomeTeam": "Grimsby",
+      "AwayTeam": "Northampton",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "17/10/2026",
+      "HomeTeam": "Newport County",
+      "AwayTeam": "York",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "17/10/2026",
+      "HomeTeam": "Oldham",
+      "AwayTeam": "Cheltenham",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/10/2026",
+      "HomeTeam": "Port Vale",
+      "AwayTeam": "Chesterfield",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/10/2026",
+      "HomeTeam": "Salford",
+      "AwayTeam": "Crawley Town",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/10/2026",
+      "HomeTeam": "Swindon",
+      "AwayTeam": "Walsall",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "17/10/2026",
+      "HomeTeam": "Tranmere",
+      "AwayTeam": "Barnet",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/10/2026",
+      "HomeTeam": "Barnet",
+      "AwayTeam": "Swindon",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/10/2026",
+      "HomeTeam": "Bristol Rvs",
+      "AwayTeam": "Salford",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/10/2026",
+      "HomeTeam": "Cheltenham",
+      "AwayTeam": "Fleetwood Town",
+      "FTHG": 4,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/10/2026",
+      "HomeTeam": "Chesterfield",
+      "AwayTeam": "Colchester",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "20/10/2026",
+      "HomeTeam": "Crawley Town",
+      "AwayTeam": "Shrewsbury",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/10/2026",
+      "HomeTeam": "Exeter",
+      "AwayTeam": "Crewe",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/10/2026",
+      "HomeTeam": "Northampton",
+      "AwayTeam": "Tranmere",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/10/2026",
+      "HomeTeam": "Rochdale",
+      "AwayTeam": "Grimsby",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "20/10/2026",
+      "HomeTeam": "Rotherham",
+      "AwayTeam": "Newport County",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "20/10/2026",
+      "HomeTeam": "Walsall",
+      "AwayTeam": "Oldham",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/10/2026",
+      "HomeTeam": "York",
+      "AwayTeam": "Accrington",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "20/10/2026",
+      "HomeTeam": "Gillingham",
+      "AwayTeam": "Port Vale",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "24/10/2026",
+      "HomeTeam": "Bristol Rvs",
+      "AwayTeam": "Swindon",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "24/10/2026",
+      "HomeTeam": "Cheltenham",
+      "AwayTeam": "Newport County",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/10/2026",
+      "HomeTeam": "Northampton",
+      "AwayTeam": "Colchester",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/10/2026",
+      "HomeTeam": "Barnet",
+      "AwayTeam": "Oldham",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "24/10/2026",
+      "HomeTeam": "Chesterfield",
+      "AwayTeam": "Crewe",
+      "FTHG": 5,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/10/2026",
+      "HomeTeam": "Crawley Town",
+      "AwayTeam": "Tranmere",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "24/10/2026",
+      "HomeTeam": "Exeter",
+      "AwayTeam": "Fleetwood Town",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/10/2026",
+      "HomeTeam": "Gillingham",
+      "AwayTeam": "Grimsby",
+      "FTHG": 1,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "24/10/2026",
+      "HomeTeam": "Rochdale",
+      "AwayTeam": "Accrington",
+      "FTHG": 0,
+      "FTAG": 5,
+      "FTR": "A"
+    },
+    {
+      "Date": "24/10/2026",
+      "HomeTeam": "Rotherham",
+      "AwayTeam": "Shrewsbury",
+      "FTHG": 3,
+      "FTAG": 3,
+      "FTR": "D"
+    },
+    {
+      "Date": "24/10/2026",
+      "HomeTeam": "York",
+      "AwayTeam": "Port Vale",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/10/2026",
+      "HomeTeam": "Walsall",
+      "AwayTeam": "Salford",
+      "FTHG": 2,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "27/10/2026",
+      "HomeTeam": "Barnet",
+      "AwayTeam": "York",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/10/2026",
+      "HomeTeam": "Newport County",
+      "AwayTeam": "Chesterfield",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "31/10/2026",
+      "HomeTeam": "Grimsby",
+      "AwayTeam": "York",
+      "FTHG": 5,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "31/10/2026",
+      "HomeTeam": "Port Vale",
+      "AwayTeam": "Rochdale",
+      "FTHG": 4,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "31/10/2026",
+      "HomeTeam": "Accrington",
+      "AwayTeam": "Northampton",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "31/10/2026",
+      "HomeTeam": "Colchester",
+      "AwayTeam": "Walsall",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "31/10/2026",
+      "HomeTeam": "Crewe",
+      "AwayTeam": "Barnet",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "31/10/2026",
+      "HomeTeam": "Fleetwood Town",
+      "AwayTeam": "Bristol Rvs",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "31/10/2026",
+      "HomeTeam": "Oldham",
+      "AwayTeam": "Crawley Town",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "31/10/2026",
+      "HomeTeam": "Salford",
+      "AwayTeam": "Exeter",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "31/10/2026",
+      "HomeTeam": "Shrewsbury",
+      "AwayTeam": "Gillingham",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "31/10/2026",
+      "HomeTeam": "Swindon",
+      "AwayTeam": "Rotherham",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "31/10/2026",
+      "HomeTeam": "Tranmere",
+      "AwayTeam": "Cheltenham",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/11/2026",
+      "HomeTeam": "Northampton",
+      "AwayTeam": "Oldham",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "14/11/2026",
+      "HomeTeam": "Exeter",
+      "AwayTeam": "Cheltenham",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/11/2026",
+      "HomeTeam": "Bristol Rvs",
+      "AwayTeam": "Chesterfield",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "14/11/2026",
+      "HomeTeam": "Colchester",
+      "AwayTeam": "Gillingham",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/11/2026",
+      "HomeTeam": "Crewe",
+      "AwayTeam": "Newport County",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "14/11/2026",
+      "HomeTeam": "Port Vale",
+      "AwayTeam": "Accrington",
+      "FTHG": 4,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/11/2026",
+      "HomeTeam": "Rochdale",
+      "AwayTeam": "York",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "14/11/2026",
+      "HomeTeam": "Salford",
+      "AwayTeam": "Northampton",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "14/11/2026",
+      "HomeTeam": "Shrewsbury",
+      "AwayTeam": "Oldham",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/11/2026",
+      "HomeTeam": "Swindon",
+      "AwayTeam": "Grimsby",
+      "FTHG": 1,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "14/11/2026",
+      "HomeTeam": "Fleetwood Town",
+      "AwayTeam": "Tranmere",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/11/2026",
+      "HomeTeam": "Gillingham",
+      "AwayTeam": "Crewe",
+      "FTHG": 3,
+      "FTAG": 3,
+      "FTR": "D"
+    },
+    {
+      "Date": "21/11/2026",
+      "HomeTeam": "Newport County",
+      "AwayTeam": "Swindon",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/11/2026",
+      "HomeTeam": "Accrington",
+      "AwayTeam": "Salford",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "21/11/2026",
+      "HomeTeam": "Barnet",
+      "AwayTeam": "Port Vale",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/11/2026",
+      "HomeTeam": "Cheltenham",
+      "AwayTeam": "Bristol Rvs",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/11/2026",
+      "HomeTeam": "Chesterfield",
+      "AwayTeam": "Shrewsbury",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/11/2026",
+      "HomeTeam": "Crawley Town",
+      "AwayTeam": "Fleetwood Town",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/11/2026",
+      "HomeTeam": "Grimsby",
+      "AwayTeam": "Rotherham",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "21/11/2026",
+      "HomeTeam": "Northampton",
+      "AwayTeam": "Rochdale",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/11/2026",
+      "HomeTeam": "Oldham",
+      "AwayTeam": "Exeter",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "21/11/2026",
+      "HomeTeam": "Tranmere",
+      "AwayTeam": "Colchester",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/11/2026",
+      "HomeTeam": "York",
+      "AwayTeam": "Walsall",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "24/11/2026",
+      "HomeTeam": "Crawley Town",
+      "AwayTeam": "Barnet",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "24/11/2026",
+      "HomeTeam": "Port Vale",
+      "AwayTeam": "Northampton",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "28/11/2026",
+      "HomeTeam": "Bristol Rvs",
+      "AwayTeam": "Tranmere",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "28/11/2026",
+      "HomeTeam": "Exeter",
+      "AwayTeam": "Crawley Town",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "28/11/2026",
+      "HomeTeam": "Colchester",
+      "AwayTeam": "York",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/11/2026",
+      "HomeTeam": "Crewe",
+      "AwayTeam": "Grimsby",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "28/11/2026",
+      "HomeTeam": "Fleetwood Town",
+      "AwayTeam": "Accrington",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "28/11/2026",
+      "HomeTeam": "Port Vale",
+      "AwayTeam": "Newport County",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/11/2026",
+      "HomeTeam": "Rochdale",
+      "AwayTeam": "Barnet",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/11/2026",
+      "HomeTeam": "Rotherham",
+      "AwayTeam": "Oldham",
+      "FTHG": 5,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/11/2026",
+      "HomeTeam": "Salford",
+      "AwayTeam": "Gillingham",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "28/11/2026",
+      "HomeTeam": "Shrewsbury",
+      "AwayTeam": "Cheltenham",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "28/11/2026",
+      "HomeTeam": "Swindon",
+      "AwayTeam": "Chesterfield",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "28/11/2026",
+      "HomeTeam": "Walsall",
+      "AwayTeam": "Northampton",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/12/2026",
+      "HomeTeam": "Accrington",
+      "AwayTeam": "Crewe",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/12/2026",
+      "HomeTeam": "Barnet",
+      "AwayTeam": "Rotherham",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/12/2026",
+      "HomeTeam": "Cheltenham",
+      "AwayTeam": "Rochdale",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/12/2026",
+      "HomeTeam": "Chesterfield",
+      "AwayTeam": "Exeter",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/12/2026",
+      "HomeTeam": "Crawley Town",
+      "AwayTeam": "Port Vale",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/12/2026",
+      "HomeTeam": "Gillingham",
+      "AwayTeam": "Swindon",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/12/2026",
+      "HomeTeam": "Grimsby",
+      "AwayTeam": "Colchester",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/12/2026",
+      "HomeTeam": "Newport County",
+      "AwayTeam": "Walsall",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "01/12/2026",
+      "HomeTeam": "Northampton",
+      "AwayTeam": "Fleetwood Town",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/12/2026",
+      "HomeTeam": "Oldham",
+      "AwayTeam": "Bristol Rvs",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "01/12/2026",
+      "HomeTeam": "York",
+      "AwayTeam": "Shrewsbury",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/12/2026",
+      "HomeTeam": "Tranmere",
+      "AwayTeam": "Salford",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/12/2026",
+      "HomeTeam": "Walsall",
+      "AwayTeam": "Crawley Town",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/12/2026",
+      "HomeTeam": "Chesterfield",
+      "AwayTeam": "Grimsby",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/12/2026",
+      "HomeTeam": "Tranmere",
+      "AwayTeam": "York",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/12/2026",
+      "HomeTeam": "Barnet",
+      "AwayTeam": "Northampton",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/12/2026",
+      "HomeTeam": "Bristol Rvs",
+      "AwayTeam": "Accrington",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/12/2026",
+      "HomeTeam": "Cheltenham",
+      "AwayTeam": "Crewe",
+      "FTHG": 4,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/12/2026",
+      "HomeTeam": "Crawley Town",
+      "AwayTeam": "Newport County",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "12/12/2026",
+      "HomeTeam": "Exeter",
+      "AwayTeam": "Rochdale",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/12/2026",
+      "HomeTeam": "Fleetwood Town",
+      "AwayTeam": "Swindon",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/12/2026",
+      "HomeTeam": "Oldham",
+      "AwayTeam": "Gillingham",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/12/2026",
+      "HomeTeam": "Rotherham",
+      "AwayTeam": "Walsall",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/12/2026",
+      "HomeTeam": "Salford",
+      "AwayTeam": "Colchester",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/12/2026",
+      "HomeTeam": "Shrewsbury",
+      "AwayTeam": "Port Vale",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "15/12/2026",
+      "HomeTeam": "Colchester",
+      "AwayTeam": "Port Vale",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/12/2026",
+      "HomeTeam": "Crewe",
+      "AwayTeam": "Salford",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/12/2026",
+      "HomeTeam": "Northampton",
+      "AwayTeam": "Exeter",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/12/2026",
+      "HomeTeam": "Accrington",
+      "AwayTeam": "Chesterfield",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/12/2026",
+      "HomeTeam": "Gillingham",
+      "AwayTeam": "Cheltenham",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/12/2026",
+      "HomeTeam": "Grimsby",
+      "AwayTeam": "Barnet",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/12/2026",
+      "HomeTeam": "Newport County",
+      "AwayTeam": "Oldham",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/12/2026",
+      "HomeTeam": "Port Vale",
+      "AwayTeam": "Rotherham",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/12/2026",
+      "HomeTeam": "Rochdale",
+      "AwayTeam": "Bristol Rvs",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/12/2026",
+      "HomeTeam": "Swindon",
+      "AwayTeam": "Tranmere",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/12/2026",
+      "HomeTeam": "Walsall",
+      "AwayTeam": "Shrewsbury",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/12/2026",
+      "HomeTeam": "York",
+      "AwayTeam": "Crawley Town",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/12/2026",
+      "HomeTeam": "Colchester",
+      "AwayTeam": "Fleetwood Town",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/12/2026",
+      "HomeTeam": "Barnet",
+      "AwayTeam": "Colchester",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/12/2026",
+      "HomeTeam": "Bristol Rvs",
+      "AwayTeam": "Walsall",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/12/2026",
+      "HomeTeam": "Cheltenham",
+      "AwayTeam": "Port Vale",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "26/12/2026",
+      "HomeTeam": "Chesterfield",
+      "AwayTeam": "Northampton",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/12/2026",
+      "HomeTeam": "Crawley Town",
+      "AwayTeam": "Gillingham",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "26/12/2026",
+      "HomeTeam": "Exeter",
+      "AwayTeam": "Newport County",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/12/2026",
+      "HomeTeam": "Fleetwood Town",
+      "AwayTeam": "Crewe",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "26/12/2026",
+      "HomeTeam": "Oldham",
+      "AwayTeam": "York",
+      "FTHG": 5,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/12/2026",
+      "HomeTeam": "Rotherham",
+      "AwayTeam": "Rochdale",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/12/2026",
+      "HomeTeam": "Salford",
+      "AwayTeam": "Grimsby",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "26/12/2026",
+      "HomeTeam": "Shrewsbury",
+      "AwayTeam": "Swindon",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/12/2026",
+      "HomeTeam": "Tranmere",
+      "AwayTeam": "Accrington",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    }
+  ]
+}

@@ -27,7 +27,17 @@
     "15/02/2026",
     "22/02/2026",
     "01/03/2026",
-    "04/03/2026"
+    "04/03/2026",
+    "08/03/2026",
+    "15/03/2026",
+    "21/03/2026",
+    "05/04/2026",
+    "10/04/2026",
+    "14/04/2026",
+    "19/04/2026",
+    "25/04/2026",
+    "01/05/2026",
+    "08/05/2026"
   ],
   "matches": [
     {
@@ -2266,6 +2276,806 @@
       "Date": "04/03/2026",
       "HomeTeam": "Palermo",
       "AwayTeam": "Mantova",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/03/2026",
+      "HomeTeam": "Avellino",
+      "AwayTeam": "Padova",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/03/2026",
+      "HomeTeam": "Spezia",
+      "AwayTeam": "Monza",
+      "FTHG": 4,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/03/2026",
+      "HomeTeam": "Sudtirol",
+      "AwayTeam": "Virtus Entella",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "07/03/2026",
+      "HomeTeam": "Venezia",
+      "AwayTeam": "Reggiana",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/03/2026",
+      "HomeTeam": "Modena",
+      "AwayTeam": "Cesena",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "08/03/2026",
+      "HomeTeam": "Catanzaro",
+      "AwayTeam": "Empoli",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/03/2026",
+      "HomeTeam": "Frosinone",
+      "AwayTeam": "Sampdoria",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/03/2026",
+      "HomeTeam": "Mantova",
+      "AwayTeam": "Juve Stabia",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/03/2026",
+      "HomeTeam": "Carrarese",
+      "AwayTeam": "Palermo",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "08/03/2026",
+      "HomeTeam": "Pescara",
+      "AwayTeam": "Bari",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/03/2026",
+      "HomeTeam": "Modena",
+      "AwayTeam": "Spezia",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/03/2026",
+      "HomeTeam": "Bari",
+      "AwayTeam": "Reggiana",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/03/2026",
+      "HomeTeam": "Cesena",
+      "AwayTeam": "Frosinone",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "14/03/2026",
+      "HomeTeam": "Empoli",
+      "AwayTeam": "Mantova",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "14/03/2026",
+      "HomeTeam": "Juve Stabia",
+      "AwayTeam": "Carrarese",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "14/03/2026",
+      "HomeTeam": "Padova",
+      "AwayTeam": "Catanzaro",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "14/03/2026",
+      "HomeTeam": "Monza",
+      "AwayTeam": "Palermo",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/03/2026",
+      "HomeTeam": "Sampdoria",
+      "AwayTeam": "Venezia",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "15/03/2026",
+      "HomeTeam": "Virtus Entella",
+      "AwayTeam": "Avellino",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "15/03/2026",
+      "HomeTeam": "Sudtirol",
+      "AwayTeam": "Pescara",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "17/03/2026",
+      "HomeTeam": "Palermo",
+      "AwayTeam": "Juve Stabia",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "17/03/2026",
+      "HomeTeam": "Mantova",
+      "AwayTeam": "Cesena",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/03/2026",
+      "HomeTeam": "Reggiana",
+      "AwayTeam": "Monza",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "17/03/2026",
+      "HomeTeam": "Spezia",
+      "AwayTeam": "Empoli",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "17/03/2026",
+      "HomeTeam": "Venezia",
+      "AwayTeam": "Padova",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "18/03/2026",
+      "HomeTeam": "Frosinone",
+      "AwayTeam": "Bari",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "18/03/2026",
+      "HomeTeam": "Avellino",
+      "AwayTeam": "Sudtirol",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "18/03/2026",
+      "HomeTeam": "Carrarese",
+      "AwayTeam": "Sampdoria",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "18/03/2026",
+      "HomeTeam": "Pescara",
+      "AwayTeam": "Virtus Entella",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/03/2026",
+      "HomeTeam": "Cesena",
+      "AwayTeam": "Catanzaro",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/03/2026",
+      "HomeTeam": "Juve Stabia",
+      "AwayTeam": "Spezia",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/03/2026",
+      "HomeTeam": "Padova",
+      "AwayTeam": "Palermo",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/03/2026",
+      "HomeTeam": "Monza",
+      "AwayTeam": "Venezia",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "21/03/2026",
+      "HomeTeam": "Modena",
+      "AwayTeam": "Mantova",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/03/2026",
+      "HomeTeam": "Bari",
+      "AwayTeam": "Carrarese",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "22/03/2026",
+      "HomeTeam": "Empoli",
+      "AwayTeam": "Pescara",
+      "FTHG": 4,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/03/2026",
+      "HomeTeam": "Sudtirol",
+      "AwayTeam": "Frosinone",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "22/03/2026",
+      "HomeTeam": "Sampdoria",
+      "AwayTeam": "Avellino",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/03/2026",
+      "HomeTeam": "Virtus Entella",
+      "AwayTeam": "Reggiana",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/04/2026",
+      "HomeTeam": "Frosinone",
+      "AwayTeam": "Padova",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/04/2026",
+      "HomeTeam": "Palermo",
+      "AwayTeam": "Avellino",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/04/2026",
+      "HomeTeam": "Cesena",
+      "AwayTeam": "Sudtirol",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "06/04/2026",
+      "HomeTeam": "Bari",
+      "AwayTeam": "Modena",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/04/2026",
+      "HomeTeam": "Catanzaro",
+      "AwayTeam": "Monza",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "06/04/2026",
+      "HomeTeam": "Mantova",
+      "AwayTeam": "Virtus Entella",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/04/2026",
+      "HomeTeam": "Reggiana",
+      "AwayTeam": "Pescara",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "06/04/2026",
+      "HomeTeam": "Venezia",
+      "AwayTeam": "Juve Stabia",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/04/2026",
+      "HomeTeam": "Sampdoria",
+      "AwayTeam": "Empoli",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/04/2026",
+      "HomeTeam": "Carrarese",
+      "AwayTeam": "Spezia",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/04/2026",
+      "HomeTeam": "Frosinone",
+      "AwayTeam": "Palermo",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "11/04/2026",
+      "HomeTeam": "Juve Stabia",
+      "AwayTeam": "Cesena",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/04/2026",
+      "HomeTeam": "Pescara",
+      "AwayTeam": "Sampdoria",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "11/04/2026",
+      "HomeTeam": "Sudtirol",
+      "AwayTeam": "Modena",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "11/04/2026",
+      "HomeTeam": "Virtus Entella",
+      "AwayTeam": "Venezia",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "11/04/2026",
+      "HomeTeam": "Avellino",
+      "AwayTeam": "Catanzaro",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "11/04/2026",
+      "HomeTeam": "Monza",
+      "AwayTeam": "Bari",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/04/2026",
+      "HomeTeam": "Padova",
+      "AwayTeam": "Empoli",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/04/2026",
+      "HomeTeam": "Spezia",
+      "AwayTeam": "Mantova",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/04/2026",
+      "HomeTeam": "Reggiana",
+      "AwayTeam": "Carrarese",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/04/2026",
+      "HomeTeam": "Catanzaro",
+      "AwayTeam": "Modena",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "17/04/2026",
+      "HomeTeam": "Sampdoria",
+      "AwayTeam": "Monza",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "18/04/2026",
+      "HomeTeam": "Bari",
+      "AwayTeam": "Venezia",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "18/04/2026",
+      "HomeTeam": "Mantova",
+      "AwayTeam": "Avellino",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "18/04/2026",
+      "HomeTeam": "Modena",
+      "AwayTeam": "Frosinone",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "18/04/2026",
+      "HomeTeam": "Spezia",
+      "AwayTeam": "Sudtirol",
+      "FTHG": 6,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "18/04/2026",
+      "HomeTeam": "Palermo",
+      "AwayTeam": "Cesena",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "18/04/2026",
+      "HomeTeam": "Juve Stabia",
+      "AwayTeam": "Catanzaro",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/04/2026",
+      "HomeTeam": "Carrarese",
+      "AwayTeam": "Pescara",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/04/2026",
+      "HomeTeam": "Padova",
+      "AwayTeam": "Reggiana",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/04/2026",
+      "HomeTeam": "Empoli",
+      "AwayTeam": "Virtus Entella",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "24/04/2026",
+      "HomeTeam": "Monza",
+      "AwayTeam": "Modena",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/04/2026",
+      "HomeTeam": "Avellino",
+      "AwayTeam": "Bari",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/04/2026",
+      "HomeTeam": "Catanzaro",
+      "AwayTeam": "Spezia",
+      "FTHG": 4,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/04/2026",
+      "HomeTeam": "Frosinone",
+      "AwayTeam": "Carrarese",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/04/2026",
+      "HomeTeam": "Pescara",
+      "AwayTeam": "Juve Stabia",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "25/04/2026",
+      "HomeTeam": "Reggiana",
+      "AwayTeam": "Palermo",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "25/04/2026",
+      "HomeTeam": "Sudtirol",
+      "AwayTeam": "Mantova",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "25/04/2026",
+      "HomeTeam": "Virtus Entella",
+      "AwayTeam": "Padova",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/04/2026",
+      "HomeTeam": "Venezia",
+      "AwayTeam": "Empoli",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/04/2026",
+      "HomeTeam": "Cesena",
+      "AwayTeam": "Sampdoria",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "01/05/2026",
+      "HomeTeam": "Bari",
+      "AwayTeam": "Virtus Entella",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/05/2026",
+      "HomeTeam": "Carrarese",
+      "AwayTeam": "Cesena",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "01/05/2026",
+      "HomeTeam": "Empoli",
+      "AwayTeam": "Avellino",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/05/2026",
+      "HomeTeam": "Juve Stabia",
+      "AwayTeam": "Frosinone",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/05/2026",
+      "HomeTeam": "Mantova",
+      "AwayTeam": "Monza",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/05/2026",
+      "HomeTeam": "Modena",
+      "AwayTeam": "Reggiana",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/05/2026",
+      "HomeTeam": "Padova",
+      "AwayTeam": "Pescara",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/05/2026",
+      "HomeTeam": "Palermo",
+      "AwayTeam": "Catanzaro",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/05/2026",
+      "HomeTeam": "Sampdoria",
+      "AwayTeam": "Sudtirol",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/05/2026",
+      "HomeTeam": "Spezia",
+      "AwayTeam": "Venezia",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "08/05/2026",
+      "HomeTeam": "Avellino",
+      "AwayTeam": "Modena",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/05/2026",
+      "HomeTeam": "Catanzaro",
+      "AwayTeam": "Bari",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "08/05/2026",
+      "HomeTeam": "Cesena",
+      "AwayTeam": "Padova",
+      "FTHG": 3,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "08/05/2026",
+      "HomeTeam": "Frosinone",
+      "AwayTeam": "Mantova",
+      "FTHG": 5,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/05/2026",
+      "HomeTeam": "Monza",
+      "AwayTeam": "Empoli",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "08/05/2026",
+      "HomeTeam": "Pescara",
+      "AwayTeam": "Spezia",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "08/05/2026",
+      "HomeTeam": "Reggiana",
+      "AwayTeam": "Sampdoria",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/05/2026",
+      "HomeTeam": "Sudtirol",
+      "AwayTeam": "Juve Stabia",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "08/05/2026",
+      "HomeTeam": "Venezia",
+      "AwayTeam": "Palermo",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/05/2026",
+      "HomeTeam": "Virtus Entella",
+      "AwayTeam": "Carrarese",
       "FTHG": 2,
       "FTAG": 1,
       "FTR": "H"

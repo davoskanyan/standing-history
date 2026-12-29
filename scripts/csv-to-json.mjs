@@ -22,7 +22,7 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const dataDir = path.join(__dirname, "../src/entities/dataset/data");
 const entityDir = path.join(__dirname, "../src/entities/dataset");
 
-const YEAR_FOLDERS = ["2020", "2021", "2022", "2023", "2024", "2025"];
+const YEAR_FOLDERS = ["2020", "2021", "2022", "2023", "2024", "2025", "2026"];
 
 // Must match src/entities/dataset/league-mapping.ts (used for registry generation only)
 const LEAGUE_MAPPING = {

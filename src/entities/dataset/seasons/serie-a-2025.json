@@ -26,7 +26,18 @@
     "13/02/2026",
     "18/02/2026",
     "23/02/2026",
-    "02/03/2026"
+    "02/03/2026",
+    "09/03/2026",
+    "16/03/2026",
+    "22/03/2026",
+    "06/04/2026",
+    "13/04/2026",
+    "20/04/2026",
+    "27/04/2026",
+    "04/05/2026",
+    "11/05/2026",
+    "17/05/2026",
+    "24/05/2026"
   ],
   "matches": [
     {
@@ -2188,6 +2199,886 @@
       "FTHG": 3,
       "FTAG": 0,
       "FTR": "H"
+    },
+    {
+      "Date": "06/03/2026",
+      "HomeTeam": "Napoli",
+      "AwayTeam": "Torino",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/03/2026",
+      "HomeTeam": "Cagliari",
+      "AwayTeam": "Como",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "07/03/2026",
+      "HomeTeam": "Atalanta",
+      "AwayTeam": "Udinese",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "07/03/2026",
+      "HomeTeam": "Juventus",
+      "AwayTeam": "Pisa",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/03/2026",
+      "HomeTeam": "Lecce",
+      "AwayTeam": "Cremonese",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/03/2026",
+      "HomeTeam": "Bologna",
+      "AwayTeam": "Verona",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "08/03/2026",
+      "HomeTeam": "Fiorentina",
+      "AwayTeam": "Parma",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "08/03/2026",
+      "HomeTeam": "Genoa",
+      "AwayTeam": "Roma",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/03/2026",
+      "HomeTeam": "Milan",
+      "AwayTeam": "Inter",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/03/2026",
+      "HomeTeam": "Lazio",
+      "AwayTeam": "Sassuolo",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/03/2026",
+      "HomeTeam": "Torino",
+      "AwayTeam": "Parma",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/03/2026",
+      "HomeTeam": "Inter",
+      "AwayTeam": "Atalanta",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "14/03/2026",
+      "HomeTeam": "Napoli",
+      "AwayTeam": "Lecce",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/03/2026",
+      "HomeTeam": "Udinese",
+      "AwayTeam": "Juventus",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "15/03/2026",
+      "HomeTeam": "Verona",
+      "AwayTeam": "Genoa",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "15/03/2026",
+      "HomeTeam": "Pisa",
+      "AwayTeam": "Cagliari",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/03/2026",
+      "HomeTeam": "Sassuolo",
+      "AwayTeam": "Bologna",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "15/03/2026",
+      "HomeTeam": "Como",
+      "AwayTeam": "Roma",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/03/2026",
+      "HomeTeam": "Lazio",
+      "AwayTeam": "Milan",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/03/2026",
+      "HomeTeam": "Cremonese",
+      "AwayTeam": "Fiorentina",
+      "FTHG": 1,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/03/2026",
+      "HomeTeam": "Cagliari",
+      "AwayTeam": "Napoli",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/03/2026",
+      "HomeTeam": "Genoa",
+      "AwayTeam": "Udinese",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/03/2026",
+      "HomeTeam": "Parma",
+      "AwayTeam": "Cremonese",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/03/2026",
+      "HomeTeam": "Milan",
+      "AwayTeam": "Torino",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/03/2026",
+      "HomeTeam": "Juventus",
+      "AwayTeam": "Sassuolo",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "22/03/2026",
+      "HomeTeam": "Como",
+      "AwayTeam": "Pisa",
+      "FTHG": 5,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/03/2026",
+      "HomeTeam": "Atalanta",
+      "AwayTeam": "Verona",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/03/2026",
+      "HomeTeam": "Bologna",
+      "AwayTeam": "Lazio",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "22/03/2026",
+      "HomeTeam": "Roma",
+      "AwayTeam": "Lecce",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/03/2026",
+      "HomeTeam": "Fiorentina",
+      "AwayTeam": "Inter",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "04/04/2026",
+      "HomeTeam": "Sassuolo",
+      "AwayTeam": "Cagliari",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/04/2026",
+      "HomeTeam": "Verona",
+      "AwayTeam": "Fiorentina",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "04/04/2026",
+      "HomeTeam": "Lazio",
+      "AwayTeam": "Parma",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/04/2026",
+      "HomeTeam": "Cremonese",
+      "AwayTeam": "Bologna",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "05/04/2026",
+      "HomeTeam": "Pisa",
+      "AwayTeam": "Torino",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "05/04/2026",
+      "HomeTeam": "Inter",
+      "AwayTeam": "Roma",
+      "FTHG": 5,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/04/2026",
+      "HomeTeam": "Udinese",
+      "AwayTeam": "Como",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "06/04/2026",
+      "HomeTeam": "Lecce",
+      "AwayTeam": "Atalanta",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "06/04/2026",
+      "HomeTeam": "Juventus",
+      "AwayTeam": "Genoa",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/04/2026",
+      "HomeTeam": "Napoli",
+      "AwayTeam": "Milan",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/04/2026",
+      "HomeTeam": "Roma",
+      "AwayTeam": "Pisa",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/04/2026",
+      "HomeTeam": "Cagliari",
+      "AwayTeam": "Cremonese",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/04/2026",
+      "HomeTeam": "Torino",
+      "AwayTeam": "Verona",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/04/2026",
+      "HomeTeam": "Milan",
+      "AwayTeam": "Udinese",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "11/04/2026",
+      "HomeTeam": "Atalanta",
+      "AwayTeam": "Juventus",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/04/2026",
+      "HomeTeam": "Genoa",
+      "AwayTeam": "Sassuolo",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/04/2026",
+      "HomeTeam": "Parma",
+      "AwayTeam": "Napoli",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "12/04/2026",
+      "HomeTeam": "Bologna",
+      "AwayTeam": "Lecce",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/04/2026",
+      "HomeTeam": "Como",
+      "AwayTeam": "Inter",
+      "FTHG": 3,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "13/04/2026",
+      "HomeTeam": "Fiorentina",
+      "AwayTeam": "Lazio",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/04/2026",
+      "HomeTeam": "Sassuolo",
+      "AwayTeam": "Como",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/04/2026",
+      "HomeTeam": "Inter",
+      "AwayTeam": "Cagliari",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "18/04/2026",
+      "HomeTeam": "Udinese",
+      "AwayTeam": "Parma",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "18/04/2026",
+      "HomeTeam": "Napoli",
+      "AwayTeam": "Lazio",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "18/04/2026",
+      "HomeTeam": "Roma",
+      "AwayTeam": "Atalanta",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/04/2026",
+      "HomeTeam": "Cremonese",
+      "AwayTeam": "Torino",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/04/2026",
+      "HomeTeam": "Verona",
+      "AwayTeam": "Milan",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/04/2026",
+      "HomeTeam": "Pisa",
+      "AwayTeam": "Genoa",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/04/2026",
+      "HomeTeam": "Juventus",
+      "AwayTeam": "Bologna",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/04/2026",
+      "HomeTeam": "Lecce",
+      "AwayTeam": "Fiorentina",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "24/04/2026",
+      "HomeTeam": "Napoli",
+      "AwayTeam": "Cremonese",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/04/2026",
+      "HomeTeam": "Parma",
+      "AwayTeam": "Pisa",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/04/2026",
+      "HomeTeam": "Bologna",
+      "AwayTeam": "Roma",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "25/04/2026",
+      "HomeTeam": "Verona",
+      "AwayTeam": "Lecce",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "26/04/2026",
+      "HomeTeam": "Fiorentina",
+      "AwayTeam": "Sassuolo",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "26/04/2026",
+      "HomeTeam": "Genoa",
+      "AwayTeam": "Como",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/04/2026",
+      "HomeTeam": "Torino",
+      "AwayTeam": "Inter",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "26/04/2026",
+      "HomeTeam": "Milan",
+      "AwayTeam": "Juventus",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "27/04/2026",
+      "HomeTeam": "Cagliari",
+      "AwayTeam": "Atalanta",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/04/2026",
+      "HomeTeam": "Lazio",
+      "AwayTeam": "Udinese",
+      "FTHG": 3,
+      "FTAG": 3,
+      "FTR": "D"
+    },
+    {
+      "Date": "01/05/2026",
+      "HomeTeam": "Pisa",
+      "AwayTeam": "Lecce",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "02/05/2026",
+      "HomeTeam": "Udinese",
+      "AwayTeam": "Torino",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/05/2026",
+      "HomeTeam": "Como",
+      "AwayTeam": "Napoli",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "02/05/2026",
+      "HomeTeam": "Atalanta",
+      "AwayTeam": "Genoa",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "03/05/2026",
+      "HomeTeam": "Bologna",
+      "AwayTeam": "Cagliari",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "03/05/2026",
+      "HomeTeam": "Sassuolo",
+      "AwayTeam": "Milan",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/05/2026",
+      "HomeTeam": "Juventus",
+      "AwayTeam": "Verona",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "03/05/2026",
+      "HomeTeam": "Inter",
+      "AwayTeam": "Parma",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/05/2026",
+      "HomeTeam": "Cremonese",
+      "AwayTeam": "Lazio",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "04/05/2026",
+      "HomeTeam": "Roma",
+      "AwayTeam": "Fiorentina",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/05/2026",
+      "HomeTeam": "Torino",
+      "AwayTeam": "Sassuolo",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/05/2026",
+      "HomeTeam": "Cagliari",
+      "AwayTeam": "Udinese",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "09/05/2026",
+      "HomeTeam": "Lazio",
+      "AwayTeam": "Inter",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "09/05/2026",
+      "HomeTeam": "Lecce",
+      "AwayTeam": "Juventus",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "10/05/2026",
+      "HomeTeam": "Verona",
+      "AwayTeam": "Como",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "10/05/2026",
+      "HomeTeam": "Cremonese",
+      "AwayTeam": "Pisa",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/05/2026",
+      "HomeTeam": "Fiorentina",
+      "AwayTeam": "Genoa",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "10/05/2026",
+      "HomeTeam": "Parma",
+      "AwayTeam": "Roma",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "10/05/2026",
+      "HomeTeam": "Milan",
+      "AwayTeam": "Atalanta",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "11/05/2026",
+      "HomeTeam": "Napoli",
+      "AwayTeam": "Bologna",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "17/05/2026",
+      "HomeTeam": "Como",
+      "AwayTeam": "Parma",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/05/2026",
+      "HomeTeam": "Genoa",
+      "AwayTeam": "Milan",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "17/05/2026",
+      "HomeTeam": "Juventus",
+      "AwayTeam": "Fiorentina",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "17/05/2026",
+      "HomeTeam": "Pisa",
+      "AwayTeam": "Napoli",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "17/05/2026",
+      "HomeTeam": "Roma",
+      "AwayTeam": "Lazio",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/05/2026",
+      "HomeTeam": "Inter",
+      "AwayTeam": "Verona",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "17/05/2026",
+      "HomeTeam": "Atalanta",
+      "AwayTeam": "Bologna",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "17/05/2026",
+      "HomeTeam": "Cagliari",
+      "AwayTeam": "Torino",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/05/2026",
+      "HomeTeam": "Sassuolo",
+      "AwayTeam": "Lecce",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "17/05/2026",
+      "HomeTeam": "Udinese",
+      "AwayTeam": "Cremonese",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "22/05/2026",
+      "HomeTeam": "Fiorentina",
+      "AwayTeam": "Atalanta",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "23/05/2026",
+      "HomeTeam": "Bologna",
+      "AwayTeam": "Inter",
+      "FTHG": 3,
+      "FTAG": 3,
+      "FTR": "D"
+    },
+    {
+      "Date": "23/05/2026",
+      "HomeTeam": "Lazio",
+      "AwayTeam": "Pisa",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/05/2026",
+      "HomeTeam": "Parma",
+      "AwayTeam": "Sassuolo",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/05/2026",
+      "HomeTeam": "Napoli",
+      "AwayTeam": "Udinese",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/05/2026",
+      "HomeTeam": "Cremonese",
+      "AwayTeam": "Como",
+      "FTHG": 1,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "24/05/2026",
+      "HomeTeam": "Lecce",
+      "AwayTeam": "Genoa",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/05/2026",
+      "HomeTeam": "Milan",
+      "AwayTeam": "Cagliari",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "24/05/2026",
+      "HomeTeam": "Torino",
+      "AwayTeam": "Juventus",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "24/05/2026",
+      "HomeTeam": "Verona",
+      "AwayTeam": "Roma",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
     }
   ]
 }

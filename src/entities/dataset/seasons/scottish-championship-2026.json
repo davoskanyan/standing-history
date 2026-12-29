@@ -1,0 +1,818 @@
+{
+  "matchweekDates": [
+    "01/08/2026",
+    "08/08/2026",
+    "22/08/2026",
+    "29/08/2026",
+    "05/09/2026",
+    "15/09/2026",
+    "19/09/2026",
+    "03/10/2026",
+    "10/10/2026",
+    "17/10/2026",
+    "24/10/2026",
+    "30/10/2026",
+    "06/11/2026",
+    "14/11/2026",
+    "21/11/2026",
+    "05/12/2026",
+    "12/12/2026",
+    "18/12/2026",
+    "23/12/2026",
+    "26/12/2026"
+  ],
+  "matches": [
+    {
+      "Date": "01/08/2026",
+      "HomeTeam": "Ayr",
+      "AwayTeam": "Arbroath",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/08/2026",
+      "HomeTeam": "Inverness C",
+      "AwayTeam": "Dunfermline",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "01/08/2026",
+      "HomeTeam": "Livingston",
+      "AwayTeam": "Queens Park",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/08/2026",
+      "HomeTeam": "Morton",
+      "AwayTeam": "Partick",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/08/2026",
+      "HomeTeam": "Raith Rvs",
+      "AwayTeam": "Stenhousemuir",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "07/08/2026",
+      "HomeTeam": "Partick",
+      "AwayTeam": "Livingston",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/08/2026",
+      "HomeTeam": "Arbroath",
+      "AwayTeam": "Inverness C",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "08/08/2026",
+      "HomeTeam": "Dunfermline",
+      "AwayTeam": "Ayr",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "08/08/2026",
+      "HomeTeam": "Queens Park",
+      "AwayTeam": "Raith Rvs",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "08/08/2026",
+      "HomeTeam": "Stenhousemuir",
+      "AwayTeam": "Morton",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/08/2026",
+      "HomeTeam": "Inverness C",
+      "AwayTeam": "Partick",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "22/08/2026",
+      "HomeTeam": "Livingston",
+      "AwayTeam": "Dunfermline",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/08/2026",
+      "HomeTeam": "Morton",
+      "AwayTeam": "Arbroath",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "22/08/2026",
+      "HomeTeam": "Queens Park",
+      "AwayTeam": "Stenhousemuir",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "22/08/2026",
+      "HomeTeam": "Raith Rvs",
+      "AwayTeam": "Ayr",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/08/2026",
+      "HomeTeam": "Dunfermline",
+      "AwayTeam": "Raith Rvs",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/08/2026",
+      "HomeTeam": "Arbroath",
+      "AwayTeam": "Livingston",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/08/2026",
+      "HomeTeam": "Ayr",
+      "AwayTeam": "Morton",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "29/08/2026",
+      "HomeTeam": "Partick",
+      "AwayTeam": "Queens Park",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "29/08/2026",
+      "HomeTeam": "Stenhousemuir",
+      "AwayTeam": "Inverness C",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/09/2026",
+      "HomeTeam": "Livingston",
+      "AwayTeam": "Stenhousemuir",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "05/09/2026",
+      "HomeTeam": "Arbroath",
+      "AwayTeam": "Dunfermline",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/09/2026",
+      "HomeTeam": "Inverness C",
+      "AwayTeam": "Raith Rvs",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "05/09/2026",
+      "HomeTeam": "Partick",
+      "AwayTeam": "Ayr",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/09/2026",
+      "HomeTeam": "Queens Park",
+      "AwayTeam": "Morton",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/09/2026",
+      "HomeTeam": "Morton",
+      "AwayTeam": "Livingston",
+      "FTHG": 1,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/09/2026",
+      "HomeTeam": "Ayr",
+      "AwayTeam": "Inverness C",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/09/2026",
+      "HomeTeam": "Dunfermline",
+      "AwayTeam": "Queens Park",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/09/2026",
+      "HomeTeam": "Raith Rvs",
+      "AwayTeam": "Arbroath",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/09/2026",
+      "HomeTeam": "Stenhousemuir",
+      "AwayTeam": "Partick",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "18/09/2026",
+      "HomeTeam": "Queens Park",
+      "AwayTeam": "Ayr",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/09/2026",
+      "HomeTeam": "Livingston",
+      "AwayTeam": "Inverness C",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/09/2026",
+      "HomeTeam": "Morton",
+      "AwayTeam": "Dunfermline",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/09/2026",
+      "HomeTeam": "Partick",
+      "AwayTeam": "Raith Rvs",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/09/2026",
+      "HomeTeam": "Stenhousemuir",
+      "AwayTeam": "Arbroath",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/09/2026",
+      "HomeTeam": "Arbroath",
+      "AwayTeam": "Queens Park",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/09/2026",
+      "HomeTeam": "Ayr",
+      "AwayTeam": "Stenhousemuir",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "25/09/2026",
+      "HomeTeam": "Inverness C",
+      "AwayTeam": "Morton",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/09/2026",
+      "HomeTeam": "Raith Rvs",
+      "AwayTeam": "Livingston",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/10/2026",
+      "HomeTeam": "Livingston",
+      "AwayTeam": "Ayr",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/10/2026",
+      "HomeTeam": "Morton",
+      "AwayTeam": "Raith Rvs",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/10/2026",
+      "HomeTeam": "Partick",
+      "AwayTeam": "Arbroath",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/10/2026",
+      "HomeTeam": "Arbroath",
+      "AwayTeam": "Morton",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "10/10/2026",
+      "HomeTeam": "Ayr",
+      "AwayTeam": "Dunfermline",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "10/10/2026",
+      "HomeTeam": "Inverness C",
+      "AwayTeam": "Stenhousemuir",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/10/2026",
+      "HomeTeam": "Livingston",
+      "AwayTeam": "Partick",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "10/10/2026",
+      "HomeTeam": "Raith Rvs",
+      "AwayTeam": "Queens Park",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/10/2026",
+      "HomeTeam": "Queens Park",
+      "AwayTeam": "Inverness C",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/10/2026",
+      "HomeTeam": "Ayr",
+      "AwayTeam": "Partick",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "17/10/2026",
+      "HomeTeam": "Dunfermline",
+      "AwayTeam": "Livingston",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "17/10/2026",
+      "HomeTeam": "Inverness C",
+      "AwayTeam": "Arbroath",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/10/2026",
+      "HomeTeam": "Morton",
+      "AwayTeam": "Queens Park",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/10/2026",
+      "HomeTeam": "Stenhousemuir",
+      "AwayTeam": "Raith Rvs",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "20/10/2026",
+      "HomeTeam": "Dunfermline",
+      "AwayTeam": "Partick",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "24/10/2026",
+      "HomeTeam": "Livingston",
+      "AwayTeam": "Arbroath",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/10/2026",
+      "HomeTeam": "Partick",
+      "AwayTeam": "Stenhousemuir",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/10/2026",
+      "HomeTeam": "Queens Park",
+      "AwayTeam": "Dunfermline",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "24/10/2026",
+      "HomeTeam": "Raith Rvs",
+      "AwayTeam": "Inverness C",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "27/10/2026",
+      "HomeTeam": "Stenhousemuir",
+      "AwayTeam": "Dunfermline",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "30/10/2026",
+      "HomeTeam": "Stenhousemuir",
+      "AwayTeam": "Livingston",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "31/10/2026",
+      "HomeTeam": "Arbroath",
+      "AwayTeam": "Raith Rvs",
+      "FTHG": 0,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "31/10/2026",
+      "HomeTeam": "Ayr",
+      "AwayTeam": "Queens Park",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "31/10/2026",
+      "HomeTeam": "Dunfermline",
+      "AwayTeam": "Inverness C",
+      "FTHG": 5,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "31/10/2026",
+      "HomeTeam": "Partick",
+      "AwayTeam": "Morton",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "06/11/2026",
+      "HomeTeam": "Raith Rvs",
+      "AwayTeam": "Dunfermline",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "07/11/2026",
+      "HomeTeam": "Arbroath",
+      "AwayTeam": "Ayr",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/11/2026",
+      "HomeTeam": "Inverness C",
+      "AwayTeam": "Livingston",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "07/11/2026",
+      "HomeTeam": "Morton",
+      "AwayTeam": "Stenhousemuir",
+      "FTHG": 4,
+      "FTAG": 3,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/11/2026",
+      "HomeTeam": "Queens Park",
+      "AwayTeam": "Partick",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "14/11/2026",
+      "HomeTeam": "Ayr",
+      "AwayTeam": "Raith Rvs",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/11/2026",
+      "HomeTeam": "Livingston",
+      "AwayTeam": "Morton",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/11/2026",
+      "HomeTeam": "Partick",
+      "AwayTeam": "Inverness C",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/11/2026",
+      "HomeTeam": "Stenhousemuir",
+      "AwayTeam": "Queens Park",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/11/2026",
+      "HomeTeam": "Inverness C",
+      "AwayTeam": "Ayr",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "21/11/2026",
+      "HomeTeam": "Arbroath",
+      "AwayTeam": "Stenhousemuir",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/11/2026",
+      "HomeTeam": "Queens Park",
+      "AwayTeam": "Livingston",
+      "FTHG": 1,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/11/2026",
+      "HomeTeam": "Raith Rvs",
+      "AwayTeam": "Partick",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/12/2026",
+      "HomeTeam": "Dunfermline",
+      "AwayTeam": "Arbroath",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/12/2026",
+      "HomeTeam": "Livingston",
+      "AwayTeam": "Raith Rvs",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/12/2026",
+      "HomeTeam": "Morton",
+      "AwayTeam": "Inverness C",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "05/12/2026",
+      "HomeTeam": "Partick",
+      "AwayTeam": "Dunfermline",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/12/2026",
+      "HomeTeam": "Queens Park",
+      "AwayTeam": "Arbroath",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "05/12/2026",
+      "HomeTeam": "Stenhousemuir",
+      "AwayTeam": "Ayr",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/12/2026",
+      "HomeTeam": "Arbroath",
+      "AwayTeam": "Partick",
+      "FTHG": 1,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/12/2026",
+      "HomeTeam": "Ayr",
+      "AwayTeam": "Livingston",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/12/2026",
+      "HomeTeam": "Dunfermline",
+      "AwayTeam": "Stenhousemuir",
+      "FTHG": 6,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/12/2026",
+      "HomeTeam": "Inverness C",
+      "AwayTeam": "Queens Park",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/12/2026",
+      "HomeTeam": "Raith Rvs",
+      "AwayTeam": "Morton",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "15/12/2026",
+      "HomeTeam": "Dunfermline",
+      "AwayTeam": "Morton",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "18/12/2026",
+      "HomeTeam": "Queens Park",
+      "AwayTeam": "Raith Rvs",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/12/2026",
+      "HomeTeam": "Livingston",
+      "AwayTeam": "Dunfermline",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/12/2026",
+      "HomeTeam": "Morton",
+      "AwayTeam": "Arbroath",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/12/2026",
+      "HomeTeam": "Partick",
+      "AwayTeam": "Ayr",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/12/2026",
+      "HomeTeam": "Stenhousemuir",
+      "AwayTeam": "Inverness C",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/12/2026",
+      "HomeTeam": "Arbroath",
+      "AwayTeam": "Inverness C",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "23/12/2026",
+      "HomeTeam": "Ayr",
+      "AwayTeam": "Morton",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/12/2026",
+      "HomeTeam": "Dunfermline",
+      "AwayTeam": "Raith Rvs",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/12/2026",
+      "HomeTeam": "Livingston",
+      "AwayTeam": "Stenhousemuir",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/12/2026",
+      "HomeTeam": "Partick",
+      "AwayTeam": "Queens Park",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    }
+  ]
+}

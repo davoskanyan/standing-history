@@ -23,7 +23,17 @@
     "09/02/2026",
     "16/02/2026",
     "23/02/2026",
-    "01/03/2026"
+    "01/03/2026",
+    "09/03/2026",
+    "15/03/2026",
+    "04/04/2026",
+    "09/04/2026",
+    "13/04/2026",
+    "20/04/2026",
+    "27/04/2026",
+    "03/05/2026",
+    "09/05/2026",
+    "17/05/2026"
   ],
   "matches": [
     {
@@ -1753,6 +1763,726 @@
       "FTHG": 0,
       "FTAG": 0,
       "FTR": "D"
+    },
+    {
+      "Date": "07/03/2026",
+      "HomeTeam": "Buyuksehyr",
+      "AwayTeam": "Goztep",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/03/2026",
+      "HomeTeam": "Besiktas",
+      "AwayTeam": "Galatasaray",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "08/03/2026",
+      "HomeTeam": "Gaziantep",
+      "AwayTeam": "Karagumruk",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "08/03/2026",
+      "HomeTeam": "Rizespor",
+      "AwayTeam": "Antalyaspor",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/03/2026",
+      "HomeTeam": "Konyaspor",
+      "AwayTeam": "Kasimpasa",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "08/03/2026",
+      "HomeTeam": "Fenerbahce",
+      "AwayTeam": "Samsunspor",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/03/2026",
+      "HomeTeam": "Eyupspor",
+      "AwayTeam": "Kocaelispor",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "09/03/2026",
+      "HomeTeam": "Alanyaspor",
+      "AwayTeam": "Genclerbirligi",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "09/03/2026",
+      "HomeTeam": "Kayserispor",
+      "AwayTeam": "Trabzonspor",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "13/03/2026",
+      "HomeTeam": "Antalyaspor",
+      "AwayTeam": "Gaziantep",
+      "FTHG": 1,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "13/03/2026",
+      "HomeTeam": "Karagumruk",
+      "AwayTeam": "Fenerbahce",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/03/2026",
+      "HomeTeam": "Kocaelispor",
+      "AwayTeam": "Konyaspor",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "14/03/2026",
+      "HomeTeam": "Galatasaray",
+      "AwayTeam": "Buyuksehyr",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/03/2026",
+      "HomeTeam": "Goztep",
+      "AwayTeam": "Alanyaspor",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "14/03/2026",
+      "HomeTeam": "Trabzonspor",
+      "AwayTeam": "Rizespor",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/03/2026",
+      "HomeTeam": "Kasimpasa",
+      "AwayTeam": "Eyupspor",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/03/2026",
+      "HomeTeam": "Genclerbirligi",
+      "AwayTeam": "Besiktas",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "15/03/2026",
+      "HomeTeam": "Samsunspor",
+      "AwayTeam": "Kayserispor",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/03/2026",
+      "HomeTeam": "Fenerbahce",
+      "AwayTeam": "Gaziantep",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "18/03/2026",
+      "HomeTeam": "Alanyaspor",
+      "AwayTeam": "Kocaelispor",
+      "FTHG": 5,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "18/03/2026",
+      "HomeTeam": "Buyuksehyr",
+      "AwayTeam": "Antalyaspor",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "18/03/2026",
+      "HomeTeam": "Eyupspor",
+      "AwayTeam": "Trabzonspor",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/03/2026",
+      "HomeTeam": "Kayserispor",
+      "AwayTeam": "Karagumruk",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/03/2026",
+      "HomeTeam": "Besiktas",
+      "AwayTeam": "Kasimpasa",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/03/2026",
+      "HomeTeam": "Konyaspor",
+      "AwayTeam": "Genclerbirligi",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/04/2026",
+      "HomeTeam": "Genclerbirligi",
+      "AwayTeam": "Goztep",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "04/04/2026",
+      "HomeTeam": "Kasimpasa",
+      "AwayTeam": "Kayserispor",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/04/2026",
+      "HomeTeam": "Gaziantep",
+      "AwayTeam": "Alanyaspor",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "04/04/2026",
+      "HomeTeam": "Trabzonspor",
+      "AwayTeam": "Galatasaray",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/04/2026",
+      "HomeTeam": "Karagumruk",
+      "AwayTeam": "Rizespor",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/04/2026",
+      "HomeTeam": "Samsunspor",
+      "AwayTeam": "Konyaspor",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/04/2026",
+      "HomeTeam": "Antalyaspor",
+      "AwayTeam": "Eyupspor",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/04/2026",
+      "HomeTeam": "Fenerbahce",
+      "AwayTeam": "Besiktas",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/04/2026",
+      "HomeTeam": "Kocaelispor",
+      "AwayTeam": "Buyuksehyr",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "08/04/2026",
+      "HomeTeam": "Goztep",
+      "AwayTeam": "Galatasaray",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "09/04/2026",
+      "HomeTeam": "Rizespor",
+      "AwayTeam": "Samsunspor",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/04/2026",
+      "HomeTeam": "Besiktas",
+      "AwayTeam": "Antalyaspor",
+      "FTHG": 4,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/04/2026",
+      "HomeTeam": "Buyuksehyr",
+      "AwayTeam": "Genclerbirligi",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/04/2026",
+      "HomeTeam": "Alanyaspor",
+      "AwayTeam": "Trabzonspor",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "11/04/2026",
+      "HomeTeam": "Kayserispor",
+      "AwayTeam": "Fenerbahce",
+      "FTHG": 0,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/04/2026",
+      "HomeTeam": "Konyaspor",
+      "AwayTeam": "Karagumruk",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/04/2026",
+      "HomeTeam": "Goztep",
+      "AwayTeam": "Kasimpasa",
+      "FTHG": 3,
+      "FTAG": 3,
+      "FTR": "D"
+    },
+    {
+      "Date": "12/04/2026",
+      "HomeTeam": "Galatasaray",
+      "AwayTeam": "Kocaelispor",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "13/04/2026",
+      "HomeTeam": "Eyupspor",
+      "AwayTeam": "Samsunspor",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "13/04/2026",
+      "HomeTeam": "Rizespor",
+      "AwayTeam": "Gaziantep",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/04/2026",
+      "HomeTeam": "Antalyaspor",
+      "AwayTeam": "Konyaspor",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "17/04/2026",
+      "HomeTeam": "Fenerbahce",
+      "AwayTeam": "Rizespor",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "18/04/2026",
+      "HomeTeam": "Karagumruk",
+      "AwayTeam": "Eyupspor",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "18/04/2026",
+      "HomeTeam": "Kocaelispor",
+      "AwayTeam": "Goztep",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "18/04/2026",
+      "HomeTeam": "Genclerbirligi",
+      "AwayTeam": "Galatasaray",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/04/2026",
+      "HomeTeam": "Kasimpasa",
+      "AwayTeam": "Alanyaspor",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/04/2026",
+      "HomeTeam": "Samsunspor",
+      "AwayTeam": "Besiktas",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/04/2026",
+      "HomeTeam": "Trabzonspor",
+      "AwayTeam": "Buyuksehyr",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "20/04/2026",
+      "HomeTeam": "Gaziantep",
+      "AwayTeam": "Kayserispor",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/04/2026",
+      "HomeTeam": "Buyuksehyr",
+      "AwayTeam": "Kasimpasa",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/04/2026",
+      "HomeTeam": "Eyupspor",
+      "AwayTeam": "Gaziantep",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/04/2026",
+      "HomeTeam": "Kayserispor",
+      "AwayTeam": "Rizespor",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/04/2026",
+      "HomeTeam": "Goztep",
+      "AwayTeam": "Antalyaspor",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/04/2026",
+      "HomeTeam": "Genclerbirligi",
+      "AwayTeam": "Kocaelispor",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/04/2026",
+      "HomeTeam": "Galatasaray",
+      "AwayTeam": "Fenerbahce",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/04/2026",
+      "HomeTeam": "Alanyaspor",
+      "AwayTeam": "Samsunspor",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "27/04/2026",
+      "HomeTeam": "Besiktas",
+      "AwayTeam": "Karagumruk",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "27/04/2026",
+      "HomeTeam": "Konyaspor",
+      "AwayTeam": "Trabzonspor",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/05/2026",
+      "HomeTeam": "Rizespor",
+      "AwayTeam": "Konyaspor",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/05/2026",
+      "HomeTeam": "Gaziantep",
+      "AwayTeam": "Besiktas",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "02/05/2026",
+      "HomeTeam": "Fenerbahce",
+      "AwayTeam": "Buyuksehyr",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/05/2026",
+      "HomeTeam": "Samsunspor",
+      "AwayTeam": "Galatasaray",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/05/2026",
+      "HomeTeam": "Trabzonspor",
+      "AwayTeam": "Goztep",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "03/05/2026",
+      "HomeTeam": "Antalyaspor",
+      "AwayTeam": "Alanyaspor",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "03/05/2026",
+      "HomeTeam": "Karagumruk",
+      "AwayTeam": "Genclerbirligi",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/05/2026",
+      "HomeTeam": "Kasimpasa",
+      "AwayTeam": "Kocaelispor",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "03/05/2026",
+      "HomeTeam": "Kayserispor",
+      "AwayTeam": "Eyupspor",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "09/05/2026",
+      "HomeTeam": "Alanyaspor",
+      "AwayTeam": "Kayserispor",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/05/2026",
+      "HomeTeam": "Besiktas",
+      "AwayTeam": "Trabzonspor",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "09/05/2026",
+      "HomeTeam": "Buyuksehyr",
+      "AwayTeam": "Samsunspor",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/05/2026",
+      "HomeTeam": "Eyupspor",
+      "AwayTeam": "Rizespor",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/05/2026",
+      "HomeTeam": "Galatasaray",
+      "AwayTeam": "Antalyaspor",
+      "FTHG": 4,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/05/2026",
+      "HomeTeam": "Genclerbirligi",
+      "AwayTeam": "Kasimpasa",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/05/2026",
+      "HomeTeam": "Goztep",
+      "AwayTeam": "Gaziantep",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/05/2026",
+      "HomeTeam": "Kocaelispor",
+      "AwayTeam": "Karagumruk",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "09/05/2026",
+      "HomeTeam": "Konyaspor",
+      "AwayTeam": "Fenerbahce",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "15/05/2026",
+      "HomeTeam": "Rizespor",
+      "AwayTeam": "Besiktas",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "16/05/2026",
+      "HomeTeam": "Karagumruk",
+      "AwayTeam": "Alanyaspor",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/05/2026",
+      "HomeTeam": "Gaziantep",
+      "AwayTeam": "Buyuksehyr",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "16/05/2026",
+      "HomeTeam": "Samsunspor",
+      "AwayTeam": "Goztep",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/05/2026",
+      "HomeTeam": "Kayserispor",
+      "AwayTeam": "Konyaspor",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/05/2026",
+      "HomeTeam": "Antalyaspor",
+      "AwayTeam": "Kocaelispor",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/05/2026",
+      "HomeTeam": "Fenerbahce",
+      "AwayTeam": "Eyupspor",
+      "FTHG": 3,
+      "FTAG": 3,
+      "FTR": "D"
+    },
+    {
+      "Date": "17/05/2026",
+      "HomeTeam": "Kasimpasa",
+      "AwayTeam": "Galatasaray",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/05/2026",
+      "HomeTeam": "Trabzonspor",
+      "AwayTeam": "Genclerbirligi",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
     }
   ]
 }

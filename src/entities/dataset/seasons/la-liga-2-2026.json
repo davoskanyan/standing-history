@@ -1,0 +1,1697 @@
+{
+  "matchweekDates": [
+    "17/08/2026",
+    "24/08/2026",
+    "31/08/2026",
+    "07/09/2026",
+    "14/09/2026",
+    "20/09/2026",
+    "28/09/2026",
+    "05/10/2026",
+    "12/10/2026",
+    "19/10/2026",
+    "26/10/2026",
+    "02/11/2026",
+    "14/11/2026",
+    "21/11/2026",
+    "28/11/2026",
+    "05/12/2026",
+    "09/12/2026",
+    "14/12/2026",
+    "21/12/2026"
+  ],
+  "matches": [
+    {
+      "Date": "14/08/2026",
+      "HomeTeam": "Sociedad B",
+      "AwayTeam": "Castellon",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "15/08/2026",
+      "HomeTeam": "Andorra",
+      "AwayTeam": "Ceuta",
+      "FTHG": 5,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/08/2026",
+      "HomeTeam": "Cadiz",
+      "AwayTeam": "Celta B",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "15/08/2026",
+      "HomeTeam": "Oviedo",
+      "AwayTeam": "Granada",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "15/08/2026",
+      "HomeTeam": "Mallorca",
+      "AwayTeam": "Valladolid",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/08/2026",
+      "HomeTeam": "Eibar",
+      "AwayTeam": "Tenerife",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "16/08/2026",
+      "HomeTeam": "Burgos",
+      "AwayTeam": "Cordoba",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/08/2026",
+      "HomeTeam": "Girona",
+      "AwayTeam": "Leganes",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "16/08/2026",
+      "HomeTeam": "Las Palmas",
+      "AwayTeam": "Albacete",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/08/2026",
+      "HomeTeam": "Sp Gijon",
+      "AwayTeam": "Sabadell",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "17/08/2026",
+      "HomeTeam": "Almeria",
+      "AwayTeam": "Eldense",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/08/2026",
+      "HomeTeam": "Cordoba",
+      "AwayTeam": "Girona",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/08/2026",
+      "HomeTeam": "Oviedo",
+      "AwayTeam": "Leganes",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "22/08/2026",
+      "HomeTeam": "Albacete",
+      "AwayTeam": "Sociedad B",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "22/08/2026",
+      "HomeTeam": "Ceuta",
+      "AwayTeam": "Las Palmas",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "22/08/2026",
+      "HomeTeam": "Eldense",
+      "AwayTeam": "Cadiz",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "23/08/2026",
+      "HomeTeam": "Eibar",
+      "AwayTeam": "Valladolid",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/08/2026",
+      "HomeTeam": "Castellon",
+      "AwayTeam": "Sabadell",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "23/08/2026",
+      "HomeTeam": "Sp Gijon",
+      "AwayTeam": "Burgos",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/08/2026",
+      "HomeTeam": "Tenerife",
+      "AwayTeam": "Almeria",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/08/2026",
+      "HomeTeam": "Celta B",
+      "AwayTeam": "Andorra",
+      "FTHG": 4,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/08/2026",
+      "HomeTeam": "Granada",
+      "AwayTeam": "Mallorca",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/08/2026",
+      "HomeTeam": "Tenerife",
+      "AwayTeam": "Sp Gijon",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "29/08/2026",
+      "HomeTeam": "Sabadell",
+      "AwayTeam": "Almeria",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/08/2026",
+      "HomeTeam": "Albacete",
+      "AwayTeam": "Oviedo",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "29/08/2026",
+      "HomeTeam": "Leganes",
+      "AwayTeam": "Eldense",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/08/2026",
+      "HomeTeam": "Girona",
+      "AwayTeam": "Las Palmas",
+      "FTHG": 5,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/08/2026",
+      "HomeTeam": "Andorra",
+      "AwayTeam": "Eibar",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "30/08/2026",
+      "HomeTeam": "Cadiz",
+      "AwayTeam": "Valladolid",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "30/08/2026",
+      "HomeTeam": "Mallorca",
+      "AwayTeam": "Ceuta",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/08/2026",
+      "HomeTeam": "Cordoba",
+      "AwayTeam": "Granada",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "31/08/2026",
+      "HomeTeam": "Burgos",
+      "AwayTeam": "Sociedad B",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "31/08/2026",
+      "HomeTeam": "Celta B",
+      "AwayTeam": "Castellon",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "04/09/2026",
+      "HomeTeam": "Las Palmas",
+      "AwayTeam": "Leganes",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/09/2026",
+      "HomeTeam": "Sociedad B",
+      "AwayTeam": "Tenerife",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/09/2026",
+      "HomeTeam": "Sp Gijon",
+      "AwayTeam": "Girona",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "05/09/2026",
+      "HomeTeam": "Ceuta",
+      "AwayTeam": "Celta B",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "05/09/2026",
+      "HomeTeam": "Valladolid",
+      "AwayTeam": "Andorra",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/09/2026",
+      "HomeTeam": "Eldense",
+      "AwayTeam": "Mallorca",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "06/09/2026",
+      "HomeTeam": "Eibar",
+      "AwayTeam": "Granada",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/09/2026",
+      "HomeTeam": "Oviedo",
+      "AwayTeam": "Burgos",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "06/09/2026",
+      "HomeTeam": "Castellon",
+      "AwayTeam": "Albacete",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/09/2026",
+      "HomeTeam": "Almeria",
+      "AwayTeam": "Cadiz",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/09/2026",
+      "HomeTeam": "Sabadell",
+      "AwayTeam": "Cordoba",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/09/2026",
+      "HomeTeam": "Burgos",
+      "AwayTeam": "Ceuta",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/09/2026",
+      "HomeTeam": "Andorra",
+      "AwayTeam": "Sociedad B",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/09/2026",
+      "HomeTeam": "Cadiz",
+      "AwayTeam": "Las Palmas",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/09/2026",
+      "HomeTeam": "Girona",
+      "AwayTeam": "Castellon",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/09/2026",
+      "HomeTeam": "Granada",
+      "AwayTeam": "Albacete",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "12/09/2026",
+      "HomeTeam": "Cordoba",
+      "AwayTeam": "Almeria",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "13/09/2026",
+      "HomeTeam": "Sp Gijon",
+      "AwayTeam": "Eldense",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "13/09/2026",
+      "HomeTeam": "Valladolid",
+      "AwayTeam": "Oviedo",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "13/09/2026",
+      "HomeTeam": "Mallorca",
+      "AwayTeam": "Sabadell",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/09/2026",
+      "HomeTeam": "Tenerife",
+      "AwayTeam": "Leganes",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/09/2026",
+      "HomeTeam": "Celta B",
+      "AwayTeam": "Eibar",
+      "FTHG": 0,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "18/09/2026",
+      "HomeTeam": "Albacete",
+      "AwayTeam": "Cordoba",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/09/2026",
+      "HomeTeam": "Sociedad B",
+      "AwayTeam": "Mallorca",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/09/2026",
+      "HomeTeam": "Andorra",
+      "AwayTeam": "Sp Gijon",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/09/2026",
+      "HomeTeam": "Castellon",
+      "AwayTeam": "Tenerife",
+      "FTHG": 5,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/09/2026",
+      "HomeTeam": "Eldense",
+      "AwayTeam": "Eibar",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/09/2026",
+      "HomeTeam": "Cadiz",
+      "AwayTeam": "Girona",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/09/2026",
+      "HomeTeam": "Sabadell",
+      "AwayTeam": "Oviedo",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/09/2026",
+      "HomeTeam": "Ceuta",
+      "AwayTeam": "Valladolid",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "20/09/2026",
+      "HomeTeam": "Almeria",
+      "AwayTeam": "Celta B",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/09/2026",
+      "HomeTeam": "Las Palmas",
+      "AwayTeam": "Burgos",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/09/2026",
+      "HomeTeam": "Leganes",
+      "AwayTeam": "Granada",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/09/2026",
+      "HomeTeam": "Girona",
+      "AwayTeam": "Albacete",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/09/2026",
+      "HomeTeam": "Ceuta",
+      "AwayTeam": "Sociedad B",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/09/2026",
+      "HomeTeam": "Granada",
+      "AwayTeam": "Andorra",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/09/2026",
+      "HomeTeam": "Celta B",
+      "AwayTeam": "Sabadell",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "26/09/2026",
+      "HomeTeam": "Tenerife",
+      "AwayTeam": "Cadiz",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "27/09/2026",
+      "HomeTeam": "Valladolid",
+      "AwayTeam": "Cordoba",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/09/2026",
+      "HomeTeam": "Mallorca",
+      "AwayTeam": "Almeria",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "27/09/2026",
+      "HomeTeam": "Burgos",
+      "AwayTeam": "Eldense",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/09/2026",
+      "HomeTeam": "Eibar",
+      "AwayTeam": "Las Palmas",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/09/2026",
+      "HomeTeam": "Oviedo",
+      "AwayTeam": "Sp Gijon",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/09/2026",
+      "HomeTeam": "Leganes",
+      "AwayTeam": "Castellon",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "02/10/2026",
+      "HomeTeam": "Eldense",
+      "AwayTeam": "Oviedo",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/10/2026",
+      "HomeTeam": "Albacete",
+      "AwayTeam": "Eibar",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/10/2026",
+      "HomeTeam": "Almeria",
+      "AwayTeam": "Burgos",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/10/2026",
+      "HomeTeam": "Cadiz",
+      "AwayTeam": "Leganes",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/10/2026",
+      "HomeTeam": "Sociedad B",
+      "AwayTeam": "Granada",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "04/10/2026",
+      "HomeTeam": "Sp Gijon",
+      "AwayTeam": "Celta B",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/10/2026",
+      "HomeTeam": "Castellon",
+      "AwayTeam": "Ceuta",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "04/10/2026",
+      "HomeTeam": "Las Palmas",
+      "AwayTeam": "Valladolid",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "04/10/2026",
+      "HomeTeam": "Girona",
+      "AwayTeam": "Mallorca",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "04/10/2026",
+      "HomeTeam": "Sabadell",
+      "AwayTeam": "Andorra",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/10/2026",
+      "HomeTeam": "Cordoba",
+      "AwayTeam": "Tenerife",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/10/2026",
+      "HomeTeam": "Ceuta",
+      "AwayTeam": "Sabadell",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "10/10/2026",
+      "HomeTeam": "Eldense",
+      "AwayTeam": "Cordoba",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/10/2026",
+      "HomeTeam": "Celta B",
+      "AwayTeam": "Sociedad B",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/10/2026",
+      "HomeTeam": "Andorra",
+      "AwayTeam": "Castellon",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/10/2026",
+      "HomeTeam": "Almeria",
+      "AwayTeam": "Leganes",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/10/2026",
+      "HomeTeam": "Mallorca",
+      "AwayTeam": "Las Palmas",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/10/2026",
+      "HomeTeam": "Cadiz",
+      "AwayTeam": "Sp Gijon",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/10/2026",
+      "HomeTeam": "Valladolid",
+      "AwayTeam": "Albacete",
+      "FTHG": 5,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/10/2026",
+      "HomeTeam": "Burgos",
+      "AwayTeam": "Granada",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/10/2026",
+      "HomeTeam": "Oviedo",
+      "AwayTeam": "Eibar",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/10/2026",
+      "HomeTeam": "Tenerife",
+      "AwayTeam": "Girona",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "16/10/2026",
+      "HomeTeam": "Leganes",
+      "AwayTeam": "Cordoba",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "17/10/2026",
+      "HomeTeam": "Sociedad B",
+      "AwayTeam": "Almeria",
+      "FTHG": 2,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "17/10/2026",
+      "HomeTeam": "Eibar",
+      "AwayTeam": "Mallorca",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "17/10/2026",
+      "HomeTeam": "Sp Gijon",
+      "AwayTeam": "Albacete",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/10/2026",
+      "HomeTeam": "Las Palmas",
+      "AwayTeam": "Castellon",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "18/10/2026",
+      "HomeTeam": "Ceuta",
+      "AwayTeam": "Oviedo",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "18/10/2026",
+      "HomeTeam": "Granada",
+      "AwayTeam": "Cadiz",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "18/10/2026",
+      "HomeTeam": "Girona",
+      "AwayTeam": "Andorra",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "18/10/2026",
+      "HomeTeam": "Valladolid",
+      "AwayTeam": "Eldense",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "18/10/2026",
+      "HomeTeam": "Burgos",
+      "AwayTeam": "Sabadell",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/10/2026",
+      "HomeTeam": "Celta B",
+      "AwayTeam": "Tenerife",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "23/10/2026",
+      "HomeTeam": "Granada",
+      "AwayTeam": "Valladolid",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/10/2026",
+      "HomeTeam": "Cordoba",
+      "AwayTeam": "Eibar",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/10/2026",
+      "HomeTeam": "Leganes",
+      "AwayTeam": "Mallorca",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "24/10/2026",
+      "HomeTeam": "Girona",
+      "AwayTeam": "Celta B",
+      "FTHG": 5,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/10/2026",
+      "HomeTeam": "Las Palmas",
+      "AwayTeam": "Sociedad B",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/10/2026",
+      "HomeTeam": "Almeria",
+      "AwayTeam": "Oviedo",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "25/10/2026",
+      "HomeTeam": "Sabadell",
+      "AwayTeam": "Tenerife",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "25/10/2026",
+      "HomeTeam": "Albacete",
+      "AwayTeam": "Eldense",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/10/2026",
+      "HomeTeam": "Cadiz",
+      "AwayTeam": "Ceuta",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/10/2026",
+      "HomeTeam": "Castellon",
+      "AwayTeam": "Sp Gijon",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/10/2026",
+      "HomeTeam": "Andorra",
+      "AwayTeam": "Burgos",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "31/10/2026",
+      "HomeTeam": "Sociedad B",
+      "AwayTeam": "Girona",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "31/10/2026",
+      "HomeTeam": "Eibar",
+      "AwayTeam": "Almeria",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "31/10/2026",
+      "HomeTeam": "Celta B",
+      "AwayTeam": "Cordoba",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "31/10/2026",
+      "HomeTeam": "Albacete",
+      "AwayTeam": "Sabadell",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "01/11/2026",
+      "HomeTeam": "Eldense",
+      "AwayTeam": "Granada",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/11/2026",
+      "HomeTeam": "Ceuta",
+      "AwayTeam": "Sp Gijon",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "01/11/2026",
+      "HomeTeam": "Burgos",
+      "AwayTeam": "Castellon",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "02/11/2026",
+      "HomeTeam": "Tenerife",
+      "AwayTeam": "Andorra",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "02/11/2026",
+      "HomeTeam": "Oviedo",
+      "AwayTeam": "Las Palmas",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "02/11/2026",
+      "HomeTeam": "Valladolid",
+      "AwayTeam": "Leganes",
+      "FTHG": 4,
+      "FTAG": 3,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/11/2026",
+      "HomeTeam": "Mallorca",
+      "AwayTeam": "Cadiz",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/11/2026",
+      "HomeTeam": "Burgos",
+      "AwayTeam": "Celta B",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/11/2026",
+      "HomeTeam": "Cadiz",
+      "AwayTeam": "Oviedo",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "07/11/2026",
+      "HomeTeam": "Cordoba",
+      "AwayTeam": "Ceuta",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/11/2026",
+      "HomeTeam": "Leganes",
+      "AwayTeam": "Albacete",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "08/11/2026",
+      "HomeTeam": "Girona",
+      "AwayTeam": "Almeria",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "08/11/2026",
+      "HomeTeam": "Sp Gijon",
+      "AwayTeam": "Valladolid",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "09/11/2026",
+      "HomeTeam": "Las Palmas",
+      "AwayTeam": "Eldense",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/11/2026",
+      "HomeTeam": "Sabadell",
+      "AwayTeam": "Sociedad B",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "13/11/2026",
+      "HomeTeam": "Leganes",
+      "AwayTeam": "Burgos",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/11/2026",
+      "HomeTeam": "Valladolid",
+      "AwayTeam": "Castellon",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "14/11/2026",
+      "HomeTeam": "Sociedad B",
+      "AwayTeam": "Sp Gijon",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "14/11/2026",
+      "HomeTeam": "Almeria",
+      "AwayTeam": "Andorra",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/11/2026",
+      "HomeTeam": "Mallorca",
+      "AwayTeam": "Cordoba",
+      "FTHG": 3,
+      "FTAG": 3,
+      "FTR": "D"
+    },
+    {
+      "Date": "14/11/2026",
+      "HomeTeam": "Oviedo",
+      "AwayTeam": "Girona",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "15/11/2026",
+      "HomeTeam": "Tenerife",
+      "AwayTeam": "Ceuta",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/11/2026",
+      "HomeTeam": "Granada",
+      "AwayTeam": "Las Palmas",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/11/2026",
+      "HomeTeam": "Eibar",
+      "AwayTeam": "Cadiz",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "15/11/2026",
+      "HomeTeam": "Eldense",
+      "AwayTeam": "Sabadell",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/11/2026",
+      "HomeTeam": "Albacete",
+      "AwayTeam": "Celta B",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/11/2026",
+      "HomeTeam": "Andorra",
+      "AwayTeam": "Leganes",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/11/2026",
+      "HomeTeam": "Sabadell",
+      "AwayTeam": "Granada",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "21/11/2026",
+      "HomeTeam": "Sociedad B",
+      "AwayTeam": "Cadiz",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/11/2026",
+      "HomeTeam": "Castellon",
+      "AwayTeam": "Eldense",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/11/2026",
+      "HomeTeam": "Tenerife",
+      "AwayTeam": "Mallorca",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "22/11/2026",
+      "HomeTeam": "Cordoba",
+      "AwayTeam": "Oviedo",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/11/2026",
+      "HomeTeam": "Sp Gijon",
+      "AwayTeam": "Las Palmas",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "22/11/2026",
+      "HomeTeam": "Celta B",
+      "AwayTeam": "Valladolid",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "22/11/2026",
+      "HomeTeam": "Girona",
+      "AwayTeam": "Eibar",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/11/2026",
+      "HomeTeam": "Burgos",
+      "AwayTeam": "Albacete",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/11/2026",
+      "HomeTeam": "Ceuta",
+      "AwayTeam": "Almeria",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "27/11/2026",
+      "HomeTeam": "Leganes",
+      "AwayTeam": "Sabadell",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "28/11/2026",
+      "HomeTeam": "Las Palmas",
+      "AwayTeam": "Andorra",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/11/2026",
+      "HomeTeam": "Albacete",
+      "AwayTeam": "Tenerife",
+      "FTHG": 4,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/11/2026",
+      "HomeTeam": "Eldense",
+      "AwayTeam": "Girona",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/11/2026",
+      "HomeTeam": "Eibar",
+      "AwayTeam": "Burgos",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "28/11/2026",
+      "HomeTeam": "Valladolid",
+      "AwayTeam": "Sociedad B",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/11/2026",
+      "HomeTeam": "Granada",
+      "AwayTeam": "Ceuta",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "29/11/2026",
+      "HomeTeam": "Mallorca",
+      "AwayTeam": "Castellon",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "29/11/2026",
+      "HomeTeam": "Cadiz",
+      "AwayTeam": "Cordoba",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "29/11/2026",
+      "HomeTeam": "Almeria",
+      "AwayTeam": "Sp Gijon",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/11/2026",
+      "HomeTeam": "Oviedo",
+      "AwayTeam": "Celta B",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/12/2026",
+      "HomeTeam": "Sociedad B",
+      "AwayTeam": "Leganes",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/12/2026",
+      "HomeTeam": "Sabadell",
+      "AwayTeam": "Eibar",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/12/2026",
+      "HomeTeam": "Andorra",
+      "AwayTeam": "Oviedo",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/12/2026",
+      "HomeTeam": "Tenerife",
+      "AwayTeam": "Eldense",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "06/12/2026",
+      "HomeTeam": "Celta B",
+      "AwayTeam": "Mallorca",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "06/12/2026",
+      "HomeTeam": "Castellon",
+      "AwayTeam": "Almeria",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/12/2026",
+      "HomeTeam": "Ceuta",
+      "AwayTeam": "Albacete",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "06/12/2026",
+      "HomeTeam": "Sp Gijon",
+      "AwayTeam": "Granada",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "06/12/2026",
+      "HomeTeam": "Girona",
+      "AwayTeam": "Valladolid",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/12/2026",
+      "HomeTeam": "Burgos",
+      "AwayTeam": "Cadiz",
+      "FTHG": 4,
+      "FTAG": 3,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/12/2026",
+      "HomeTeam": "Cordoba",
+      "AwayTeam": "Las Palmas",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/12/2026",
+      "HomeTeam": "Andorra",
+      "AwayTeam": "Mallorca",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/12/2026",
+      "HomeTeam": "Castellon",
+      "AwayTeam": "Eibar",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/12/2026",
+      "HomeTeam": "Granada",
+      "AwayTeam": "Tenerife",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "11/12/2026",
+      "HomeTeam": "Almeria",
+      "AwayTeam": "Albacete",
+      "FTHG": 3,
+      "FTAG": 3,
+      "FTR": "D"
+    },
+    {
+      "Date": "12/12/2026",
+      "HomeTeam": "Leganes",
+      "AwayTeam": "Ceuta",
+      "FTHG": 3,
+      "FTAG": 3,
+      "FTR": "D"
+    },
+    {
+      "Date": "12/12/2026",
+      "HomeTeam": "Cadiz",
+      "AwayTeam": "Sabadell",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "12/12/2026",
+      "HomeTeam": "Oviedo",
+      "AwayTeam": "Sociedad B",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/12/2026",
+      "HomeTeam": "Las Palmas",
+      "AwayTeam": "Celta B",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "13/12/2026",
+      "HomeTeam": "Eibar",
+      "AwayTeam": "Sp Gijon",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "13/12/2026",
+      "HomeTeam": "Granada",
+      "AwayTeam": "Girona",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "13/12/2026",
+      "HomeTeam": "Cordoba",
+      "AwayTeam": "Castellon",
+      "FTHG": 1,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "13/12/2026",
+      "HomeTeam": "Mallorca",
+      "AwayTeam": "Burgos",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/12/2026",
+      "HomeTeam": "Valladolid",
+      "AwayTeam": "Tenerife",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/12/2026",
+      "HomeTeam": "Eldense",
+      "AwayTeam": "Andorra",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/12/2026",
+      "HomeTeam": "Sabadell",
+      "AwayTeam": "Las Palmas",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/12/2026",
+      "HomeTeam": "Ceuta",
+      "AwayTeam": "Eibar",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "19/12/2026",
+      "HomeTeam": "Burgos",
+      "AwayTeam": "Girona",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/12/2026",
+      "HomeTeam": "Sociedad B",
+      "AwayTeam": "Cordoba",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/12/2026",
+      "HomeTeam": "Almeria",
+      "AwayTeam": "Valladolid",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "20/12/2026",
+      "HomeTeam": "Albacete",
+      "AwayTeam": "Mallorca",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "20/12/2026",
+      "HomeTeam": "Tenerife",
+      "AwayTeam": "Oviedo",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "20/12/2026",
+      "HomeTeam": "Andorra",
+      "AwayTeam": "Cadiz",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/12/2026",
+      "HomeTeam": "Sp Gijon",
+      "AwayTeam": "Leganes",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/12/2026",
+      "HomeTeam": "Castellon",
+      "AwayTeam": "Granada",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/12/2026",
+      "HomeTeam": "Celta B",
+      "AwayTeam": "Eldense",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    }
+  ]
+}

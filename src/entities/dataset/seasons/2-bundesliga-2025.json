@@ -23,7 +23,17 @@
     "08/02/2026",
     "15/02/2026",
     "22/02/2026",
-    "01/03/2026"
+    "01/03/2026",
+    "08/03/2026",
+    "15/03/2026",
+    "22/03/2026",
+    "05/04/2026",
+    "12/04/2026",
+    "19/04/2026",
+    "26/04/2026",
+    "03/05/2026",
+    "10/05/2026",
+    "17/05/2026"
   ],
   "matches": [
     {
@@ -1753,6 +1763,726 @@
       "FTHG": 1,
       "FTAG": 3,
       "FTR": "A"
+    },
+    {
+      "Date": "06/03/2026",
+      "HomeTeam": "Elversberg",
+      "AwayTeam": "Magdeburg",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/03/2026",
+      "HomeTeam": "Schalke 04",
+      "AwayTeam": "Bielefeld",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/03/2026",
+      "HomeTeam": "Darmstadt",
+      "AwayTeam": "Holstein Kiel",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/03/2026",
+      "HomeTeam": "Nurnberg",
+      "AwayTeam": "Fortuna Dusseldorf",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "07/03/2026",
+      "HomeTeam": "Paderborn",
+      "AwayTeam": "Braunschweig",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "07/03/2026",
+      "HomeTeam": "Bochum",
+      "AwayTeam": "Kaiserslautern",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/03/2026",
+      "HomeTeam": "Hannover",
+      "AwayTeam": "Greuther Furth",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "08/03/2026",
+      "HomeTeam": "Karlsruhe",
+      "AwayTeam": "Dresden",
+      "FTHG": 3,
+      "FTAG": 3,
+      "FTR": "D"
+    },
+    {
+      "Date": "08/03/2026",
+      "HomeTeam": "Preußen Münster",
+      "AwayTeam": "Hertha",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "13/03/2026",
+      "HomeTeam": "Greuther Furth",
+      "AwayTeam": "Elversberg",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/03/2026",
+      "HomeTeam": "Magdeburg",
+      "AwayTeam": "Darmstadt",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "14/03/2026",
+      "HomeTeam": "Bielefeld",
+      "AwayTeam": "Paderborn",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "14/03/2026",
+      "HomeTeam": "Braunschweig",
+      "AwayTeam": "Fortuna Dusseldorf",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/03/2026",
+      "HomeTeam": "Holstein Kiel",
+      "AwayTeam": "Nurnberg",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "14/03/2026",
+      "HomeTeam": "Hertha",
+      "AwayTeam": "Bochum",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "15/03/2026",
+      "HomeTeam": "Dresden",
+      "AwayTeam": "Preußen Münster",
+      "FTHG": 6,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/03/2026",
+      "HomeTeam": "Kaiserslautern",
+      "AwayTeam": "Karlsruhe",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/03/2026",
+      "HomeTeam": "Schalke 04",
+      "AwayTeam": "Hannover",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "20/03/2026",
+      "HomeTeam": "Hannover",
+      "AwayTeam": "Braunschweig",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "20/03/2026",
+      "HomeTeam": "Karlsruhe",
+      "AwayTeam": "Greuther Furth",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/03/2026",
+      "HomeTeam": "Elversberg",
+      "AwayTeam": "Bielefeld",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/03/2026",
+      "HomeTeam": "Nurnberg",
+      "AwayTeam": "Kaiserslautern",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/03/2026",
+      "HomeTeam": "Paderborn",
+      "AwayTeam": "Dresden",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/03/2026",
+      "HomeTeam": "Darmstadt",
+      "AwayTeam": "Schalke 04",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "22/03/2026",
+      "HomeTeam": "Bochum",
+      "AwayTeam": "Holstein Kiel",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "22/03/2026",
+      "HomeTeam": "Fortuna Dusseldorf",
+      "AwayTeam": "Hertha",
+      "FTHG": 2,
+      "FTAG": 5,
+      "FTR": "A"
+    },
+    {
+      "Date": "22/03/2026",
+      "HomeTeam": "Preußen Münster",
+      "AwayTeam": "Magdeburg",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "04/04/2026",
+      "HomeTeam": "Bielefeld",
+      "AwayTeam": "Darmstadt",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/04/2026",
+      "HomeTeam": "Kaiserslautern",
+      "AwayTeam": "Fortuna Dusseldorf",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/04/2026",
+      "HomeTeam": "Magdeburg",
+      "AwayTeam": "Bochum",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/04/2026",
+      "HomeTeam": "Dresden",
+      "AwayTeam": "Hertha",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "05/04/2026",
+      "HomeTeam": "Braunschweig",
+      "AwayTeam": "Nurnberg",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/04/2026",
+      "HomeTeam": "Greuther Furth",
+      "AwayTeam": "Paderborn",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "05/04/2026",
+      "HomeTeam": "Hannover",
+      "AwayTeam": "Elversberg",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/04/2026",
+      "HomeTeam": "Holstein Kiel",
+      "AwayTeam": "Preußen Münster",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "05/04/2026",
+      "HomeTeam": "Schalke 04",
+      "AwayTeam": "Karlsruhe",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/04/2026",
+      "HomeTeam": "Fortuna Dusseldorf",
+      "AwayTeam": "Holstein Kiel",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "10/04/2026",
+      "HomeTeam": "Karlsruhe",
+      "AwayTeam": "Bielefeld",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/04/2026",
+      "HomeTeam": "Hertha",
+      "AwayTeam": "Kaiserslautern",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "11/04/2026",
+      "HomeTeam": "Nurnberg",
+      "AwayTeam": "Dresden",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "11/04/2026",
+      "HomeTeam": "Preußen Münster",
+      "AwayTeam": "Greuther Furth",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "11/04/2026",
+      "HomeTeam": "Darmstadt",
+      "AwayTeam": "Hannover",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/04/2026",
+      "HomeTeam": "Bochum",
+      "AwayTeam": "Braunschweig",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/04/2026",
+      "HomeTeam": "Elversberg",
+      "AwayTeam": "Schalke 04",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/04/2026",
+      "HomeTeam": "Paderborn",
+      "AwayTeam": "Magdeburg",
+      "FTHG": 4,
+      "FTAG": 3,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/04/2026",
+      "HomeTeam": "Elversberg",
+      "AwayTeam": "Karlsruhe",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/04/2026",
+      "HomeTeam": "Holstein Kiel",
+      "AwayTeam": "Kaiserslautern",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "18/04/2026",
+      "HomeTeam": "Bielefeld",
+      "AwayTeam": "Nurnberg",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "18/04/2026",
+      "HomeTeam": "Dresden",
+      "AwayTeam": "Bochum",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "18/04/2026",
+      "HomeTeam": "Magdeburg",
+      "AwayTeam": "Fortuna Dusseldorf",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "18/04/2026",
+      "HomeTeam": "Hannover",
+      "AwayTeam": "Paderborn",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/04/2026",
+      "HomeTeam": "Braunschweig",
+      "AwayTeam": "Hertha",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "19/04/2026",
+      "HomeTeam": "Greuther Furth",
+      "AwayTeam": "Darmstadt",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "19/04/2026",
+      "HomeTeam": "Schalke 04",
+      "AwayTeam": "Preußen Münster",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/04/2026",
+      "HomeTeam": "Fortuna Dusseldorf",
+      "AwayTeam": "Dresden",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/04/2026",
+      "HomeTeam": "Kaiserslautern",
+      "AwayTeam": "Braunschweig",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "25/04/2026",
+      "HomeTeam": "Hertha",
+      "AwayTeam": "Holstein Kiel",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "25/04/2026",
+      "HomeTeam": "Karlsruhe",
+      "AwayTeam": "Hannover",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "25/04/2026",
+      "HomeTeam": "Preußen Münster",
+      "AwayTeam": "Bielefeld",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "25/04/2026",
+      "HomeTeam": "Darmstadt",
+      "AwayTeam": "Elversberg",
+      "FTHG": 3,
+      "FTAG": 3,
+      "FTR": "D"
+    },
+    {
+      "Date": "26/04/2026",
+      "HomeTeam": "Bochum",
+      "AwayTeam": "Greuther Furth",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/04/2026",
+      "HomeTeam": "Nurnberg",
+      "AwayTeam": "Magdeburg",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/04/2026",
+      "HomeTeam": "Paderborn",
+      "AwayTeam": "Schalke 04",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "02/05/2026",
+      "HomeTeam": "Bielefeld",
+      "AwayTeam": "Bochum",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "02/05/2026",
+      "HomeTeam": "Dresden",
+      "AwayTeam": "Kaiserslautern",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/05/2026",
+      "HomeTeam": "Holstein Kiel",
+      "AwayTeam": "Braunschweig",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/05/2026",
+      "HomeTeam": "Schalke 04",
+      "AwayTeam": "Fortuna Dusseldorf",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/05/2026",
+      "HomeTeam": "Elversberg",
+      "AwayTeam": "Paderborn",
+      "FTHG": 5,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/05/2026",
+      "HomeTeam": "Greuther Furth",
+      "AwayTeam": "Nurnberg",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "03/05/2026",
+      "HomeTeam": "Hannover",
+      "AwayTeam": "Preußen Münster",
+      "FTHG": 3,
+      "FTAG": 3,
+      "FTR": "D"
+    },
+    {
+      "Date": "03/05/2026",
+      "HomeTeam": "Karlsruhe",
+      "AwayTeam": "Darmstadt",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/05/2026",
+      "HomeTeam": "Magdeburg",
+      "AwayTeam": "Hertha",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/05/2026",
+      "HomeTeam": "Kaiserslautern",
+      "AwayTeam": "Bielefeld",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/05/2026",
+      "HomeTeam": "Paderborn",
+      "AwayTeam": "Karlsruhe",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "09/05/2026",
+      "HomeTeam": "Bochum",
+      "AwayTeam": "Hannover",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "09/05/2026",
+      "HomeTeam": "Braunschweig",
+      "AwayTeam": "Dresden",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/05/2026",
+      "HomeTeam": "Holstein Kiel",
+      "AwayTeam": "Magdeburg",
+      "FTHG": 1,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "09/05/2026",
+      "HomeTeam": "Nurnberg",
+      "AwayTeam": "Schalke 04",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/05/2026",
+      "HomeTeam": "Fortuna Dusseldorf",
+      "AwayTeam": "Elversberg",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/05/2026",
+      "HomeTeam": "Hertha",
+      "AwayTeam": "Greuther Furth",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/05/2026",
+      "HomeTeam": "Preußen Münster",
+      "AwayTeam": "Darmstadt",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "17/05/2026",
+      "HomeTeam": "Bielefeld",
+      "AwayTeam": "Hertha",
+      "FTHG": 6,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/05/2026",
+      "HomeTeam": "Darmstadt",
+      "AwayTeam": "Paderborn",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "17/05/2026",
+      "HomeTeam": "Dresden",
+      "AwayTeam": "Holstein Kiel",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/05/2026",
+      "HomeTeam": "Elversberg",
+      "AwayTeam": "Preußen Münster",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/05/2026",
+      "HomeTeam": "Greuther Furth",
+      "AwayTeam": "Fortuna Dusseldorf",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/05/2026",
+      "HomeTeam": "Hannover",
+      "AwayTeam": "Nurnberg",
+      "FTHG": 3,
+      "FTAG": 3,
+      "FTR": "D"
+    },
+    {
+      "Date": "17/05/2026",
+      "HomeTeam": "Karlsruhe",
+      "AwayTeam": "Bochum",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "17/05/2026",
+      "HomeTeam": "Magdeburg",
+      "AwayTeam": "Kaiserslautern",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "17/05/2026",
+      "HomeTeam": "Schalke 04",
+      "AwayTeam": "Braunschweig",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
     }
   ]
 }

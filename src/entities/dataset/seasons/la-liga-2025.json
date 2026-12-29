@@ -25,7 +25,19 @@
     "14/02/2026",
     "20/02/2026",
     "27/02/2026",
-    "04/03/2026"
+    "04/03/2026",
+    "09/03/2026",
+    "16/03/2026",
+    "22/03/2026",
+    "06/04/2026",
+    "13/04/2026",
+    "23/04/2026",
+    "27/04/2026",
+    "04/05/2026",
+    "11/05/2026",
+    "14/05/2026",
+    "17/05/2026",
+    "24/05/2026"
   ],
   "matches": [
     {
@@ -2106,6 +2118,966 @@
       "AwayTeam": "Oviedo",
       "FTHG": 3,
       "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "06/03/2026",
+      "HomeTeam": "Celta",
+      "AwayTeam": "Real Madrid",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "07/03/2026",
+      "HomeTeam": "Osasuna",
+      "AwayTeam": "Mallorca",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "07/03/2026",
+      "HomeTeam": "Levante",
+      "AwayTeam": "Girona",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "07/03/2026",
+      "HomeTeam": "Ath Madrid",
+      "AwayTeam": "Sociedad",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "07/03/2026",
+      "HomeTeam": "Ath Bilbao",
+      "AwayTeam": "Barcelona",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "08/03/2026",
+      "HomeTeam": "Villarreal",
+      "AwayTeam": "Elche",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/03/2026",
+      "HomeTeam": "Getafe",
+      "AwayTeam": "Betis",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/03/2026",
+      "HomeTeam": "Sevilla",
+      "AwayTeam": "Vallecano",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "08/03/2026",
+      "HomeTeam": "Valencia",
+      "AwayTeam": "Alaves",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/03/2026",
+      "HomeTeam": "Espanol",
+      "AwayTeam": "Oviedo",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "13/03/2026",
+      "HomeTeam": "Alaves",
+      "AwayTeam": "Villarreal",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "14/03/2026",
+      "HomeTeam": "Girona",
+      "AwayTeam": "Ath Bilbao",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/03/2026",
+      "HomeTeam": "Ath Madrid",
+      "AwayTeam": "Getafe",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/03/2026",
+      "HomeTeam": "Oviedo",
+      "AwayTeam": "Valencia",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/03/2026",
+      "HomeTeam": "Real Madrid",
+      "AwayTeam": "Elche",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/03/2026",
+      "HomeTeam": "Mallorca",
+      "AwayTeam": "Espanol",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/03/2026",
+      "HomeTeam": "Barcelona",
+      "AwayTeam": "Sevilla",
+      "FTHG": 5,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "15/03/2026",
+      "HomeTeam": "Betis",
+      "AwayTeam": "Celta",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "15/03/2026",
+      "HomeTeam": "Sociedad",
+      "AwayTeam": "Osasuna",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "16/03/2026",
+      "HomeTeam": "Vallecano",
+      "AwayTeam": "Levante",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "20/03/2026",
+      "HomeTeam": "Villarreal",
+      "AwayTeam": "Sociedad",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/03/2026",
+      "HomeTeam": "Elche",
+      "AwayTeam": "Mallorca",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/03/2026",
+      "HomeTeam": "Espanol",
+      "AwayTeam": "Getafe",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/03/2026",
+      "HomeTeam": "Levante",
+      "AwayTeam": "Oviedo",
+      "FTHG": 4,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/03/2026",
+      "HomeTeam": "Osasuna",
+      "AwayTeam": "Girona",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/03/2026",
+      "HomeTeam": "Sevilla",
+      "AwayTeam": "Valencia",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "22/03/2026",
+      "HomeTeam": "Barcelona",
+      "AwayTeam": "Vallecano",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/03/2026",
+      "HomeTeam": "Celta",
+      "AwayTeam": "Alaves",
+      "FTHG": 3,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "22/03/2026",
+      "HomeTeam": "Ath Bilbao",
+      "AwayTeam": "Betis",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/03/2026",
+      "HomeTeam": "Real Madrid",
+      "AwayTeam": "Ath Madrid",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/04/2026",
+      "HomeTeam": "Vallecano",
+      "AwayTeam": "Elche",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/04/2026",
+      "HomeTeam": "Sociedad",
+      "AwayTeam": "Levante",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/04/2026",
+      "HomeTeam": "Mallorca",
+      "AwayTeam": "Real Madrid",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "04/04/2026",
+      "HomeTeam": "Betis",
+      "AwayTeam": "Espanol",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "04/04/2026",
+      "HomeTeam": "Ath Madrid",
+      "AwayTeam": "Barcelona",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "05/04/2026",
+      "HomeTeam": "Getafe",
+      "AwayTeam": "Ath Bilbao",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/04/2026",
+      "HomeTeam": "Valencia",
+      "AwayTeam": "Celta",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "05/04/2026",
+      "HomeTeam": "Oviedo",
+      "AwayTeam": "Sevilla",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "05/04/2026",
+      "HomeTeam": "Alaves",
+      "AwayTeam": "Osasuna",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "06/04/2026",
+      "HomeTeam": "Girona",
+      "AwayTeam": "Villarreal",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "10/04/2026",
+      "HomeTeam": "Real Madrid",
+      "AwayTeam": "Girona",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "11/04/2026",
+      "HomeTeam": "Sociedad",
+      "AwayTeam": "Alaves",
+      "FTHG": 3,
+      "FTAG": 3,
+      "FTR": "D"
+    },
+    {
+      "Date": "11/04/2026",
+      "HomeTeam": "Elche",
+      "AwayTeam": "Valencia",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/04/2026",
+      "HomeTeam": "Barcelona",
+      "AwayTeam": "Espanol",
+      "FTHG": 4,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/04/2026",
+      "HomeTeam": "Sevilla",
+      "AwayTeam": "Ath Madrid",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/04/2026",
+      "HomeTeam": "Osasuna",
+      "AwayTeam": "Betis",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "12/04/2026",
+      "HomeTeam": "Mallorca",
+      "AwayTeam": "Vallecano",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/04/2026",
+      "HomeTeam": "Celta",
+      "AwayTeam": "Oviedo",
+      "FTHG": 0,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/04/2026",
+      "HomeTeam": "Ath Bilbao",
+      "AwayTeam": "Villarreal",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "13/04/2026",
+      "HomeTeam": "Levante",
+      "AwayTeam": "Getafe",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/04/2026",
+      "HomeTeam": "Ath Bilbao",
+      "AwayTeam": "Osasuna",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "21/04/2026",
+      "HomeTeam": "Mallorca",
+      "AwayTeam": "Valencia",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "21/04/2026",
+      "HomeTeam": "Girona",
+      "AwayTeam": "Betis",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "21/04/2026",
+      "HomeTeam": "Real Madrid",
+      "AwayTeam": "Alaves",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/04/2026",
+      "HomeTeam": "Elche",
+      "AwayTeam": "Ath Madrid",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "22/04/2026",
+      "HomeTeam": "Sociedad",
+      "AwayTeam": "Getafe",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "22/04/2026",
+      "HomeTeam": "Barcelona",
+      "AwayTeam": "Celta",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/04/2026",
+      "HomeTeam": "Levante",
+      "AwayTeam": "Sevilla",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/04/2026",
+      "HomeTeam": "Vallecano",
+      "AwayTeam": "Espanol",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/04/2026",
+      "HomeTeam": "Oviedo",
+      "AwayTeam": "Villarreal",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "24/04/2026",
+      "HomeTeam": "Betis",
+      "AwayTeam": "Real Madrid",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "25/04/2026",
+      "HomeTeam": "Alaves",
+      "AwayTeam": "Mallorca",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/04/2026",
+      "HomeTeam": "Getafe",
+      "AwayTeam": "Barcelona",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "25/04/2026",
+      "HomeTeam": "Valencia",
+      "AwayTeam": "Girona",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "25/04/2026",
+      "HomeTeam": "Ath Madrid",
+      "AwayTeam": "Ath Bilbao",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/04/2026",
+      "HomeTeam": "Vallecano",
+      "AwayTeam": "Sociedad",
+      "FTHG": 3,
+      "FTAG": 3,
+      "FTR": "D"
+    },
+    {
+      "Date": "26/04/2026",
+      "HomeTeam": "Oviedo",
+      "AwayTeam": "Elche",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "26/04/2026",
+      "HomeTeam": "Osasuna",
+      "AwayTeam": "Sevilla",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "26/04/2026",
+      "HomeTeam": "Villarreal",
+      "AwayTeam": "Celta",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "27/04/2026",
+      "HomeTeam": "Espanol",
+      "AwayTeam": "Levante",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "01/05/2026",
+      "HomeTeam": "Girona",
+      "AwayTeam": "Mallorca",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "02/05/2026",
+      "HomeTeam": "Villarreal",
+      "AwayTeam": "Levante",
+      "FTHG": 5,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "02/05/2026",
+      "HomeTeam": "Valencia",
+      "AwayTeam": "Ath Madrid",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "02/05/2026",
+      "HomeTeam": "Alaves",
+      "AwayTeam": "Ath Bilbao",
+      "FTHG": 2,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "02/05/2026",
+      "HomeTeam": "Osasuna",
+      "AwayTeam": "Barcelona",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/05/2026",
+      "HomeTeam": "Celta",
+      "AwayTeam": "Elche",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/05/2026",
+      "HomeTeam": "Getafe",
+      "AwayTeam": "Vallecano",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "03/05/2026",
+      "HomeTeam": "Betis",
+      "AwayTeam": "Oviedo",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "03/05/2026",
+      "HomeTeam": "Espanol",
+      "AwayTeam": "Real Madrid",
+      "FTHG": 0,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "04/05/2026",
+      "HomeTeam": "Sevilla",
+      "AwayTeam": "Sociedad",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "08/05/2026",
+      "HomeTeam": "Levante",
+      "AwayTeam": "Osasuna",
+      "FTHG": 3,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/05/2026",
+      "HomeTeam": "Elche",
+      "AwayTeam": "Alaves",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "09/05/2026",
+      "HomeTeam": "Sevilla",
+      "AwayTeam": "Espanol",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "09/05/2026",
+      "HomeTeam": "Ath Madrid",
+      "AwayTeam": "Celta",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "09/05/2026",
+      "HomeTeam": "Sociedad",
+      "AwayTeam": "Betis",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "10/05/2026",
+      "HomeTeam": "Mallorca",
+      "AwayTeam": "Villarreal",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "10/05/2026",
+      "HomeTeam": "Ath Bilbao",
+      "AwayTeam": "Valencia",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "10/05/2026",
+      "HomeTeam": "Oviedo",
+      "AwayTeam": "Getafe",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
+    },
+    {
+      "Date": "10/05/2026",
+      "HomeTeam": "Barcelona",
+      "AwayTeam": "Real Madrid",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "11/05/2026",
+      "HomeTeam": "Vallecano",
+      "AwayTeam": "Girona",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "12/05/2026",
+      "HomeTeam": "Celta",
+      "AwayTeam": "Levante",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "12/05/2026",
+      "HomeTeam": "Betis",
+      "AwayTeam": "Elche",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "12/05/2026",
+      "HomeTeam": "Osasuna",
+      "AwayTeam": "Ath Madrid",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "13/05/2026",
+      "HomeTeam": "Espanol",
+      "AwayTeam": "Ath Bilbao",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/05/2026",
+      "HomeTeam": "Villarreal",
+      "AwayTeam": "Sevilla",
+      "FTHG": 2,
+      "FTAG": 3,
+      "FTR": "A"
+    },
+    {
+      "Date": "13/05/2026",
+      "HomeTeam": "Alaves",
+      "AwayTeam": "Barcelona",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "13/05/2026",
+      "HomeTeam": "Getafe",
+      "AwayTeam": "Mallorca",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "14/05/2026",
+      "HomeTeam": "Valencia",
+      "AwayTeam": "Vallecano",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "14/05/2026",
+      "HomeTeam": "Girona",
+      "AwayTeam": "Sociedad",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "14/05/2026",
+      "HomeTeam": "Real Madrid",
+      "AwayTeam": "Oviedo",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/05/2026",
+      "HomeTeam": "Ath Bilbao",
+      "AwayTeam": "Celta",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "17/05/2026",
+      "HomeTeam": "Ath Madrid",
+      "AwayTeam": "Girona",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/05/2026",
+      "HomeTeam": "Elche",
+      "AwayTeam": "Getafe",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/05/2026",
+      "HomeTeam": "Levante",
+      "AwayTeam": "Mallorca",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/05/2026",
+      "HomeTeam": "Osasuna",
+      "AwayTeam": "Espanol",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "17/05/2026",
+      "HomeTeam": "Oviedo",
+      "AwayTeam": "Alaves",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "17/05/2026",
+      "HomeTeam": "Sevilla",
+      "AwayTeam": "Real Madrid",
+      "FTHG": 0,
+      "FTAG": 1,
+      "FTR": "A"
+    },
+    {
+      "Date": "17/05/2026",
+      "HomeTeam": "Sociedad",
+      "AwayTeam": "Valencia",
+      "FTHG": 3,
+      "FTAG": 4,
+      "FTR": "A"
+    },
+    {
+      "Date": "17/05/2026",
+      "HomeTeam": "Vallecano",
+      "AwayTeam": "Villarreal",
+      "FTHG": 2,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "17/05/2026",
+      "HomeTeam": "Barcelona",
+      "AwayTeam": "Betis",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/05/2026",
+      "HomeTeam": "Alaves",
+      "AwayTeam": "Vallecano",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "23/05/2026",
+      "HomeTeam": "Betis",
+      "AwayTeam": "Levante",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/05/2026",
+      "HomeTeam": "Celta",
+      "AwayTeam": "Sevilla",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/05/2026",
+      "HomeTeam": "Espanol",
+      "AwayTeam": "Sociedad",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "23/05/2026",
+      "HomeTeam": "Getafe",
+      "AwayTeam": "Osasuna",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/05/2026",
+      "HomeTeam": "Girona",
+      "AwayTeam": "Elche",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "23/05/2026",
+      "HomeTeam": "Mallorca",
+      "AwayTeam": "Oviedo",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/05/2026",
+      "HomeTeam": "Real Madrid",
+      "AwayTeam": "Ath Bilbao",
+      "FTHG": 4,
+      "FTAG": 2,
+      "FTR": "H"
+    },
+    {
+      "Date": "23/05/2026",
+      "HomeTeam": "Valencia",
+      "AwayTeam": "Barcelona",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "24/05/2026",
+      "HomeTeam": "Villarreal",
+      "AwayTeam": "Ath Madrid",
+      "FTHG": 5,
+      "FTAG": 1,
       "FTR": "H"
     }
   ]
