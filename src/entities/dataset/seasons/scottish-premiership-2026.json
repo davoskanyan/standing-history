@@ -19,7 +19,8 @@
     "12/12/2026",
     "19/12/2026",
     "26/12/2026",
-    "27/12/2026"
+    "30/12/2026",
+    "30/12/2026"
   ],
   "matches": [
     {
@@ -957,6 +958,54 @@
       "FTHG": 1,
       "FTAG": 0,
       "FTR": "H"
+    },
+    {
+      "Date": "30/12/2026",
+      "HomeTeam": "Aberdeen",
+      "AwayTeam": "Motherwell",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
+    },
+    {
+      "Date": "30/12/2026",
+      "HomeTeam": "Dundee United",
+      "AwayTeam": "Celtic",
+      "FTHG": 1,
+      "FTAG": 2,
+      "FTR": "A"
+    },
+    {
+      "Date": "30/12/2026",
+      "HomeTeam": "Hibernian",
+      "AwayTeam": "St Mirren",
+      "FTHG": 1,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/12/2026",
+      "HomeTeam": "Kilmarnock",
+      "AwayTeam": "Falkirk",
+      "FTHG": 2,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/12/2026",
+      "HomeTeam": "Rangers",
+      "AwayTeam": "Dundee",
+      "FTHG": 3,
+      "FTAG": 0,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/12/2026",
+      "HomeTeam": "St Johnstone",
+      "AwayTeam": "Hearts",
+      "FTHG": 0,
+      "FTAG": 0,
+      "FTR": "D"
     }
   ]
 }

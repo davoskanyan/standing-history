@@ -15,7 +15,7 @@
     "11/12/2026",
     "19/12/2026",
     "27/12/2026",
-    "28/12/2026"
+    "30/12/2026"
   ],
   "matches": [
     {
@@ -1121,6 +1121,30 @@
       "FTHG": 3,
       "FTAG": 1,
       "FTR": "H"
+    },
+    {
+      "Date": "29/12/2026",
+      "HomeTeam": "Casa Pia",
+      "AwayTeam": "Famalicao",
+      "FTHG": 2,
+      "FTAG": 2,
+      "FTR": "D"
+    },
+    {
+      "Date": "29/12/2026",
+      "HomeTeam": "Benfica",
+      "AwayTeam": "Sp Lisbon",
+      "FTHG": 3,
+      "FTAG": 1,
+      "FTR": "H"
+    },
+    {
+      "Date": "30/12/2026",
+      "HomeTeam": "Estoril",
+      "AwayTeam": "Alverca",
+      "FTHG": 1,
+      "FTAG": 1,
+      "FTR": "D"
     }
   ]
 }

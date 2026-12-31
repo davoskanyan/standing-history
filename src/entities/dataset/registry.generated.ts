@@ -682,27 +682,27 @@ export const seasons: SeasonSummary[] = [
   {
     slug: "premier-league-2026",
     label: "Premier League 2026/27",
-    matchweekCount: 17,
+    matchweekCount: 18,
   },
   {
     slug: "championship-2026",
     label: "Championship 2026/27",
-    matchweekCount: 23,
+    matchweekCount: 24,
   },
   {
     slug: "league-one-2026",
     label: "League One 2026/27",
-    matchweekCount: 21,
+    matchweekCount: 22,
   },
   {
     slug: "league-two-2026",
     label: "League Two 2026/27",
-    matchweekCount: 21,
+    matchweekCount: 22,
   },
   {
     slug: "conference-2026",
     label: "Conference 2026/27",
-    matchweekCount: 24,
+    matchweekCount: 25,
   },
   {
     slug: "ligue-1-2026",
@@ -742,7 +742,7 @@ export const seasons: SeasonSummary[] = [
   {
     slug: "scottish-premiership-2026",
     label: "Scottish Premiership 2026/27",
-    matchweekCount: 20,
+    matchweekCount: 21,
   },
   {
     slug: "scottish-championship-2026",
